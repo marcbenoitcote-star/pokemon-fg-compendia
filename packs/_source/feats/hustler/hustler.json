@@ -1,0 +1,57 @@
+{
+  "name": "Hustler",
+  "system": {
+    "origin": "[F&S Playtest]",
+    "effect": "Trigger: You train your Pokémon\nEffect: Your Pokémon of Friendship 4 or higher are able train up to 4 different Trainings during your hour training. You gain additional training when taking this class, you can choose any training ignoring prerequisites. For each training above the 1st, your Pokémon loses one Spirit.\nBonus: When your Pokémon are using Spirit, they can always spend Spirit to -3.\nNote: To Clarify, while at 0 or Above, Hustlers can spend Spirit down to -3, all other classes can only spend down to 0 (or -1 for intercepting)",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Attack",
+      "Class"
+    ],
+    "prerequisites": [
+      "Novice Athletics or Acrobatics or Combat"
+    ],
+    "frequency": "Static",
+    "notes": "",
+    "free": false,
+    "class": "",
+    "name": "Enduring Soul",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "effects": [],
+  "flags": {
+    "core": {},
+    "ptu": {
+      "showInTokenPanel": true,
+      "prereqBackup": "Novice Athletics or Acrobatics or Combat"
+    }
+  },
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.1.4",
+    "coreVersion": "13.351",
+    "createdTime": 1683368079037,
+    "modifiedTime": 1707818613949,
+    "lastModifiedBy": "ODt7FhFvbVjW9f1k"
+  },
+  "folder": "702d608656abab2b",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0pEEZIkBxICvFvuR"
+}

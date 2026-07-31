@@ -1,0 +1,85 @@
+{
+  "folder": "25488ca31e1e8a97",
+  "name": "Silver Bullet",
+  "type": "feat",
+  "_id": "olAH0skYARcNK6nu",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: Your non-Shadow Pokémon with at least 1 Tutor Points\nEffect: The target loses 1 Tutor Point and learns either Heartful Embrace or Empathy Pulse.\nBonus: Your Purified Pokémon deal +X bonus damage to Shadow-Type Pokémon, where X is equal to the sum your Charm and Intuition Ranks.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "silver-bullet",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:31.473Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Defense or Special Defense"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "At-Will - Extended Action",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": true
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "prerequisites": [
+      "Redeemer"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Redeemer",
+    "contentSet": "",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.16",
+    "coreVersion": "13.351",
+    "createdTime": 1697669033530,
+    "modifiedTime": 1778200831544,
+    "lastModifiedBy": "ptubuilder000000",
+    "duplicateSource": null,
+    "exportSource": null
+  }
+}

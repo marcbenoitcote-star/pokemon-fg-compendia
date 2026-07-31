@@ -1,0 +1,18 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Mentor",
+  "color": null,
+  "sorting": "a",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785470400000,
+    "modifiedTime": 1785470400000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "_id": "b67a2e787511cf3b"
+}

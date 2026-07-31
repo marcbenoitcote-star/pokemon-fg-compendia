@@ -1,0 +1,66 @@
+{
+  "name": "Gotta Catch 'Em All",
+  "system": {
+    "origin": "",
+    "effect": "Trigger - Your make a Capture Roll.\nEffect: You may switch the rolled digits on your 1d100 roll. For example, if you roll a 91, that can be switched to a 19. This does not turn a roll of 1 into a “Natural” roll of 100.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.spd.mod",
+        "value": 1,
+        "predicate": [],
+        "phase": "applyAEs",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "gotta-catch-em-all",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Speed"
+    ],
+    "prerequisites": [
+      "Advanced Capture Techniques Rank 3"
+    ],
+    "frequency": "Daily x3 - Rapid Action",
+    "notes": "",
+    "free": false,
+    "class": "Capture Specialist",
+    "automation": [],
+    "name": "Gotta Catch 'Em All",
+    "useCount": 0
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "core": {},
+    "ptu": {
+      "prereqBackup": "Advanced Capture Techniques Rank 3",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.4.3",
+    "coreVersion": "13.351",
+    "createdTime": 1683368079320,
+    "modifiedTime": 1772871063945,
+    "lastModifiedBy": "EJY4QJrJZg5Q26uZ"
+  },
+  "folder": "1970ed6ba93b6c4a",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "w4SnYTHnYwa9mFz5"
+}

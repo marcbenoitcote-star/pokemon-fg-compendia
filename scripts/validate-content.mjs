@@ -17,7 +17,7 @@ const EXPECTED = {
     capabilities: { documents: 30, folders: 3 },
     edges: { documents: 90, folders: 1 },
     effects: { documents: 139, folders: 12 },
-    feats: { documents: 1169, folders: 114 },
+    feats: { documents: 1192, folders: 126 },
     items: { documents: 411, folders: 29 },
     journals: { documents: 4, folders: 0 },
     macros: { documents: 11, folders: 0 },

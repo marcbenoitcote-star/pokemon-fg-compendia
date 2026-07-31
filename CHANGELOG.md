@@ -1,5 +1,30 @@
 # Pokemon FG Compendia
 
+## 0.2.1
+
+### Ajouté
+
+- Restauration de 23 Features depuis l'export PTR original :
+  7 pour `Hustler`, 7 pour `Mystic`, 8 pour `Capture Specialist` et la
+  Feature `Branded`.
+- Ajout de 12 dossiers de classe dédiés dans le compendium de Feats.
+- Ajout de `npm run organize:classes` pour reproduire le classement depuis un
+  export de Feats.
+- Ajout de `npm run validate:class-folders` pour détecter une Feature absente
+  ou replacée hors de son dossier lors d'une future reconstruction.
+
+### Modifié
+
+- Déplacement de 44 Features existantes dans les dossiers `Glitch Bender`,
+  `Heartless`, `Mentor`, `Messiah`, `Redeemer`, `Signer`, `Touched` et
+  `Usurper`.
+- Classement séparé des nouvelles classes `Hustler`, `Mystic`,
+  `Capture Specialist` et `Branded`.
+- Utilisation du nom officiel `Branded`; aucune classe nommée `Banded`
+  n'existe dans l'export source.
+- Passage à 2 495 documents, 214 dossiers, 3 557 Rule Elements et
+  7 858 références officielles validées dans les 12 packs.
+
 ## 0.2.0
 
 ### Ajouté

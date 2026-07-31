@@ -42,6 +42,15 @@
     "feats": "PTR - Pokemon FG Systeme\\packs\\_source\\feats",
     "poke-edges": "PTR - Pokemon FG Systeme\\packs\\_source\\poke-edges"
   },
+  "classOrganization": {
+    "source": "fvtt-Item-pack-ptu-feats-source.json",
+    "sha256": "aabe64d6aaaa59a8500bf620310c69463cba3109ec146dd02f718a6d013b414e",
+    "sourceDocuments": 2421,
+    "sourceFolders": 195,
+    "movedExistingFeatures": 44,
+    "restoredFeatures": 23,
+    "classFolders": 12
+  },
   "packCounts": {
     "abilities": {
       "documents": 45,
@@ -60,8 +69,8 @@
       "folders": 12
     },
     "feats": {
-      "documents": 1169,
-      "folders": 114
+      "documents": 1192,
+      "folders": 126
     },
     "items": {
       "documents": 411,

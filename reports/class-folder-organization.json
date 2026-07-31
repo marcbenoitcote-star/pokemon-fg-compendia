@@ -1,0 +1,164 @@
+{
+  "source": "fvtt-Item-pack-ptu-feats-source.json",
+  "sourceSha256": "aabe64d6aaaa59a8500bf620310c69463cba3109ec146dd02f718a6d013b414e",
+  "sourceDocuments": 2421,
+  "sourceFolders": 195,
+  "classes": {
+    "Glitch Bender": {
+      "folderId": "10a43231c29f4fbf",
+      "documents": 7,
+      "added": 0,
+      "names": [
+        "Code Injection",
+        "Corrupt Reality",
+        "Glitch Bender",
+        "Glitch Burst",
+        "Glitch Shuffle",
+        "I Am Error",
+        "Null Error"
+      ]
+    },
+    "Heartless": {
+      "folderId": "bd8afa869174054b",
+      "documents": 5,
+      "added": 0,
+      "names": [
+        "Heartless",
+        "I Shall Bring You Despair",
+        "Unrivaled Battle Power Rank 1",
+        "Unrivaled Battle Power Rank 2",
+        "Unrivaled Battle Power Rank 3"
+      ]
+    },
+    "Mentor": {
+      "folderId": "b67a2e787511cf3b",
+      "documents": 8,
+      "added": 0,
+      "names": [
+        "Egg Tutor",
+        "Expand Horizons",
+        "Guidance",
+        "Lessons",
+        "Lifelong Learning",
+        "Mentor",
+        "Move Tutor",
+        "Tutoring"
+      ]
+    },
+    "Messiah": {
+      "folderId": "5eb9bac6c5306855",
+      "documents": 5,
+      "added": 0,
+      "names": [
+        "In My Name Rank 1",
+        "In My Name Rank 2",
+        "In My Name Rank 3",
+        "In My Name Rank 4",
+        "Messiah"
+      ]
+    },
+    "Redeemer": {
+      "folderId": "25488ca31e1e8a97",
+      "documents": 7,
+      "added": 0,
+      "names": [
+        "Banisher of Malice",
+        "Deep Breaths",
+        "Light Within Darkness",
+        "Open Your Heart",
+        "Redeemer",
+        "Silver Bullet",
+        "Warrior of Light"
+      ]
+    },
+    "Signer": {
+      "folderId": "26dc2096f5e1f954",
+      "documents": 5,
+      "added": 0,
+      "names": [
+        "Sign Mastery Rank 1",
+        "Sign Mastery Rank 2",
+        "Sign Mastery Rank 3",
+        "Sign Mastery Rank 4",
+        "Signer"
+      ]
+    },
+    "Touched": {
+      "folderId": "920a4a90a8cd1f83",
+      "documents": 2,
+      "added": 0,
+      "names": [
+        "Major Gift",
+        "Pact Gift"
+      ]
+    },
+    "Usurper": {
+      "folderId": "2ad9f4de9e4dd046",
+      "documents": 5,
+      "added": 0,
+      "names": [
+        "Gift of Power",
+        "Shared Strengths Rank 1",
+        "Shared Strengths Rank 2",
+        "Shared Strengths Rank 3",
+        "Usurper"
+      ]
+    },
+    "Hustler": {
+      "folderId": "702d608656abab2b",
+      "documents": 7,
+      "added": 0,
+      "names": [
+        "Avenged Sevenfold",
+        "Gamble on it",
+        "Hustler",
+        "Let’s Get Moving",
+        "Limit Break",
+        "Overextended",
+        "Weakness is Power"
+      ]
+    },
+    "Mystic": {
+      "folderId": "86559a9690c5f94b",
+      "documents": 7,
+      "added": 0,
+      "names": [
+        "Bonded Together",
+        "Empowered",
+        "Gift of Gab",
+        "Mystic",
+        "Powerful Friend",
+        "Well-Known Tactics",
+        "You've Got it in You"
+      ]
+    },
+    "Capture Specialist": {
+      "folderId": "1970ed6ba93b6c4a",
+      "documents": 8,
+      "added": 0,
+      "names": [
+        "Advanced Capture Techniques Rank 1",
+        "Advanced Capture Techniques Rank 2",
+        "Advanced Capture Techniques Rank 3",
+        "Advanced Capture Techniques Rank 4",
+        "Capture Specialist",
+        "Captured Momentum",
+        "Gotta Catch 'Em All",
+        "Incognito"
+      ]
+    },
+    "Branded": {
+      "folderId": "c82bf94b0d92af44",
+      "documents": 1,
+      "added": 0,
+      "names": [
+        "Branded"
+      ]
+    }
+  },
+  "totals": {
+    "moved": 0,
+    "added": 0,
+    "documents": 67
+  }
+}
