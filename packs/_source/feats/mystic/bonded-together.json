@@ -1,0 +1,50 @@
+{
+  "folder": "86559a9690c5f94b",
+  "name": "Bonded Together",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "[F&S Playtest]",
+    "effect": "Trigger: Your Pokémon above 0 Spirit is hit by an attack.\nEffect: Your Pokémon resists the attack one step more. If this would stop the Pokémon from fainting or gaining an injury, that Pokémon gains 1 Spirit.\n\nNote: This effect can only trigger once per Pokémon per Scene.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "prerequisites": [
+      "You’ve got it in you!"
+    ],
+    "frequency": "1 AP – Free Action, Reaction",
+    "notes": "",
+    "free": false,
+    "class": "Mystic"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "prereqBackup": "You’ve got it in you!"
+    }
+  },
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.1.4",
+    "coreVersion": "13.351",
+    "createdTime": 1694149275274,
+    "modifiedTime": 1707818613949,
+    "lastModifiedBy": "ODt7FhFvbVjW9f1k"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "EemXJRmjG2Fmq5ZQ"
+}

@@ -9,6 +9,9 @@ le masquer ou le retirer sans maintenir un fork complet du système.
 ## Contenu
 
 - Feats et Poke Edges conservés après le nettoyage Pokemon FG;
+- dossiers séparés pour `Glitch Bender`, `Heartless`, `Mentor`, `Messiah`,
+  `Redeemer`, `Signer`, `Touched`, `Usurper`, `Hustler`, `Mystic`,
+  `Capture Specialist` et `Branded`;
 - 411 Items personnels et 439 Moves UDT;
 - Journals et RollTables personnalisés;
 - Macros PTR;
@@ -22,10 +25,29 @@ le masquer ou le retirer sans maintenir un fork complet du système.
 Les packs sont invisibles aux rôles `PLAYER` et `TRUSTED` par défaut. Les MJ et
 assistants peuvent les consulter.
 
-Le module contient 2 472 documents répartis dans 12 packs. Le rapport
+Le module contient 2 495 documents répartis dans 12 packs. Le rapport
 reproductible [content-summary.json](./reports/content-summary.json) conserve
-les empreintes SHA-256 des six exports utilisés, les nombres de documents et
+les empreintes SHA-256 des exports utilisés, les nombres de documents et
 les ressources copiées.
+
+## Organisation des classes — version 0.2.1
+
+Les Features des huit classes déjà conservées ne sont plus affichées à la
+racine du compendium. Elles sont regroupées dans leurs dossiers respectifs :
+`Glitch Bender`, `Heartless`, `Mentor`, `Messiah`, `Redeemer`, `Signer`,
+`Touched` et `Usurper`.
+
+Cette version restaure également 23 Features oubliées depuis l'export PTR
+original :
+
+- `Hustler` : 7 Features;
+- `Mystic` : 7 Features;
+- `Capture Specialist` : 8 Features;
+- `Branded` : 1 Feature.
+
+Le nom présent dans les données officielles est `Branded`, et non `Banded`.
+La validation `npm run validate:class-folders` confirme que les 67 Features
+concernées sont toutes dans le bon dossier.
 
 ## Installation dans Foundry ou Forge
 
@@ -53,7 +75,7 @@ L'import répare les anciennes UUID devenues invalides :
 - 64 résultats de RollTable pointant vers d'anciens IDs d'Items.
 
 La validation contre l'archive officielle exacte `4.4.3.37` confirme
-`7 856` références officielles résolues, aucune UUID officielle manquante et
+`7 858` références officielles résolues, aucune UUID officielle manquante et
 aucune ressource système manquante.
 
 `Star Strike (Celestial)` demeure une option manuelle : son nom apparaît dans
@@ -88,6 +110,7 @@ Crucial X9 dans `G:\Projet\Pokemon PTU\pokemon-fg-compendia`.
 ```powershell
 npm install
 npm run import:content
+npm run organize:classes -- --source="G:\chemin\fvtt-Item-pack-ptu-feats-source.json"
 npm run fix:udt-moves
 npm run release
 ```
