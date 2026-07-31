@@ -1,5 +1,16 @@
 # Pokemon FG Compendia
 
+## 0.2.2
+
+### Modifié
+
+- Compatibilité déclarée avec Foundry VTT 14 et le système officiel
+  `righthandofvecna/fvtt-ptr` `4.4.3.37`.
+- Mise à jour des dépendances recommandées vers
+  `ptr1e-status-afflictions` `0.3.15` et `ptr1e-tick-health` `0.3.3`.
+- Revalidation des 12 compendiums, de leurs références et des dossiers de
+  classes avec les validateurs reproductibles du module.
+
 ## 0.2.1
 
 ### Ajouté

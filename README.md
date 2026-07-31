@@ -1,6 +1,6 @@
 # Pokemon FG Compendia
 
-Module Foundry VTT v13 contenant les compendiums personnalisés de Pokemon FG.
+Module Foundry VTT v13/v14 contenant les compendiums personnalisés de Pokemon FG.
 Il est conçu pour fonctionner avec le système officiel
 [`righthandofvecna/fvtt-ptr` 4.4.3.37](https://github.com/righthandofvecna/fvtt-ptr/releases/tag/4.4.3.37).
 Le contenu FG reste séparé du système `ptu`, afin de pouvoir le mettre à jour,
@@ -57,8 +57,8 @@ concernées sont toutes dans le bon dossier.
 3. Installer ce module avec son manifeste :
    `https://github.com/marcbenoitcote-star/pokemon-fg-compendia/releases/latest/download/module.json`
 4. Activer `Pokemon FG Compendia` dans une copie de test du monde.
-5. Installer et activer `ptr1e-status-afflictions` `0.3.14` ou plus récent.
-6. Installer et activer `ptr1e-tick-health` `0.3.2` ou plus récent.
+5. Installer et activer `ptr1e-status-afflictions` `0.3.15` ou plus récent.
+6. Installer et activer `ptr1e-tick-health` `0.3.3` ou plus récent.
 
 Le manifeste du module déclare explicitement le système officiel et sa version
 minimale. Le module ne remplace aucun fichier du système.
