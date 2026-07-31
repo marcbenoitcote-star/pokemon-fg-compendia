@@ -1,0 +1,86 @@
+{
+  "folder": "QuJt0v0LvzZCAru2",
+  "name": "Cosmic Curse",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/types2/FairyIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Choose one of the Target's Stats to lower by -2 CS. On a 18+, the Target becomes Cursed. ",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ApplyEffect",
+        "predicate": [],
+        "affects": "target",
+        "selectors": "{item|id}-apply-effects",
+        "uuid": "Compendium.ptu.effects.Item.Su7r4LU2xSVK9WY6",
+        "range": "",
+        "value": ""
+      }
+    ],
+    "enabled": true,
+    "slug": "cosmic-curse",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "1 Target"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "EOT",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Fairy",
+    "category": "Status",
+    "damageBase": "",
+    "ac": "4",
+    "range": "4,",
+    "contestType": "Cool - ",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "RDIjMdb7Z6IpQ5Qs"
+}

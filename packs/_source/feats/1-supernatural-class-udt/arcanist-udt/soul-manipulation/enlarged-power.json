@@ -1,0 +1,63 @@
+{
+  "folder": "Sbg1xw99B94CF1jb",
+  "name": "Enlarged Power",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: The Attack gains the keyword Burst 1 if Melee 1-Target, or Blast 2 if ranged 1-Target. \n\nIf the Attack is already a Burst, Blast, Cone, or Line, increase the size of the Attack’s area by 1 (Blast 2 becomes Blast 3). You may consume 2 Soul Fragments to additionally increase the attack’s area by another 1.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "enlarged-power",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Soul Fragments Rank 2"
+    ],
+    "frequency": "See Arcanist and Soul Blast Feature",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Arcanist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jZcsfOoNCThpWMMn"
+}

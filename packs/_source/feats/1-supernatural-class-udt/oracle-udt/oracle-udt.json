@@ -1,0 +1,105 @@
+{
+  "folder": "ywSi1JzgQxWiZvzo",
+  "name": "Oracle [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Target: An Item or Creature you are touching.\n\nEffect: The user may declare a Future, Present or Past Vision regarding the Target. The GM then decides on a DC required for a vision to be successful on the Target. The user then rolls a d20, adding the higher of their Intuition or Perception Rank as a modifier.\n\nOn a Success, the user sees a vision of the Target and an event that affected them in the declared time era. This vision’s contents must be decided by the GM.\n\nOn a Failure, the user either sees a false vision, takes mental negative feedback for attempting to scry the object, sees a vision of an era not declared, has their vision obscured somehow, or any combination of the following (you do not need to tell them if it failed or not).\n\nAny negative feedback taken from using the Oracle Feature can be reduced with a Focus Check, with the DC dependent on the Target. An Item or Creature may only be targeted with the Oracle Feature by a Trainer once per day. You may ignore the Frequency of the Oracle Feature at the cost of Draining 2 AP.\n\nBonus: You gain the Forewarn Ability and the Premonition Capability.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Oracle",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Oracle}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.QpPR5Ekvn9utWUTq",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.capabilities.Item.2DN9tE1jdI8MdMcU",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "oracle-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "[Class Stat Tag is +HP or Special Defense]"
+    ],
+    "frequency": "Daily x2 - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Intuition",
+      "Novice Perception",
+      "Domain Link(Knowledge)"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Oracle [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "9IoJretF3eYKK3wJ"
+}

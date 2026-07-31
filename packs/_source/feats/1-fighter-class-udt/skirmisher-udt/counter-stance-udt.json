@@ -1,0 +1,90 @@
+{
+  "folder": "bjztg4q6Dr3HqENL",
+  "name": "Counter Stance [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: An adjacent enemy misses you with an attack\n\nEffect: You perform an Attack of Opportunity against them.\n\nBonus: You gain +2 Accuracy to your Attack of Opportunity",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "counter-stance-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Attack or Speed"
+    ],
+    "frequency": "At-Will – Free Action, Reaction",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Skirmisher"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Skirmisher [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "NNu2qjVjgujClRld"
+}

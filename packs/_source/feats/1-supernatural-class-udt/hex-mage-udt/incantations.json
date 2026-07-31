@@ -1,0 +1,95 @@
+{
+  "folder": "gt2ZW51Jd4w9Fwh4",
+  "name": "Incantation [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use a Ghost Type Status Attack\nEffect: Its Range is changed to Burst 3, Friendly or 5, 2-Target.\n\nBonus: You gain the Curse Attack, and your Curse attack, you can choose to use 2 versions of the description.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "hex-mage",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.hex-mage}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.moves.Item.5A0ZjnRjOwj1i7n8",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "incantations",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "2 AP - Shift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Hex Mage",
+      "Expert Occult Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Hex Mage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "zYhV4qSf9rUaMmO4"
+}

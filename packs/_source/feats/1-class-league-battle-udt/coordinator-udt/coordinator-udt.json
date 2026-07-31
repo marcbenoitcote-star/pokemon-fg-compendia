@@ -1,0 +1,102 @@
+{
+  "folder": "Xyx4kiyCqGUGLFXr",
+  "name": "Coordinator [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Un Pokémon\n@UUID[Compendium.pokemon-fg-compendia.feats.Item.LPbgzQ2Dk9G22HbI]\nEffet :\nLa cible apprend une Innovation Attack. Voir la note pour les détails concernant la création des Innovation Attacks. Un Pokémon ne peut avoir qu’une seule Innovation Attack à la fois. Si la cible est votre propre Pokémon, l’attaque ne prend pas de Move Slot.\n\nBonus :\nVous apprenez une Innovation Attack. Lorsque vous possédez 5 Features Coordinator, vous pouvez apprendre une autre Innovation Attack. Vous pouvez changer le Style Tag de vos Innovation Attacks comme une Extended Action.\n\nNote :\nLes compétences suivantes sont considérées comme des Coordinator Skills :\n\nCharm — Beauty\nCommand — Cool\nGuile — Smart\nIntimidate — Tough\nIntuition — Cute",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Coordinator",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Cool)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Tough)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Beauty)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Smart)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Cute)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Coordinator}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "coordinator-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Two of Coordinator Skills at Novice Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Coordinator [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jRXCJPnUF1BKapSW"
+}

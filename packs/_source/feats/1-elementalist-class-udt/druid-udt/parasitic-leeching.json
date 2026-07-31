@@ -1,0 +1,89 @@
+{
+  "folder": "5Bjxh9aiq4mwdvty",
+  "name": "Parasitic Leeching",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: An Enemy affected by a Status Affliction faints\n\nEffect: Originating from the Triggering Enemy, an\nexplosion of Powder occurs in a Burst 3 Range. \nAll Enemies in the Burst gain the Status Afflictions that the Triggering Enemy was affected by.\n\nBonus: Whenever you hit an Enemy affected by a Status Affliction with an Attack, you gain a Tick of Temporary Hit Points.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "parasitic-leeching",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x2 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Parasite",
+      "Master Intimidate or\r\nSurvival"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Druid [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "lPoOYL6y5DTY1TYb"
+}

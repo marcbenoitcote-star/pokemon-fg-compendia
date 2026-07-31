@@ -1,0 +1,216 @@
+{
+  "name": "Friendship Routine Rank 2 [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Cible :\nVotre Pokémon et les Pokémons alliés.\n\nEffet :\nÀ chaque rang, choisissez deux Moves dans la liste suivante :\n\nAssist\nBrace\nHeal Pulse\nBeguile\nDefensive Charm\nDispel\nOffensive Charm\nSpeed Charm\n\nCes Moves ne sont utilisés que par le Dresseur sur ses Pokémon et ces Pokemon Alliés. Cela représente un soutien supplémentaire venant du Dresseur.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "rank1move1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.OGcEIK4DjhajZg4s",
+            "predicate": {
+              "not": "move:assist"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.SOLt8IpPbPOZVZCq",
+            "predicate": {
+              "not": "move:brace"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.nqcLxXATvTYyFTCs",
+            "predicate": {
+              "not": "move:heal-pulse"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.LdT7bwzKhtuBpR4Z",
+            "predicate": {
+              "not": "move:beguile"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.6CxHDY1wKBeVb26e",
+            "predicate": {
+              "not": "move:defensive-charm"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.tN8mJsaydjHVwmg7",
+            "predicate": {
+              "not": "move:dispel"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fYCIYwP3rgO9UDcX",
+            "predicate": {
+              "not": "move:offensive-charm"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.cnaybNPcq7GJeIv4",
+            "predicate": {
+              "not": "move:speed-charm"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.rank1move1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "rank1move2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.OGcEIK4DjhajZg4s",
+            "predicate": {
+              "not": "move:assist"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.SOLt8IpPbPOZVZCq",
+            "predicate": {
+              "not": "move:brace"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.nqcLxXATvTYyFTCs",
+            "predicate": {
+              "not": "move:heal-pulse"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.LdT7bwzKhtuBpR4Z",
+            "predicate": {
+              "not": "move:beguile"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.6CxHDY1wKBeVb26e",
+            "predicate": {
+              "not": "move:defensive-charm"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.tN8mJsaydjHVwmg7",
+            "predicate": {
+              "not": "move:dispel"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fYCIYwP3rgO9UDcX",
+            "predicate": {
+              "not": "move:offensive-charm"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.cnaybNPcq7GJeIv4",
+            "predicate": {
+              "not": "move:speed-charm"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.rank1move2}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "cheerleader",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.cheerleader}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "friendship-routine-rank-2-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Orders",
+      "Class Rework",
+      "UD"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Adept Charm",
+      "Pokemon with 3 Friendship"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Cheerleader [UDT]",
+    "name": "Spirited Routine [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "p5WC4jA6NZ9jDnUS",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "zkaJom7virLpKTQB"
+}

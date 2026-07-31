@@ -1,0 +1,97 @@
+{
+  "folder": "unQleYfDAq0i5O3Z",
+  "name": "Stone Bastion [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "@UUID[Compendium.pokemon-fg-compendia.effects.Item.72ZwpdFUn9vD6Em3] (Your Pokemon)\n\nDéclencheur : Vous passez au moins une demi-heure à entraîner vos Pokémon.\n\nCible : Tous les Pokémon de Type Rock de votre équipe.\n\nEffet :\nTant que cette Feature est liée, vous gagnez un Stone Token chaque fois que la cible :\n\n• Utilise une Move de Type Rock ;\n• Commence ou termine son tour dans la météo Sand ;\n• Place avec succès un Hazard, ou bénéficie d’un Hazard ;\n• Résiste à une attaque physique ;\n• Réduit l’Accuracy ou la Speed d’un ennemi.\n\nLimite de génération de Tokens\nVous pouvez gagner un maximum de 2 Type Ace Tokens par tour grâce à cette Feature. Si une météo pertinente est active, comme Sandstorm ou une autre météo synergique avec le Type approuvée par le MJ, vous gagnez plutôt 3 Type Ace Tokens par tour.\n\nVous pouvez posséder un nombre maximum de Tokens égal à :\n\n4 + la moitié de votre rang en Type-Linked Skill, arrondi à l’inférieur.\n\nDépenser les Stone Tokens\nComme Standard Action pendant son tour du Dresseur, ou comme Reaction Interrupt en dépensant 1 AP, l’utilisateur peut dépenser n’importe quel nombre de ses Stone Tokens pour appliquer des effets à un ennemi ou un allié situé à X mètres ou moins de la cible liée.\n\nX est égal à votre rang en Type-Linked Skill + 2.\n\n► 1 Token ◄\nLa cible subit -1 Combat Stage en Speed, ou gagne +1 Combat Stage en Defense.\n\n► 2 Token ◄\nLa cible devient Slowed jusqu’à la fin de son prochain tour.\n\n► 3 Token ◄\nLa cible devient Stuck, coincée par les décombres. Elle doit utiliser une Standard Action pour retirer ce statut.\n\n► 4 Token ◄\nLa cible perd 3 Ticks de PV alors que des débris écrasants tombent sur elle, puis subit -2 Combat Stages en Speed. (Vous ne pouvez pas utiliser 2 fois dans le même tours)\n\n► 5 Token ◄\nLa cible subit 1 Injury, devient Tripped et est prise dans un Vortex, submergée par le poids de la pierre.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "stone-bastion-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Playtest",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Drain 2 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type-Linked Skill at Adept Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Rock) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0T3X5DsUyD3kRXpY"
+}

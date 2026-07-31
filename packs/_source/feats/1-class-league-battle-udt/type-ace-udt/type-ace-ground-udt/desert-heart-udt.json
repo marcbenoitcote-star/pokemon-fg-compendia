@@ -1,0 +1,101 @@
+{
+  "name": "Desert Heart [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Vous passez au moins une demi-heure à entraîner vos Pokémon.\n\nCible : Votre équipe Pokémon.\n\nEffet :\nTant que ce Stratagem est lié, la cible est considérée comme étant à la fois de Type Ground et de Type Rock sous Sand Weather Tier 1.\n\nIls gagnent également +15 Damage Resistance.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "desert-heart-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Drain 2 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Mold the Earth",
+      "Type Linked Skill at\r\nAdept"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Ground) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "GYnNjAJg6tIu9owD",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "UJ1NPK6msEmCdS0s"
+}

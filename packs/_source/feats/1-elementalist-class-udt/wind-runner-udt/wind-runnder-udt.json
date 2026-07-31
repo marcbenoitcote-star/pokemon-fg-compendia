@@ -1,0 +1,104 @@
+{
+  "folder": "WPiBGPx1f7DjRBNb",
+  "name": "Wind Runnder [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Aeromancer: Excels at Trainer Combat (Support and Utility) with Good Action Usage.[Path Skills: Acrobatics or Perception] [Class Stat Tag: +Special Defense or Speed]\n\n• Path of the Avian: Excels at Trainer Combat (Offense and Utility) with Good Action Usage.[Path Skills: Acrobatics or Combat] [Class Stat Tag: +Attack or Speed]\n\n• Path of the Gales: Excels at Trainer Combat (Offense and Utility) with Average Action Usage.\n[Path Skills: Acrobatics or Stealth] [Class Stat Tag: +Special Attack or Speed]\n\n• Path of the Tempest: Excels at Trainer Combat (Support and Utility) with Average Action Usage [Path Skills: Acrobatics or Survival] [Class Stat Tag: +Special Defense or Speed]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "FlyingPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.lkLD4IKexCGcb6mE",
+            "predicate": {
+              "not": "Path of the Aeromancer"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.hquyX0Je2MhB1YJj",
+            "predicate": {
+              "not": "Path of the Avian"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.s1KWBCvR6YS7l3nn",
+            "predicate": {
+              "not": "Path of the Gales"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.7pfCcGS8UILhPaGG",
+            "predicate": {
+              "not": "Path of the Tempest"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.FlyingPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "wind-runnder-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Elemental Connection (Flying)",
+      "Path Skill at Novice"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Wind Runnder [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "lLFij1coiRShuuVr"
+}

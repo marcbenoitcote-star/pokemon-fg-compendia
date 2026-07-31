@@ -1,0 +1,73 @@
+{
+  "folder": "kfuDOIBES5W6RViv",
+  "name": "Staying Power [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Votre Pokémon ayant au moins 1 Tutor Point.\n\nEffet :\nVotre Pokémon perd 1 Tutor Point et apprend, au choix, Purify ou Recover, même si votre Pokémon ne pourrait normalement pas apprendre cette Move. Cette Move ne compte pas dans la limite de Moves de la cible.\n\nChaque fois que vous ou votre Pokémon utilisez Take a Breather, vous ne subissez aucune des conséquences et pouvez ignorer les limitations. De l'action Take a Breather devient une action standard.\n\n@embed[Compendium.ptu.moves.Item.ZrK6brsGu1ycega5]@embed[Compendium.ptu.moves.Item.qJILuzcs4SDgylfD]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.hp.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "staying-power-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "At-Will – Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Enduring Soul [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Enduring Soul [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "tDH9xHfWDEGssBQy"
+}

@@ -1,0 +1,105 @@
+{
+  "folder": "eb5YVK8iaTzR4tZY",
+  "name": "Athletic Power [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use a Damaging Non-Weapon Melee Attack \nEffect: You may add one of the following Recoil Keywords to the Triggering Attack for this Attack only. If you do, add the subsequent modifiers to the Attack. If the Triggering Attack already has a Recoil Keyword listed below, this Feature’s usage does not cost AP and instead just adds the subsequent Modifiers.\n\nRecoil 1/4 - +5 Damage, +1 Crit Range\nRecoil 1/3 - +10 Damage, +2 Crit Range\nRecoil 1/2 - +15 Damage, +2 Crit Range, Smite",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "athletic-power-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Athlete [UDT]",
+      "Expert Athletic"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Athlete [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "IyVAtQ2yTfliC25b"
+}

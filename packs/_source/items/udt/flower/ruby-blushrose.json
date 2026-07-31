@@ -1,0 +1,76 @@
+{
+  "folder": "0ocgYIojUG5ax0Wh",
+  "name": "Ruby Blushrose",
+  "type": "item",
+  "img": "icons/commodities/flowers/clover-purple.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A rich, velvety scent with a hint of sweetness), (Symbol of gentle passion and emotional harmony), If this Item is expended through the “Seed Extraction’’ Action, you gain either a Basic or Fae Seed.\n([Flora | Tier 2 | Flower])\n(Growth Condition: Grassland Terrain [Preferred])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "ruby-blushrose",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Flower"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "250",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bbrTNmPajv8BHhNm"
+}

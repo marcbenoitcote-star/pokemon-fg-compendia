@@ -1,0 +1,96 @@
+{
+  "folder": "GXgQrcHNY6LgZCat",
+  "name": "Dancer [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You gain an additional Shift Action this Round. This does not allow you to exceed your highest movement speed. This Feature can only be used once per Round.\n\nBonus: You gain the Spinning Dance Ability.\n\nNote: Dancer Skills are Athletics, Charm or Guile",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Dancer",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "FlatModifier",
+        "predicate": [],
+        "hideIfDisabled": false,
+        "selectors": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Dancer}.mod",
+        "value": "floor(@actor.system.level.current/20)+1"
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.DcNfimWHEweMv9YS",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "dancer-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "+HP or Speed"
+    ],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Acrobatics",
+      "Novice in Athletics - Guile or Charm"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Dancer [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "HYgMHD9Wa8LSgRes"
+}

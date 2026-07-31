@@ -1,0 +1,90 @@
+{
+  "folder": "WwhjBoX49d5MnmP4",
+  "name": "Manipura",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You gain Damage Reduction equal to the higher of your Combat or Focus Rank. When you are hit by a Damaging Attack you gain a Tick of Temporary HP after Damage Calculation. Once per scene when hit by a damaging attack, you can resist the damage 1 step further. \n\nYou must spend 2 Chakra Points at the start of your turn or this Feature becomes unbound.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "manipura",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "2 AP Bind - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Monk",
+      "Chakra Channeling",
+      "Master Combat or Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Disciple [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "P0TeV9uWGk7qFDPZ"
+}

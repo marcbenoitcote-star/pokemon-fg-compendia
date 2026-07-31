@@ -1,0 +1,90 @@
+{
+  "folder": "B3J1r9I5SiqRosjq",
+  "name": "Bane of the Cosmos",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Condition: Stardust Mist is Bound\n\nTarget: An Enemy, Yourself, or an Ally\n\nEffect: You may expend any number of Stardust\nCounters, then perform one of the following Effects based on the Target:\n\nIf an Enemy:\n» Make a Status Attack with an AC of 4 against the triggering foe. If it hits, the Enemy loses Ticks equal to the number of Stardust Counters you expended. If it misses, the Enemy loses Ticks equal to half the number of Stardust Counters expended (Rounded Up).\n\n» The Target loses Combat Stages equal to half the number of Stardust Counters Expended (Rounded Up). This CS Total may be distributed between multiple Stats, but a Singular Stat cannot exceed -3 CS granted this way.\n\nIf Your or an Ally:\n» The Target gains Ticks of Hit Points equal to the number of Stardust Counters Expended. If this heals above the target’s maximum hit points, they gain half of the remaining ticks as temporary hit points\n\n» The Target gains Combat Stages equal to half the number of Stardust Counters Expended (Rounded Up). This CS Total may be distributed between multiple Stats, but a Singular Stat cannot gain more than +3 CS from this effect.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "bane-of-the-cosmos",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x2 - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Celestial",
+      "Master\r\nCharm or Occult Edu",
+      "Stardust Mist"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Glamour Weaver [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Bl1d2vUrZKqHHupY"
+}

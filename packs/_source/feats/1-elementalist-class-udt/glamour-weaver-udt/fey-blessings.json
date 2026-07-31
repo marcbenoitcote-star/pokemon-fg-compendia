@@ -1,0 +1,282 @@
+{
+  "folder": "B3J1r9I5SiqRosjq",
+  "name": "Fey Blessings",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Glamour Weaver] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nDazzling Gleam\nMisty terrain (Weather Playtest)\nGlittering Mist\nWish\nCosmic Curse (Celestial)\nStardust (Celestial)\nEnchanting Aria (Ethereal)\nSpellblind (Ethereal)\nMoral Support (Luminary)\nCrafty Shield (Luminary)\nLove Bite (Pixie)\nTorment (Pixie)\n\nTier 2 Moves :\nMoonblast\nMisty Eruption\nFey Storm\nFloral Healing\nMoonlight (Celestial)\nStarfall (Celestial)\nStarlight Spark (Ethereal)\nLight Of Ruin (Ethereal)\nMisty Guard (Luminary)\nMystic Circle (Luminary)\nGlitter Bomb (Pixie)\nPixie Dust (Pixie)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Glamour Weaver [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:fey-blessings:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:fey-blessings:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.tqoJF3EAgEEv3l1l",
+            "label": "Dazzling Gleam"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.N6Cj9FQBPkjc9wwt",
+            "label": "Misty Terrain"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.MfP2XZFtZ7rBr6XI",
+            "label": "Glittering Mist"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IhG2cFq2x7jzUzg8",
+            "label": "Wish"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RDIjMdb7Z6IpQ5Qs",
+            "label": "Cosmic Curse",
+            "predicate": [
+              "feat:path-of-the-celestial"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pYTW6BBv8RHbb2IE",
+            "label": "Stardust",
+            "predicate": [
+              "feat:path-of-the-celestial"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.3ONJQGr9uYlmd7Jb",
+            "label": "Enchanting Aria",
+            "predicate": [
+              "feat:path-of-the-ethereal"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UvfASYKcEbSLa6P4",
+            "label": "Moral Support",
+            "predicate": [
+              "feat:path-of-the-luminary"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.1K7xApGpvrIM25qd",
+            "label": "Crafty Shield",
+            "predicate": [
+              "feat:path-of-the-luminary"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2y0HkbWleYp7pYlH",
+            "label": "Love Bite",
+            "predicate": [
+              "feat:path-of-the-pixie"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zgeymOL0WIKgT6lq",
+            "label": "Torment",
+            "predicate": [
+              "feat:path-of-the-pixie"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:fey-blessings:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.tqoJF3EAgEEv3l1l",
+            "label": "Dazzling Gleam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:dazzling-gleam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.N6Cj9FQBPkjc9wwt",
+            "label": "Misty Terrain",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:misty-terrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.MfP2XZFtZ7rBr6XI",
+            "label": "Glittering Mist",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:glittering-mist"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IhG2cFq2x7jzUzg8",
+            "label": "Wish",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:wish"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RDIjMdb7Z6IpQ5Qs",
+            "label": "Cosmic Curse",
+            "predicate": [
+              "feat:path-of-the-celestial",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:cosmic-curse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pYTW6BBv8RHbb2IE",
+            "label": "Stardust",
+            "predicate": [
+              "feat:path-of-the-celestial",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:stardust"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.3ONJQGr9uYlmd7Jb",
+            "label": "Enchanting Aria",
+            "predicate": [
+              "feat:path-of-the-ethereal",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:enchanting-aria"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UvfASYKcEbSLa6P4",
+            "label": "Moral Support",
+            "predicate": [
+              "feat:path-of-the-luminary",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:moral-support"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.1K7xApGpvrIM25qd",
+            "label": "Crafty Shield",
+            "predicate": [
+              "feat:path-of-the-luminary",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:crafty-shield"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2y0HkbWleYp7pYlH",
+            "label": "Love Bite",
+            "predicate": [
+              "feat:path-of-the-pixie",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:love-bite"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zgeymOL0WIKgT6lq",
+            "label": "Torment",
+            "predicate": [
+              "feat:path-of-the-pixie",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:torment"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.332730196400f24a",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:fey-blessings:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "fey-blessings",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Glamour Weaver [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jXda6IQXF5g3bbrN"
+}

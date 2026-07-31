@@ -1,0 +1,98 @@
+{
+  "folder": "iV5cfevzCIpp3xXv",
+  "name": "Sneak Attack [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Votre Pokémon de Type Dark.\n\nEffet :\nTant que cette Feature est liée, lorsque la cible attaque des ennemis qui sont Flanked, Blind, Slowed, Suppressed, Tripped, ou qui sont dans leur premier round de combat, la cible gagne +2 aux Accuracy Rolls et un bonus aux Damage Rolls égal à votre rang en Type-Linked Skill.\n\nLes ennemis qualifiés touchés par les attaques de la cible subissent une pénalité de -2 aux Accuracy Rolls et une pénalité aux Damage Rolls égale à votre rang en Type-Linked Skill pendant un round complet.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "sneak-attack-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Playtest",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Bind 2 AP – Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Clever Ruse",
+      "Type Linked Skill at Adept"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Dark) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "M7Cx2Fjuw2K5nKFW"
+}

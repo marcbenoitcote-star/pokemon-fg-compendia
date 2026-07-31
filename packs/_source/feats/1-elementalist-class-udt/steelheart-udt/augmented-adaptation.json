@@ -1,0 +1,102 @@
+{
+  "folder": "K8RHDDuSqG7s4mpM",
+  "name": "Augmented Adaptation",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use a Steel Type Attack\n\nEffect: Choose one of the Effects below to Apply:\n» The Attack gains the Smite Keyword\n» The Attack gains the Spirit Surge Keyword\n» After the Attack is resolved, you can have the Target gain or lose a Tick of Hit Points\n\nBonus: If you chose the Path of the Arsenal, you may use Melee Range Steelheart Attacks as a Weapon Attack with Melee Weapons. If you chose the Path of the Technomancer, you may use Ranged Steelheart Attacks as a Weapon Attack with Short or Long Range Weapons. Additionally you may use your highest rank Path Skill instead of Combat to determine the Damage Base of your Struggle Attacks and to qualify for Weapon Attacks.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "augmented-adaptation",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Steelheart [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "RC4robd2FRsEAWJX"
+}

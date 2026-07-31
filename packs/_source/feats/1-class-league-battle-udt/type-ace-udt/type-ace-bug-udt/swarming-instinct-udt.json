@@ -1,0 +1,97 @@
+{
+  "folder": "1bnPu8d38P2KFXUs",
+  "name": "Swarming Instinct [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "@UUID[Compendium.pokemon-fg-compendia.effects.Item.72ZwpdFUn9vD6Em3] (Your Pokemon)\n\nDéclencheur : Vous passez au moins une demi-heure à entraîner les Pokémon de votre équipe.\n\nCible : Tous les Pokémon de Type Bug de votre équipe.\n\nEffet : Tant que cette Feature est liée, vous gagnez des Swarm Tokens chaque fois qu’une cible :\n\n• Utilise une Move de Type Bug ;\n• Commence ou termine son tour dans une météo de Fog ;\n• Touche avec succès avec une Struggle Attack ;\n• Entre ou commence son tour dans du Rough Terrain, des Webs ou des Hazards ;\n• Réduit l’Accuracy ou la Speed d’un ennemi.\n\nLimite de génération de Tokens\nVous pouvez gagner un maximum de 2 Type Ace Tokens par tour grâce à cette Feature. Si une météo pertinente est active, comme Fog ou une autre météo synergique avec le Type approuvée par le MJ, vous gagnez plutôt 3 Type Ace Tokens par tour.\n\nVous pouvez posséder un nombre maximum de Tokens égal à : 4 + la moitié de votre rang en Type-Linked Skill, arrondi à l’inférieur.\n\nDépenser les Swarm Tokens:\nComme Standard Action pendant son tour du Dresseur, ou comme Reaction Interrupt en dépensant 1 AP, l’utilisateur peut dépenser n’importe quel nombre de ses Swarm Tokens pour appliquer des effets à un ennemi situé à X mètres ou moins de la cible liée.\n\nX est égal à votre rang en Type-Linked Skill + 2.\n\n► 1 Token ◄\nLa cible subit -1 Combat Stage en Speed.\n\n► 2 Token ◄\nLa cible devient Slowed jusqu’à la fin de son prochain tour et subit -2 Combat Stages en Speed.\n\n► 3 Token ◄\nLa cible gagne les conditions Trapped et Stuck jusqu’à la fin de son prochain tour. Elle ne peut pas utiliser de Shift, sauf via Teleport ou un effet similaire à Teleport.\n\n► 4 Token ◄\nLa cible devient Stuck et Vulnerable.\nUn Save Check à la fin de chacun de ses tours met fin à cet effet.\n\n► 5 Token ◄\nLa cible subit un drain de vie : elle gagne 1 Injury, puis le Pokémon soigne 1 Injury et récupère 1 Tick de PV.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "swarming-instinct-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Playtest",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Bind 2 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type-Linked Skill at Adept Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Bug) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "p3TPXM7emxZcmBwL"
+}

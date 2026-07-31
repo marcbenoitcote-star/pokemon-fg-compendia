@@ -1,0 +1,89 @@
+{
+  "folder": "CYNjlBwHGaDHAi9d",
+  "name": "Primal Reversion",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: When this Feature is bound, choose one Primal Form listed below to gain their Effects while that form is bound:\n\nBonus: You may switch your Primal Form as a 1 AP - Free Action, Interrupt without rebinding your AP, with a Trigger of “You’re Targeted by an Attack”.\n\n» Ammonite Form - You gain the Armored and Gilled Capability, you gain the Shell Armor Ability and your Swim Speed is increased by +4.\n\n» Avian Form - You gain the Levitate Ability and a Sky Speed of 8.\n\n» Bastion Form - You gain the Armored Capability, you gain the Rough Skin Ability and Damage Reduction equal to the higher of your Athletics or Intimidate Rank.\n\n» Predator Form - Your Melee Attacks gain a 16+ Effect Range to Inflict Bleeding on all Targets. You gain the Moxie Ability.\n\n» Tyrant Form - You gain +3 to your Power Capability and the Pressure Ability. While in this form you do not take Recoil Damage and ignore the Exhaust Keyword.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "primal-reversion",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Bind 2 AP - Shift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Ancients",
+      "Master Athletics\r\nor Intimidate"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Stone Warrior [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "u3srzFiRpoNw1Srb"
+}

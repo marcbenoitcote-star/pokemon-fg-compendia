@@ -1,0 +1,40 @@
+{
+  "folder": "JaPDXpNCcjl2zf0b",
+  "name": "Ace Trainer - Signature Technique Modifications [UDT]",
+  "type": "reference",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/reference_icon.png",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "### Cone, Line, Burst et Blast Attacks ###\nCette section semble être une entrée de référence pour les modifications de Signature Technique selon les types d’attaque et les Features de Training\n\n[Scattershot — Agility Training]\n\nAu lieu de la portée normale de l’attaque, celle-ci possède une portée de 4 mètres, 2 Targets.\n\n[Shock and Awe — Inspired Training]\n\nLes ennemis ciblés par l’attaque subissent une pénalité de -2 aux Save Checks et une pénalité de -2 à l’Accuracy jusqu’à la fin du prochain tour de l’utilisateur.\n\nCet effet s’applique que l’attaque touche ou rate.\n\n[Vicious Storm — Brutal Training]\n\nL’attaque gagne le mot-clé Smite.\n\n### Single Target Attacks ###\nApplicable uniquement aux Damaging Attacks.\n\n[Guarding Strike — Inspired Training]\n\nSi cette attaque touche, la prochaine attaque effectuée par la cible qui touche l’utilisateur voit ses dégâts être résistés d’un palier supplémentaire.\n\nUn adversaire ne peut être affecté par cette Technique qu’une seule fois par Scène.\n\n[Unbalancing Blow — Brutal Training]\n\nQue l’attaque touche ou rate, la cible devient Vulnerable jusqu’à ce qu’elle soit touchée par une Damaging Attack, ou jusqu’à ce qu’un round complet se soit écoulé, selon ce qui arrive en premier.\n\n[Reliable Attack — Focused Training]\n\nSi l’attaque rate sa cible, sa Frequency n’est pas dépensée et l’utilisateur peut immédiatement effectuer une Struggle Attack.\n\n### Damaging Attacks ###\n\n[Alternative Energy — Focused Training]\n\nChangez la classe de l’attaque de Physical à Special, ou inversement.\n\n[Bloodied Speed — Agility Training]\n\nCette attaque peut être utilisée en Priority Advanced si l’utilisateur possède moins de la moitié de ses PV maximum.\n\n[Double Down — Brutal Training]\n\nL’attaque gagne le mot-clé Double Strike.\n\nLes effets et les Effect Ranges ne peuvent être déclenchés qu’une seule fois, mais chacun des deux jets peut déclencher l’effet.\n\nCette modification ne peut être appliquée qu’aux attaques ayant un Damage Base de 4 ou moins.\n\nElle ne peut pas être appliquée aux attaques dont le Damage Base change selon certaines conditions, comme Fury Cutter ou Ice Ball, ni aux attaques ayant des dégâts spéciaux ou particuliers, comme Night Shade.\n\n### Status Attacks ###\n\n[Burst of Motivation — Inspired Training]\n\nAprès la résolution de cette attaque, l’utilisateur peut gagner +1 CS dans un Stat actuellement égal ou inférieur à son CS par défaut.\n\nSi ce Stat est actuellement en CS négatif, il peut gagner +1 CS supplémentaire.\n\n[Supreme Concentration — Focused Training]\n\nLancez deux fois le jet d’Accuracy de cette attaque et gardez le meilleur résultat.\n\nCette modification ne peut être utilisée que sur des Status Attacks qui demandent un Accuracy Check.\n\n[Double Curse — Agility Training]\n\nL’utilisateur peut cibler un ennemi supplémentaire avec cette attaque.\n\nCette modification ne peut être appliquée qu’aux attaques 1-Target.\n\nElle ne peut pas être appliquée aux attaques avec le mot-clé Smite.\n\nDouble Curse ne peut pas être utilisée sur une attaque qui pourrait permettre d’utiliser une attaque non-Status, comme Copycat, Sketch ou Transform.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": null,
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": []
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "E9Y1Aun0xpxfLADn"
+}

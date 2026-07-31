@@ -1,0 +1,465 @@
+{
+  "folder": "nwqY1SES6BujvoVK",
+  "name": "Claw Fossil",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "name": "Weedle",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.lOsj81c2zlTF3LLE",
+      "_id": "I8oRkUR2aRUWnHUH",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "name": "Sandshrew",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.we9JbdVh0MbduVd8",
+      "_id": "KvOqxmymHajVGKjz",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "name": "Paras",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.LKA4owxXRnOAYJPG",
+      "_id": "gdABgZ68goKwcxXz",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "name": "Meowth",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.8VwNfzJbwmlWp5f0",
+      "_id": "djVVLsA26JUSmDWh",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "name": "Scyther",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.kXEklQdif0kXbfqg",
+      "_id": "uSPsBKGxV86CdJmw",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "name": "Gligar",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.dEZveSx3hqEJzTK8",
+      "_id": "nCw319jpznJ3SisE",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "name": "Sneasel",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.gNeVm4rnXWfIoqe7",
+      "_id": "s6huywVC8o2fxB0M",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "name": "Sneasel-Hisuian",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.WV0YiM9lYXU3iGJv",
+      "_id": "vkYSDyu3DdEDO8dH",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "name": "Sableye",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.uooAVepXO9cFWiDc",
+      "_id": "CY0YOoyj0hrbElqx",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "name": "Nincada",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.20WHvGxOpQopNoWX",
+      "_id": "dhD81sSQo8Gkp4FA",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "name": "Slakoth",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.hTuqr67IA6Ut9oWP",
+      "_id": "Aj6mf33BaT9mojCz",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "name": "Anorith",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.ucivLUVoS3r1CwA4",
+      "_id": "8NYaSw0Hb7bHXvfS",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "name": "Kricketot",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.G77jZfKqA2NUTFqM",
+      "_id": "5kcmXPh05t7llPGi",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "name": "Skorupi",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.HeogvZK46tcqzAGh",
+      "_id": "vyt4XVzuZDUvPv90",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "name": "Purrloin",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.nPT1IPO30dNS8krh",
+      "_id": "ccMtiXj9C4NFHu9U",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "name": "Drilbur",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.jVZYs5lUXwPNVQrg",
+      "_id": "qlJ4IyVz2K8LiCI6",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "name": "Pawniard",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.3J3T6um9bktiCYxB",
+      "_id": "n2BA3KNqPz1tcQbC",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "name": "Binacle",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.MTtokyp3jIlaj6b1",
+      "_id": "qEMQJe3pSlFk5Ox3",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "name": "Litten",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.0qPly4SHaA0OxDqn",
+      "_id": "lz70WEcIfVbifLDP",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "name": "Sprigatito",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.8vkxMXQORkd4aC8P",
+      "_id": "5uTSA8Zn1LWUY9Km",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "name": "Delta Purrloin",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/dex_icon.png",
+      "documentUuid": "Compendium.ptu.species.Item.HJPSEMkPmbGRfkYs",
+      "_id": "XJbKDTP7tGFzk1qW",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303571149,
+    "modifiedTime": 1785303571149,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d21",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "7EOCX9Ha16fhCAxL"
+}

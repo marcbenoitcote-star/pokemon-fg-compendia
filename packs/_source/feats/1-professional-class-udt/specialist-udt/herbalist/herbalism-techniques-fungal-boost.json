@@ -1,0 +1,63 @@
+{
+  "folder": "RF91b2VKuPYhLc3s",
+  "name": "Herbalism Techniques - Fungal Boost",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You or your Pokemon trade in a Food Buff from a Mushroom\n\nEffect: If the Mushroom’s Effect applies to the Triggering Target, they gain +2 CS in two Random Stats. If the Mushrooms’ Effect Applies to an Enemy that Triggered the Food Buff, they lose - 2 CS in two Random Stats.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "herbalism-techniques-fungal-boost",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Herbalism Techniques"
+    ],
+    "frequency": "2 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Herbalist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "kqSBYJyYTDvDOm6D"
+}

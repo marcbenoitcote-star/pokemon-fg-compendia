@@ -1,0 +1,90 @@
+{
+  "folder": "l8bjLXXi0ZZIEV0R",
+  "name": "Blinding Brilliance",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Condition: You have World of Light Bound\n\nEffect: All Enemies within the Range of your Blinding Light become Blinded for a Full Round.\n\nBonus: Whenever you inflict the Blinded Condition, the Duration is ignored and it is treated as a Persistant Statue Affliction. Each time a Blinded Combatant would end their Turn without curing the Blinded Affliction, they gain a +5 Modifier to their next Save Check. This occurs after their end of turn Affliction saving throw.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "blinding-brilliance",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene 2x - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Radiant",
+      "World of Light",
+      "Master Charm or General\r\nEducation"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Prism [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "IE3788oI2Ox8G1Zc"
+}

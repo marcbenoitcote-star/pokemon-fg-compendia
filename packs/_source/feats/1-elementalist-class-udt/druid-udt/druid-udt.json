@@ -1,0 +1,104 @@
+{
+  "folder": "5Bjxh9aiq4mwdvty",
+  "name": "Druid [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Forest Lord: Excels at Trainer Combat (Offense and Support) with Demanding Action Usage [Path Skills: Combat or Survival] [Class Stat Tag: +Attack or Defense]\n\n• Path of the Gracidea: Excels at Trainer Combat (Defense and Support) with Good Action Usage. [Path Skills: Charm or Survival] [Class Stat Tag: +HP or Special Attack]\n\n• Path of the Parasite: Excels at Trainer Combat (Debuff) with Good Action Usage [Path Skills: Intimidate or Survival] [Class Stat Tag: +HP or Special Defense]\n\n• Path of the Roots: Excels at Trainer Combat (Defense and Support) with Moderate Action Usage. [Path Skills: Intuition or Survival] [Class Stat Tag: +HP or Special Attack]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "DruidPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.B2Jqy5SoCLwQQfan",
+            "predicate": {
+              "not": "Path of the Forest Lord"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.mkiw9dOpiprF4X0p",
+            "predicate": {
+              "not": "Path of the Gracidea"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.9cUh1bAOQcX1dR4D",
+            "predicate": {
+              "not": "Path of the Parasite"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.0bT3PbYB3oUBUfRv",
+            "predicate": {
+              "not": "Path of the Roots"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.DruidPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "druid-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Elemental Connection (Bug)",
+      "Path Skill at Novice"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Druid [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "EGw6QH55yO8DOKEw"
+}

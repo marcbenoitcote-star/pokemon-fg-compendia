@@ -1,0 +1,76 @@
+{
+  "folder": "tNCcCZnKaaC1BoJz",
+  "name": "Amnesia Herb",
+  "type": "item",
+  "img": "icons/consumables/plants/aloe-succulent-green-purple.webp",
+  "system": {
+    "origin": "",
+    "effect": "Amnesia Herb (Rare)\n(A strange bittersweet scent with a faintly numbing undertone that seems to blur thoughts), (Psychic Pokémon show instinctive curiosity toward this herb, drawn to its mind-altering nature, while Dark and Ghost Pokémon react cautiously, sensing its intrusive or unsettling influence), Upon consumption, the user may use the Attack “Worry Seed”.\n([Flora | Tier 3 | Herb])\n(Growth Condition: Default Soil)\n\nSpecialist Herborist or Pokemon Type Grass or Psy can use it.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "amnesia-herb",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Herbal"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "900",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "B7ovvFZJwEZ3zllv"
+}

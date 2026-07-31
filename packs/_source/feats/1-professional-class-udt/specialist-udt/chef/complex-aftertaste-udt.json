@@ -1,0 +1,88 @@
+{
+  "folder": "hVxf292k6In3p0z7",
+  "name": "Complex Aftertaste [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You or an ally trades in a Food buff from an item with a Taste\n\nEffect: The triggering Target gains a Leftovers Coat. While the user has a Leftovers Coat they gain a Tick of Hit Points at the start of their Turn. This Coat is expended after 3 Full Rounds.\n\nBonus: Food Buffs gained by you or your Pokemon do not expire at the end of a Game Week. They only expire when you or your Pokemon would eat another Item that has a Food Buff to overwrite it.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.hp.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "complex-aftertaste-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Chef",
+      "Class Stat Tag is +HP"
+    ],
+    "frequency": "Scene x2 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Accentuated Taste"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Chef) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "PgjOwvICXuSOJFks"
+}

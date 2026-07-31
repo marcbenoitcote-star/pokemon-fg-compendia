@@ -1,0 +1,76 @@
+{
+  "folder": "F6XjMw7fxU6UbB1w",
+  "name": "Martial Technique: Triple Threat",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/UntypedIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use Triple Kick\n\nEffect: During the usage of this Attack, you do not need to choose different Combatants for each of the 3 Possible Attacks. If a Combatant is chosen a second time, that Attack is reduced by an Additional Damage Step. If a Combatant is chosen a third time, that Attack is reduced by two Additional Damage Steps.\n\nBonus: You gain the Whirlwind Kicks Ability.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "martial-technique-triple-threat",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "1 Target"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Untyped",
+    "category": "Status",
+    "damageBase": "",
+    "ac": "2",
+    "range": "Melee",
+    "contestType": "-",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "uNdHg5tw1lBOvJVh"
+}

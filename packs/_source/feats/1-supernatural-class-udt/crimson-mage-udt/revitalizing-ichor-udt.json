@@ -1,0 +1,86 @@
+{
+  "folder": "yabIUm5EVDCj4OO2",
+  "name": "Revitalizing Ichor [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: Yourself or an ally within 5m\nEffect: The Target gains three Ticks of HP at the start of each Round for 2 full rounds. This cannot target a user that is currently under the effects of Revitalizing Ichor. If would heal Hit Points beyond the user’s maximum, the excess is instead gained as Temporary Hit Points. These Temporary Hit Points last for 3 full rounds.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "crimsonmage",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.crimsonmage}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "revitalizing-ichor-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Crimson Mage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5SReBeUMrBg38B6i"
+}

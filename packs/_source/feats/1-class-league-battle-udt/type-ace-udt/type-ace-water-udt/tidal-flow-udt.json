@@ -1,0 +1,97 @@
+{
+  "folder": "P1gcwSZmhDeZaYwu",
+  "name": "Tidal Flow [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "@UUID[Compendium.pokemon-fg-compendia.effects.Item.72ZwpdFUn9vD6Em3] (Your Pokemon)\n\nTrigger: You spend at least half an hour training your Pokémon\nTarget : All Water-Type Pokémon in your Party\nEffect : While this Feature is Bound, you gain a Current Token each time the target :\n\n•Uses a Water-Type Move.\n•Starting/Ending in the Rain Weather.\n•Starting/Finishing in the Water (Or Underwater).\n•Restores HP (self or ally).\n\nToken Generation Limit:\nYou may gain a maximum of 2 Type Ace Token per turn from this Feature. If a relevant Weather is active (such as Rain or another GM-approved Type-synergistic Weather), you instead gain 3 Type Ace Token per turn. You may have a maximum number of Token equal to 4 + half of your Type-Linked Skill Rank (rounded down).\n\nAs a Standard Action during their turn, or as a Rapid Action during their turn by spending 1 AP, the user may spend any number of Current Tokens to apply effects to a foe or ally within X meters of the Bound Target, where X = your Type-Linked Skill Rank + 2.\n\n1 Token : Target suffers –1 Combat Stage in Speed or gains +1 Combat Stage in Special Defense.\n\n2 Tokens : Target becomes Slowed until the end of their next turn.\n\n3 Tokens : Target is Vortex\n\n4 Tokens : Target is Pushed 3m and becomes Vulnerable until the end of their next turn.\n\n5 Tokens : Target is Suppressed (save ends each turn) also suffers Vortex, as long as the Suppressed status is not removed.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "tidal-flow-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Playtest",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Drain 2 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type-Linked Skill at Adept Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Water) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "03HrmIbsThFGf71L"
+}

@@ -1,0 +1,63 @@
+{
+  "folder": "Sbg1xw99B94CF1jb",
+  "name": "Directed Barrier",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You gain Damage Reduction equal to your Tick Value against the targets of the triggering Attack for one full round. If you spend 1 Soul Fragment this Damage Reduction applies against all foes instead.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "directed-barrier",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Soul Fragments Rank 1"
+    ],
+    "frequency": "See Arcanist and Soul Refinement Feature",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Arcanist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "YPFvF2NiF32CrpJ8"
+}

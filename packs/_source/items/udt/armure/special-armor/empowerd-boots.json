@@ -1,0 +1,104 @@
+{
+  "folder": "ZxPx9X7gJvqASOac",
+  "name": "Empowerd Boots",
+  "type": "item",
+  "img": "/systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "You gain +2 to your Levitate Speed or Teleport speed, if you have capability to Levitate or Teleport",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.damageReduction.special.mod",
+        "phase": "applyAEs",
+        "value": 5,
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "empowerd-boots",
+        "choices": [
+          {
+            "value": "system.modifiers.capabilities.levitate",
+            "label": "Levitate"
+          },
+          {
+            "value": "system.modifiers.capabilities.teleport",
+            "label": "Teleport"
+          }
+        ],
+        "selection": "Teleport"
+      }
+    ],
+    "enabled": true,
+    "slug": "empowerd-boots",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Armor",
+      "Arcane",
+      "Foot"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Armor ; Foot",
+    "cost": "9000",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8tD4apDSFwx5AGkH"
+}

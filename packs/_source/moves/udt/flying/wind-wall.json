@@ -1,0 +1,78 @@
+{
+  "name": "Wind Wall",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/FlyingIC_Icon.png",
+  "folder": "TeHDHhbZsuT3H160",
+  "system": {
+    "origin": "",
+    "effect": "Choose 8 Spaces within the Range of this Attack to create Gale Hazards in, such that all 8 Spaces are Adjacent to at least one other Gale Hazard. Wind Wall may be used as an Interrupt against a Ranged 1 Target or Line Attack being used. If used this way and the Triggering Attack’s Line of Sight would pass through a Gale Hazard, the Attack resisted an Additional Damage Step.\n\nGale Hazard - Spaces with Gale Hazards are treated as Slow Terrain. Ranged Attacks that Target any Combatant in a Gale Hazard or derive from a Combatant in a Gale Hazard suffer a -3 Penalty to Accuracy.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "wind-wall",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Hazard",
+      "Interrupt"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene x2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Flying",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "Ranged 6",
+    "contestType": "Cool - Sabotage",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "kdL4L6xesKelUlyf"
+}

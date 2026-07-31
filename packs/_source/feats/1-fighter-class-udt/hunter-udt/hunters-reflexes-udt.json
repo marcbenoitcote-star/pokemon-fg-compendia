@@ -1,0 +1,107 @@
+{
+  "folder": "WNEWMx8cOAkc1VwB",
+  "name": "Hunter’s Reflexes [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: When you or your Pokemon make Attacks of Opportunity, the Target is always considered to be Vulnerable against the Attack. You are always considered to be adjacent to your Enemies for the purposes of your Pokemon benefiting from your Teamwork Ability, and for triggering your Pokemon’s Pack Hunt Ability.\n\nBonus: When you and your Pokemon use Pack Hunt, it gains a critical hit range of 18+. When Pack Hunt crits, the target loses two ticks of hit points instead of one.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "hunters-reflexes-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Any stat"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Hunter [UDT]",
+      "Adept Stealth or Survival"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Hunter [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "TfxGzzWDdGz6GGAA"
+}

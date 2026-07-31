@@ -1,0 +1,110 @@
+{
+  "folder": "nzJRvqAvPByBxerm",
+  "name": "Effect: Sacred Mirage",
+  "type": "effect",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "<span>@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.oC5NiqFd1xKXVPOP caption=false]</span>\n<blockquote>Due to the nature of global effects, setting expiration on them will not do anything, so please manually track expiration.</blockquote>\n\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "predicate": [],
+        "selectors": [
+          "fairy-damage-base",
+          "normal-damage-base"
+        ],
+        "hideIfDisabled": false,
+        "value": 3,
+        "label": "Luminous Veil"
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [
+          "self:types:fairy"
+        ],
+        "mode": "add",
+        "path": "system.modifiers.acBonus.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [
+          "self:types:dragon"
+        ],
+        "mode": "add",
+        "path": "system.modifiers.acBonus.mod",
+        "phase": "applyAEs",
+        "value": -1,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [
+          "self:types:fairy"
+        ],
+        "mode": "add",
+        "path": "system.modifiers.effectRange.mod",
+        "phase": "applyAEs",
+        "value": 2,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "effect-sacred-mirage",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR FanGame"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Weather",
+      "Playtest"
+    ],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": 5,
+      "unit": "rounds",
+      "expiry": "turn-end"
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "eYeyHOFv2vYcVHps"
+}

@@ -1,0 +1,162 @@
+{
+  "folder": "K8RHDDuSqG7s4mpM",
+  "name": "Path of the Technomancer",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Path of the Technomancer: [Path Skills: Gen Edu or Tech Edu] [Class Stat Tag: +Attack or Special Attack]\n\nEffect: Choose a Path below for which you qualify. Then choose two Attacks listed below to learn:\n» Metal Claw, Alloy Beam, Iron Spikes, Magnet Bomb (Technomancer)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "move1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.XkiKEwN1gZtlAkUi",
+            "predicate": {
+              "not": "move:metal-claw"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.MF4zDIU9pHYf4tVk",
+            "predicate": {
+              "not": "move:alloy-beam"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.5btmUoLqC5su5guH",
+            "predicate": {
+              "not": "move:iron-spikes"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PyKNQmVYYDDxeL5J",
+            "predicate": {
+              "not": "move:magnet-bomb"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "move2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.XkiKEwN1gZtlAkUi",
+            "predicate": {
+              "not": "move:metal-claw"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.MF4zDIU9pHYf4tVk",
+            "predicate": {
+              "not": "move:alloy-beam"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.5btmUoLqC5su5guH",
+            "predicate": {
+              "not": "move:iron-spikes"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PyKNQmVYYDDxeL5J",
+            "predicate": {
+              "not": "move:magnet-bomb"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "path-of-the-technomancer",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Path"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Steelheart [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "R2oYSLzQ3URNQJLX"
+}

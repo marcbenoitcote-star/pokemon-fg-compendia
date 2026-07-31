@@ -1,0 +1,22 @@
+{
+  "name": "Type Matrix",
+  "type": "script",
+  "author": "ODt7FhFvbVjW9f1k",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/pokenav.webp",
+  "scope": "global",
+  "command": "game.ptu.typeMatrix.render(true)",
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.0.0.release-candidate.1",
+    "coreVersion": "13.351",
+    "createdTime": 1699198868516,
+    "modifiedTime": 1775018992343,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "XGxaPZzFSyRg8ykw"
+}

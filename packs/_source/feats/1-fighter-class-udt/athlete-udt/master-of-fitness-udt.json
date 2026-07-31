@@ -1,0 +1,107 @@
+{
+  "folder": "eb5YVK8iaTzR4tZY",
+  "name": "Master of Fitness [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: This Feature’s effect is dependent on yourTrained Stat:\n» HP - You may use this Feature when being hit with an Attack to gain two Ticks of Temporary HP.\n\n» Attack - Whenever you use a Damaging Physical Attack, you may use this Feature. Enemy Reaction and Interrupt Attacks and Abilities cannot be declared in response to the attack and the target’s defensive abilities are disabled until after damage calculation. If\nthe Attack is an Athlete Attack, it is Resisted one Step Less.\n\n» Defense - Whenever you use a Damaging Physical Attack, you may use this Feature to use your Defense Stat in place of your Attack Stat for Damage Calculation. Whenever you are hit with a Special Attack, you may use this Feature to add half of your Defense Stat to your Special Defense Stat for Calculations only.\n\n» Special Attack - Whenever you use an Attack with Special Attack as the Offensive Stat, you may roll the accuracy roll twice and take the higher result.\n\n» Special Defense - Whenever you’re hit with an Attack, you may use this Feature to gain 2 AP. If the Attack was a Special Attack, you also gain +1 Temporary AP that is removed at the end of your next\nturn.\n\n» Speed - Whenever you use a Physical Melee Attack, you may use this Feature to add half of your Speed Stat as a Damage Bonus",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "master-of-fitness-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Any stat"
+    ],
+    "frequency": "Scene x3 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Athlete [UDT]",
+      "Master Athletics"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Athlete [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jqu8WwdfWxUlcAbG"
+}

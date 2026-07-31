@@ -1,0 +1,65 @@
+{
+  "folder": "44pHNbH5lSNJ54Jb",
+  "name": "Sacred Arts: Sealing Arts",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You Disable an Enemy’s Ability or Attack\n\nEffect: You add that Ability or Attack to your list of Learned Abilities or Attacks. Damaging Attacks gained this way can be used as either Special or Physical Category. Once the Disabled Affliction is removed from the triggering enemy, you lose the Attack or Ability that was affected by the Disabled Affliction. At the end of the Scene, all Abilities and Attacks learned this way are removed.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "sacred-arts-sealing-arts",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Ninja [UDT]",
+      "Sacred Arts",
+      "Fuinjutsu Path"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Ninja [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "92hyB5Q8KLp4Gda6"
+}

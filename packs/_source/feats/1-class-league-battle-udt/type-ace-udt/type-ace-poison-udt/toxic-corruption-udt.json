@@ -1,0 +1,97 @@
+{
+  "folder": "nfsGTeOof5mARBLh",
+  "name": "Toxic Corruption [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "@UUID[Compendium.pokemon-fg-compendia.effects.Item.72ZwpdFUn9vD6Em3] (Your Pokemon)\n\nDéclencheur : Vous passez au moins une demi-heure à entraîner vos Pokémon.\n\nCible : Tous les Pokémon de Type Poison de votre équipe.\n\nEffet :\nTant que cette Feature est liée, vous gagnez un Toxin Token chaque fois que la cible :\n\n• Utilise une Move de Type Poison ;\n• Commence ou termine son tour dans la météo Acid Rain ;\n• Inflige avec succès un Persistent Status (Poison, Badly Poisoned, Burn, Paralysis, etc.) ;\n• Inflige des dégât à un ennemi souffrant déjà d’une Status Affliction ;\n• Réduit un Combat Stage.\n\nLimite de génération de Tokens\nVous pouvez gagner un maximum de 2 Type Ace Tokens par tour grâce à cette Feature.\nSi une météo pertinente est active, comme Acid Rain ou une autre météo synergique approuvée par le MJ, vous gagnez plutôt 3 Type Ace Tokens par tour.\nVous pouvez avoir un maximum de Tokens égal à :\n\n4 + la moitié de votre rang en Type-Linked Skill, arrondi à l’inférieur.\n\nDépenser les Toxin Tokens\nComme Standard Action pendant son tour du Dresseur, ou comme Reaction Interrupt en dépensant 1 AP, l’utilisateur peut dépenser n’importe quel nombre de ses Toxin Tokens pour appliquer des effets à un ennemi à X mètres ou moins de la cible liée, où X = votre rang de Type-Linked Skill + 2.\n\n► 1 Token ◄\nLa cible subit -1 Combat Stage en Special Defense.\n\n► 2 Token ◄\nla cible devient Poisoned ; si elle l’est déjà, elle devient Badly Poisoned.\n\n► 3 Token ◄\nLa cible devient Slowed et perd 1 Tick de PV ; elle perd encore 2 Tick supplémentaire si elle est déjà Poisoned, ou 2 supplémentaires si elle est Badly Poisoned. (Vous ne pouvez pas utiliser 2 fois dans le même tours)\n\n\n► 4 Token ◄\nLa cible devient Suppressed et Paralyzed jusqu’à la fin de son prochain tour.\n\n► 5 Token ◄\nLa cible subit 1 Injury car les toxines submergent son organisme ; de plus, elle gagne une weakness pour Poison, les attaques de Poison contre elle sont resisted one step less, et les attaques Poison infligent des dégâts aux cibles immunisées comme si elles étaient doublement résistantes. L’utilisateur peut Poisoned ou Badly Poisoned même un Pokémon Steel ou Poison-Type. Cet effet dure jusqu’à la fin du combat. ",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "toxic-corruption-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Playtest",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Bind 2 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type-Linked Skill at Adept Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Poison) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "RIZql2wm4sn6tcSA"
+}

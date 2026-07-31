@@ -1,0 +1,138 @@
+{
+  "folder": "uAtJP6swh9yfWpPG",
+  "name": "Effect: Gourmet Luxury Ration",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Grants +3 to Survival, Athletics and Charm checks. Grants +1 Spirits Temporairy(Pokemon) at the end of the day or 1 Tick of temporary health(Trainer) at the end of the day.\n\nGain +1 Combat Stage to either Attack or Special Attack AND +1 Combat Stage to either Defense or Special Defense (chosen freely when used).\n\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "default1",
+        "adjustName": true,
+        "choices": [
+          {
+            "label": "Defense +1",
+            "value": "system.stats.def.stage.mod"
+          },
+          {
+            "label": "Special Defense +1",
+            "value": "system.stats.spdef.stage.mod"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "{item|flags.ptu.rulesSelections.default1}",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "default2",
+        "adjustName": true,
+        "choices": [
+          {
+            "label": "Attack +1",
+            "value": "system.stats.atk.stage.mod"
+          },
+          {
+            "label": "Special Attack +1",
+            "value": "system.stats.spatk.stage.mod"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "{item|flags.ptu.rulesSelections.default2}",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.skills.survival.modifier.mod",
+        "phase": "applyAEs",
+        "value": 3,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.skills.athletics.modifier.mod",
+        "phase": "applyAEs",
+        "value": 3,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.skills.charm.modifier.mod",
+        "phase": "applyAEs",
+        "value": 3,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "effect-gourmet-luxury-ration",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "RNYypvGAf25hZotS"
+}

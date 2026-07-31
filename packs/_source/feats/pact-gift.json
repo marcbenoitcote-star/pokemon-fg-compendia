@@ -1,0 +1,89 @@
+{
+  "name": "Pact Gift",
+  "system": {
+    "origin": "",
+    "effect": "You gain your Patron’s Pact Gift, found in the Blessed and Damned splatbook. Lower Pantheon Legendaries do not have Pact Gifts.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "pact-gift",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:30.972Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Patron Stat"
+    ],
+    "frequency": {
+      "type": "static",
+      "max": null,
+      "custom": "Static",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "prerequisites": [
+      "All of your Patrons Major Gifts",
+      "GM Permission"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Touched",
+    "name": "Pact Gift",
+    "useCount": 0,
+    "automation": [],
+    "contentSet": "",
+    "replacesSlug": ""
+  },
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "ptu": {
+      "prereqBackup": "All of your Patrons Major Gifts, GM Permission"
+    }
+  },
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.16",
+    "coreVersion": "13.351",
+    "createdTime": 1683368084371,
+    "modifiedTime": 1778200831019,
+    "lastModifiedBy": "ptubuilder000000",
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": null,
+  "sort": 49100000,
+  "_id": "iCR1VwEWonLsBlVD"
+}

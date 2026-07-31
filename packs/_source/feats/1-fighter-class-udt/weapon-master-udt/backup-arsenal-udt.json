@@ -1,0 +1,91 @@
+{
+  "folder": "2AAwvt8PqFgQWpDt",
+  "name": "Backup Arsenal [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You can equip Weapons in your Accessory Slot. Weapons in this slot can be used as if they were in the Off-Hand Slot. Two Handed Weapons can be equipped in the Off-Hand and Accessory Slot together instead of Main-Hand and Off-Hand, but is treated as Off-Hand. While a Weapon is in your Accessory Slot, it is treated as having 2 less  Runic Energy Limit and you must disable effects from it to meet the new limit, however if it’s switching back it is restored to normal.\n\nNote: If you gain an additional Accessory Slot through another effect, this feature does not apply towards that slot.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "backup-arsenal-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Attack or Special Attack or Speed",
+      "Weapon"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Weapon Master [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Weapon Master [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "hZv1rgVwWCzbTz8y"
+}

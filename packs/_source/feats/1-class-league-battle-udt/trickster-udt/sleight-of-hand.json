@@ -1,0 +1,94 @@
+{
+  "name": "Sleight of Hand",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Cible :\nVotre Pokémon ayant au moins 2 Tutor Points.\n\nEffet :\nLa cible perd 2 Tutor Points et gagne l’Ability Prankster.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Juggler",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Juggler}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "sleight-of-hand",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Trickster [UDT]",
+      "Trickster Techniques Rank 1",
+      "Expert\r\nGuile"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Trickster [UDT]",
+    "name": "Perseverance [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "towJ3Geyo6WR7G6o",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "IU5XvOD0NcWDXdIJ"
+}

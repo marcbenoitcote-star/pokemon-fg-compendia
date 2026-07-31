@@ -1,0 +1,95 @@
+{
+  "folder": "ywSi1JzgQxWiZvzo",
+  "name": "Prescience [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You are hit by an attack from an Enemy with a Foreseen Mark\nEffect: The attack instead misses.\n\nBonus: You gain the Instinct Ability.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Oracle",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Oracle}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.gFpskHpwGRXfoaLL",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "prescience-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x2 – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Focused Vision",
+      "Expert Intuition or\nPerception"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Oracle [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "q1zJgr4f0aWQs8VU"
+}

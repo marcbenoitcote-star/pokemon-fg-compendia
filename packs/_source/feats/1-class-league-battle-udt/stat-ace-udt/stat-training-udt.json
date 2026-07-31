@@ -1,0 +1,100 @@
+{
+  "folder": "umSPLM4WpdQeRYNn",
+  "name": "Stat Training [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Votre Pokémon ayant au moins 1 Tutor Point.\n\nEffet :\nVotre Pokémon perd 1 Tutor Point et apprend une Move basée sur votre Stat choisi, même s’il ne pourrait normalement pas apprendre cette Move.\n\nAttack : Swords Dance ou Chip Away\nDefense : Iron Defense ou Reflect\nSpecial Attack : Nasty Plot ou Clear Smog\nSpecial Defense : Amnesia ou Light Screen\nSpeed : Agility ou After You",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Stat-Ace",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Stat)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Stat)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Stat)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Stat)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Stat)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Stat-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "stat-training-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "At-Will - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Stat Ace [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Stat Ace [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "78WY7kxcpWZpDc98"
+}

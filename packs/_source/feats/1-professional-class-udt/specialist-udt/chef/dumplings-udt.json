@@ -1,0 +1,88 @@
+{
+  "folder": "hVxf292k6In3p0z7",
+  "name": "Dumplings [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Ingredient 1: Leftovers, Preserves, or a Snack made with Chef\nIngredient 2: Leftovers or Preserves\n\nEffect: You mix the two ingredients into one Snack that has the same effect as its ingredients. The two ingredients must be different items.\n\nDumpling Notes\n» Dumplings cannot be used to make other Dumpling\nItems.\n\n» Dumplings may only be consumed by a Chef or a Pokemon owned by a Chef.\n\n» A Dumpling’s food buff is triggered when it meets the trigger of one of its ingredients. This triggers BOTH ingredients’ effects, even if one or both effects don’t apply. In this situation, the buff is simply wasted. e.g. Consuming a dumpling that cures the poisoned affliction without being poisoned.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.hp.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "dumplings-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Chef",
+      "Class Stat Tag is +HP"
+    ],
+    "frequency": "At-Will – Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Master Gen Edu or\r\nIntuition"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Chef) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "wGXXFOI75HrdR3QV"
+}

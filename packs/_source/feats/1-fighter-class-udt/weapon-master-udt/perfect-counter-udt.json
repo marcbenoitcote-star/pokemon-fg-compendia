@@ -1,0 +1,93 @@
+{
+  "folder": "2AAwvt8PqFgQWpDt",
+  "name": "Perfect Counter [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You swap items equipped in your Main-Hand, Off-Hand, and Accessory Slots in any way you choose; or unequip your Off-Hand and/or Accessory Slots and equip a Weapon from your Inventory. If a Weapon is Two Handed, up to Two Weapons may replace it if applicable, or up to two Weapons may be replaced for a Two Handed Weapon in the same usage of this Feature.\n\nNote: Switching to a Weapon that has the same Weapon Attack or grants the Same Ability as one that has been used this Scene does not refresh its Frequency Usage.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "perfect-counter-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Attack or Special Attack or Speed",
+      "Weapon"
+    ],
+    "frequency": "Scene x3 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Weapon Master [UDT]",
+      "Backup Arsenal",
+      "Adept Combat"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Weapon Master [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "KIA3hrL2yQd5qilW"
+}

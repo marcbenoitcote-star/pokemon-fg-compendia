@@ -1,0 +1,712 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Terrain Mastery — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Earth Shaker [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:terrain-mastery:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.Rgd3Ev4mWj8aldu1",
+            "label": "Magnitude",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:magnitude"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:magnitude"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pV8VWADxYCiVxENu",
+            "label": "Aftershock",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:aftershock"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:aftershock"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nYBHIxeQ38Qk18w0",
+            "label": "Dusty Day",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:dusty-day"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:dusty-day"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.o6JtQAwUdDnzp67U",
+            "label": "Terraform",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:terraform"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:terraform"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.a9zoLCNV3CJ12aiW",
+            "label": "Sand Cannon",
+            "predicate": [
+              "feat:path-of-the-desert",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:sand-cannon"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:sand-cannon"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.6a3bJdjL89IQ1spb",
+            "label": "Sandy Field",
+            "predicate": [
+              "feat:path-of-the-desert",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:sandy-field"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:sandy-field"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.BAmSs75wp3OsvF8d",
+            "label": "Mud Bomb",
+            "predicate": [
+              "feat:path-of-the-marshland",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:mud-bomb"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:mud-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8I46bCoUAZrvlKIv",
+            "label": "Sinkhole",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-marshland",
+                  "feat:path-of-the-sand-surfer"
+                ]
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:sinkhole"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:sinkhole"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.CyMarrube3yoGcuy",
+            "label": "Drill Run",
+            "predicate": [
+              "feat:path-of-the-sand-surfer",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:drill-run"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:drill-run"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.e16EpLozyGkkU1vh",
+            "label": "Dual Quake",
+            "predicate": [
+              "feat:path-of-the-tectonics",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:dual-quake"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:dual-quake"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FwGAOQ9u9qRFBDx3",
+            "label": "Landslide",
+            "predicate": [
+              "feat:path-of-the-tectonics",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:landslide"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:landslide"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.qQGrbuuO6EcG6b7c",
+            "label": "Earthquake",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:earthquake"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:earthquake"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.VZYf1f6nsz9bp7vw",
+            "label": "Earth Power",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:earth-power"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:earth-power"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.M6A7Ety0S45Rb9RY",
+            "label": "Dust Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:dust-storm"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:dust-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GQ77dajKVTZN6OTQ",
+            "label": "Shore Up",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:shore-up"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:shore-up"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.3IHLXD1okjBzWByQ",
+            "label": "Quicksand",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-desert",
+                  "feat:path-of-the-marshland"
+                ]
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:quicksand"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:quicksand"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GREJ4tNJ9P0BMBOx",
+            "label": "Scorching Sands",
+            "predicate": [
+              "feat:path-of-the-desert",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:scorching-sands"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:scorching-sands"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.1Nm733uAdmaS7g9R",
+            "label": "Shifting Soil",
+            "predicate": [
+              "feat:path-of-the-marshland",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:shifting-soil"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:shifting-soil"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XteYd5rxLc3PYt9N",
+            "label": "High Horsepower",
+            "predicate": [
+              "feat:path-of-the-sand-surfer",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:high-horsepower"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:high-horsepower"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.c68ct6JUUpPfIe1J",
+            "label": "Headlong Rush",
+            "predicate": [
+              "feat:path-of-the-sand-surfer",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:headlong-rush"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:headlong-rush"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.2sgLgahHycXD5OuT",
+            "label": "Stomping Tantrum",
+            "predicate": [
+              "feat:path-of-the-tectonics",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:stomping-tantrum"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:stomping-tantrum"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:terrain-mastery:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.Rgd3Ev4mWj8aldu1",
+            "label": "Magnitude",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:magnitude"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:magnitude"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:magnitude"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pV8VWADxYCiVxENu",
+            "label": "Aftershock",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:aftershock"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:aftershock"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:aftershock"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nYBHIxeQ38Qk18w0",
+            "label": "Dusty Day",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:dusty-day"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:dusty-day"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:dusty-day"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.o6JtQAwUdDnzp67U",
+            "label": "Terraform",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:terraform"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:terraform"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:terraform"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.a9zoLCNV3CJ12aiW",
+            "label": "Sand Cannon",
+            "predicate": [
+              "feat:path-of-the-desert",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:sand-cannon"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:sand-cannon"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:sand-cannon"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.6a3bJdjL89IQ1spb",
+            "label": "Sandy Field",
+            "predicate": [
+              "feat:path-of-the-desert",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:sandy-field"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:sandy-field"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:sandy-field"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.BAmSs75wp3OsvF8d",
+            "label": "Mud Bomb",
+            "predicate": [
+              "feat:path-of-the-marshland",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:mud-bomb"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:mud-bomb"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:mud-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8I46bCoUAZrvlKIv",
+            "label": "Sinkhole",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-marshland",
+                  "feat:path-of-the-sand-surfer"
+                ]
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:sinkhole"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:sinkhole"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:sinkhole"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.CyMarrube3yoGcuy",
+            "label": "Drill Run",
+            "predicate": [
+              "feat:path-of-the-sand-surfer",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:drill-run"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:drill-run"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:drill-run"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.e16EpLozyGkkU1vh",
+            "label": "Dual Quake",
+            "predicate": [
+              "feat:path-of-the-tectonics",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:dual-quake"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:dual-quake"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:dual-quake"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FwGAOQ9u9qRFBDx3",
+            "label": "Landslide",
+            "predicate": [
+              "feat:path-of-the-tectonics",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:landslide"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:landslide"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:landslide"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.qQGrbuuO6EcG6b7c",
+            "label": "Earthquake",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:earthquake"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:earthquake"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:earthquake"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.VZYf1f6nsz9bp7vw",
+            "label": "Earth Power",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:earth-power"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:earth-power"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:earth-power"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.M6A7Ety0S45Rb9RY",
+            "label": "Dust Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:dust-storm"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:dust-storm"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:dust-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GQ77dajKVTZN6OTQ",
+            "label": "Shore Up",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:shore-up"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:shore-up"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:shore-up"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.3IHLXD1okjBzWByQ",
+            "label": "Quicksand",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-desert",
+                  "feat:path-of-the-marshland"
+                ]
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:quicksand"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:quicksand"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:quicksand"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GREJ4tNJ9P0BMBOx",
+            "label": "Scorching Sands",
+            "predicate": [
+              "feat:path-of-the-desert",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:scorching-sands"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:scorching-sands"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:scorching-sands"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.1Nm733uAdmaS7g9R",
+            "label": "Shifting Soil",
+            "predicate": [
+              "feat:path-of-the-marshland",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:shifting-soil"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:shifting-soil"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:shifting-soil"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XteYd5rxLc3PYt9N",
+            "label": "High Horsepower",
+            "predicate": [
+              "feat:path-of-the-sand-surfer",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:high-horsepower"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:high-horsepower"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:high-horsepower"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.c68ct6JUUpPfIe1J",
+            "label": "Headlong Rush",
+            "predicate": [
+              "feat:path-of-the-sand-surfer",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:headlong-rush"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:headlong-rush"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:headlong-rush"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.2sgLgahHycXD5OuT",
+            "label": "Stomping Tantrum",
+            "predicate": [
+              "feat:path-of-the-tectonics",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:stomping-tantrum"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-2:stomping-tantrum"
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier2-1:stomping-tantrum"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "terrain-mastery-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "83PhA9d3hFAMdyDy"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8ca38d07e96031ca"
+}

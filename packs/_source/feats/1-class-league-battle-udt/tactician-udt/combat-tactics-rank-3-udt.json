@@ -1,0 +1,179 @@
+{
+  "name": "Combat Tactics Rank 3 [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Au rang 1 et au rang 2, choisissez un groupe dans la liste des Combat Tactics. Vous apprenez les Basic Tactics de ce groupe.\n\nAu rang 2, vous apprenez également les Advanced Tactics de l’un des deux groupes dont vous connaissez les Basic Tactics.\n\nAu rang 3, vous apprenez les Advanced Tactics de l’autre groupe dont vous connaissez les Basic Tactics.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Juggler",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Juggler}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "AdvancedTactics1Rank3",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.NfCHfl3glM6TINo6",
+            "predicate": {
+              "not": "Guardian Advanced Tactics"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.tF8DffDMCX18wAwv",
+            "predicate": {
+              "not": "Marksman Advanced Tactics"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Vmq5TRmSlWSFTaII",
+            "predicate": {
+              "not": "Mastermind Advanced Tactics"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.CQh7E1BPevMhWdka",
+            "predicate": {
+              "not": "Ravager Advanced Tactics"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.YiMS2KSENH0OquZ2",
+            "predicate": {
+              "not": "Trickster Advanced Tactics"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.AdvancedTactics1Rank3}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "AdvancedTactics2Rank3",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.NfCHfl3glM6TINo6",
+            "predicate": {
+              "not": "Guardian Advanced Tactics"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.tF8DffDMCX18wAwv",
+            "predicate": {
+              "not": "Marksman Advanced Tactics"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Vmq5TRmSlWSFTaII",
+            "predicate": {
+              "not": "Mastermind Advanced Tactics"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.CQh7E1BPevMhWdka",
+            "predicate": {
+              "not": "Ravager Advanced Tactics"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.YiMS2KSENH0OquZ2",
+            "predicate": {
+              "not": "Trickster Advanced Tactics"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.AdvancedTactics2Rank3}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "combat-tactics-rank-3-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Tactician [UDT]",
+      "Expert Command or\r\nPokemon Edu"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Tactician [UDT]",
+    "name": "Perseverance [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "74EKwrSGTl6F34in",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "VLtxOKj2FSBCpGsR"
+}

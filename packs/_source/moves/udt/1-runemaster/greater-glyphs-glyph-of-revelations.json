@@ -1,0 +1,76 @@
+{
+  "folder": "EhLgvBU57Ijb2y9o",
+  "name": "Greater Glyphs : Glyph of Revelations",
+  "type": "move",
+  "img": "systems/ptu/static/css/images/types2/UntypedIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cost: 4 Unown\nEffect: Roll a d18 three times to determine the Type for this Glyph (Using Hidden Power’s list) , picking one result. Then choose a space within 6m to use the Attack @UUID[Compendium.ptu.moves.Item.Zi3FxQffHkS00SRL]. The chosen Type will be the Type of this Attack, ignoring the effect of Judgment. Judgment can either be used as if it had the Burst 1, Line 8, or Cone 2 Ranges (It keeps Smite). The Offensive Stat for this attack can be either your Special Attack or Special Defense. This Glyph may only be used once per scene.\n\nEmpowered: The range is instead increased to Burst 2, Line 12, or Cone 3. In addition, it’s Damage Base is changed to 16.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "greater-glyphs-glyph-of-revelations",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Glyphs"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "See Glyph Transmutation Rank 1&2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Untyped",
+    "category": "",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "--",
+    "contestType": "",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0AWJ0VyBpBxdTKpB"
+}

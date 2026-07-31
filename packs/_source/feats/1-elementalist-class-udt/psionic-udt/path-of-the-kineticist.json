@@ -1,0 +1,162 @@
+{
+  "folder": "5f1GChyZIKJXGnNh",
+  "name": "Path of the Kineticist",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Path of the Kineticist: [Path Skills: Focus or Guile] [Class Stat Tag: +Defense or Special Defense]\n\nEffect: Choose a Path below for which you qualify. Then choose two Attacks listed below to learn:\n» Cognition Strike, Psybeam, Calm Mind, Kinesis (Kineticist)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "move1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.OGPYrCmKoELbFSYz",
+            "predicate": {
+              "not": "move:cognition-strike"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.P5vnPuSAjEqGKcHK",
+            "predicate": {
+              "not": "move:psybeam"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fTu9Cq4z0G7PDH2x",
+            "predicate": {
+              "not": "move:calm-mind"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.8SwtCsUUCbHbGWo6",
+            "predicate": {
+              "not": "move:kinesis"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "move2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.OGPYrCmKoELbFSYz",
+            "predicate": {
+              "not": "move:cognition-strike"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.P5vnPuSAjEqGKcHK",
+            "predicate": {
+              "not": "move:psybeam"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fTu9Cq4z0G7PDH2x",
+            "predicate": {
+              "not": "move:calm-mind"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.8SwtCsUUCbHbGWo6",
+            "predicate": {
+              "not": "move:kinesis"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "path-of-the-kineticist",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Path"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Psionic [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "80dw6VCjpZRg6sXp"
+}

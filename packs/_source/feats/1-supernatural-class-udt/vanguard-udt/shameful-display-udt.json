@@ -1,0 +1,99 @@
+{
+  "folder": "9IRYYJldZLin89jb",
+  "name": "Shameful Display [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Condition: You successfully pass the Skill Check with a Vanguard Maneuver against an Enemy with a Victim Mark.\n\nEffect: You gain +1 Accuracy, 5 DR and Evasion against the Target you triggered this against. This may stack up to three times. The bonuses are lost when Victim Mark is removed from the Target.\n\nBonus: You gain the Demoralize Edge, even if you do not meet the Prerequisites. If you already have the Demoralize Edge, you instead gain one Edge you meet the Prerequisites for.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "guardian-udt",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.guardian-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.edges.Item.wSkGt15izAhUNZEr",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "shameful-display-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Defense or Attack"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Vanguard",
+      "Vanguard (Path of Ego)",
+      "a Vanguard Skill at Expert Rank or Higher",
+      "Abhor the\r\nWeak"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Vanguard [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "XnO3TlmUEeDmvXWN"
+}

@@ -1,0 +1,292 @@
+{
+  "folder": "As30k4sJKuXQ7n0e",
+  "name": "Terrain Mastery",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Earth Shaker] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nMagnitude\nAftershock\nDusty Day\nTerraform\nSand Cannon (Desert)\nSandy Terrain (Desert)\nMud Bomb (Marshland)\nSinkhole (Marshland, Sand Surfer)\nDrill Run (Sand Surfer)\nDual Quake (Tectonics)\nLandslide (Tectonics)\n\nTier 2 Moves :\nEarthquake\nEarth Power\nDust Storm\nShore Up\nQuicksand (Desert, Marshland)\nScorching Sands (Desert)\nShifting Soil (Marshland)\nHigh Horsepower (Sand Surfer)\nHeadlong Rush (Sand Surfer)\nStomping Tantrum (Tectonics)\nTectonic Burst (Tectonics)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Earth Shaker [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:terrain-mastery:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:terrain-mastery:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.Rgd3Ev4mWj8aldu1",
+            "label": "Magnitude"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pV8VWADxYCiVxENu",
+            "label": "Aftershock"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nYBHIxeQ38Qk18w0",
+            "label": "Dusty Day"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.o6JtQAwUdDnzp67U",
+            "label": "Terraform"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.a9zoLCNV3CJ12aiW",
+            "label": "Sand Cannon",
+            "predicate": [
+              "feat:path-of-the-desert"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.6a3bJdjL89IQ1spb",
+            "label": "Sandy Field",
+            "predicate": [
+              "feat:path-of-the-desert"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.BAmSs75wp3OsvF8d",
+            "label": "Mud Bomb",
+            "predicate": [
+              "feat:path-of-the-marshland"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8I46bCoUAZrvlKIv",
+            "label": "Sinkhole",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-marshland",
+                  "feat:path-of-the-sand-surfer"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.CyMarrube3yoGcuy",
+            "label": "Drill Run",
+            "predicate": [
+              "feat:path-of-the-sand-surfer"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.e16EpLozyGkkU1vh",
+            "label": "Dual Quake",
+            "predicate": [
+              "feat:path-of-the-tectonics"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FwGAOQ9u9qRFBDx3",
+            "label": "Landslide",
+            "predicate": [
+              "feat:path-of-the-tectonics"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:terrain-mastery:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.Rgd3Ev4mWj8aldu1",
+            "label": "Magnitude",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:magnitude"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pV8VWADxYCiVxENu",
+            "label": "Aftershock",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:aftershock"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nYBHIxeQ38Qk18w0",
+            "label": "Dusty Day",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:dusty-day"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.o6JtQAwUdDnzp67U",
+            "label": "Terraform",
+            "predicate": [
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:terraform"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.a9zoLCNV3CJ12aiW",
+            "label": "Sand Cannon",
+            "predicate": [
+              "feat:path-of-the-desert",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:sand-cannon"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.6a3bJdjL89IQ1spb",
+            "label": "Sandy Field",
+            "predicate": [
+              "feat:path-of-the-desert",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:sandy-field"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.BAmSs75wp3OsvF8d",
+            "label": "Mud Bomb",
+            "predicate": [
+              "feat:path-of-the-marshland",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:mud-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8I46bCoUAZrvlKIv",
+            "label": "Sinkhole",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-marshland",
+                  "feat:path-of-the-sand-surfer"
+                ]
+              },
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:sinkhole"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.CyMarrube3yoGcuy",
+            "label": "Drill Run",
+            "predicate": [
+              "feat:path-of-the-sand-surfer",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:drill-run"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.e16EpLozyGkkU1vh",
+            "label": "Dual Quake",
+            "predicate": [
+              "feat:path-of-the-tectonics",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:dual-quake"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FwGAOQ9u9qRFBDx3",
+            "label": "Landslide",
+            "predicate": [
+              "feat:path-of-the-tectonics",
+              {
+                "not": "udt:move-choice:terrain-mastery:tier1-1:landslide"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.8ca38d07e96031ca",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:terrain-mastery:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "terrain-mastery",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Earth Shaker [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "83PhA9d3hFAMdyDy"
+}

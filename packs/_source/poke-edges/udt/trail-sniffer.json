@@ -1,0 +1,87 @@
+{
+  "name": "Trail Sniffer [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "The user gets a bonus to all Perception Rolls to use the Tracker Capability equal to their Focus Rank.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "predicate": [
+          "tracking"
+        ],
+        "hideIfDisabled": false,
+        "selectors": "skill-perception",
+        "value": "@actor.system.skills.focus.value.total"
+      }
+    ],
+    "enabled": true,
+    "slug": "trail-sniffer",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Tutor Point 1"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Level 20",
+      "Tracker Capability"
+    ],
+    "cost": "1 TP",
+    "name": "Trail Sniffer",
+    "useCount": 0
+  },
+  "type": "pokeedge",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/poke_edge_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Level 20, Tracker Capability"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302911036,
+    "modifiedTime": 1785302911036,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "nDFPVL6YDEF7uYWk",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "91pr279wwpjuLHKq"
+}

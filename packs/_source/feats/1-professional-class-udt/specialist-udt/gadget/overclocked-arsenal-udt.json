@@ -1,0 +1,105 @@
+{
+  "folder": "vp3CwS7uunA7hfi8",
+  "name": "Overclocked Arsenal [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: A Target that is benefiting from a Master\nGadget\nEffect: This Feature’s Effect may be chosen from the list below depending on which Gadget the Target is benefiting from. Your Pokemon benefitting from a Master Gadget can also choose to activate this Feature on their turn, expending this Feature’s usage, so long as you have not already expended its usage in this scene.\n\n> Blender: The user activates the effect of the Blender Capability without needing to use a Shift Action. Until the end of their next turn any Attacks targeting the user also suffer -4 Accuracy.\n\n> Dream Reader: All targets within a Burst 1 Range of the user become Unsleep.\n\n> Illusionist: When using this effect, you may act as though this feature has the Interrupt Keyword and a Trigger “The user is hit by a Melee Attack”. The user then immediately uses the Attack ‘Deception’ as if it was on their Move List.\n\n> Invisibility: The user activates the effect of Invisbility without needing to use a Shift Action. On their next turn, the user may perform Attacks while invisible. Targets of any attacks they make while Invisible are treated as Vulnerable.\n\n> Mindlock: The user resists Psychic, Ghost and Dark Type Attacks an additional damage step for the rest of the Scene.\n\n> Stealth: The user disappears from plain sight until they perform a non-Movement Action. They can be discovered with a DC 25 Perception Check.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "overclocked-arsenal-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Gadget",
+      "Class Stat Tag is +Any Stat"
+    ],
+    "frequency": "Scene - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Mechanical Utility",
+      "Master Technology\r\nEducation"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Gadget) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ZJHCnxeRO5XdqSLP"
+}

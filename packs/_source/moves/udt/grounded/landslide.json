@@ -1,0 +1,75 @@
+{
+  "name": "Landslide",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/GroundIC_Icon.png",
+  "folder": "1P5GrOZ9J1RFGLbc",
+  "system": {
+    "origin": "",
+    "effect": "Landslide is one more step effective against Blocking Terrain. If there is any Blocking Terrain made of earth within the range of Landslide it is instead turned to slowed terrain. ",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "landslide",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene x2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Ground",
+    "category": "Physical",
+    "damageBase": "8",
+    "ac": "4",
+    "range": "Range 6, Ranged Blast 3",
+    "contestType": "Tough - Reliable",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "FwGAOQ9u9qRFBDx3"
+}

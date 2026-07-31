@@ -1,0 +1,99 @@
+{
+  "name": "Bigger and Boulder [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon touche avec une attaque de Type Rock infligeant des dégâts.\n\nEffet : Jusqu’à X Stalagmite Rock Hazards sont placés dans des cases situées à 3 mètres ou moins de la cible de l’attaque déclencheuse.\n\nX est égal à la moitié de votre rang en Type-Linked Skill.\n\nEnsuite, appliquez l’un des effets suivants :\n\n→ Une cible de l’attaque déclencheuse devient Vulnerable.\n→ Toutes les cibles touchées par l’attaque déclencheuse sont déplacées de 3 mètres dans la direction de votre choix.\n→ Toutes les cibles touchées par l’attaque déclencheuse subissent -10 à leur Initiative.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "bigger-and-boulder-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch"
+    ],
+    "frequency": "Scene x2 – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Gravel Before Me",
+      "Type Linked Skill at Adept"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Rock) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "unQleYfDAq0i5O3Z",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Zot6vZLKiVcaMx9n"
+}

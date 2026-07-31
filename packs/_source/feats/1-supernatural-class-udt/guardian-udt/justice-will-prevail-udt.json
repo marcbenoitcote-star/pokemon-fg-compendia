@@ -1,0 +1,91 @@
+{
+  "folder": "v5anw23Fe5up6OX9",
+  "name": "Justice Will Prevail [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You or an Ally are hit by an Attack\n\nEffect: Choose one Target of the Triggering Attack then apply the Effect below based on your chosen Path:\n\n» Altruism - If the Triggering Attack would reduce the Target to 0 or less Hit Points, their HP is set to 1. Otherwise they restore 3 Ticks of Hit Points.\n\n» Resolution - The Triggering Attack is reduced by one Damage Step against the Target and they gain 2 Ticks of Temporary Hit Points after the Attack resolves.\n\n» Vengeance - If the Triggering Attack would cause an Injury or deal Massive Damage, the Target’s next Damaging Attack is unable to be resisted past Neutral Effectiveness and gains a Damage Bonus equal to twice the Target’s Tick Value.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "guardian-udt",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.guardian-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "justice-will-prevail-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Attack"
+    ],
+    "frequency": "Scene 2x - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Guardian [UDT]",
+      "Master Combat or Command"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Guardian [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "s2bhCyJTFepW4Dan"
+}

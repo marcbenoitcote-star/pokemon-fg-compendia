@@ -1,0 +1,76 @@
+{
+  "folder": "EhLgvBU57Ijb2y9o",
+  "name": "Greater Glyphs : Glyph of Vigilance",
+  "type": "move",
+  "img": "systems/ptu/static/css/images/types2/UntypedIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cost: 2 Unown\nEffect: Choose a Space, Object or Creature within 6m to place this Glyph onto. You may see and hear everything within the proximity of this Glyph as if you were standing in its location. If you are within 15m of this Glyph you may originate any known Special Category Attack from your move list, Glyph of Destruction, or Glyph of Revelation from the space this Glyph is currently in. This Glyph has HP equal to 20 multiplied by the higher of your Occult or Intuition Rank. You may have a number of Glyphs active equal to half your Occult Edu Rank, regardless of the distance; however if they are Empowered they lose the Empowered Effect at the end of the scene.\n\nEmpowered: Roll a d18 to determine the Type for this Glyph. At the end of each Round, this Glyph will use Hidden Power, hitting all targets within its range. The Offensive Stat for this attack is based on your Special Attack or Special Defense. If the Glyph is placed on an Object or Creature capable of being moved, this attack is resisted by an additional step.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "lesser-glyphs",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Glyphs"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "See Glyph Transmutation Rank 1&2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Untyped",
+    "category": "",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "--",
+    "contestType": "",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4gewtQ77b3n5IUGb"
+}

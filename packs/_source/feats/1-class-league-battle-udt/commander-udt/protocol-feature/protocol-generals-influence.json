@@ -1,0 +1,65 @@
+{
+  "folder": "WSgKhv1f0gWfaM57",
+  "name": "Protocol: General’s Influence",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur :\nVous donnez des [Orders] qui ont des cibles.\n\nEffet :\nVous pouvez cibler un allié supplémentaire avec l’effet de ces [Orders], si cet allié pouvait légalement être ciblé par cet effet.\n\nCet effet coûte 0 AP pour commencer, mais vous pouvez cibler des alliés supplémentaires pour 1 AP par allié supplémentaire.\n\nClever Tactics ne peut économiser que 1 AP lorsqu’il est utilisé sur cet effet.\n\nCet effet ne fonctionne pas avec Focused Command.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "protocol-generals-influence",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "X AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Commander[UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Commander [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "LWT3N5yF3AFK3bX0"
+}

@@ -1,0 +1,771 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Disciplined Prowess — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Disciple [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:disciplined-prowess:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.XE2cLJiqgTpdDvpl",
+            "label": "Lotus Palm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:lotus-palm"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:lotus-palm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eWzbtm5EjwcP1GoO",
+            "label": "Revenge",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:revenge"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:revenge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.ydwDnbGAtRl7rR1l",
+            "label": "Intense Aura",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:intense-aura"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:intense-aura"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IB7f6qhUE3A1k07u",
+            "label": "Mind Reader",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:mind-reader"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:mind-reader"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jtmrf8Dol8bkamvO",
+            "label": "Seismic Toss",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:seismic-toss"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:seismic-toss"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FCQC42cpBXRjM9Gv",
+            "label": "Concentration",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:concentration"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:concentration"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5mzwk50c5ER1CUn9",
+            "label": "Refresh",
+            "predicate": [
+              "feat:path-of-the-monk",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:refresh"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:refresh"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.d4NM08zV3rXXoINS",
+            "label": "Psycho Shift",
+            "predicate": [
+              "feat:path-of-the-monk",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:psycho-shift"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:psycho-shift"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fCWLpvekbsjaPVHA",
+            "label": "Power-Up Punch",
+            "predicate": [
+              "feat:path-of-the-striker",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:power-up-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:power-up-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Dr7Eh1TGQHwQcreV",
+            "label": "Drain Punch",
+            "predicate": [
+              "feat:path-of-the-striker",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:drain-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:drain-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.oN3zHNO9wUlTuZEV",
+            "label": "Chakra Block",
+            "predicate": [
+              "feat:path-of-the-suppressor",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:chakra-block"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:chakra-block"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.F7wgrsR3tJXqOvt4",
+            "label": "Pressure Point",
+            "predicate": [
+              "feat:path-of-the-suppressor",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:pressure-point"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:pressure-point"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xwJMUiNv3k0k9VK6",
+            "label": "Superpower",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:superpower"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:superpower"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.uX0GA4opzRCtDQVY",
+            "label": "Hammer Arm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:hammer-arm"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:hammer-arm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.MGJXZwDDsUQYRHx4",
+            "label": "Aura Tempest",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:aura-tempest"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:aura-tempest"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fm4wwdVZiUeL6yFQ",
+            "label": "Counter",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:counter"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:counter"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FLwCZdF58DeyPcpS",
+            "label": "Body Press",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:body-press"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:body-press"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.1tKJbsc36axljqEA",
+            "label": "Mat Block",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:mat-block"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:mat-block"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ZrK6brsGu1ycega5",
+            "label": "Purify",
+            "predicate": [
+              "feat:path-of-the-monk",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:purify"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:purify"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.70ikTYAJeGbsEN9K",
+            "label": "Mirror Coat",
+            "predicate": [
+              "feat:path-of-the-monk",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:mirror-coat"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:mirror-coat"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.vg4sghb5ZX1spGho",
+            "label": "Dynamic Punch",
+            "predicate": [
+              "feat:path-of-the-striker",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:dynamic-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:dynamic-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.JwDy34HQ8GT4v6Jv",
+            "label": "Focus Punch",
+            "predicate": [
+              "feat:path-of-the-striker",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:focus-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:focus-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.HU7NSy5rYDet6DbI",
+            "label": "Focus Blast",
+            "predicate": [
+              "feat:path-of-the-suppressor",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:focus-blast"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:focus-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sc65MsNIR00dmyTY",
+            "label": "Heal Block",
+            "predicate": [
+              "feat:path-of-the-suppressor",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:heal-block"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:heal-block"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:disciplined-prowess:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.XE2cLJiqgTpdDvpl",
+            "label": "Lotus Palm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:lotus-palm"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:lotus-palm"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:lotus-palm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eWzbtm5EjwcP1GoO",
+            "label": "Revenge",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:revenge"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:revenge"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:revenge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.ydwDnbGAtRl7rR1l",
+            "label": "Intense Aura",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:intense-aura"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:intense-aura"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:intense-aura"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IB7f6qhUE3A1k07u",
+            "label": "Mind Reader",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:mind-reader"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:mind-reader"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:mind-reader"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jtmrf8Dol8bkamvO",
+            "label": "Seismic Toss",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:seismic-toss"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:seismic-toss"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:seismic-toss"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FCQC42cpBXRjM9Gv",
+            "label": "Concentration",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:concentration"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:concentration"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:concentration"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5mzwk50c5ER1CUn9",
+            "label": "Refresh",
+            "predicate": [
+              "feat:path-of-the-monk",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:refresh"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:refresh"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:refresh"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.d4NM08zV3rXXoINS",
+            "label": "Psycho Shift",
+            "predicate": [
+              "feat:path-of-the-monk",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:psycho-shift"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:psycho-shift"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:psycho-shift"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fCWLpvekbsjaPVHA",
+            "label": "Power-Up Punch",
+            "predicate": [
+              "feat:path-of-the-striker",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:power-up-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:power-up-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:power-up-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Dr7Eh1TGQHwQcreV",
+            "label": "Drain Punch",
+            "predicate": [
+              "feat:path-of-the-striker",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:drain-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:drain-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:drain-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.oN3zHNO9wUlTuZEV",
+            "label": "Chakra Block",
+            "predicate": [
+              "feat:path-of-the-suppressor",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:chakra-block"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:chakra-block"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:chakra-block"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.F7wgrsR3tJXqOvt4",
+            "label": "Pressure Point",
+            "predicate": [
+              "feat:path-of-the-suppressor",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:pressure-point"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:pressure-point"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:pressure-point"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xwJMUiNv3k0k9VK6",
+            "label": "Superpower",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:superpower"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:superpower"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:superpower"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.uX0GA4opzRCtDQVY",
+            "label": "Hammer Arm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:hammer-arm"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:hammer-arm"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:hammer-arm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.MGJXZwDDsUQYRHx4",
+            "label": "Aura Tempest",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:aura-tempest"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:aura-tempest"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:aura-tempest"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fm4wwdVZiUeL6yFQ",
+            "label": "Counter",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:counter"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:counter"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:counter"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FLwCZdF58DeyPcpS",
+            "label": "Body Press",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:body-press"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:body-press"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:body-press"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.1tKJbsc36axljqEA",
+            "label": "Mat Block",
+            "predicate": [
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:mat-block"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:mat-block"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:mat-block"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ZrK6brsGu1ycega5",
+            "label": "Purify",
+            "predicate": [
+              "feat:path-of-the-monk",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:purify"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:purify"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:purify"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.70ikTYAJeGbsEN9K",
+            "label": "Mirror Coat",
+            "predicate": [
+              "feat:path-of-the-monk",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:mirror-coat"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:mirror-coat"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:mirror-coat"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.vg4sghb5ZX1spGho",
+            "label": "Dynamic Punch",
+            "predicate": [
+              "feat:path-of-the-striker",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:dynamic-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:dynamic-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:dynamic-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.JwDy34HQ8GT4v6Jv",
+            "label": "Focus Punch",
+            "predicate": [
+              "feat:path-of-the-striker",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:focus-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:focus-punch"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:focus-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.HU7NSy5rYDet6DbI",
+            "label": "Focus Blast",
+            "predicate": [
+              "feat:path-of-the-suppressor",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:focus-blast"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:focus-blast"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:focus-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sc65MsNIR00dmyTY",
+            "label": "Heal Block",
+            "predicate": [
+              "feat:path-of-the-suppressor",
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-1:heal-block"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier1-2:heal-block"
+              },
+              {
+                "not": "udt:move-choice:disciplined-prowess:tier2-1:heal-block"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "disciplined-prowess-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "rINYXsxj0u6H84Wa"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "09a70298ebbebd1c"
+}

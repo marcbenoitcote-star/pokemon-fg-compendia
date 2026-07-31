@@ -1,0 +1,245 @@
+{
+  "folder": "UIdMKqSrnSXo4vsQ",
+  "name": "Amplifying Power",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Spark Master] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nVolt Crush\nThunderbolt\nThunderstorm\nDischarge (Ionic, Thunder King)\nIon Deluge (Ionic)\nWild Charge (Plasma Warrior)\nThunder Punch (Plasma Warrior)\nRising Voltage (Thunder King)\nTier 2 Moves :\nPlasma Tail\nThunder\nPlasma Storm\nElectrify\nIon Capture (Ionic)\nTHunder Cage (Ionic, Thunder King)\nPlasma Fist (Plasma Warrior)\nVolt Tackle (Plasma Warrior)\nLightning Lance (Thunder King)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Spark Master [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:amplifying-power:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:amplifying-power:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.7vWLf4rpCaQ6yztF",
+            "label": "Volt Crush"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.y9WyqqBWO4tAaX8G",
+            "label": "Thunderbolt"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.RUrabbe8WsgWC4aN",
+            "label": "Thunderstorm"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0KazDGc9T8CETH5f",
+            "label": "Discharge",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-ionic",
+                  "feat:path-of-the-thunder-king"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.wH58mC5l9DR8W3hF",
+            "label": "Ion Deluge",
+            "predicate": [
+              "feat:path-of-the-ionic"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.idhhi7YJRDHnUUMR",
+            "label": "Wild Charge",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0gi5EtY9Gq2yZ4eY",
+            "label": "Thunder Punch",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gBjvziKyEyb7Jsnd",
+            "label": "Rising Voltage",
+            "predicate": [
+              "feat:path-of-the-thunder-king"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:amplifying-power:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.7vWLf4rpCaQ6yztF",
+            "label": "Volt Crush",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:volt-crush"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.y9WyqqBWO4tAaX8G",
+            "label": "Thunderbolt",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunderbolt"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.RUrabbe8WsgWC4aN",
+            "label": "Thunderstorm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunderstorm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0KazDGc9T8CETH5f",
+            "label": "Discharge",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-ionic",
+                  "feat:path-of-the-thunder-king"
+                ]
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:discharge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.wH58mC5l9DR8W3hF",
+            "label": "Ion Deluge",
+            "predicate": [
+              "feat:path-of-the-ionic",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:ion-deluge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.idhhi7YJRDHnUUMR",
+            "label": "Wild Charge",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:wild-charge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0gi5EtY9Gq2yZ4eY",
+            "label": "Thunder Punch",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunder-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gBjvziKyEyb7Jsnd",
+            "label": "Rising Voltage",
+            "predicate": [
+              "feat:path-of-the-thunder-king",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:rising-voltage"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.f052eb5c9680d3c4",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:amplifying-power:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "amplifying-power",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Spark Master [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "iC880aOrhYJxjpUt"
+}

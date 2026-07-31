@@ -1,0 +1,63 @@
+{
+  "folder": "Sbg1xw99B94CF1jb",
+  "name": "Berserk Blow",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Condition: The Triggering Attack must have a range of 1 Target\n\nEffect: The Attack causes the target to become Vulnerable for 1 full round, and the Attack’s Critical Hit Range is increased by +2. When using Berserk Blow before Damage Calculations you may consume any number of Soul Fragments. Each Soul Fragment spent this way increases your damage equal to your Occult Edu Rank. If more than 3 Soul Fragments are spent this way, the user loses Hit Points equal to 1/3 of the Damage Taken.\n\nThis cannot be reduced in any way.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "berserk-blow",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Soul Fragments Rank 2"
+    ],
+    "frequency": "See Arcanist and Soul Blast Feature",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Arcanist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f3KJ21fKiAbVq0Wo"
+}

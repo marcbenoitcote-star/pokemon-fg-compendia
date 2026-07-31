@@ -1,0 +1,63 @@
+{
+  "folder": "UW1z9IqqpAKcOXj7",
+  "name": "Bolstered Ego",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon utilise une Status Category Attack qui augmente les Combat Stages d’un combattant.\n\nEffet :\nLa cible de l’attaque déclencheuse gagne +1 Combat Stage dans un Stat qui n’a pas été augmenté par l’attaque déclencheuse.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "bolstered-ego",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Bag of Tricks Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Trickster [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "K9OG3XWluR12vQck"
+}

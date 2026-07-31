@@ -1,0 +1,84 @@
+{
+  "folder": "gOUb38M0Q4cMip4g",
+  "name": "Full Moon",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/DarkIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "This attack always deals resisted damage (max x0.5) against a combatant without a Mark of any kind. When you attack a combatant with a Mark, you may choose to cure the mark (ignoring any usual prerequites to removing the mark) to make the attack unable to be resisted and ignore Damage Reduction.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "full-moon",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.112,
+      "lastMigration": {
+        "datetime": "2024-01-15T01:45:48.311Z",
+        "version": {
+          "schema": null,
+          "foundry": "11.315",
+          "system": "4.0.9"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Ranged Blast 3",
+      "Special"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Daily",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Dark",
+    "category": "Special",
+    "damageBase": "14",
+    "ac": "2",
+    "range": "Range 10",
+    "contestType": "Smart - Exhausting Act",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bNIdCiSGXrV2Nvnr"
+}

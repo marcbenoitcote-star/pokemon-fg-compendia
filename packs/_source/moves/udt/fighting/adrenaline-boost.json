@@ -1,0 +1,75 @@
+{
+  "name": "Adrenaline Boost",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/FightingIC_Icon.png",
+  "folder": "DiX8FelMb4Edwaca",
+  "system": {
+    "origin": "",
+    "effect": "Raise the User's Attack, Defense, and Speed by +1 CS. If the user is Enraged, choose one of these Stats to instead gain +2 CS in. This Attack can be used while Enraged.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "adrenaline-boost",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene 2x ",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Fighting",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "Self",
+    "contestType": "Cool - Inversed Appeal",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6p8RTsuN7hjkxzdX"
+}

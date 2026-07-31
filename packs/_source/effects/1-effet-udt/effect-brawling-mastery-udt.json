@@ -1,0 +1,79 @@
+{
+  "name": "Effect: Brawling Mastery [UDT]",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Your Pokemon’s Fighting Type Attacks gain a Damage Bonus against their Adversaries equal to double your Type Linked Skill Rank and a Bonus to Accuracy Rolls against Adversaries equal to half your Type Linked Skill Rank if the Attack only targets them.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "predicate": [],
+        "selectors": "fighting-damage",
+        "hideIfDisabled": false,
+        "value": 8,
+        "label": "Brawling Mastery - Damage"
+      },
+      {
+        "key": "FlatModifier",
+        "predicate": [],
+        "selectors": "fighting-attack",
+        "hideIfDisabled": false,
+        "value": 2,
+        "label": "Brawling Mastery - Accuracy"
+      }
+    ],
+    "enabled": true,
+    "slug": "effect-brawling-mastery-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "folder": "kqIhrjoafTvLJ81k",
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "G907Z2Iib5XiXg4B"
+}

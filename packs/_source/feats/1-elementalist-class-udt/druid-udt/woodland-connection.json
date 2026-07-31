@@ -1,0 +1,89 @@
+{
+  "folder": "5Bjxh9aiq4mwdvty",
+  "name": "Woodland Connection",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You or an Ally are hit with a Damaging Attack and are also within 2m of a Tree\n\nEffect: After the Damage Roll, subtract the health of one Tree within 2 meters. The chosen Tree is then destroyed, and you take the rest of the damage. If the Damage Roll was lower than the tree’s Hit Points, instead subtract HP from the Tree as if it Intercepted the Attack.\n\nBonus: Trees around you or ones you grow are considered to have the higher of your Combat or\nSurvival Rank x4 Hit Points, no Stats and are treated as Grass Type.\n\nNote: When in Forest Terrain, there is always considered to be Trees within 2m, otherwise it is GM Discretion",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "woodland-connection",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Forest Lord",
+      "Expert Combat or\r\nSurvival"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Druid [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "87iJgitWkTenhkp7"
+}

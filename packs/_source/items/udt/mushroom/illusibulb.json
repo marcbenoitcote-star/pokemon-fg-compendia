@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Illusibulb",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/umbontae-bumpy-purple.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A faint, airy scent, almost nonexistent, as if the aroma vanishes before it can be recognized), (Releases silvery, translucent spores that drift softly and seem to fade the moment one focuses on them), (Features a small iridescent violet cap whose surface reflects light like a shifting illusion; its thin stem appears to double or distort when viewed peripherally), (Psychic and Ghost Pokémon are intrigued by this fungus and seem to perceive its shifting patterns, while Fighting and Normal Pokémon grow uneasy, sensing motion where none should exist), The user gains the Illusionist Capability for the rest of the Scene. However, nobody can see the Illusions you create unless they also trade in this Food Buff. This Food Buff may be traded outside of Combat.\n([Flora | Tier 1 | Mushroom])\n(Growth Condition: Low Lighting or Cave Terrain [Preferred])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "illusibulb",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 1"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "o9exRh814g2VbDZT"
+}

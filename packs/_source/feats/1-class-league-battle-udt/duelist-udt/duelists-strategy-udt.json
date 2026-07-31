@@ -1,0 +1,93 @@
+{
+  "folder": "rcJEGtGJYvIvPFnv",
+  "name": "Duelist’s Strategy [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Votre Pokémon sous les effets de Focused Training.\n\nEffet :\nAppliquez l’un des effets suivants à la cible. La cible doit posséder la valeur de Momentum indiquée pour que l’effet puisse être choisi.\n\nDuelist’s Strategy ne dépense pas de Momentum.\n\n► 1 Momentum ◄\nLa cible est guérie d’une des Afflictions suivantes :\n\nConfused\nEnraged\nInfatuation\nSuppressed\n\n► 2 Momentum ◄\nLa prochaine attaque de la cible rend les cibles touchées Vulnerable pendant un round complet.\n\nSi l’attaque inclut votre ennemi Tagged, l’Initiative de l’ennemi Tagged est réduite du double de votre valeur de Momentum.\n\n► 5 Momentum ◄\nSi la cible possède l’Ability Exploit grâce à Effective Methods, sa prochaine Damaging Attack contre votre ennemi Tagged est augmentée d’un Damage Step, jusqu’à un maximum de 1,5x.\n\nSi la cible possède l’Ability Tolerance, la prochaine attaque avec laquelle votre ennemi Tagged la touche est réduite d’un Damage Step supplémentaire.\n\nVous ne pouvez utiliser cet effet sur une même cible qu’une seule fois par Scène.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Duelist",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Duelist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "duelists-strategy-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "1 AP – Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Duelist [UDT]",
+      "Expend Momentum",
+      "Effective\r\nMethods",
+      "Expert Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Duelist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "mCSfg1kTIoZiSVZU"
+}

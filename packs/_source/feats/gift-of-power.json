@@ -1,0 +1,91 @@
+{
+  "name": "Gift of Power",
+  "system": {
+    "origin": "",
+    "effect": "Target: A Trainer\nEffect: You gift your target with a Blessing of your own. Whether this makes them Touched, a Signer, or Branded is at your discretion. The actual Blessings may not need be the one listed here for your Legendary Form, but ones of your own creation at your GM’s discretion.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "gift-of-power",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:30.913Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Patron Stat"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "One Time Use",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": true,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "prerequisites": [
+      "Pokemon Form Level 60"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Usurper",
+    "name": "Gift of Power",
+    "useCount": 0,
+    "automation": [],
+    "contentSet": "",
+    "replacesSlug": ""
+  },
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Pokemon Form Level 60",
+      "showInTokenPanel": true,
+      "automationStatus": "needs-automation",
+      "devNote": ""
+    }
+  },
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.16",
+    "coreVersion": "13.351",
+    "createdTime": 1683368078893,
+    "modifiedTime": 1778200830936,
+    "lastModifiedBy": "ptubuilder000000",
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": null,
+  "sort": 46600000,
+  "_id": "fzXLeuACihpsJXpE"
+}

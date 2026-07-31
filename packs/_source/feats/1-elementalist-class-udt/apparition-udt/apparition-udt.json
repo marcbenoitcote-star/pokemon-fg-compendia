@@ -1,0 +1,98 @@
+{
+  "folder": "Rew3tebxUZO6gLg5",
+  "name": "Apparition [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Banshee: Excels at Trainer Combat (Offense and Debuff) with Good Action Usage. [Path Skills: Intimidate or Occult Education] [Class Stat Tag: +Special Attack or Special Defense]\n\n• Path of the Puppeteer: Excels at Trainer Combat (Utility and Debuff) with Moderate Action Usage[Path Skills: Command or Occult Edu] [Class Stat Tag: +HP or Special Defense]\n\n• Path of the Revenant: Excels at Trainer Combat (Debuff and Utility) with Good Action Usage. [Path Skills: Combat or Occult Education] [Class Stat Tag: +HP or Attack]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "ApparitionPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.VMaayE6yT7xt76xw",
+            "predicate": {
+              "not": "Path of the Banshee"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.ROWFFZGbsXGMfZ2a",
+            "predicate": {
+              "not": "Path of the Puppeteer"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.gAzyHPvCInrvrEKV",
+            "predicate": {
+              "not": "Path of the Revenant"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.ApparitionPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "apparition-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Elemental Connection (Bug)",
+      "Path Skill at Novice"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Apparition [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "I6ykGl1W45LibvOn"
+}

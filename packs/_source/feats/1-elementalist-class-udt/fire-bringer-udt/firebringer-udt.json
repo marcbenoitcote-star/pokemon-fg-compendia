@@ -1,0 +1,99 @@
+{
+  "folder": "Z0TblM5jv71Rn1VQ",
+  "name": "Firebringer [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Cursed Flame: Excels at Trainer Combat (Offense and Debuff) with Demanding Action Usage. [Path Skills: Focus or Occult Edu] [Class Stat Tag: +Special Attack or +Special Defense]\n\n• Path of the Inferno: Excels at Trainer Combat (Offense) with Good Action Usage [Path Skills: Combat or Focus] [Class Stat Tag: +Attack or Special Attack]\n\n• Path of the Phoenix: Excels at Trainer Combat (Defense and Support) with Good Action Usage [Path Skills: Command or Focus] [Class Stat Tag: +HP or +Special Attack]\n\n• Path of the Volcanics: Excels at Trainer Combat (Offense and Defense) with Moderate Action Usage. [Path Skills: Athletics or Focus] [Class Stat Tag: +Defense or Special Attack]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "FireBringerPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.9RDdyExbcurXQw2Z",
+            "predicate": {
+              "not": "Path of the Cursed Flame"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.z3OyFq4LTWXtAiWO",
+            "predicate": {
+              "not": "Path of the Inferno"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.0jlfiucNI0RK1sTP",
+            "predicate": {
+              "not": "Path of the Phoenix"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.yxp1Gqk6R62s04UQ",
+            "predicate": {
+              "not": "Path of the Volcanics"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.FireBringerPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "firebringer-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Firebringer [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "YI4w9J29X7vEx3Qn"
+}

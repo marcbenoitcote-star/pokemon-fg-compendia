@@ -1,0 +1,79 @@
+{
+  "name": "Starlight Spark",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/FairyIC_Icon.png",
+  "folder": "QuJt0v0LvzZCAru2",
+  "system": {
+    "origin": "",
+    "effect": "On a 15+ or if the user is in Luminveil Weather or Fairy Field, all allies in a Burst 3 range of the user gain a Temporary Tick of Hit Points.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "starlight-spark",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Exhaust",
+      "Smite",
+      "Spirit Surge"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Daily x2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Fairy",
+    "category": "Special",
+    "damageBase": "15",
+    "ac": "4",
+    "range": "Line 5",
+    "contestType": "Cute - Exhausting Act",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1euqw5qQW2WWRrzr"
+}

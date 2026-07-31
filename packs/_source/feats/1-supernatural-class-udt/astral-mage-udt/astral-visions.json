@@ -1,0 +1,95 @@
+{
+  "folder": "k0YrkR5qsOjz8gLN",
+  "name": "Astral Visions [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Dream Effect: You may target up to two Allies, including yourself. The allies either restore three Ticks of Hit Points or automatically roll a 16 on their next Save Check.\n\nNightmare Effect: You may use a Struggle or Naturally At-Will Attack as if it had the range 8, 2 Targets. This Attack gains a 15+ Effect Range to make the Targets become Suppressed. Attacks performed this way do not cause \"Sleep\" Combatants to become cured upon being hit.\n\nBonus: Gain the move Dream Eater.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.moves.Item.hGvLkFzRbc1D0FX0",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "astral-mage",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.astral-mage}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "astral-visions",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x2 - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Prerequisites: Astral Mage",
+      "Adept Focus or Occult\nEducation"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Astral Mage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0ObcnfwLzoYJ4nIX"
+}

@@ -1,0 +1,65 @@
+{
+  "folder": "rZo4s8jCCUvKubBf",
+  "name": "Get to Cover!",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Un Pokémon allié\n\nEffet :\nLa cible peut utiliser Disengage comme Free Action, en utilisant toute sa vitesse de déplacement.\n\nElle gagne ensuite +3 Evasion pendant un round complet.\n\nLorsqu’elle se déplace de cette manière, elle doit terminer son déplacement adjacente à un allié ou à un terrain bloquant.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "get-to-cover",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "At-Will - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Marksman Advanced Tactics"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Tactician [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "nMDY5TuSaXi6sWuN"
+}

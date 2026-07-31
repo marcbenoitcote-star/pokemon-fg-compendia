@@ -1,0 +1,94 @@
+{
+  "name": "Trickster [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon touche un ennemi avec une Move de Status-Class, ou un ennemi déclenche un Hazard de votre Pokémon.\n\nEffet :\nAprès la résolution de la Move, votre Pokémon peut effectuer une Dirty Trick Maneuver ou une Manipulate Maneuver sur cet ennemi comme Free Action.\n\nLa Maneuver touche automatiquement, mais la cible doit être à portée pour la Maneuver choisie.\n\nBonus : Vous pouvez utiliser votre propre Guile à la place de la Guile de votre Pokémon pour les Manipulate Maneuvers de votre Pokémon.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Trickster",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Trickster}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "trickster-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Guile"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Trickster [UDT]",
+    "name": "Trickster",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Novice Guile",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "towJ3Geyo6WR7G6o",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8oXYyQOZ6jRf2GCi"
+}

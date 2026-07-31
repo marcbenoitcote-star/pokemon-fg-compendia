@@ -1,0 +1,88 @@
+{
+  "folder": "Rew3tebxUZO6gLg5",
+  "name": "Art of Witchcraft",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: When this Feature is used as an Extended Action, you create a Puppet which takes your Accessory or Off-Hand Slot and is considered a Held Item. \n\nThis Puppet has Hit Points equal to 10 times X where X is the higher of your Command or Occult Edu Rank and no other Stats. Anytime you lose Hit Points from a source other than Damage, you may instead Subtract it from your Puppet’s Hit Points instead.\n\nIf this Feature is used during Combat, instead of equipping it you may instead create your Puppet in any space within 5m of you. If created this way, the Puppet is a combatant with a Levitate Speed of 4, has Hit Points equal to 20 times X, and gains its own Initiative which is half of yours. The Puppet may only use Standard Actions to use Status Attacks learned through the Apparition Class or the Curse Attack as if it knew it. \n\nIt is not considered one of your Pokemon but it is an Ally. When the Puppet reaches 0 Hit Points it is destroyed. This feature can only be used twice per scene, and cannot be used outside of a scene even as an extended action. You may only have one Puppet created by this feature at a time.\n\nNote: The Puppet can be any object of your choice fluff wise so long as it’s tangible",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "art-of-witchcraft",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "2 AP - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Puppeteer"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Apparition [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ZM7vwoJiOJbkAbi9"
+}

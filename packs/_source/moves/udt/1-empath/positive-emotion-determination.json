@@ -1,0 +1,76 @@
+{
+  "folder": "f6M05QriuaWLXskH",
+  "name": "Positive Emotion: Determination",
+  "type": "move",
+  "img": "systems/ptu/static/css/images/types2/UntypedIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "While the user is Channeled, as a Swift Action when using an Attack, they gain +2 to its Accuracy and Crit Range. \n\nIf the only target of the Attack is a Channeled Creature, this is instead a Free Action. This Effect can only apply to an Attack once per instance.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "positive-emotion-determination",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Empath"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "See Bestowed Desire Feature",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Untyped",
+    "category": "",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "Channeling Range",
+    "contestType": "--",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "xPNYB2xpIDykxxf9"
+}

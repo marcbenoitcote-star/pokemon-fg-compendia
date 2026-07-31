@@ -1,0 +1,104 @@
+{
+  "folder": "Dy2zIVp3mT41ml6T",
+  "name": "Sage’s Benediction [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: An Allied Blessing has an Activation used\n\nEffect: The Combatant that benefits from the Triggering Blessing gains a Tick of Temporary Hit Points and The triggering ally gains an additional benefit as follows, depending on the Move used. The benefit takes effect after the Blessing and the attack that triggered it are resolved.\n- @UUID[Compendium.ptu.effects.Item.JyUJFDshzL34NCx1]: +1 Defense Combat Stage\n- @UUID[Compendium.ptu.effects.Item.iNfiGKyKNYhNWRBi]: +1 Sp. Defense Combat Stage\n- @UUID[Compendium.ptu.effects.Item.mHxISV2xM8XfmSIJ]: +1 Evasion\n- @UUID[Compendium.ptu.effects.Item.eR9gulcKs9v9SF8V]: +1 Accuracy\n\nBonus: You gain Ability Soothing Tune with Heal Bell Move.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "sage-udt",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.sage-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.Fe2BUKq87beswtZ7",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.moves.Item.v8vXs3oV4YimX2AZ",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "sages-benediction-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Health or Special Defense"
+    ],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Sage [UDT]",
+      "Sacred Studies",
+      "Expert Occult\r\nEducation"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Sage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "PmsmCGhjlBdcYXxj"
+}

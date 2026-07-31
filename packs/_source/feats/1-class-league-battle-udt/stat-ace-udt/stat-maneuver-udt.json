@@ -1,0 +1,101 @@
+{
+  "folder": "umSPLM4WpdQeRYNn",
+  "name": "Stat Maneuver [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effet :\nL’effet de Stat Maneuver dépend de votre Stat choisi.\n\n[Effet Attack]\nVous pouvez activer cette Feature lorsqu’un de vos Pokémon utilise une attaque physique avec la portée Melee, 1-Target. Vous pouvez alors changer la portée de cette Move pour Melee, Pass ou Melee, 3-Targets à la place.\n\n[Effet Defense]\nVous pouvez activer cette Feature chaque fois que votre Pokémon est touché par une attaque physique afin que votre Pokémon résiste aux dégâts d’un palier supplémentaire.\n\n[Effet Special Attack]\nVous pouvez activer cette Feature lorsqu’un de vos Pokémon utilise une attaque spéciale.\nSi l’attaque est une Burst, Blast, Cone ou Line, augmentez sa taille de 1.\nSi elle a une portée de 1 Target, alors l’attaque devient Close Blast 2 si elle est Melee, ou Ranged Blast 2 si elle est Ranged.\n\n[Effet Special Defense]\nVous pouvez activer cette Feature chaque fois que votre Pokémon est touché par une attaque spéciale afin que votre Pokémon résiste aux dégâts d’un palier supplémentaire.\n\n[Effet Speed]\nVous pouvez activer cette Feature avant ou après le tour d’un combattant afin de permettre à votre Pokémon d’utiliser une attaque en Priority, ou une attaque déjà Priority en Priority Advanced.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Stat-Ace",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Stat)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Stat)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Stat)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Stat)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Stat)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Stat-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "stat-maneuver-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene 2x – Free Action, Interrupt",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Stat Ace [UDT]",
+      "Adept Command or Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Stat Ace [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "kiOY80gubYuMGSKy"
+}

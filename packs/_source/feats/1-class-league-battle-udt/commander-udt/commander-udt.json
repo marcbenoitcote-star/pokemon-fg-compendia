@@ -1,0 +1,114 @@
+{
+  "folder": "1ulAyVK3J6dvi3wf",
+  "name": "Commander [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effet :\nVous gagnez toutes les Features suivantes : Agility Training, Brutal Training, Focused Training et Inspired Training.\n\nSi une Feature est gagnée de cette manière, vous ne gagnez pas de Stat Tag grâce à elle.\n\nBonus :\nVos Features [Training] peuvent aussi cibler d’autres Pokémon alliés ou Dresseurs alliés si elles sont utilisées pendant une Encounter.\n\nNote :\nVous ne pouvez pas avoir de Features de la classe Tactician si vous possédez cette Feature.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "commander",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.commander}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.TQ6scoBM3iZKMuZT",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.MolTHMn3UrNiIZ3h",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.FLSt79Zix8j69T07",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.WfLcIrUmRwblAaYr",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "commander-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Command"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Commander [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "FScvM8Qnfmyf1GEk"
+}

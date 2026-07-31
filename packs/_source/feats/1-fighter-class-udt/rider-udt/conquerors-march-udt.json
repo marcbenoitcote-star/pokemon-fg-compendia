@@ -1,0 +1,81 @@
+{
+  "name": "Conqueror’s March [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "[Path of the Windstep]\nTarget: Your Pokémon with Run Up or Run Away\nEffect: The target receives the following effects based on which Ability it possesses.\n- Run Up: This round, the target may use Melee moves with a range of Pass instead.\n- Run Away: The Pokemon may shift, take an action, and then may shift again a further 4m using it's preferred movement capability.\n\n[Path of the Stampede]\nTarget: Your Mounted Pokémon with Rock Head\nEffect: On their next turn, the Target may use a Dash, Burst, Pass, Blast, Cone, or Line range Attacks as if it had a range of Pass or Melee, 1 Target Dash instead of their usual range. If used as Pass they may change direction during their Shift Action.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.spd.mod",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "predicate": [],
+        "phase": "applyAEs",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "conquerors-march-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Orders",
+      "+Speed"
+    ],
+    "frequency": "At-Will – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Ramming Speed",
+      "Adept Acrobatics or Athletics"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Rider [UDT]",
+    "automation": [],
+    "name": "Conqueror’s March",
+    "useCount": 0
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Ramming Speed, Adept Acrobatics or Athletics",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "zaUNqGdAKwuFvdm1",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "hnq3736KcTJiF1NM"
+}

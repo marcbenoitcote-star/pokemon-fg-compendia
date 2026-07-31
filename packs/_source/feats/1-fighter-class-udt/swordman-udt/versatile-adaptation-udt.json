@@ -1,0 +1,91 @@
+{
+  "folder": "Rd39quTYoJNVhCNj",
+  "name": "Versatile Adaptation [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Your Ability gained from the Swordman Class Feature gains an additional effect depending on your chosen path:\n\n» Batto - Whenever you use Spinning Dance, you gain +5 DR and +2 Accuracy for 1 Full Round.\n\n» Iaido - Rivalry has its Frequency changed to At-Will - Free Action. You may only switch targets for this Ability after the previous Target has Fainted or is no longer in combat.\n\n» Kendo - Whenever you use Celebrate, you gain +10 to all Damage rolls and +10 DR for 1 Full Round.\n\n» Knight - Every time you hit, you gain 1 tick of health.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "atk",
+            "label": "Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "versatile-adaptation-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Attack"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Swordman [UDT]",
+      "Adept Combat or Intuition"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Swordman [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Sqb6hY2eL8djQtzK"
+}

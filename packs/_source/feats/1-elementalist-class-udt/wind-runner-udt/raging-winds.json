@@ -1,0 +1,279 @@
+{
+  "folder": "WPiBGPx1f7DjRBNb",
+  "name": "Raging Winds",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Wind Runner] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nWind Blades\nAir Slash\nMolt Feathers\nDrill Peck (Avian)\nRaven Claw (Avian)\nCyclone (Gales)\nRazor Wind (Gales)\nGale Force (Aeromancer)\nWind Wall (Aeromancer, Tempest)\nTailwind (Tempest)\n\nTier 2 Moves :\nSky Attack\nHurricane\nWindstorm\nRoost\nAerial Combat (Avian)\nBrave Bird (Avian)\nFeather Sotrm (Gales)\nTempest (Gales, Tempest)\nWind Shift (Aeromancer)\nMirror Move (Aeromancer)\nDefog (Tempest)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Wind Runnder [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:raging-winds:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:raging-winds:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.s5hlzlwA9Vqd9n4p",
+            "label": "Wind Blades"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Zl9s4r9bKURTf07l",
+            "label": "Air Slash"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nuYxYESWvX2g6zyg",
+            "label": "Molt Feathers"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xhSwAd1ySjbUSnwe",
+            "label": "Drill Peck",
+            "predicate": [
+              "feat:path-of-the-beetle"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.74dc3lRB8NRMJsaZ",
+            "label": "Raven Claw",
+            "predicate": [
+              "feat:path-of-the-beetle"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.TRGmyV0kLoBcsJ5b",
+            "label": "Cyclone",
+            "predicate": [
+              "feat:path-of-the-gales"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.b1toUoLQY3BbeQJ5",
+            "label": "Razor Wind",
+            "predicate": [
+              "feat:path-of-the-gales"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.kgws8QTjbe6Ua6ZS",
+            "label": "Gale Force",
+            "predicate": [
+              "feat:path-of-the-aeromancer"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.kdL4L6xesKelUlyf",
+            "label": "Wind Wall",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-aeromancer",
+                  "feat:path-of-the-tempest"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.1WQ6vh8cbOaUzhaf",
+            "label": "Tailwind",
+            "predicate": [
+              "feat:path-of-the-tempest"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:raging-winds:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.s5hlzlwA9Vqd9n4p",
+            "label": "Wind Blades",
+            "predicate": [
+              {
+                "not": "udt:move-choice:raging-winds:tier1-1:wind-blades"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Zl9s4r9bKURTf07l",
+            "label": "Air Slash",
+            "predicate": [
+              {
+                "not": "udt:move-choice:raging-winds:tier1-1:air-slash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nuYxYESWvX2g6zyg",
+            "label": "Molt Feathers",
+            "predicate": [
+              {
+                "not": "udt:move-choice:raging-winds:tier1-1:molt-feathers"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xhSwAd1ySjbUSnwe",
+            "label": "Drill Peck",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:raging-winds:tier1-1:drill-peck"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.74dc3lRB8NRMJsaZ",
+            "label": "Raven Claw",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:raging-winds:tier1-1:raven-claw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.TRGmyV0kLoBcsJ5b",
+            "label": "Cyclone",
+            "predicate": [
+              "feat:path-of-the-gales",
+              {
+                "not": "udt:move-choice:raging-winds:tier1-1:cyclone"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.b1toUoLQY3BbeQJ5",
+            "label": "Razor Wind",
+            "predicate": [
+              "feat:path-of-the-gales",
+              {
+                "not": "udt:move-choice:raging-winds:tier1-1:razor-wind"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.kgws8QTjbe6Ua6ZS",
+            "label": "Gale Force",
+            "predicate": [
+              "feat:path-of-the-aeromancer",
+              {
+                "not": "udt:move-choice:raging-winds:tier1-1:gale-force"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.kdL4L6xesKelUlyf",
+            "label": "Wind Wall",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-aeromancer",
+                  "feat:path-of-the-tempest"
+                ]
+              },
+              {
+                "not": "udt:move-choice:raging-winds:tier1-1:wind-wall"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.1WQ6vh8cbOaUzhaf",
+            "label": "Tailwind",
+            "predicate": [
+              "feat:path-of-the-tempest",
+              {
+                "not": "udt:move-choice:raging-winds:tier1-1:tailwind"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.9d3da1fffd8cf838",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:raging-winds:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "raging-winds",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Wind Runnder [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "buDjifcP1MYJx00K"
+}

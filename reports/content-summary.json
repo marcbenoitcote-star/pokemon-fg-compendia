@@ -1,0 +1,546 @@
+{
+  "module": "pokemon-fg-compendia",
+  "sourceExports": {
+    "mixed": {
+      "file": "fvtt-Item-pack-ptu-compendium-a-mettre-en-place.json",
+      "sha256": "fda0058c57fd059dc8cb8032df8d71aa663fe45bff9c1eb19c43db05d6674640",
+      "documents": 369,
+      "folders": 26
+    },
+    "items": {
+      "file": "fvtt-Item-pack-ptu-compendium-ptr-items.json",
+      "sha256": "845cc19d92b4606a0132b9e484158299f9fb677306e5a9dad31d0c90dda212f0",
+      "documents": 411,
+      "folders": 29
+    },
+    "journals": {
+      "file": "fvtt-JournalEntry-pack-ptu-compendium-ptr-journals.json",
+      "sha256": "1e6409d53be7bfb4b60c6fe5739b741702e05d7a169e2a9c11cc2d4c57561687",
+      "documents": 4,
+      "folders": 0
+    },
+    "moves": {
+      "file": "fvtt-Item-pack-ptu-compendium-ptr-moves.json",
+      "sha256": "0c19237553ec2bac1a26e0d00a886db942762329df10dcd24464e91b2946ced8",
+      "documents": 439,
+      "folders": 29
+    },
+    "rolltables": {
+      "file": "fvtt-RollTable-pack-ptu-compendium-ptr-rolltables.json",
+      "sha256": "2578d73a0eec3687778fa6bbbaddfe984aff178f67d8706eabff0ac7a049c12c",
+      "documents": 31,
+      "folders": 6
+    },
+    "macros": {
+      "file": "fvtt-Macro-pack-ptu-macros.json",
+      "sha256": "4cbdab13a678366f0457db05bc26566d1f3f2d13c8aa4ce5abf5ea0b596e02a4",
+      "documents": 11,
+      "folders": 0
+    }
+  },
+  "cleanedSystemPacks": {
+    "feats": "PTR - Pokemon FG Systeme\\packs\\_source\\feats",
+    "poke-edges": "PTR - Pokemon FG Systeme\\packs\\_source\\poke-edges"
+  },
+  "packCounts": {
+    "abilities": {
+      "documents": 45,
+      "folders": 2
+    },
+    "capabilities": {
+      "documents": 30,
+      "folders": 3
+    },
+    "edges": {
+      "documents": 90,
+      "folders": 1
+    },
+    "effects": {
+      "documents": 139,
+      "folders": 12
+    },
+    "feats": {
+      "documents": 1169,
+      "folders": 114
+    },
+    "items": {
+      "documents": 411,
+      "folders": 29
+    },
+    "journals": {
+      "documents": 4,
+      "folders": 0
+    },
+    "macros": {
+      "documents": 11,
+      "folders": 0
+    },
+    "moves": {
+      "documents": 439,
+      "folders": 29
+    },
+    "poke-edges": {
+      "documents": 44,
+      "folders": 4
+    },
+    "rolltables": {
+      "documents": 31,
+      "folders": 6
+    },
+    "species": {
+      "documents": 59,
+      "folders": 2
+    }
+  },
+  "rewrittenReferences": 1056,
+  "repairedLegacyUuidStrings": 58,
+  "repairedRollTableResults": 64,
+  "rewrittenAssetOccurrences": 2,
+  "speciesSprites": [
+    {
+      "species": "Delta Skeledirge",
+      "number": 1871,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1871.webp",
+      "source": "static/images/sprites/1871.webp",
+      "sha256": "d1054151d24f257f07992543e6638b3b7269a99168fb9198cf2f84e403cf3e82"
+    },
+    {
+      "species": "Delta Piplup",
+      "number": 1712,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1712.webp",
+      "source": "static/images/sprites/1712.webp",
+      "sha256": "cda91648104d2bcafcdddbfc64049eb68feb1b0942602969f6a51ee9a55093b6"
+    },
+    {
+      "species": "Delta Chikorita",
+      "number": 1700,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1700.webp",
+      "source": "static/images/sprites/1700.webp",
+      "sha256": "ff8bdca86e996c9ed3d6e431e6da7341ff5f2d7a8c08aa0ca9fb4f9b46a73db7"
+    },
+    {
+      "species": "Delta Empoleon",
+      "number": 1714,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1714.webp",
+      "source": "static/images/sprites/1714.webp",
+      "sha256": "0a0a8ecf865848ec211e185f965a883abf54305de39da37990113ca97f4b68a5"
+    },
+    {
+      "species": "Delta Brionne",
+      "number": 1731,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1731.webp",
+      "source": "static/images/sprites/1731.webp",
+      "sha256": "a45d76e723bb07abf1c563beb703de35d059aa19847f278b7d8073189361ab97"
+    },
+    {
+      "species": "Delta Totodile",
+      "number": 1703,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1703.webp",
+      "source": "static/images/sprites/1703.webp",
+      "sha256": "cb01cbc903b6ac12320f09a7a2a4f74fc5f7710d4fb4f1c51e0d74a27dfedf64"
+    },
+    {
+      "species": "Delta Gabite",
+      "number": 1864,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1864.webp",
+      "source": "static/images/sprites/1864.webp",
+      "sha256": "593d6cb89ad3c80f74441e80c1b40e38a95fed228f46e0b1875ddc070869cb67"
+    },
+    {
+      "species": "Delta Emboar",
+      "number": 1717,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1717.webp",
+      "source": "static/images/sprites/1717.webp",
+      "sha256": "1232efebd953ec4023745e132f120e781c0a86c609e92250e440719a5351d174"
+    },
+    {
+      "species": "Delta Rowlet",
+      "number": 1727,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1727.webp",
+      "source": "static/images/sprites/1727.webp",
+      "sha256": "cf44dc01515da8c23cb6b6187c9d4977b08291ed19a1d2ceebd83e5634134927"
+    },
+    {
+      "species": "Delta Scorbunny (Psychic)",
+      "number": 1875,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1875.webp",
+      "source": "static/images/sprites/1875.webp",
+      "sha256": "344f5d04d4348d692486211ee2beb1f31f46106deacc8ba4ea1b48821c561400"
+    },
+    {
+      "species": "Delta Torracat",
+      "number": 1734,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1734.webp",
+      "source": "static/images/sprites/1734.webp",
+      "sha256": "4d9f0dfc9213b817b9e50265283d871939b2b41da233198fdbdb19f0c41794f2"
+    },
+    {
+      "species": "Delta Prinplup",
+      "number": 1713,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1713.webp",
+      "source": "static/images/sprites/1713.webp",
+      "sha256": "5209f672f1f01651d20940dd29f801d9d16e5c5cc551e3fc935e61fe26ff38af"
+    },
+    {
+      "species": "Delta Garchomp",
+      "number": 1865,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1865.webp",
+      "source": "static/images/sprites/1865.webp",
+      "sha256": "62e908b3ba68bd7ed9aa54b32683c68baebaa47ac34ebac8c737fdc1ba530954"
+    },
+    {
+      "species": "Delta Delphox",
+      "number": 1726,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1726.webp",
+      "source": "static/images/sprites/1726.webp",
+      "sha256": "4a0b8c3a292f148971671e437a98d55346f3eda2ee0cd4cd23ae5e5e1093708b"
+    },
+    {
+      "species": "Delta Braixen",
+      "number": 1725,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1725.webp",
+      "source": "static/images/sprites/1725.webp",
+      "sha256": "0e088464c4017169545ec3464b16251b50e9bb00cf79bfd7b0cd66e266e554c6"
+    },
+    {
+      "species": "Delta Infernape",
+      "number": 1711,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1711.webp",
+      "source": "static/images/sprites/1711.webp",
+      "sha256": "e3b050440b3bbed3d8b7f2f3660295a5241ac6a17e8059d8dc584dcbbfc128d6"
+    },
+    {
+      "species": "Delta Oshawott",
+      "number": 1718,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1718.webp",
+      "source": "static/images/sprites/1718.webp",
+      "sha256": "333932d73952d348b3a403698c14fb0b31e0623896da82ae2d84fc1f611b5807"
+    },
+    {
+      "species": "Delta Gible",
+      "number": 1863,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1863.webp",
+      "source": "static/images/sprites/1863.webp",
+      "sha256": "3620c69ebcfeb1303b5d0d0d58b910f3643fd6dd3fdf5eed92c638a9a6518484"
+    },
+    {
+      "species": "Delta Meganium",
+      "number": 1702,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1702.webp",
+      "source": "static/images/sprites/1702.webp",
+      "sha256": "1acb111dfa46c5ede946ddf420b773e721ef1b6e0c043af6eaf5c49abafa0776"
+    },
+    {
+      "species": "Delta Quilladin",
+      "number": 1722,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1722.webp",
+      "source": "static/images/sprites/1722.webp",
+      "sha256": "fae806249bff7c71bf55a8bbf87ac06a01902a4aff5b702f1b77405644118f15"
+    },
+    {
+      "species": "Delta Litten",
+      "number": 1733,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1733.webp",
+      "source": "static/images/sprites/1733.webp",
+      "sha256": "b1a0da0237f2e0bcb49eee4df7746fdd710b7fc3e26708e50b42ad7ce0aac27e"
+    },
+    {
+      "species": "Delta Incineroar",
+      "number": 1735,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1735.webp",
+      "source": "static/images/sprites/1735.webp",
+      "sha256": "2ac08328a5a6289e305d74042138379a0edcf51a21dc0a15ca6ed4363af0c422"
+    },
+    {
+      "species": "Delta Floragato",
+      "number": 1867,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1867.webp",
+      "source": "static/images/sprites/1867.webp",
+      "sha256": "a9dd5501182bea9ff21ce6f6cd3b5c976d73877c5e18e80c4d37ef18b4bd766c"
+    },
+    {
+      "species": "Delta Samurott",
+      "number": 1720,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1720.webp",
+      "source": "static/images/sprites/1720.webp",
+      "sha256": "33249ff3bbbd65e929398942b0f2f1f532aa6e764a0b82d1b89ec64c81bc5531"
+    },
+    {
+      "species": "Delta Feraligatr",
+      "number": 1705,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1705.webp",
+      "source": "static/images/sprites/1705.webp",
+      "sha256": "43f76345f2bd5ab0d915eeb248e7cb1a25527f3f97bf18df10cf1d242232cbc8"
+    },
+    {
+      "species": "Delta Pignite",
+      "number": 1716,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1716.webp",
+      "source": "static/images/sprites/1716.webp",
+      "sha256": "c54081353d9d285e74ccc7f5c67c6f4a592d431a6d69b2dda50e2c273387df61"
+    },
+    {
+      "species": "Delta Cinderace (Psychic)",
+      "number": 1877,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1877.webp",
+      "source": "static/images/sprites/1877.webp",
+      "sha256": "b6e3f8484824f6dec3c797b08fc014c6f53cd454a91fdc4f256ea46024f65167"
+    },
+    {
+      "species": "Delta Fennekin",
+      "number": 1724,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1724.webp",
+      "source": "static/images/sprites/1724.webp",
+      "sha256": "cc81ec124b8e4e6b5ba59d45324c375a389ff3f40bdc3e80fd849fa173564c55"
+    },
+    {
+      "species": "Delta Bayleaf",
+      "number": 1701,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1701.webp",
+      "source": "static/images/sprites/1701.webp",
+      "sha256": "e45bf9a4123be5b7719148b3bcb40cbe0e18576cc85b81963484c6112321cec8"
+    },
+    {
+      "species": "Delta Croconaw",
+      "number": 1704,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1704.webp",
+      "source": "static/images/sprites/1704.webp",
+      "sha256": "8f3da630d4cd4f65bc8b54c1ed54e5e74f97e1af596bd9409807fb85f7762c5f"
+    },
+    {
+      "species": "Delta Marshtomp",
+      "number": 1707,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1707.webp",
+      "source": "static/images/sprites/1707.webp",
+      "sha256": "4df77b4dcd4d5526a0eee208ebb4e120e5af9614af3b3321718052a2413bd710"
+    },
+    {
+      "species": "Delta Cinderace (Grass)",
+      "number": 1874,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1874.webp",
+      "source": "static/images/sprites/1874.webp",
+      "sha256": "59ff74d71ea43d9bb8aa6fded4a55177863ff79df75e8be804b2a153e8c892a2"
+    },
+    {
+      "species": "Delta Popplio",
+      "number": 1730,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1730.webp",
+      "source": "static/images/sprites/1730.webp",
+      "sha256": "ba9a3e6389ba1cd9b27970e488648a8d3c3ccfe0525b15391b432b235dac21c2"
+    },
+    {
+      "species": "Delta Fuecoco",
+      "number": 1869,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1869.webp",
+      "source": "static/images/sprites/1869.webp",
+      "sha256": "ceeab2a4114486e040e9220b40315ab6a540d6feade67df4d2f470f573785222"
+    },
+    {
+      "species": "Delta Dewott",
+      "number": 1719,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1719.webp",
+      "source": "static/images/sprites/1719.webp",
+      "sha256": "d6a95843beab41df1528a2320ace84240b2d3a584f30bbf09e66cd20ea009358"
+    },
+    {
+      "species": "Delta Meowscarada",
+      "number": 1868,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1868.webp",
+      "source": "static/images/sprites/1868.webp",
+      "sha256": "a00f2c30137ad8ddd7bc1fafedb852c849e66ad33a78014d86927920eb0872b8"
+    },
+    {
+      "species": "Delta Chesnaught",
+      "number": 1723,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1723.webp",
+      "source": "static/images/sprites/1723.webp",
+      "sha256": "bf116ac652fe25ba021f8fb43d5a7668ccda9c37ab936386a67cc188d5b380ec"
+    },
+    {
+      "species": "Delta Raboot (Grass)",
+      "number": 1873,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1873.webp",
+      "source": "static/images/sprites/1873.webp",
+      "sha256": "8b5711dfef494c022a77e2e74fd59247da205dcfc45a509eab2b497e272f07dc"
+    },
+    {
+      "species": "Delta Decidueye",
+      "number": 1729,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1729.webp",
+      "source": "static/images/sprites/1729.webp",
+      "sha256": "556fc0dd59d41b88ddcfa99201aba0f502266d9f852831cdfa0884f0c6b24cda"
+    },
+    {
+      "species": "Delta Chimchar",
+      "number": 1709,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1709.webp",
+      "source": "static/images/sprites/1709.webp",
+      "sha256": "3c7053abe24a0614380152e9aace6614bcf5f9db35516fb80c2e9be1234e710a"
+    },
+    {
+      "species": "Delta Tepig",
+      "number": 1715,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1715.webp",
+      "source": "static/images/sprites/1715.webp",
+      "sha256": "2245f557e1db49dad02a5cfac2022b0a3e037a44446223adbef06314c6d0b487"
+    },
+    {
+      "species": "Delta Primarina",
+      "number": 1732,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1732.webp",
+      "source": "static/images/sprites/1732.webp",
+      "sha256": "bc6559dbb77495a6a016630335803e9d964bf2baf78232de6a43ffe1cc133c4f"
+    },
+    {
+      "species": "Delta Scorbunny (Grass)",
+      "number": 1872,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1872.webp",
+      "source": "static/images/sprites/1872.webp",
+      "sha256": "c1e7850686b5c92cf0c1d5d6128bf04672551ade28ac4c3046b4a8a5f36871d2"
+    },
+    {
+      "species": "Delta Raboot (Psychic)",
+      "number": 1876,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1876.webp",
+      "source": "static/images/sprites/1876.webp",
+      "sha256": "cc2d470e0e2a42fcc557cf764d3c2e069cb3dc34f3cc8a2a41c371b6c2e13b94"
+    },
+    {
+      "species": "Delta Crocalor",
+      "number": 1870,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1870.webp",
+      "source": "static/images/sprites/1870.webp",
+      "sha256": "89fb3ce31154223bb98cc2820828af8f9f7537b19f8c16c6e45f8fffcfb6fd2a"
+    },
+    {
+      "species": "Delta Monferno",
+      "number": 1710,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1710.webp",
+      "source": "static/images/sprites/1710.webp",
+      "sha256": "70b9a8bac48657ec1a12ce766199077148eb904888930916f83495f424416a24"
+    },
+    {
+      "species": "Delta Mudkip",
+      "number": 1706,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1706.webp",
+      "source": "static/images/sprites/1706.webp",
+      "sha256": "8555b545c6031f83e52d5dce7d376a1b37c6d7666068c342de751afed3a560f4"
+    },
+    {
+      "species": "Delta Dartrix",
+      "number": 1728,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1728.webp",
+      "source": "static/images/sprites/1728.webp",
+      "sha256": "0ee051029a152bf6c0b8d3d8814ff84d3a3dc4ed752b7fbdee63acc05b41e94f"
+    },
+    {
+      "species": "Delta Sprigatito",
+      "number": 1866,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1866.webp",
+      "source": "static/images/sprites/1866.webp",
+      "sha256": "3bb6d4c056ed2f3417ea4b9d679b09d4253f535d7091931b70c9eb8f22e97809"
+    },
+    {
+      "species": "Delta Chespin",
+      "number": 1721,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/1721.webp",
+      "source": "static/images/sprites/1721.webp",
+      "sha256": "7f24b40791f93b6b1fe2662b21b52f895eab5434ec17936eae5b8f4a5b761c6a"
+    },
+    {
+      "species": "Undead Aerodactyl",
+      "number": 6005,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/6005.webp",
+      "source": "static/images/sprites/6005.webp",
+      "sha256": "85661cf175b62dbb059e283e3e1e3a7f5ca7371dff6d165db90a46178453dcf8"
+    },
+    {
+      "species": "Baxtyrant",
+      "number": 3998,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/3998.webp",
+      "source": "static/images/sprites/3998.webp",
+      "sha256": "595130b6117c589eaf0c3b5c534e77f4ffbf38d9318df644b6019fe97ed8bf4c"
+    },
+    {
+      "species": "Steelbax",
+      "number": 3997,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/3997.webp",
+      "source": "static/images/sprites/3997.webp",
+      "sha256": "9ef0ed7ccdc39797c76e693429ac3a4b0f3a2597da5ea91001db9d8e90ec7f34"
+    },
+    {
+      "species": "Activa",
+      "number": 6001,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/6001.webp",
+      "source": "static/images/sprites/6001.webp",
+      "sha256": "67ec073d477a6cfa5d2f1a701560e6ea82a71184441513012a72d190f1b75426"
+    },
+    {
+      "species": "Substitudate",
+      "number": 6004,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/6004.webp",
+      "source": "static/images/sprites/6004.webp",
+      "sha256": "eeab81b4d3f594408d12f2dcddba17a00596556038a34929ff260bdce0b983ba"
+    },
+    {
+      "species": "Ironbax",
+      "number": 3996,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/3996.webp",
+      "source": "static/images/sprites/3996.webp",
+      "sha256": "5ad2519f6ff286c5ac63165c931937c7de8bd7ab72fba330d4317d6f87904245"
+    },
+    {
+      "species": "Undead Kabutops",
+      "number": 6006,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/6006.webp",
+      "source": "static/images/sprites/6006.webp",
+      "sha256": "8043d06352410691f5df3199758b2c98086b06fe8d7a690874ad2c577bfd49d4"
+    },
+    {
+      "species": "Spectro",
+      "number": 6002,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/6002.webp",
+      "source": "static/images/sprites/6002.webp",
+      "sha256": "90cb173bbf0e30438396029cb8528dd96daff8b780bdf22a315b7c1346d64be9"
+    },
+    {
+      "species": "Phantasmo",
+      "number": 6000,
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/sprites/6000.webp",
+      "source": "static/images/sprites/6000.webp",
+      "sha256": "c336ec819986c0242b8e84b05a037b9fffced1ceccc67d782dde5468b41be06a"
+    }
+  ],
+  "speciesSpriteIssues": [],
+  "contentCorrections": [
+    {
+      "name": "Undead Kabutops",
+      "field": "system.number",
+      "from": 6005,
+      "to": 6006,
+      "reason": "Use the dedicated 6006 sprite supplied for Undead Kabutops."
+    },
+    {
+      "name": "Path of the Celestial",
+      "field": "system.rules.ChoiceSet.choices",
+      "removedChoices": 2,
+      "reason": "Removed an orphan Star Strike UUID while preserving the option as an explicit manual note."
+    },
+    {
+      "name": "Delta Brionne",
+      "field": "system.slug",
+      "from": "delta",
+      "to": "delta-brionne",
+      "reason": "Restore the species slug used by its evolution references."
+    }
+  ],
+  "copiedAssets": [
+    {
+      "original": "systems/ptu/images/item_icons/absolite.webp",
+      "modulePath": "modules/pokemon-fg-compendia/assets/ptu/images/item_icons/absolite.webp",
+      "source": "static/images/item_icons/absolite.webp",
+      "sha256": "67b123b3cc5d0d7ea3fff613270faafdbc93fe11fa365985a3e2535564724be2"
+    }
+  ],
+  "unresolvedSystemAssets": []
+}

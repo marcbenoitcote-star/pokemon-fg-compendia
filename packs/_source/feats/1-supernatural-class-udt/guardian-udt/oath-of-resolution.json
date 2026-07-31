@@ -1,0 +1,70 @@
+{
+  "folder": "v5anw23Fe5up6OX9",
+  "name": "Oath of Resolution",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "The second most common Oath is the Oath of Resolution. In the perspective of Morality, Resolution tends to be similar to Altruism however they put themselves above all else. The Guardian’s goals and end desires come before anything else. They’ll defend the allies of their vision to the death, however those that oppose the Guardian will be demolished if they try to obstruct their vision of true Justice.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.kHDxnwsm7KNgQuQY",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "oath-of-resolution",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Path"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Guardian [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "MXsc2tuPvGqwWTCK"
+}

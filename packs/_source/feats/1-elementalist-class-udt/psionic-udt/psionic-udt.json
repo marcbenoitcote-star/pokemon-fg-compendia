@@ -1,0 +1,99 @@
+{
+  "folder": "5f1GChyZIKJXGnNh",
+  "name": "Psionic [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Esper: Excels at Trainer Combat (Offense and Defense) with Demanding Action Usage. [Path Skills: Focus or Occult Education] [Class Stat Tag: +HP or Special Attack]\n\n• Path of the Kineticist: Excels at Trainer Combat (Utility and Support) with Moderate Action Usage. [Path Skills: Focus or Guile] [Class Stat Tag: +Defense or Special Defense]\n\n• Path of the Mystic: Excels at Trainer Combat (Defense and Debuff) with Good Action Usage [Path Skills: Focus or Intuition] [Class Stat Tag: +Special Attack or Special Defense]\n\n• Path of the Psi Blade: Excels at Trainer Combat (Offense) with Moderate Action Usage. [Path Skills: Combat or Focus] [Class Stat Tag: +Attack or Special Defense]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "PsionicPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.TOqwgx3Id3rB44Br",
+            "predicate": {
+              "not": "Path of the Esper"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.80dw6VCjpZRg6sXp",
+            "predicate": {
+              "not": "Path of the Kineticist"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.1jYN9lDUbzzmMpBK",
+            "predicate": {
+              "not": "Path of the Mystic"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.0nwrc4lmWRLd8EOL",
+            "predicate": {
+              "not": "Path of the Psi Blade"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.PsionicPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "psionic-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Psionic [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "d6i2ZQXSzZ3dS2EY"
+}

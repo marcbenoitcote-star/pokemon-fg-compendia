@@ -1,0 +1,18 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "UDT",
+  "color": null,
+  "sorting": "a",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302484767,
+    "modifiedTime": 1785302485543,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "_id": "7ZmQOdkQs9F3NVcI"
+}

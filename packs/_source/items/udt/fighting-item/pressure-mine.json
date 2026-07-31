@@ -1,0 +1,77 @@
+{
+  "folder": "0dbBFaadA6KOB4vW",
+  "name": "Pressure Mine",
+  "type": "item",
+  "img": "/systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Set 8 square meters of Pressure Trap Hazard within your Throwing Range, such that all 8 meters are adjacent with at least one other Pressure Trap Hazard. Grounded Enemies that shift through a space this Hazard is in will Trigger its effects and then destroy the Hazard in the Process. If this Hazard is Targeted with an Attack or an Adjacent Hazard is Triggered, it Triggers its effects. The Combatant that sets this Trap may choose to have a Hazard not Trigger at any point. \n\nWhen Triggered, this Hazard creates a Ranged Blast 3 zone, centered on itself. Enemies in this zone lose a Tick of Hit Points along with having any other effect granted by the Saboteur Class applied to them.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "pressure-mine",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Throwable Item",
+      "Hazard"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "200",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "B69OUN0hH0MeGG6J"
+}

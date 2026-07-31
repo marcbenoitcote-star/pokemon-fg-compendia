@@ -1,0 +1,61 @@
+{
+  "folder": "ilz7gltHSaz3q1BJ",
+  "name": "Combat Technique Rank 2: Saw that Coming",
+  "type": "feat",
+  "img": "icons/skills/melee/weapons-crossed-swords-purple.webp",
+  "system": {
+    "origin": "",
+    "effect": "Effect: The Attack this is applied to cannot Trigger Attacks with the Reaction or Interrupt Keyword, or Defensive Abilities. If the Attack is Intercepted, the Attack is increased by an additional Damage Step and treats the new Target’s Defense and Special Defense as if they were at +0 CS, as well as ignoring Damage Reduction.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "combat-technique-rank-2-saw-that-coming",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Trigger Feature (See \"Trained Technique\" or \" Ultimate Technique\")",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Weapon Master [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "PvMU3hlKVzgHAZNT"
+}

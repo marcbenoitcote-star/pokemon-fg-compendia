@@ -1,0 +1,103 @@
+{
+  "folder": "nN9AznGxG2f2QVdk",
+  "name": "Field of Study: Chemist",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Vous pouvez fabriquer des Chemist Recipes en utilisant votre Chemistry Set.\n\nLorsque vous utilisez la Throw Maneuver avec des Pester Balls ou des Bombs, l’AC devient 2. Gagnez le Edge \"Throwing Masteries\" et au Niv. 6 \"Art of Stealth\"",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "ChemistFeature",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.PsbyBQjRJSP7E3mZ",
+            "predicate": {
+              "not": "Throw Tactics Rank 1 [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.wXarb7eJ0nHFqy0B",
+            "predicate": {
+              "not": "Makeshift Modifications [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.nYrUrDkoBfHTb2mr",
+            "predicate": {
+              "not": "Calculated Anarchy [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.6lPnjx5VPwbcSBwK",
+            "predicate": {
+              "not": "Versatile Explosion [UDT]"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.ChemistFeature}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "field-of-study-chemist",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study"
+    ],
+    "frequency": "At Will - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Stealth or Novice Technology Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Chemist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "WCUm6lEYmfKtueL1"
+}

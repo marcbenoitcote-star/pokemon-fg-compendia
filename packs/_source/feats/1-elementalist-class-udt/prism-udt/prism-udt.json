@@ -1,0 +1,104 @@
+{
+  "folder": "l8bjLXXi0ZZIEV0R",
+  "name": "Prism [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Hypernova: Excels at Trainer Combat (Offense) with Good Action Usage. [Path Skills: Athletics or General Education] [Class Stat Tag: +HP or Special Attack]\n\n• Path of the Photon: Excels at Trainer Combat (Offense) with Good Action Usage [Path Skills: Acrobatics or General Education] [Class Stat Tag: +Attack or Speed]\n\n• Path of the Radiant: Excels at Trainer Combat (Debuff) with Moderate Action Usage [Path Skills: Charm or General Education] [Class Stat Tag: +Special Attack or Special Defense]\n\n• Path of the Refracted: Excels at Trainer Combat (Offense and Defense) with Good Action Usage. [Path Skills: General Education or Occult Education] [Class Stat Tag: +HP or Special Attack]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "LightPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.IOhBXP25A2sU2DY2",
+            "predicate": {
+              "not": "Path of the Hypernova"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.itPHTtFgTECZnePh",
+            "predicate": {
+              "not": "Path of the Photon"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.KRUvyYHNcL81l2dh",
+            "predicate": {
+              "not": "Path of the Radiant"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.yZ2WzdhrYttB4rKm",
+            "predicate": {
+              "not": "Path of the Refracted"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.LightPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "prism-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Elemental Connection (Normal)",
+      "Path Skill at Novice"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Prism [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "sLgVszFYIpKLevXm"
+}

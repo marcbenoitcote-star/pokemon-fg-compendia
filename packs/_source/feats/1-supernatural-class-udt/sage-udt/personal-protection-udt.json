@@ -1,0 +1,91 @@
+{
+  "folder": "Dy2zIVp3mT41ml6T",
+  "name": "Personal Protection [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: An Ally within 5m would Take Damage\n\nEffect: The Ally gains Damage Reduction equal to your Occult Education Rank tripled or their Tick Value, whichever is higher, for one full round. This Feature’s Action cost can be Free, Swift or Standard, with its corresponding AP cost listed below. In addition it may ignore the Trigger and be used as a Standard Action on your Turn and if done so, affects yourself and up to three Allies on the Field.\n\n» Standard - 0 AP\n» Swift - 1 AP\n» Free - 2 AP\n\nNote:  You cannot combine the DR of the Sage Feature; you must take the best DR bonus from the two Features.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "sage-udt",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.sage-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "personal-protection-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Health or Special Defense"
+    ],
+    "frequency": "X AP – Special, Interrupt",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Sage [UDT]",
+      "Expert Occult Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Sage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "XaxJVpoUJTGae6GP"
+}

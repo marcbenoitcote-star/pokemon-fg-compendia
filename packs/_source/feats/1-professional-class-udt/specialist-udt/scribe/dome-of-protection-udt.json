@@ -1,0 +1,92 @@
+{
+  "folder": "QwpVszxpHz1gJOKK",
+  "name": "Dome of Protection [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: A Non-Adjacent Attack targets You or an Ally within 3m.\n\nEffect: A protective barrier surges out in a 3m burst for a Full Round. All Enemies Slide to the nearest space outside of this barrier. Any Enemy trying to enter or exit the barrier must make an opposed Athletics or Focus Check against your General or Occult Education and on a failure they cannot pass. Any Non-Melee Attacks passing through the Barrier have their Damage rolls reduced by double the higher of your Occult Edu or General Edu Rank and have an Accuracy Penalty of half the higher of your Occult or General Edu Rank. This Feature may also be used as a Standard Action, ignoring the Trigger.\n\nBonus: When reading Books, you may replace any instance of Occult Edu with Gen Edu for the sake of the Expertise Tag.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "dome-of-protection-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Scribe",
+      "Class Stat Tag is +HP or Special Defense]"
+    ],
+    "frequency": "Scene x3 - Swift Action, Interrupt",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Expert General Edu or Occult Edu"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Scribe) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "hNBMK4MSeSNDJLQb"
+}

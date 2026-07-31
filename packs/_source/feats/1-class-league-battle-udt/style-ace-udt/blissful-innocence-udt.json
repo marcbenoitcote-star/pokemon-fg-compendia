@@ -1,0 +1,105 @@
+{
+  "folder": "FoCIdKXUHeqAfDbg",
+  "name": "Blissful Innocence [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon utilise une Cute-Tag Attack ou une attaque avec le mot-clé Social.\n\nEffet :\nChoisissez une cible de l’attaque déclencheuse. La cible choisie ne peut pas cibler le Pokémon déclencheur avec des attaques pendant un round complet.\n\nSi, à n’importe quel moment pendant la durée de cette Feature, la cible choisie n’a aucune cible ennemie applicable autre que le Pokémon déclencheur, elle peut ignorer les effets de cette Feature jusqu’à ce qu’une autre cible ennemie applicable soit disponible.\n\nUn combattant ne peut être affecté par cette Feature qu’une seule fois par Scène.\n\n[Contest Moment]\nVotre Pokémon lance ses Cute Dice provenant des Poffins et ajoute son nombre de Cute Dice issus de ses Stats comme modificateur.\n\nPar exemple, un Pokémon avec 4d6 Cute provenant des Poffins et 3d6 Cute provenant de sa Speed lance 4d6+3 à la place d’un Charm Check.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Style-Expert",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Cool)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Tough)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Beauty)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Smart)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Cute)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Style-Expert}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "blissful-innocence-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "At Will - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Style Expert [UDT]",
+      "Cute Ace Style Tag",
+      "Style Skill at Expert",
+      "Irresistible Charm"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Style Expert [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "uimdEFsiHtHLNuTW"
+}

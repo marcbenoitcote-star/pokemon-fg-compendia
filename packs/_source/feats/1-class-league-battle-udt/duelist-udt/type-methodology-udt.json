@@ -1,0 +1,90 @@
+{
+  "folder": "rcJEGtGJYvIvPFnv",
+  "name": "Type Methodology [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Voir l’effet.\n\nEffet :\nLes effets dépendent du fait que votre Pokémon possède l’Ability Tolerance ou Exploit.\n\n[Tolerance]\nChaque fois que votre Pokémon avec l’Ability Tolerance subit des dégâts super efficaces provenant d’un ennemi Tagged, votre Pokémon peut perdre 2 Momentum pour résister à cette attaque d’un palier supplémentaire.\n\n[Exploit]\nChaque fois que votre Pokémon avec l’Ability Exploit inflige des dégâts résistés à un ennemi Tagged, votre Pokémon peut perdre 2 Momentum pour augmenter l’efficacité de l’attaque d’un palier.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Duelist",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Duelist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "type-methodology-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x3 – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Duelist [UDT]",
+      "Effective Methods",
+      "Adept Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Duelist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "LaYX0WHIjx6DSaiA"
+}

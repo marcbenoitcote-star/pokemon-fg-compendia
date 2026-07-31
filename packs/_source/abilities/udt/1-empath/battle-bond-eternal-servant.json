@@ -1,0 +1,58 @@
+{
+  "folder": "TYwmOXfby0cQGpiU",
+  "name": "Battle Bond: Eternal Servant",
+  "type": "ability",
+  "img": "/systems/ptu/static/css/images/icons/ability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: The Servant’s Partner would lose Combat Stages, Hit Points or take Damage\n\nEffect: The Servant instead loses those CS or Hit Points equal to the Hit Points lost or the Damage that would have been dealt (after Damage Calculations). If the Servant already has -2 or less CS in the affected stat or is Immune to losing CS in that stat, they cannot activate that effect. If they would be unable to lose Hit Points, they cannot activate that effect. Innate\n\nBonus: Upon gaining this Ability, choose the user or the bestowing Empath to become the Servant",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "battle-bond-eternal-servant",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "At-Will - Free Action, Interrupt",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "tier": ""
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785301766102,
+    "modifiedTime": 1785301766102,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ZUtnWVvkgIFcnb63"
+}

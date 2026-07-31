@@ -1,0 +1,63 @@
+{
+  "folder": "RF91b2VKuPYhLc3s",
+  "name": "Herbalism Techniques - Spreading Roots",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use a Throw Maneuver with a Seed Item and miss all Targets\n\nEffect: Choose up to 5 unoccupied Spaces within 1m of any of the Targets. Seed Hazards are planted in those Spaces. If an Enemy shifts into a Space affected by a Seed Hazard. it is destroyed and the effects of the Triggering Seed Item are applied to them. If this Technique is Triggered, it is a Free Action, however it may also be used as a Swift Action and ignore its Trigger. If used as a Swift Action, these Hazards may be applied to any 5 unoccupied Spaces within the users’ Throwing range.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "herbalism-techniques-spreading-roots",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Herbalism Techniques"
+    ],
+    "frequency": "1 AP - Special",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Herbalist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "pCZpBuJKTw4zChfQ"
+}

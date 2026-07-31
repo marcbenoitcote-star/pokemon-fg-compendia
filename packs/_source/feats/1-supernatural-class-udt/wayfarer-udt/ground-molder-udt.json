@@ -1,0 +1,96 @@
+{
+  "folder": "PzwGfPdEUatbOqAB",
+  "name": "Ground Molder [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Choose any of the following effects to apply to the usage of this Feature. Ground Molder can only be used once per Round.\n\n» You can turn any number of space(s) within 5m into Slowed Terrain or Rough Terrain.\n\n» You can change the Terrain of the Field into one of your Linked Terrain until the end of the Scene.\n\n» You can use an Attack with the Hazard Keyword.\n\n» Choose 4 Unoccupied Spaces within 5m to create Wall Hazards in, such that all 4 Spaces are Adjacent to at least one other Wall Hazard.\n\nBonus: You gain the Groundshaper Capability",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "wayfarer-udt",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.wayfarer-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.capabilities.Item.gneJRPErFFv5Kz3g",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "ground-molder-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Health or Special Attack"
+    ],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Wayfarer"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Wayfarer [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "yC4zl9VxMdgc9HNO"
+}

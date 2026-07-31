@@ -1,0 +1,95 @@
+{
+  "folder": "As30k4sJKuXQ7n0e",
+  "name": "One with the Swamp",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: While this Feature is bound, whenever you\nend your Turn on Slowed Terrain, you gain three Tick of Temporary Hit Points. Whenever you target an Enemy with a Muddy Coat with an Earth Shaker Attack, you may expend it to do any of the following to one of the Targets\n» Restore three Ticks of Hit Points\n» Treat the Attack as one step more Effective\n» The Target becomes Blinded for a Full Round.\n\nBonus: You gain the Mud Shield Ability.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.EMSqC8etbkOv6GDO",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "one-with-the-swamp",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Bind 2 AP - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Marshland",
+      "Master Focus\r\nor Survival"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Earth Shaker [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "wY36Y3Yw5qSK6WUg"
+}

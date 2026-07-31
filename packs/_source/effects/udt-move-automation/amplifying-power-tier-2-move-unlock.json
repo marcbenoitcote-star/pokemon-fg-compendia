@@ -1,0 +1,598 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Amplifying Power — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Spark Master [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:amplifying-power:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.7vWLf4rpCaQ6yztF",
+            "label": "Volt Crush",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:volt-crush"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:volt-crush"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.y9WyqqBWO4tAaX8G",
+            "label": "Thunderbolt",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunderbolt"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:thunderbolt"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.RUrabbe8WsgWC4aN",
+            "label": "Thunderstorm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunderstorm"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:thunderstorm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0KazDGc9T8CETH5f",
+            "label": "Discharge",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-ionic",
+                  "feat:path-of-the-thunder-king"
+                ]
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:discharge"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:discharge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.wH58mC5l9DR8W3hF",
+            "label": "Ion Deluge",
+            "predicate": [
+              "feat:path-of-the-ionic",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:ion-deluge"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:ion-deluge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.idhhi7YJRDHnUUMR",
+            "label": "Wild Charge",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:wild-charge"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:wild-charge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0gi5EtY9Gq2yZ4eY",
+            "label": "Thunder Punch",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunder-punch"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:thunder-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gBjvziKyEyb7Jsnd",
+            "label": "Rising Voltage",
+            "predicate": [
+              "feat:path-of-the-thunder-king",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:rising-voltage"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:rising-voltage"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.tuFC7mGIX8yJY3WY",
+            "label": "Plasma Tail",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:plasma-tail"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:plasma-tail"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.w5E02WXdvxiY8n0Z",
+            "label": "Thunder",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunder"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:thunder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.WrN3n7n5jTyPGG2Y",
+            "label": "Plasma Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:plasma-storm"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:plasma-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GfFcvf9IeVMVx5mF",
+            "label": "Electrify",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:electrify"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:electrify"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Y9XXJeCl9thIIwgh",
+            "label": "Ion Capture",
+            "predicate": [
+              "feat:path-of-the-ionic",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:ion-capture"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:ion-capture"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Oh3NlhcWgDibILBW",
+            "label": "Thunder Cage",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-ionic",
+                  "feat:path-of-the-thunder-king"
+                ]
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunder-cage"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:thunder-cage"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.l3fZ1TXCa2n7U0Fl",
+            "label": "Plasma Fists",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:plasma-fists"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:plasma-fists"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.l7sqm6Fyaz6kQL9A",
+            "label": "Volt Tackle",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:volt-tackle"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:volt-tackle"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.90LzW6bgcJW6BaP0",
+            "label": "Lightning Lance",
+            "predicate": [
+              "feat:path-of-the-thunder-king",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:lightning-lance"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:lightning-lance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:amplifying-power:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.7vWLf4rpCaQ6yztF",
+            "label": "Volt Crush",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:volt-crush"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:volt-crush"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:volt-crush"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.y9WyqqBWO4tAaX8G",
+            "label": "Thunderbolt",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunderbolt"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:thunderbolt"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:thunderbolt"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.RUrabbe8WsgWC4aN",
+            "label": "Thunderstorm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunderstorm"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:thunderstorm"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:thunderstorm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0KazDGc9T8CETH5f",
+            "label": "Discharge",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-ionic",
+                  "feat:path-of-the-thunder-king"
+                ]
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:discharge"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:discharge"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:discharge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.wH58mC5l9DR8W3hF",
+            "label": "Ion Deluge",
+            "predicate": [
+              "feat:path-of-the-ionic",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:ion-deluge"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:ion-deluge"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:ion-deluge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.idhhi7YJRDHnUUMR",
+            "label": "Wild Charge",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:wild-charge"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:wild-charge"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:wild-charge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0gi5EtY9Gq2yZ4eY",
+            "label": "Thunder Punch",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunder-punch"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:thunder-punch"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:thunder-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gBjvziKyEyb7Jsnd",
+            "label": "Rising Voltage",
+            "predicate": [
+              "feat:path-of-the-thunder-king",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:rising-voltage"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:rising-voltage"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:rising-voltage"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.tuFC7mGIX8yJY3WY",
+            "label": "Plasma Tail",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:plasma-tail"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:plasma-tail"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:plasma-tail"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.w5E02WXdvxiY8n0Z",
+            "label": "Thunder",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunder"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:thunder"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:thunder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.WrN3n7n5jTyPGG2Y",
+            "label": "Plasma Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:plasma-storm"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:plasma-storm"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:plasma-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GfFcvf9IeVMVx5mF",
+            "label": "Electrify",
+            "predicate": [
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:electrify"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:electrify"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:electrify"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Y9XXJeCl9thIIwgh",
+            "label": "Ion Capture",
+            "predicate": [
+              "feat:path-of-the-ionic",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:ion-capture"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:ion-capture"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:ion-capture"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Oh3NlhcWgDibILBW",
+            "label": "Thunder Cage",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-ionic",
+                  "feat:path-of-the-thunder-king"
+                ]
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:thunder-cage"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:thunder-cage"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:thunder-cage"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.l3fZ1TXCa2n7U0Fl",
+            "label": "Plasma Fists",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:plasma-fists"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:plasma-fists"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:plasma-fists"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.l7sqm6Fyaz6kQL9A",
+            "label": "Volt Tackle",
+            "predicate": [
+              "feat:path-of-the-plasma-warrior",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:volt-tackle"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:volt-tackle"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:volt-tackle"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.90LzW6bgcJW6BaP0",
+            "label": "Lightning Lance",
+            "predicate": [
+              "feat:path-of-the-thunder-king",
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-1:lightning-lance"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier1-2:lightning-lance"
+              },
+              {
+                "not": "udt:move-choice:amplifying-power:tier2-1:lightning-lance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "amplifying-power-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "iC880aOrhYJxjpUt"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f052eb5c9680d3c4"
+}

@@ -1,0 +1,64 @@
+{
+  "folder": "O4AiVyHCxN9LoVfU",
+  "name": "Quick Temper",
+  "type": "capability",
+  "img": "/systems/ptu/static/css/images/icons/capability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger : The user gains 1 or more Injuries.\n\nEffect: When the user gains one or more Injuries, they may choose to deliberately enter the Rage status.\n\nThis activation is voluntary and ignores any immunity or resistance the user may normally have to the Rage status. Entering Rage in this way requires the user to spend a Shift Action on their own turn; it cannot be used as a Free Action or Interrupt.\n\nAdditionally, the user may remove the Rage status by spending a single Standard Action, instead of needing to perform a Take a Breather.\n\nThis effect does not heal Injuries, remove other Status conditions.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "quick-temper",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302020966,
+    "modifiedTime": 1785302020966,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "logAsUHRFDbV5X4D"
+}

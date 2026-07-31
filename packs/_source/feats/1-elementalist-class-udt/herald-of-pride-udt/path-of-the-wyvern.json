@@ -1,0 +1,162 @@
+{
+  "folder": "9nfoCPUpB9GnPVDt",
+  "name": "Path of the Wyvern",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Path of the Wyvern: [Path Skills: Athletics or Intimidate] [Class Stat Tag: +HP or Special Attack]\n\nEffect: Choose a Path below for which you qualify. Then choose two Attacks listed below to learn:\n» Dragon Tail, Dragon Claw, Draconic Roar, Dragon Breath (Ascendant or Wyvern)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "move1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.fQxEojo3sSwnLk1q",
+            "predicate": {
+              "not": "move:dragon-tail"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ulXmidTSzjPqUrfI",
+            "predicate": {
+              "not": "move:dragon-claw"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.4hlpQU7HbVC1DLzf",
+            "predicate": {
+              "not": "move:draconic-roar"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sEpnYIBn1Bkm9ZXd",
+            "predicate": {
+              "not": "move:dragon-breath"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "move2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.fQxEojo3sSwnLk1q",
+            "predicate": {
+              "not": "move:dragon-tail"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ulXmidTSzjPqUrfI",
+            "predicate": {
+              "not": "move:dragon-claw"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.4hlpQU7HbVC1DLzf",
+            "predicate": {
+              "not": "move:draconic-roar"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sEpnYIBn1Bkm9ZXd",
+            "predicate": {
+              "not": "move:dragon-breath"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "path-of-the-wyvern",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Path"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Herald of Pride [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ofKCeJRQ8S764jIy"
+}

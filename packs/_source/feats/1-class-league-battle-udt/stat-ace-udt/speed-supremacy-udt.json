@@ -1,0 +1,102 @@
+{
+  "folder": "umSPLM4WpdQeRYNn",
+  "name": "Speed Supremacy [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Un ennemi déclare une action en Priority, ou un ennemi avec Rocket tente de commencer son tour.\n\nCible : Votre Pokémon.\n\nEffet :\nLa cible peut prendre son tour immédiatement avant le combattant déclencheur. Le combattant déclencheur ne peut déclarer aucune Reaction ni aucun Interrupt en réponse à votre action.\n\nSi vous mettez K.O. le combattant déclencheur pendant ce tour, ce combattant et/ou son remplaçant perd son tour.\n\nBonus :\nLes combattants ayant une Initiative inférieure à celle de votre Pokémon actif ne peuvent pas déclarer d’attaques de type Reaction en réponse aux actions de ce Pokémon.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Stat-Ace",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Stat)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Stat)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Stat)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Stat)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Stat)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Stat-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "speed-supremacy-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x2 – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Stat Ace [UDT]",
+      "Speed Ace",
+      "Master Focus or\r\nCommand"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Stat Ace [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "p4622o7eWP3mlyIW"
+}

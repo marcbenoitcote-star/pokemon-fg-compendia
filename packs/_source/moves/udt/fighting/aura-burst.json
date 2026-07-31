@@ -1,0 +1,78 @@
+{
+  "name": "Aura Burst",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/FightingIC_Icon.png",
+  "folder": "DiX8FelMb4Edwaca",
+  "system": {
+    "origin": "",
+    "effect": "The user may lose up to 3 ticks of hit points when declaring Aura Burst. If they do, Aura Burst’s range changes to Burst X until the end of the round and lowers each target’s Special Defense by -X CS. X is equal to the number of ticks lost\n",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "aura-blast",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Aura",
+      "1 Target"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Special",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Fighting",
+    "category": "Special",
+    "damageBase": "10",
+    "ac": "3",
+    "range": "Melee",
+    "contestType": "Cool - Exhausting Act",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "28JQUv9bNDlhTGzL"
+}

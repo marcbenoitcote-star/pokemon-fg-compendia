@@ -1,0 +1,76 @@
+{
+  "folder": "EhLgvBU57Ijb2y9o",
+  "name": "Lesser Glyphs : Glyph of Strength",
+  "type": "move",
+  "img": "systems/ptu/static/css/images/types2/UntypedIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cost: 2 Unown\nTarget: An Ally above 25% Hit Points\n\nEffect: This Glyph attaches to the target until they fall below 25% Hit Points. While active, this Glyph grants the target +1 CS to a Stat of your choice and their Damage Rolls gain a +10 Modifier. A Target can only be affected by one Glyph of Strength at a Time.\n\nEmpowered: Choose an additional Stat to gain +1 CS or the chosen stat instead gains +2 CS. Whenever the target falls under 25% Hit Points, roll a Save Check with a DC of 12. On a success, the Glyph does not fall off.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "lesser-glyphs-glyph-of-strength",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Glyphs"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "See Glyph Transmutation Rank 1&2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Untyped",
+    "category": "",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "--",
+    "contestType": "",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "V5aIR8nHi6xr5V87"
+}

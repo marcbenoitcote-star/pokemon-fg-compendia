@@ -1,0 +1,191 @@
+{
+  "folder": "PQI9ym00UqmaPpDX",
+  "name": "Martial Training [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 Martial Artist Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List.\n\nTier 1:\nArm Thrust\nBrick Break\nCounter\nCircle Throw\nJump Kick\nLow Sweep\n\nTier 2:\nClose Combat\nCross Chop\nHigh Jump Kick¸\nSky Uppercut\nStorm Throw\nTriple Kick",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Martial Artist [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:martial-training-udt:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:martial-training-udt:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.MVQIN27r61bxzB7J",
+            "label": "Arm Thrust"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QD9iT4AII5PpKxab",
+            "label": "Brick Break"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fm4wwdVZiUeL6yFQ",
+            "label": "Counter"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zGKvNAhdvuPO5Bxo",
+            "label": "Circle Throw"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.X5S085dhT6JG9Top",
+            "label": "Jump Kick"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PdslVg2qIvDMDHiA",
+            "label": "Low Sweep"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:martial-training-udt:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.MVQIN27r61bxzB7J",
+            "label": "Arm Thrust",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:arm-thrust"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QD9iT4AII5PpKxab",
+            "label": "Brick Break",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:brick-break"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fm4wwdVZiUeL6yFQ",
+            "label": "Counter",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:counter"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zGKvNAhdvuPO5Bxo",
+            "label": "Circle Throw",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:circle-throw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.X5S085dhT6JG9Top",
+            "label": "Jump Kick",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:jump-kick"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PdslVg2qIvDMDHiA",
+            "label": "Low Sweep",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:low-sweep"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.c855879d7f0273d9",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:martial-training-udt:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "martial-training-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Ability Tag"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Martial Artist [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Martial Artist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5pcGNsorkBDMyxNx"
+}

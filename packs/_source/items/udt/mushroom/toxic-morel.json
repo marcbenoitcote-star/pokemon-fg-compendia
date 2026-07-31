@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Toxic Morel",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/campanulate-bell-bumpy-white-red.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A strong, pungent smell combining damp mold with a sharp bitterness), (Releases dark green and yellowish spores that cling to surfaces and irritate the nose), (Features a deeply pitted brown-black cap with hollow cavities and a pale stem speckled with toxic green), (Poison Pokémon approach it comfortably and may even enjoy its acrid scent, while Fairy, Grass, and Normal Pokémon retreat immediately, some coughing or showing visible discomfort), The user becomes Poisoned When the user is hit with an Adjacent Attack, the Attacker becomes Poisoned.\n([Flora | Tier 1 | Mushroom])\n(Growth Condition: Low Lighting or Wetlands Terrain [Preferred])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "toxic-morel",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 1"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "XCumqNpvihNE4tvU"
+}

@@ -1,0 +1,1871 @@
+{
+  "name": "PTR Weathers V2.5 (Playtest)",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Introduction",
+      "type": "text",
+      "_id": "7znCkHSW9AWIyFIA",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>👋 Salut salut !</h1><p data-start=\"190\" data-end=\"576\">Il se peut que ce projet semble être apparu de nulle part, et c’est un peu le cas !<br data-start=\"273\" data-end=\"276\" />Quelques-uns d’entre nous, en discutant entre développeurs, avons exprimé notre lassitude vis-à-vis du système de météo dans PTR, et du fait que le champ d’étude <em data-start=\"438\" data-end=\"451\">Climatology</em> est un peu une coquille vide : il ne fonctionne réellement que si toute l’équipe s’aligne sur sa mécanique météo spécifique.</p><p data-start=\"578\" data-end=\"728\">Ainsi, dans un élan d’inspiration au cours des derniers mois, voici le <strong data-start=\"649\" data-end=\"726\">Playtest de notre proposition de refonte complète des mécaniques de Météo</strong> !</p><p></p><h1>🌤 Un petit quelque chose appelé « Tiering »</h1><p data-start=\"1408\" data-end=\"1620\">La météo dans Pokémon fait partie intégrante de l’identité de la série : mécaniquement et thématiquement.<br data-start=\"1513\" data-end=\"1516\" />Dans un JdR comme PTR, elle a un potentiel énorme pour influencer la tactique et la dynamique du combat.</p><p data-start=\"1622\" data-end=\"1999\">Cependant, la mise en œuvre initiale dans PTR ne rendait pas la météo aussi marquante qu’elle l’est dans les jeux – ni aussi impactante qu’elle pourrait l’être dans un système de TTRPG, surtout un système pouvant être automatisé.<br data-start=\"1851\" data-end=\"1854\" />Pour résoudre à la fois le manque d’impact et la lourdeur perçue du système, <strong data-start=\"1931\" data-end=\"1999\">les Météos sont désormais divisées en Tiers, numérotés de 1 à 3.</strong></p><hr data-start=\"2001\" data-end=\"2004\" /><h3 data-start=\"2006\" data-end=\"2037\">☀️ Tier 1 – Météos passives</h3><p data-start=\"2039\" data-end=\"2342\">Les <strong data-start=\"2043\" data-end=\"2063\">Météos de Tier 1</strong> sont les plus légères : leurs effets sont plutôt <em data-start=\"2113\" data-end=\"2122\">de fond</em> que spectaculaires.<br data-start=\"2142\" data-end=\"2145\" />Elles peuvent provenir d’une technologie, d’une magie ou d’une capacité spéciale, mais elles représentent des changements subtils (comme une légère hausse ou baisse de puissance de certains Types).</p><ul data-start=\"2344\" data-end=\"2641\"><li data-start=\"2344\" data-end=\"2408\"><p data-start=\"2346\" data-end=\"2408\">Les Météos de Tier 1 offrent <strong data-start=\"2375\" data-end=\"2405\">des bonus et malus mineurs</strong>.</p></li><li data-start=\"2409\" data-end=\"2516\"><p data-start=\"2411\" data-end=\"2516\">Elles sont <strong data-start=\"2422\" data-end=\"2465\">générées par les Moves météo classiques</strong> : <em data-start=\"2468\" data-end=\"2508\">Sunny Day, Rain Dance, Sandstorm, Hail</em>, etc.</p></li><li data-start=\"2517\" data-end=\"2641\"><p data-start=\"2519\" data-end=\"2641\">Elles sont <strong data-start=\"2530\" data-end=\"2542\">annulées</strong> lorsqu’une autre météo de Tier 1 est placée, ou lorsqu’une météo de Tier 2 ou Tier 3 entre en jeu.</p></li></ul><hr data-start=\"2643\" data-end=\"2646\" /><h3 data-start=\"2648\" data-end=\"2678\">🌪 Tier 2 – Météos actives</h3><p data-start=\"2680\" data-end=\"2861\">C’est là que les choses sérieuses commencent.<br data-start=\"2725\" data-end=\"2728\" />Les <strong data-start=\"2732\" data-end=\"2752\">Météos de Tier 2</strong> introduisent des effets actifs, comme les dégâts de fin de tour typiques des tempêtes de sable ou du grésil.</p><ul data-start=\"2863\" data-end=\"3299\"><li data-start=\"2863\" data-end=\"2946\"><p data-start=\"2865\" data-end=\"2946\">Elles confèrent <strong data-start=\"2881\" data-end=\"2908\">des bonus/malus majeurs</strong> et amplifient les effets du Tier 1.</p></li><li data-start=\"2947\" data-end=\"3039\"><p data-start=\"2949\" data-end=\"3039\">Elles introduisent souvent <strong data-start=\"2976\" data-end=\"3003\">des dégâts sur la durée</strong> ou d’autres effets conditionnels.</p></li><li data-start=\"3040\" data-end=\"3198\"><p data-start=\"3042\" data-end=\"3198\">Les <strong data-start=\"3046\" data-end=\"3068\">Abilities de météo</strong> (<em data-start=\"3070\" data-end=\"3101\">Drought, Drizzle, Sand Stream</em>, etc.) sont mises à jour pour <strong data-start=\"3132\" data-end=\"3195\">pouvoir déclencher à la fois les Météos de Tier 1 et Tier 2</strong>.</p></li><li data-start=\"3199\" data-end=\"3299\"><p data-start=\"3201\" data-end=\"3299\">Une Météo de Tier 2 est <strong data-start=\"3225\" data-end=\"3236\">annulée</strong> lorsqu’une autre Météo de Tier 2 (ou de Tier 3) est instaurée.</p></li></ul><hr data-start=\"3301\" data-end=\"3304\" /><h3 data-start=\"3306\" data-end=\"3343\">🌩 Tier 3 – Météos cataclysmiques</h3><p data-start=\"3345\" data-end=\"3552\">Les <strong data-start=\"3349\" data-end=\"3369\">Météos de Tier 3</strong> sont d’une ampleur colossale.<br data-start=\"3399\" data-end=\"3402\" />Elles peuvent renverser totalement une bataille et ressemblent à des phénomènes quasi divins : <em data-start=\"3497\" data-end=\"3512\">Desolate Land</em>, <em data-start=\"3514\" data-end=\"3530\">Primordial Sea</em>, <em data-start=\"3532\" data-end=\"3546\">Delta Stream</em>, etc.</p><ul data-start=\"3554\" data-end=\"3970\"><li data-start=\"3554\" data-end=\"3679\"><p data-start=\"3556\" data-end=\"3679\">Ces Météos sont liées aux <strong data-start=\"3582\" data-end=\"3620\">formes Primal ou Mega équivalentes</strong> des Pokémon légendaires ou d'un phénomène de catastrophe légendaire.</p></li><li data-start=\"3680\" data-end=\"3768\"><p data-start=\"3682\" data-end=\"3768\">Elles sont <strong data-start=\"3693\" data-end=\"3706\">réservées</strong> à certaines <strong data-start=\"3719\" data-end=\"3765\">Abilities ou Auras légendaires spécifiques</strong>.</p></li><li data-start=\"3769\" data-end=\"3970\"><p data-start=\"3771\" data-end=\"3829\">Elles ne peuvent être <strong data-start=\"3793\" data-end=\"3807\">supprimées</strong> que de Quatre façons :</p><ol data-start=\"3832\" data-end=\"3970\"><li data-start=\"3832\" data-end=\"3873\"><p data-start=\"3835\" data-end=\"3873\">Le Pokémon porteur quitte le combat.</p></li><li data-start=\"3876\" data-end=\"3919\"><p data-start=\"3879\" data-end=\"3919\">Une autre météo de Tier 3 est activée.</p></li><li data-start=\"3922\" data-end=\"3970\"><p data-start=\"3925\" data-end=\"3970\">L’Aura Primal est annulée par une autre Aura.</p></li><li data-start=\"3922\" data-end=\"3970\"><p>La Capacité @UUID[Compendium.ptu.abilities.Item.cnykxARG87kK2zlC]{Air Lock [Weather Playtest]} peut annuler temporairement tant aussi que le Pokémon le maintient.</p></li></ol></li></ul><blockquote data-start=\"3972\" data-end=\"4142\"><p data-start=\"3974\" data-end=\"4142\">🧠 <em data-start=\"3977\" data-end=\"4002\">Note de développement :</em> La méthode de distribution des Abilities de Tier 3 (progression de dresseur/Pokémon, ou verrouillage aux légendaires) est encore à l’étude.</p></blockquote><p></p><h2>📘 Répartition du contenu ajouté</h2><p data-start=\"4187\" data-end=\"4257\">Les nouvelles mécaniques s’accompagnent d’ajouts et de modifications :</p><ul data-start=\"4259\" data-end=\"4583\"><li data-start=\"4259\" data-end=\"4346\"><p data-start=\"4261\" data-end=\"4346\">🌀 <strong data-start=\"4264\" data-end=\"4344\">@CompSearch[abilities keywords=Weather keywords=Playtest]{Weather Abilities}</strong></p></li><li data-start=\"4347\" data-end=\"4426\"><p data-start=\"4349\" data-end=\"4426\">🌬 <strong data-start=\"4352\" data-end=\"4424\">@CompSearch[feats keywords=Weather keywords=Playtest]{Weather Feats}</strong></p></li><li data-start=\"4427\" data-end=\"4506\"><p data-start=\"4429\" data-end=\"4506\">🌈 <strong data-start=\"4432\" data-end=\"4504\">@CompSearch[items keywords=Weather keywords=Playtest]{Weather Items}</strong></p></li><li data-start=\"4507\" data-end=\"4583\"><p data-start=\"4509\" data-end=\"4583\">⚡ <strong data-start=\"4511\" data-end=\"4583\">@CompSearch[moves keywords=Weather keywords=Playtest]{Weather Moves}</strong></p></li></ul><p></p><h2>🌤 Les différents types de météo</h2><p data-start=\"4708\" data-end=\"4985\">Chaque Météo possède désormais sa propre page détaillant ses effets (si l’option “View Multiple Pages” est activée, elles sont listées plus bas dans le document).<br data-start=\"4870\" data-end=\"4873\" />La seule exception est la météo <strong data-start=\"4905\" data-end=\"4922\">Clear (Clair)</strong>, qui correspond à l’absence de tout phénomène météorologique :</p><blockquote data-start=\"4987\" data-end=\"5126\"><p data-start=\"4989\" data-end=\"5008\"><strong data-start=\"4989\" data-end=\"5006\">Clear (Clair)</strong></p><ul data-start=\"5011\" data-end=\"5126\"><li data-start=\"5011\" data-end=\"5070\"><p data-start=\"5013\" data-end=\"5070\">Absence totale de conditions météorologiques spéciales.</p></li><li data-start=\"5073\" data-end=\"5089\"><p data-start=\"5075\" data-end=\"5089\">Aucun effet.</p></li><li data-start=\"5092\" data-end=\"5126\"><p data-start=\"5094\" data-end=\"5126\">Existe uniquement en <strong data-start=\"5115\" data-end=\"5125\">Tier 1</strong>.</p></li><li data-start=\"5092\" data-end=\"5126\"><p>Il est supérieur à tout les <strong>Tier 1</strong> mais inférieur à une <strong>Tier 2</strong>.</p></li></ul></blockquote><p></p><blockquote><p>La <span style=\"font-family:Arial, sans-serif\">Capacité</span> @UUID[Compendium.ptu.abilities.Item.68yTutrp7opvT6q5]{Cloud Nine}</p><ul><li><p>Remet Météo \"Clear(Clair)</p></li><li><p>Il est supérieur à <strong>Tier 2</strong> mais inférieur à une <strong>Tier 3</strong>.</p></li></ul></blockquote><p></p><blockquote><p>La <span style=\"font-family:Arial, sans-serif\">Capacité</span> @UUID[Compendium.ptu.abilities.Item.cnykxARG87kK2zlC]{Air Lock [Weather Playtest]}</p><ul><li><p>Remet Météo \"Clear(Clair)</p></li><li><p>Il est supérieur à tout les Météo peu importe à sa Tier</p></li><li><p>La <span style=\"font-family:Arial, sans-serif\">Capacité </span>permet de maintenir une météo Clair, si la créature maintien la <span style=\"font-family:Arial, sans-serif\">Capacité</span> en utilisant constament une action rapide.</p></li></ul></blockquote><p></p><h2 data-start=\"398\" data-end=\"445\">⚔️ Conflit de Météos : le Duel des Climats</h2><p data-start=\"447\" data-end=\"699\">Lorsqu’un Pokémon tente d’instaurer une <strong data-start=\"487\" data-end=\"507\">Météo différente</strong> alors qu’une autre est déjà active sur le terrain, il se produit une <strong data-start=\"577\" data-end=\"609\">confrontation météorologique</strong> entre les deux phénomènes.<br data-start=\"636\" data-end=\"639\" />Cette confrontation se résout selon les étapes suivantes :</p><ol data-start=\"701\" data-end=\"1821\"><li data-start=\"701\" data-end=\"1014\"><p data-start=\"704\" data-end=\"730\"><strong data-start=\"704\" data-end=\"728\">Vérification du Tier</strong></p><ul data-start=\"734\" data-end=\"1014\"><li data-start=\"734\" data-end=\"836\"><p data-start=\"736\" data-end=\"836\">Si la nouvelle Météo est d’un <strong data-start=\"766\" data-end=\"784\">Tier supérieur</strong>, elle <strong data-start=\"791\" data-end=\"819\">remplace automatiquement</strong> la précédente.</p></li><li data-start=\"840\" data-end=\"938\"><p data-start=\"842\" data-end=\"938\">Si la nouvelle Météo est d’un <strong data-start=\"872\" data-end=\"890\">Tier inférieur</strong>, elle <strong data-start=\"897\" data-end=\"923\">échoue automatiquement</strong> à s’imposer.</p></li><li data-start=\"942\" data-end=\"1014\"><p data-start=\"944\" data-end=\"1014\">Si les deux Météos sont du <strong data-start=\"971\" data-end=\"984\">même Tier</strong>, passez à l’étape suivante.</p></li></ul></li><li data-start=\"1016\" data-end=\"1474\"><p data-start=\"1019\" data-end=\"1052\"><strong data-start=\"1019\" data-end=\"1050\">Duel de Focus (Focus Clash)</strong></p><ul data-start=\"1056\" data-end=\"1474\"><li data-start=\"1056\" data-end=\"1334\"><p data-start=\"1058\" data-end=\"1190\">Les deux Pokémon (celui qui maintient la météo actuelle et celui qui tente de la remplacer) effectuent un <strong data-start=\"1164\" data-end=\"1187\">Jet de Focus en contestation</strong>.</p></li><li data-start=\"1338\" data-end=\"1409\"><p data-start=\"1340\" data-end=\"1409\">Le Pokémon qui <strong data-start=\"1355\" data-end=\"1374\">remporte le jet</strong> conserve ou impose <strong data-start=\"1394\" data-end=\"1406\">sa météo</strong>.</p></li><li data-start=\"1413\" data-end=\"1474\"><p data-start=\"1415\" data-end=\"1474\">En cas d’égalité, la <strong data-start=\"1436\" data-end=\"1454\">météo initiale</strong> demeure en place(Ce qui très rare).</p></li></ul></li></ol><h3 data-start=\"1828\" data-end=\"1842\">🧩 Exemple</h3><p data-start=\"1844\" data-end=\"1956\">Un <strong data-start=\"1847\" data-end=\"1870\">Ninetales-Alolan a la Capacité (Snow Warning)</strong> tente d’imposer <em data-start=\"1887\" data-end=\"1898\">Snow Tier 2</em> alors qu’un <strong data-start=\"1911\" data-end=\"1933\">Pelipper (Drizzle)</strong> maintient la pluie :</p><ul data-start=\"1958\" data-end=\"2189\"><li data-start=\"1958\" data-end=\"2033\"><p data-start=\"1960\" data-end=\"2033\">Les deux Météos sont <strong data-start=\"1981\" data-end=\"1991\">Tier 2</strong> → un <strong data-start=\"1997\" data-end=\"2020\">Jet Opposé de Focus</strong> est lancé.</p></li><li data-start=\"2034\" data-end=\"2089\"><p data-start=\"2036\" data-end=\"2089\">Ninetales a Focus Adept (4d6+3), Pelipper Novice (3d6+2).</p></li><li data-start=\"2090\" data-end=\"2189\"><p data-start=\"2092\" data-end=\"2189\">Ninetales obtient 17 et Pelipper obtient 17 → <strong data-start=\"2152\" data-end=\"2163\">égalité</strong>, la pluie Tier 2 reste active jusqu'à la fin de son activation.</p></li></ul><h2 data-start=\"312\" data-end=\"375\">Classes, Features et Poke Edge liés au Weather Playtest</h2><p data-start=\"377\" data-end=\"539\">La refonte du système de Météo ne se limite pas à des ajustements de terrain : elle touche également plusieurs classes et options de progression du système PTU.</p><h4>🔬 <strong data-start=\"548\" data-end=\"589\">Specialist [UDT] – Field of Study Climatology</strong></h4><p>🏕 <strong data-start=\"1647\" data-end=\"1696\">Survivalist – Adaptation aux Climats extrêmes</strong></p><p></p><h3 data-start=\"2232\" data-end=\"2296\">⚙️ <strong data-start=\"2239\" data-end=\"2294\">Poke Edge : “Climate Controller [Weather Playtest]”</strong></h3><blockquote data-start=\"2298\" data-end=\"2452\"><p data-start=\"2300\" data-end=\"2317\"><strong data-start=\"2300\" data-end=\"2315\">Prérequis :</strong></p><ul data-start=\"2320\" data-end=\"2452\"><li data-start=\"2320\" data-end=\"2428\"><p data-start=\"2322\" data-end=\"2428\">Le Pokémon doit connaître au moins <strong data-start=\"2357\" data-end=\"2377\">un Move de Météo</strong> (<em data-start=\"2379\" data-end=\"2425\">Sunny Day, Rain Dance, Sandstorm, Hail, etc.</em>)</p></li><li data-start=\"2431\" data-end=\"2452\"><p data-start=\"2433\" data-end=\"2452\">Niveau 30 minimum</p></li></ul><p>Si le Pokémon possède un Move de Météo de <strong data-start=\"2623\" data-end=\"2633\">Tier 1</strong>, celui-ci peut être <strong data-start=\"2654\" data-end=\"2685\">amélioré en Météo de Tier 2</strong>, gagnant des effets plus puissants et actifs (selon la nature du climat invoqué).</p><p>Une fois acquise, cette maîtrise confère un contrôle plus fin du climat, mais elle <strong data-start=\"3001\" data-end=\"3030\">ne peut pas être combinée</strong> avec le Poke Edge <strong data-start=\"3049\" data-end=\"3072\">Advanced Connection</strong>, afin de ne gagner pas des moves supplémentaires gratuitements.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 200000,
+      "name": "Sun",
+      "type": "text",
+      "_id": "PpVSKNbWaYunSvs7",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[.ETqz0t2fRNU5t0Ty caption=false]</p><p></p><p>@Embed[.YBWVC5IMxZYqnabl caption=false]</p><p></p><p>@Embed[.4faymH1bVfUFQiUM caption=false]</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 300000,
+      "name": "Sunny (Tier 1)",
+      "type": "text",
+      "_id": "ETqz0t2fRNU5t0Ty",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><span><strong>Fire-Type Attacks gain +2 DB, and Ice-Type Attacks have their DB decreased by 2.</strong></span></p></li><li><p><span><strong>Grass-Types gain +1 to their Movement Capabilities, and their Initiative is increased by +5.</strong></span></p></li><li><p><span><strong>Fire-Type Attacks are one step more effective on Water-Types (if a Move is Resisted, it is now Neutral).</strong></span></p></li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 400000,
+      "name": "Blistering Heat (Tier 2)",
+      "type": "text",
+      "_id": "YBWVC5IMxZYqnabl",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><span>Fire-Type Attacks gain +2 DB, and Ice-Type Attacks have their DB decreased by 2.</span></p></li><li><p><span>Grass-Types gain +1 to their Movement Capabilities, and their Initiative is increased by +5.</span></p></li><li><p><span><strong>Fire-Type Attacks are one step more effective on Water-Types (if a Move is Resisted, it is now Neutral).</strong></span></p></li><li><p><span><strong>All non-Fire and Grass Type creatures suffer -2 to their Accuracy and Save rolls.</strong></span></p></li><li><p><span><strong>Fire-Type Moves and Physical Steel-Type Moves now inflict @UUID[Compendium.ptu.effects.NA1Vn8A2h6JIIUhj]{Burn} on 19+. If the Move already Burns, the Effect Range for Burn increases by 2.</strong></span></p></li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 500000,
+      "name": "Desiccating Heat (Tier 3)",
+      "type": "text",
+      "_id": "4faymH1bVfUFQiUM",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Fire-Type Attacks <strong>gain +3 DB</strong>, and <strong>all Ice-Type and Water-Type Attacks fail to activate</strong>.</p></li><li><p><strong>Fire-Type Attacks are one step more super effective on all Types, and are super effective against Water-Types</strong>.</p></li><li><p><strong>All Abilities that trigger off of Sunny Weather have their effect values double</strong>.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p>Fire-Type Moves and Physical Steel-Type Moves <strong>now inflict @UUID[Compendium.ptu.effects.NA1Vn8A2h6JIIUhj]{Burn} on 17+.</strong> If the Move already Burns, <strong>the Effect Range for Burn increases by 4</strong>.</p></li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 600000,
+      "name": "Rain",
+      "type": "text",
+      "_id": "Qc9bA1Xjk6QTyp3a",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[.1BAkTJOr6EgKdt6j caption=false]</p><p></p><p>@Embed[.18guO0fFJfsCaMDp caption=false]</p><p></p><p>@Embed[.P9g71CQGub5KzQHo caption=false]</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 700000,
+      "name": "Rainy (Tier 1)",
+      "type": "text",
+      "_id": "1BAkTJOr6EgKdt6j",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong>Water-Type Attacks gain +2 DB, and Fire-Type Attacks have their DB decreased by 2.</strong></p></li><li><p><strong>All creatures gain +1 Accuracy with Electric-Type Moves.</strong></p></li><li><p><strong>Physical Ranged Moves suffer -1 Accuracy versus target(s) 6 or more meters away.</strong></p></li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 800000,
+      "name": "Downpour (Tier 2)",
+      "type": "text",
+      "_id": "18guO0fFJfsCaMDp",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Water-Type Attacks gain +2 DB, and Fire-Type Attacks have their DB decreased by 2.</p></li><li><p>All creatures gain +2 Accuracy with Electric-Type Moves.</p></li><li><p><strong>All Water-Type creatures may utilize their Swim Capability in place of their Overland Capability.</strong></p></li><li><p><strong>Physical Ranged Moves suffer -1 Accuracy versus target(s) 4 or more meters away.</strong></p></li><li><p><strong data-start=\"895\" data-end=\"921\">All Water-Type Pokémon</strong> gain <strong data-start=\"927\" data-end=\"941\">+2 Evasion</strong> and <strong data-start=\"946\" data-end=\"967\">+1 to Save Checks</strong> versus <strong data-start=\"975\" data-end=\"997\">Status Afflictions</strong> (representing purification and cooling).</p></li><li><p><strong data-start=\"1138\" data-end=\"1172\">At the beginning of each round</strong>, any <strong data-start=\"1178\" data-end=\"1210\">grounded Water-Type creature</strong> may <strong data-start=\"1215\" data-end=\"1234\">Shift +2 meters</strong> as a <strong data-start=\"1240\" data-end=\"1255\">Free Action</strong> <em data-start=\"1256\" data-end=\"1285\">(slippery terrain movement)</em>.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 900000,
+      "name": "Deluge (Tier 3)",
+      "type": "text",
+      "_id": "P9g71CQGub5KzQHo",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Water-Type Attacks gain <strong>+3 DB</strong>, <strong>Fire-Type Attacks fail to activate</strong>, and <strong>all creatures on the field are treated as if they have the @UUID[Compendium.ptu.abilities.VeCeKD06r2h3Iuyd]{Damp} Ability</strong>.</p></li><li><p><strong>All creatures</strong> may utilize their Swim Capability in place of their Overland Capability, <strong>and all non-Water Type creatures cannot use the Flying or Levitate Capability</strong>.</p></li><li><p><strong data-start=\"1201\" data-end=\"1229\">All Water-Type creatures</strong> gain <strong data-start=\"1235\" data-end=\"1249\">+2 Evasion</strong> and <strong data-start=\"1254\" data-end=\"1275\">+2 to Save Checks</strong> against <strong data-start=\"1284\" data-end=\"1307\">Status Afflictions.</strong></p></li><li><p><strong data-start=\"1482\" data-end=\"1512\">At the start of each round</strong>, all <strong data-start=\"1518\" data-end=\"1541\">non-Water creatures</strong> must succeed on a <strong data-start=\"1560\" data-end=\"1599\">DC 12 Athletics or Acrobatics Check</strong> or become <strong data-start=\"1610\" data-end=\"1620\">Slowed</strong> until the start of their next turn (due to flooding).</p></li><li><p><strong>Physical Ranged Moves suffer -3 Accuracy</strong> versus target(s) 4 or more meters away.</p></li><li><p><strong data-start=\"864\" data-end=\"893\">All Electric-Type Attacks</strong> automatically gain <strong data-start=\"913\" data-end=\"936\">the “Smite” Keyword</strong> <em data-start=\"937\" data-end=\"973\">(they ignore 1 step of Resistance)</em>, but their <strong data-start=\"985\" data-end=\"997\">Accuracy</strong> is reduced by <strong data-start=\"1012\" data-end=\"1018\">–2</strong> due to chaotic currents.</p></li><li><p><strong data-start=\"1679\" data-end=\"1713\">At the beginning of each round</strong>, <strong data-start=\"1715\" data-end=\"1737\">Water-Type Pokémon</strong> heal <strong data-start=\"1743\" data-end=\"1768\">2 Ticks of Hit Points</strong> as the torrential energy revitalizes them.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 1000000,
+      "name": "Snow",
+      "type": "text",
+      "_id": "dQEKXsTMNe7jOaqH",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[.ZYjNu2vxlx8lAGBt caption=false]</p><p></p><p>@Embed[.FTqtnKvnn0QYJjHC caption=false]</p><p></p><p>@Embed[.2C7HSokfWnJFysjJ caption=false]</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 1100000,
+      "name": "Snowy (Tier 1)",
+      "type": "text",
+      "_id": "ZYjNu2vxlx8lAGBt",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Ice-Type Attacks</strong> gain <strong data-start=\"798\" data-end=\"822\">+2 Damage Base (DB).</strong></p></li><li><p><strong>Ice-Type Moves are Critical Hits on 19-20. If a Move already has an extended Critical Hit range, that range is increased by +2.</strong></p></li><li><p><strong>Ice-Type creatures gain +5 Physical Damage Reduction.</strong></p><p></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 1200000,
+      "name": "Hailstorm (Tier 2)",
+      "type": "text",
+      "_id": "FTqtnKvnn0QYJjHC",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Ice-Type Attacks</strong> gain <strong data-start=\"798\" data-end=\"822\">+2 Damage Base (DB).</strong></p></li><li><p>Ice-Type Moves are Critical Hits on 18-20. If a Move already has an extended Critical Hit range, that range is increased by +2.</p></li><li><p>Ice-Type creatures gain <strong>+10</strong> Physical Damage Reduction.</p></li><li><p><strong>All non-Ice Type creatures lose a Tick of Hit Points at the end of their turn.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>@UUID[Compendium.ptu.moves.nJnfeqvu1znRWtOl]{Spikes} and @UUID[Compendium.ptu.moves.XklsarNBfkknbU8O]{Stealth Rock} Hazards gain the Ice-Type.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>Ice-Type Moves and Physical Steel-Type Moves now @UUID[Compendium.ptu.effects.7F4dkJoDuD7wNcEK]{Freeze} on 18+. If the Move already Freezes, the Effect Range for Freeze increases by 1.</strong></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 1300000,
+      "name": "Whiteout (Tier 3)",
+      "type": "text",
+      "_id": "2C7HSokfWnJFysjJ",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Ice-Type Attacks</strong> gain <strong data-start=\"798\" data-end=\"822\">+3 Damage Base (DB).</strong></p></li><li><p>Ice-Type Moves are <strong>Critical Hits on 18-20</strong>. If a Move already has an extended Critical Hit range, <strong>that range is increased by +3</strong>.</p></li><li><p>Ice-Type creatures gain +10 Physical Damage Reduction.</p></li><li><p>All non-Ice Type creatures lose two Tick of Hit Points at the end of their turn, <strong>and are always @UUID[Compendium.ptu.effects.Item.I2nVAxBFKDMe8EQt]{Slowed}</strong>.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>Damaging Water-Type Moves deal damage as if they were Ice-Type.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>All Hazards</strong> gain the Ice-Type.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p>Ice-Type Moves and Physical Steel-Type Moves <strong>now @UUID[Compendium.ptu.effects.7F4dkJoDuD7wNcEK]{Freeze} on 17+</strong>. If the Move already Freezes, <strong>the Effect Range for Freeze increases by 2</strong>.</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 1400000,
+      "name": "Sand",
+      "type": "text",
+      "_id": "rMX0Jwj508pAaIWZ",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[.HDXMSgAoga7IZ5sh caption=false]</p><p></p><p>@Embed[.EsuHFXwpAtJdxs0Q caption=false]</p><p></p><p>@Embed[.y5XB5KR2FF2XysmZ caption=false]</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 1500000,
+      "name": "Dusty (Tier 1)",
+      "type": "text",
+      "_id": "HDXMSgAoga7IZ5sh",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Rock-Type and Ground-Type Attacks</strong> gain <strong data-start=\"798\" data-end=\"822\">+2 Damage Base (DB).</strong></p></li><li><p><strong>Fire-Type and Electric-Type Attacks have their DB decreased by 2.</strong></p></li><li><p><strong>Rock-Type and Ground-Type creatures gain +5 Special Damage Reduction.</strong></p></li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 1600000,
+      "name": "Duststorm (Tier 2)",
+      "type": "text",
+      "_id": "EsuHFXwpAtJdxs0Q",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\">Ground-Type and Rock-Type Attacks gain +2 DB</span></p></li><li><p>Fire-Type and Electric-Type Attacks have their DB decreased by 2.</p></li><li><p>Rock-Type and Ground-Type creatures gain <strong>+10</strong> Special Damage Reduction.</p></li><li><p><strong>All non-Ground, Rock and Steel Type creatures lose a Tick of Hit Points at the end of their turn.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>Special Ranged Moves suffer -1 Accuracy versus target(s) 4 or more meters away.</strong></p></li><li><p><strong>All non-Ground and Rock Type creatures receive a penalty of -3 to their Fly Movement Capability (if applicable) and a penalty of -1 to all of their other Movement Capabilities.</strong></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 1700000,
+      "name": "Dust Bowl (Tier 3)",
+      "type": "text",
+      "_id": "y5XB5KR2FF2XysmZ",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Rock-Type and Ground-Type Attacks</strong> gain <strong data-start=\"798\" data-end=\"822\">+3 Damage Base (DB).</strong></p></li><li><p>Fire-Type and Electric-Type Attacks have their <strong>DB decreased by 3</strong>.</p></li><li><p>Rock-Type and Ground-Type creatures gain +10 Special Damage Reduction <strong>and +10 to their Initiative</strong>.</p></li><li><p>All non-Ground, Rock and Steel Type creatures <strong>lose two Ticks of Hit Points</strong> at the end of their turn, <strong>and are always considered @UUID[Compendium.ptu.effects.Item.I2nVAxBFKDMe8EQt]{Slowed}</strong>.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p>Special Ranged Moves <strong>suffer -3 Accuracy</strong> versus target(s) 4 or more meters away.</p></li><li><p><strong>Rock-Type and Ground-Type creatures heal a Tick of Hit Points at the end of their turn.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 1800000,
+      "name": "Fog",
+      "type": "text",
+      "_id": "Bx9kAIdxsDdKWl09",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[.a6wZkR8rJNlKHrFe caption=false]</p><p></p><p>@Embed[.0GMIk3XYbhKK4xrZ caption=false]</p><p></p><p>@Embed[.6ePgZ3VcQU5qUr65 caption=false]</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 1900000,
+      "name": "Foggy (Tier 1)",
+      "type": "text",
+      "_id": "a6wZkR8rJNlKHrFe",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Bug-Type</strong> gain <strong data-start=\"798\" data-end=\"822\">+2 Damage Base (DB).</strong></p></li><li><p><strong>Creatures being attacked by other creatures gain +1 Evasion for each size the attacker is larger than them. Bug-Type creatures count as 1 size smaller than usual for this calculation.</strong></p></li><li><p><strong>Creatures can only see clearly in a 4m radius from themselves. Every meter beyond that between a creature and another square imposes a -1 penalty to Accuracy Rolls and Perception Checks regarding that square and its occupants. This does not affect Bug- or Psychic-Type creatures and creatures with @UUID[Compendium.ptu.capabilities.vA7vGdfceeDzi5sc]{Blindsense} or detecting senses other than vision.</strong></p></li></ul><blockquote><p>Fog weather effect is not Automated!</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 2000000,
+      "name": "Heavy Fog (Tier 2)",
+      "type": "text",
+      "_id": "0GMIk3XYbhKK4xrZ",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Bug-Type Attacks</strong> gain <strong data-start=\"798\" data-end=\"822\">+2 Damage Base (DB).</strong></p></li><li><p>Creatures being attacked by other creatures gain +1 Evasion for each size the attacker is larger than them. Bug-Type creatures count as 1 size smaller than usual for this calculation.</p></li><li><p>Creatures can only see clearly in a <strong>2m radius</strong> of themselves. Every meter beyond that between a creature and another square imposes a <strong>-2 penalty to Accuracy Rolls and Perception Checks</strong> regarding that square and its occupants. This does not affect Bug- or Psychic-Type creatures and creatures with @UUID[Compendium.ptu.capabilities.vA7vGdfceeDzi5sc]{Blindsense} or detecting senses other than vision.</p></li><li><p>Bug-Type creatures gain <strong>+10</strong> Physical Damage Reduction.</p></li><li><p><strong>Flanked creatures take +10 bonus damage from all Damaging Attacks. Psychic-Type creatures cannot be Flanked, and Bug-Type creatures are always considered to be Flanking.</strong></p></li><li><p><strong>Bug-Type creatures have the Effect Range of their Moves increased by +2, and receive a +3 bonus to all Combat Maneuver rolls.</strong></p></li><li><p><strong>All Stealth checks made to Hide are rolled as if they were 1 Skill Rank higher. Each additional Rank above Master confers an additional +2 to the roll result.</strong></p></li></ul><blockquote><p>Fog weather effect is not Automated!</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 2100000,
+      "name": "Tule Fog (Tier 3)",
+      "type": "text",
+      "_id": "6ePgZ3VcQU5qUr65",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Bug-Type Attacks</strong> gain <strong data-start=\"798\" data-end=\"822\">+3 Damage Base (DB).</strong></p></li><li><p>Creatures being attacked by other creatures gain +1 Evasion for each size the attacker is larger than them. Bug-Type creatures count as <strong>2 sizes</strong> smaller than usual for this calculation.</p></li><li><p><strong>All creatures are @UUID[Compendium.ptu.effects.g2QutQJutABxFIw6]{Blinded}. Bug- or Psychic-Type creatures and creatures with @UUID[Compendium.ptu.capabilities.vA7vGdfceeDzi5sc]{Blindsense} or other detecting senses other than vision are not Blinded from Tule Fog.</strong></p></li><li><p>Bug-Type creatures gain <strong>+15</strong> Physical Damage Reduction.</p></li><li><p>Flanked creatures take <strong>+15 bonus damage</strong> from all Damaging Attacks. Psychic-Type creatures cannot be Flanked, and Bug-Type creatures are always considered to be Flanking.</p></li><li><p>Bug-Type creatures have the Effect Range of their Moves <strong>increased by +2</strong>, and receive a <strong>+5 bonus to all Combat Maneuver rolls</strong>.</p></li><li><p>All Stealth checks made to Hide are rolled as if they were <strong>2 Skill Ranks higher</strong>. Each additional Rank above Master confers an <strong>additional +3 to the roll result</strong>.</p></li></ul><blockquote><p>Fog weather effect is not Automated!</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 2200000,
+      "name": "Wind",
+      "type": "text",
+      "_id": "mgeqyDD0g79XNU28",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[.CvjwDBLUgtnD8ebr caption=false]</p><p></p><p>@Embed[.HdTyaqw3uARLJjZf caption=false]</p><p></p><p>@Embed[.CrZdaAJwy5UHjurj caption=false]</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 2300000,
+      "name": "Windy (Tier 1)",
+      "type": "text",
+      "_id": "CvjwDBLUgtnD8ebr",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Flying-Type</strong> gain <strong data-start=\"798\" data-end=\"822\">+2 Damage Base (DB).</strong></p></li><li><p><strong>Flying-Type creatures, creatures with the Fly and/or Levitate Movement Capabilities, and creatures with the @UUID[Compendium.ptu.abilities.Item.C6aRawvdZOrPx2xK]{Wind Rider} Ability gain +5 to their Initiative.</strong></p></li><li><p><strong>Moves with the @CompSearch[moves keywords=Wind]{Wind Keyword} gain +1 DB.</strong></p></li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 2400000,
+      "name": "Gale (Tier 2)",
+      "type": "text",
+      "_id": "HdTyaqw3uARLJjZf",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Flying-Type</strong> gain <strong data-start=\"798\" data-end=\"822\">+2 Damage Base (DB).</strong></p></li><li><p>Flying-Type creatures, creatures with the Fly and/or Levitate Movement Capabilities, and creatures with the @UUID[Compendium.ptu.abilities.Item.C6aRawvdZOrPx2xK]{Wind Rider} Ability gain +10 to their Initiative.</p></li><li><p>Moves with the @CompSearch[moves keywords=Wind]{Wind Keyword} gain +1 DB.</p></li><li><p><strong>All creatures with the Fly Movement Capability receive a +3 bonus to that Capability.</strong></p></li><li><p><strong>Flying-Type creatures and creatures with the @UUID[Compendium.ptu.abilities.C6aRawvdZOrPx2xK]{Wind Rider} Ability treat their Flying-Type Moves as having the “Priority” Keyword.</strong></p></li><li><p><strong>When Pushed, all creatures are Pushed an additional X meters (minimum of 0), where X is equal to 3 minus their Weight Class. Additionally, all moves with the “Dash”, “Reckless”, and “Smite” Keywords without the “Push” Keyword gain the “Push” Keyword and receive the following effect: “Target(s) hit by this Move are Pushed 1 meter.”</strong></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 2500000,
+      "name": "Cyclone (Tier 3)",
+      "type": "text",
+      "_id": "CrZdaAJwy5UHjurj",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong data-start=\"754\" data-end=\"792\">Flying-Type</strong> gain <strong data-start=\"798\" data-end=\"822\">+3 Damage Base (DB).</strong></p></li><li><p>Flying-Type creatures, creatures with the Fly and/or Levitate Movement Capabilities, and creatures with the Wind Rider Ability <strong>gain +15 to their Initiative</strong>.</p></li><li><p>Moves with the @CompSearch[moves keywords=Wind]{Wind Keyword} <strong>gain +2 DB</strong>.</p></li><li><p>All creatures with the Fly Movement Capability receive a +2 bonus to that Capability. <strong>Flying-Type creatures and creatures with the Wind Rider Ability gain an additional +3 bonus to their Fly and/or Levitate Capability, if able.</strong></p></li><li><p><strong>The Flying-Type now resists the Types it is normally weak against. Non-Flying Type creatures with the @UUID[Compendium.ptu.abilities.Item.C6aRawvdZOrPx2xK]{Wind Rider} Ability gain +10 Damage Reduction.</strong></p></li><li><p>When Pushed, all creatures are Pushed an additional X meters (minimum of 0), where X is equal to <strong>6 minus their Weight Class</strong>. Additionally, all moves with the “Dash”, “Reckless”, and “Smite” Keywords without the “Push” Keyword gain the “Push” Keyword and receive the following effect: “Target(s) hit by this Move are Pushed 1 meter.”</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 2600000,
+      "name": "New Moon",
+      "type": "text",
+      "_id": "JpLG9CyiU0Uo7pny",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[.6wkggQtDJlMSKDQT caption=false]</p><p></p><p>@Embed[.IbEa7GRGTQS4wjb6 caption=false]</p><p></p><p>@Embed[.JO37oFyHv5GBPjbE caption=false]</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 2700000,
+      "name": "Gloomy (Tier 1)",
+      "type": "text",
+      "_id": "6wkggQtDJlMSKDQT",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong>Ghost and Dark Attacks gain +2 DB.</strong></p></li><li data-start=\"678\" data-end=\"761\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p data-start=\"680\" data-end=\"761\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong data-start=\"680\" data-end=\"700\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Ghost and Dark-Type Moves</strong> gain <strong data-start=\"706\" data-end=\"725\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">+2 Effect Range</strong><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">.</strong></span></p></li><li><p><strong>The Light Level is treated as @UUID[Compendium.ptu.journals.cP772AChmDjr486z.JournalEntryPage.rzEXd4hoGRL4V2AS]{Darkness} for all non-Ghost and Dark-Type creatures.</strong></p></li></ul><blockquote><p>In Foundry you can turn off Global Illumination to activate this, normal light sources such as Flashlights &amp; the Glow Capability still function, and so would things like Darkvision.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 2800000,
+      "name": "Umbra (Tier 2)",
+      "type": "text",
+      "_id": "IbEa7GRGTQS4wjb6",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Ghost and Dark Attacks gain +2 DB.</p></li><li data-start=\"678\" data-end=\"761\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p data-start=\"680\" data-end=\"761\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong data-start=\"680\" data-end=\"700\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Ghost and Dark-Type Moves</strong> gain <strong data-start=\"706\" data-end=\"725\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">+2 Effect Range</strong><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">.</strong></span></p></li><li><p>The Light Level is treated as @UUID[Compendium.ptu.journals.cP772AChmDjr486z.JournalEntryPage.rzEXd4hoGRL4V2AS]{Darkness} for all non-Ghost, Dark, and Fairy-Type creatures.</p></li></ul><blockquote><p>In Foundry you can turn off Global Illumination to activate this, normal light sources such as Flashlights &amp; the Glow Capability still function, and so would things like Darkvision.</p></blockquote><ul><li><p><strong>When a Ghost or Dark-Type creature inflicts a Persistent or Volatile Status Affliction on a target, that target is also Cursed.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>When used by a creature with the Ghost or Dark-Type, all Moves with the @CompSearch[moves keywords=Hazard]{Hazard Keyword} increase their Range by +2, and the number of Hazards they create is increased by 50% (minimum 1).</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>When a creature comes into contact with or is affected by a @CompSearch[moves keywords=Hazard]{Hazard} created by Ghost and Dark-Type creature, that creature loses a Tick of Hit Points, in addition to the Hazard’s normal effects.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 2900000,
+      "name": "Eclipse (Tier 3)",
+      "type": "text",
+      "_id": "JO37oFyHv5GBPjbE",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Ghost and Dark Attacks <strong>gain +3 DB</strong>.</p></li><li><p>The Light Level is treated as @UUID[Compendium.ptu.journals.cP772AChmDjr486z.JournalEntryPage.rzEXd4hoGRL4V2AS]{Darkness} for all non-Ghost and Dark creatures. <strong>Additionally, all Ghost and Dark creatures gain +1 Evasion and have the Effect Range of their Moves increased by +3.</strong></p></li></ul><blockquote><p>In Foundry you can turn off Global Illumination to activate this, normal light sources such as Flashlights &amp; the Glow Capability still function, and so would things like Darkvision.</p></blockquote><ul><li><p>When a Ghost or Dark-Type creature inflicts a Persistent or Volatile Status Affliction on a target, that target is also Cursed. <strong>The target is also @UUID[Compendium.ptu.effects.Item.uxkB2vhF5HGjQAZY]{Suppressed}.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p>When used by a creature with the Ghost or Dark-Type, Moves with the “Hazard” Keyword increase their Range by +2, and the number of Hazards they create is increased by 50% (minimum 1). <strong>Additionally, any @CompSearch[moves keywords=Blessing]{Blessings} created by the Moves or Abilities of a Ghost and Dark-Type creature receive an additional activation.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p>When a creature comes into contact with or is affected by a @CompSearch[moves keywords=Hazard]{Hazard} created by Ghost and Dark-Type creature, that creature loses a Tick of Hit Points <strong>and becomes @UUID[Compendium.ptu.effects.Item.uxkB2vhF5HGjQAZY]{Suppressed}</strong>, alongside the Hazard’s normal effects. <strong>The creator of the Hazard can choose to make the Hazard deal damage as though it were Ghost and Dark-Type, depending on which of these Types the creator of the Hazards is (so a Spiritomb can choose for the Tick to be either Ghost or Dark-Typed). When given a Type, apply Weakness and Resistance for the Hazard's damage dealt and do not apply stats.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3000000,
+      "name": "Acid Rain",
+      "type": "text",
+      "_id": "HbRNv8tVlPEqWEIc",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[.IAEQNRN3dhavHlYn caption=false]</p><p></p><p>@Embed[.gkgZ3BYSGis8Uhxi caption=false]</p><p></p><p>@Embed[.Ituwb8YlUkp5boxz caption=false]</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3100000,
+      "name": "Smoggy (Tier 1)",
+      "type": "text",
+      "_id": "IAEQNRN3dhavHlYn",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong>Poison-Type Attacks gain +2 DB, and gain +1 to their Effect Range.</strong></p></li><li><p><strong>All non-Poison and Steel-Type creatures receive a -2 Penalty to their Save Rolls.</strong></p></li><li data-start=\"949\" data-end=\"1083\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p data-start=\"951\" data-end=\"1083\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><strong data-start=\"1151\" data-end=\"1197\">All non-Poison and Steel-Type </strong><span style=\"font-family:Signika, sans-serif\">Creature <strong>non-Flying</strong> and <strong>non-Levitating</strong> Pokmon cannot declare Priority or Interrupt Moves outside their own Initiatives. In addition, all Jumping Capabilities of creatures touching the ground are reduced by 2, to a minimum of 0.</span></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3200000,
+      "name": "Choking Cloud (Tier 2)",
+      "type": "text",
+      "_id": "gkgZ3BYSGis8Uhxi",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Poison-Type Attacks gain +2 DB, and gain +1 to their Effect Range.</p></li><li><p><strong data-start=\"1151\" data-end=\"1197\">All non-Poison and Steel-Type</strong> creatures receive a -2 Penalty to their Save Rolls.</p></li><li data-start=\"949\" data-end=\"1083\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p data-start=\"951\" data-end=\"1083\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><strong data-start=\"1151\" data-end=\"1197\">All non-Poison and Steel-Type </strong><span style=\"font-family:Signika, sans-serif\">Creature <strong>non-Flying</strong> and <strong>non-Levitating</strong> Pokmon cannot declare Priority or Interrupt Moves outside their own Initiatives. In addition, all Jumping Capabilities of creatures touching the ground are reduced by 2, to a minimum of 0.</span></p></li><li><p><strong>All non-Poison and Steel-Type creatures lose a Tick of Hit Points at the end of their turn.</strong></p></li></ul><blockquote><p>Drag @UUID[Compendium.ptu.effects.XbtFo6c8W2cEt7U8]{Condition: Choking Cloud} on any non-Poison and Steel type to automate this effect. Adding to global weather does not work.</p></blockquote><ul><li><p><strong>While a creature is afflicted with @UUID[Compendium.ptu.effects.Item.299X6pActAV8ITz7]{Poisoned} or @UUID[Compendium.ptu.effects.Item.39Ty93ddaWcIhagZ]{Badly Poisoned}, they are @UUID[Compendium.ptu.effects.wqzPWKMbwvOWLVoI]{Vulnerable}.</strong></p></li></ul><blockquote><p>Drag @UUID[Compendium.ptu.effects.XbtFo6c8W2cEt7U8]{Condition: Choking Cloud} on any non-Poison and Steel type to automate this effect. Adding to global weather does not work.</p></blockquote><ul><li><p><strong>When a creature takes a Critical Hit from a @CompSearch[moves keywords=Slice]{Move with the “Slice” Keyword}, they are @UUID[Compendium.ptu.effects.Item.299X6pActAV8ITz7]{Poisoned}.</strong></p></li></ul><blockquote><p>This effect is only partially Automated!</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3300000,
+      "name": "Acid Storm (Tier 3)",
+      "type": "text",
+      "_id": "Ituwb8YlUkp5boxz",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Poison-Type Attacks <strong>gain +3 DB</strong>, and <strong>gain +2 to their Effect Range</strong>.</p></li><li><p><strong>All non-Poison Type creatures receive a -4 Penalty to their Save Rolls</strong>.</p></li><li data-start=\"949\" data-end=\"1083\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p data-start=\"951\" data-end=\"1083\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><strong data-start=\"1151\" data-end=\"1197\">All non-Poison and Steel-Type </strong><span style=\"font-family:Signika, sans-serif\">Creature <strong>non-Flying</strong> and <strong>non-Levitating</strong> Pokmon cannot declare Priority or Interrupt Moves outside their own Initiatives. In addition, all Jumping Capabilities of creatures touching the ground are reduced by 2, to a minimum of 0.</span></p></li><li><p><strong>All non-Poison Type creatures lose a Tick of Hit Points, and Poison-Type creatures gain a Tick of Temporary Hit Points, at the end of their turn.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p>While a creature is afflicted with @UUID[Compendium.ptu.effects.Item.299X6pActAV8ITz7]{Poisoned} or @UUID[Compendium.ptu.effects.Item.39Ty93ddaWcIhagZ]{Badly Poisoned}, they are @UUID[Compendium.ptu.effects.wqzPWKMbwvOWLVoI]{Vulnerable} <strong>and have a -5 penalty to both Physical and Special Damage Reduction.</strong></p></li></ul><blockquote><p>Only the Damage Reduction part of this effect is automated!</p></blockquote><ul><li><p>When a creature takes a Critical Hit from a @CompSearch[moves keywords=Slice]{Move with the “Slice” Keyword}, they are <strong>@UUID[Compendium.ptu.effects.Item.39Ty93ddaWcIhagZ]{Badly Poisoned}.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3400000,
+      "name": "Shadow Sky",
+      "type": "text",
+      "_id": "ax9LfhLrEu4lmlew",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<blockquote><p>These are weathers to be used with the Nuclear Type. If you aren't using Nuclear Type in your campaign, these weathers become unavailable.</p></blockquote><p>@Embed[.57kFkOqy9xY60WP8 caption=false]</p><p></p><p>@Embed[.o2sGLH6NV9dXHcfT caption=false]</p><p></p><p>@Embed[.6ykh6wKs7S5DJlXw caption=false]</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3500000,
+      "name": "Shady (Tier 1)",
+      "type": "text",
+      "_id": "57kFkOqy9xY60WP8",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p><strong>Shadow-Type Attacks gain +2 DB.</strong></p></li><li><p><strong>The DC for all Hyper Mode Saves increases by +2.</strong></p></li><li style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Shadow-Type creatures gain +5 Damage Reduction against Super Effective damage.</strong></span></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3600000,
+      "name": "Enshrouded (Tier 2)",
+      "type": "text",
+      "_id": "o2sGLH6NV9dXHcfT",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Shadow-Type Attacks gain +2 DB.</p></li><li><p>The DC for all Hyper Mode Saves increases by +2.</p></li><li><p><strong>All non-Shadow-Type creatures lose a Tick of Hit Points at the end of their turn.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>Shadow-Type creatures gain +10 Damage Reduction against Super Effective damage.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>Once per Scene, when a Shadow-Type creature gains at least one Combat Stage, they may add +1 Combat Stage to any one of the Stats affected.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3700000,
+      "name": "Baleful Brume (Tier 3)",
+      "type": "text",
+      "_id": "6ykh6wKs7S5DJlXw",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Shadow-Type Attacks gain +3 DB.</p></li><li><p><strong>Shadow-Type creatures cannot exit Hyper Mode.</strong></p></li><li><p>All non-Shadow-Type creatures lose a Tick of Hit Points at the end of their turn, and all creatures are Vulnerable.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p>Shadow-Type creatures gain +5 Damage Reduction against Super Effective damage, <strong>and non-Shadow-Type creatures take +5 bonus damage when they take Super Effective damage and +5 bonus damage when damaged by a Critical Hit.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>Twice per Scene</strong>, when a Shadow-Type creature gains at least one Combat Stage, they may add +1 Combat Stage to any one of the Stats affected. <strong>XD-Series Shadow Pokemon may instead do this At-Will.</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3800000,
+      "name": "Fallout",
+      "type": "text",
+      "_id": "SakJWjickDMWB80r",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<blockquote><p>These are weathers to be used with the Nuclear Type. If you aren't using Nuclear Type in your campaign, these weathers become unavailable.</p></blockquote><p>@Embed[.2sJWuEyR9S47v7bf caption=false]</p><p></p><p>@Embed[.KPTl4Ok92yhWblt7 caption=false]</p><p></p><p>@Embed[.km9RudFAY1778m0q caption=false]</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3900000,
+      "name": "Glowy (Tier 1)",
+      "type": "text",
+      "_id": "2sJWuEyR9S47v7bf",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Nuclear-Type Attacks gain +2 DB.</strong></span></p></li><li><p><strong>Nuclear-Types gain +1 to their Movement Capabilities, and their Initiative is increased by +5.</strong></p></li><li><p><strong>Non-Nuclear-Type creatures have one of their Abilities randomly disabled.</strong></p><p></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 4000000,
+      "name": "Radshower (Tier 2)",
+      "type": "text",
+      "_id": "KPTl4Ok92yhWblt7",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Nuclear-Type Attacks gain +2 DB.</strong></span></p></li><li><p>Nuclear-Types gain <strong>+2</strong> to their Movement Capabilities, and their Initiative is increased by <strong>+10</strong>.</p></li><li><p>Non-Nuclear-Type creatures have one of their Abilities randomly disabled.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>All non-Nuclear- and Steel-Type creatures lose a Tick of Hit Points at the end of their turn</strong></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p><strong>All non-Nuclear- and Steel-Type creatures take +10 bonus damage from all attacks.</strong></p></li><li><p><strong>Nuclear-Type Moves and Physical Steel-Type Moves now inflict @UUID[Compendium.ptu.effects.xE6uIFWZoYXAZQxA]{Flinch} on 19+. If the Move already Flinches, the Effect Range for Flinches increases by 2.</strong></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 4100000,
+      "name": "Neutrino Superabundance (Tier 3)",
+      "type": "text",
+      "_id": "km9RudFAY1778m0q",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Nuclear-Type Attacks gain +3 DB.</strong></span></p></li><li><p>Nuclear-Types gain <strong>+3</strong> to their Movement Capabilities, and their Initiative is increased by <strong>+15</strong>.</p></li><li><p>Non-Nuclear-Type creatures have <strong>two</strong> of their Abilities randomly disabled.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p>All non-Nuclear- and Steel-Type creatures lose one Tick of Hit Points at the end of their turn.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul><li><p>All <strong>non-Nuclear-Type</strong> creatures take <strong>+15</strong> bonus damage from all attacks.</p></li><li><p>Nuclear-Type Moves and Physical Steel-Type Moves now<strong> </strong>inflict @UUID[Compendium.ptu.effects.xE6uIFWZoYXAZQxA]{Flinch} on <strong>17+</strong>. If the Move already Flinches, the Effect Range for Flinches increases by <strong>4.</strong></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3350000,
+      "name": "Psychether",
+      "type": "text",
+      "_id": "UZWQXKfKboYhN2fC",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.mFjcY7LKwDJZYpuJ caption=false]<br /><br />@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.Xl0W6SFij0nI51kv caption=false]<br /><br />@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.J3DYoVOvHfwuCk8q caption=false]</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3375000,
+      "name": "Wierd (Tier 1)",
+      "type": "text",
+      "_id": "mFjcY7LKwDJZYpuJ",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul data-start=\"949\" data-end=\"1424\"><li data-start=\"949\" data-end=\"1083\"><p data-start=\"951\" data-end=\"1083\"><strong data-start=\"1086\" data-end=\"1130\">Psychic, Dragon, and Fighting-Type Moves</strong> gain <strong data-start=\"1136\" data-end=\"1145\">+2 DB</strong>.</p></li><li data-start=\"1149\" data-end=\"1351\"><p data-start=\"1151\" data-end=\"1257\"><strong data-start=\"1151\" data-end=\"1197\">Psychic, Dragon, and Fighting-Type Creature</strong> gain <strong data-start=\"1203\" data-end=\"1217\">Levitate 2</strong> if they do not already have Levitate.</p><ul data-start=\"1260\" data-end=\"1351\"><li data-start=\"1260\" data-end=\"1351\"><p data-start=\"1262\" data-end=\"1351\">If they already possess <strong data-start=\"1286\" data-end=\"1298\">Levitate</strong> or <strong data-start=\"1302\" data-end=\"1314\">Teleport</strong>, increase that movement by <strong data-start=\"1342\" data-end=\"1348\">+2</strong>.</p></li></ul></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"949\" data-end=\"1424\"><li data-start=\"1352\" data-end=\"1424\"><p data-start=\"1354\" data-end=\"1424\"><strong data-start=\"1354\" data-end=\"1378\">Psychic-Type </strong><strong data-start=\"1151\" data-end=\"1197\">Creature</strong> gain <strong data-start=\"1384\" data-end=\"1402\">+5 Flat Damage</strong> to all their Moves.</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3387500,
+      "name": "Mindstorm (Tier 2)",
+      "type": "text",
+      "_id": "Xl0W6SFij0nI51kv",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul data-start=\"1460\" data-end=\"1969\"><li data-start=\"1084\" data-end=\"1148\"><p data-start=\"1086\" data-end=\"1148\"><strong data-start=\"1086\" data-end=\"1130\">Psychic, Dragon, and Fighting-Type Moves</strong> gain <strong data-start=\"1136\" data-end=\"1145\">+2 DB</strong>.</p></li><li data-start=\"949\" data-end=\"1083\"><p data-start=\"951\" data-end=\"1083\">Creature without <strong data-start=\"967\" data-end=\"979\">Levitate</strong> or <strong data-start=\"983\" data-end=\"995\">Teleport</strong> cannot declare <strong data-start=\"1011\" data-end=\"1029\">Priority Moves</strong> outside of their Initiative.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"1460\" data-end=\"1969\"><li data-start=\"1149\" data-end=\"1351\"><p data-start=\"1151\" data-end=\"1257\"><strong data-start=\"1151\" data-end=\"1197\">Psychic, Dragon, and Fighting-Type Creature</strong> gain <strong data-start=\"1203\" data-end=\"1217\">Levitate 2</strong> if they do not already have Levitate.</p><ul data-start=\"1260\" data-end=\"1351\"><li data-start=\"1260\" data-end=\"1351\"><p data-start=\"1262\" data-end=\"1351\">If they already possess <strong data-start=\"1286\" data-end=\"1298\">Levitate</strong> or <strong data-start=\"1302\" data-end=\"1314\">Teleport</strong>, increase that movement by <strong data-start=\"1342\" data-end=\"1348\">+2</strong>.</p></li></ul><p></p></li><li data-start=\"1513\" data-end=\"1575\"><p data-start=\"1515\" data-end=\"1575\"><strong data-start=\"1515\" data-end=\"1539\">Psychic-Type Creature</strong> instead gain <strong data-start=\"1553\" data-end=\"1572\">+10 Flat Damage</strong>.</p></li></ul><ul data-start=\"1460\" data-end=\"1969\"><li data-start=\"2353\" data-end=\"2478\"><p data-start=\"2355\" data-end=\"2478\">Any <strong data-start=\"2359\" data-end=\"2411\">non-Psychic, non-Dragon, or non-Fighting Creature</strong> that is <strong data-start=\"2420\" data-end=\"2432\">Confused</strong> loses <strong data-start=\"2439\" data-end=\"2464\">1 Ticks of Hit Points</strong> each round.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"1460\" data-end=\"1969\"><li data-start=\"1822\" data-end=\"1969\"><p data-start=\"1824\" data-end=\"1882\"><strong data-start=\"1824\" data-end=\"1846\">Psychic-Type Moves</strong> may inflict <strong data-start=\"1859\" data-end=\"1879\">Confusion on 19+</strong>.</p><ul data-start=\"1885\" data-end=\"1969\"><li data-start=\"1885\" data-end=\"1969\"><p data-start=\"1887\" data-end=\"1969\">If the Move already inflicts Confusion, the Effect Range is increased by <strong data-start=\"1960\" data-end=\"1966\">+2</strong>.</p></li></ul><p></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3393750,
+      "name": "Astral Dominion (Tier 3)",
+      "type": "text",
+      "_id": "J3DYoVOvHfwuCk8q",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul data-start=\"2011\" data-end=\"2633\"><li data-start=\"2011\" data-end=\"2090\"><p data-start=\"2013\" data-end=\"2090\"><strong data-start=\"1086\" data-end=\"1130\">Psychic, Dragon, and Fighting-Type Moves</strong> gain <strong data-start=\"1136\" data-end=\"1145\">+2 DB</strong>.</p></li><li data-start=\"949\" data-end=\"1083\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p data-start=\"951\" data-end=\"1083\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><strong data-start=\"1151\" data-end=\"1197\">Creature</strong><span style=\"font-family:Signika, sans-serif\"> without <strong data-start=\"967\" data-end=\"979\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Levitate</strong> or <strong data-start=\"983\" data-end=\"995\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Teleport</strong> cannot declare <strong data-start=\"1011\" data-end=\"1029\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Priority Moves</strong> outside of their Initiative.</span></p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"2011\" data-end=\"2633\"><li data-start=\"1149\" data-end=\"1351\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p data-start=\"1151\" data-end=\"1257\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong data-start=\"1151\" data-end=\"1197\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Psychic, Dragon, and Fighting-Type </strong></span><strong data-start=\"1151\" data-end=\"1197\">Creature</strong><span style=\"font-family:Signika, sans-serif\"> gain <strong data-start=\"1203\" data-end=\"1217\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Levitate 3</strong> if they do not already have Levitate.</span></p><ul data-start=\"1260\" data-end=\"1351\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px;padding:0px 0px 0px 1.5em\"><li data-start=\"1260\" data-end=\"1351\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p data-start=\"1262\" data-end=\"1351\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\">If they already possess <strong data-start=\"1286\" data-end=\"1298\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Levitate</strong> or <strong data-start=\"1302\" data-end=\"1314\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Teleport</strong>, increase that movement by <strong data-start=\"1342\" data-end=\"1348\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">+3</strong>.</span></p></li></ul></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"2011\" data-end=\"2633\"><li data-start=\"1513\" data-end=\"1575\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p data-start=\"1515\" data-end=\"1575\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong data-start=\"1515\" data-end=\"1539\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Psychic-Type </strong></span><strong data-start=\"1151\" data-end=\"1197\">Creature</strong><span style=\"font-family:Signika, sans-serif\"> instead gain <strong data-start=\"1553\" data-end=\"1572\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">+10 Flat Damage</strong>.</span></p></li></ul><ul data-start=\"2011\" data-end=\"2633\"><li data-start=\"2353\" data-end=\"2478\"><p data-start=\"2355\" data-end=\"2478\">Any <strong data-start=\"2359\" data-end=\"2411\">non-Psychic, non-Dragon, or non-Fighting </strong><strong data-start=\"1151\" data-end=\"1197\">Creature</strong> that is <strong data-start=\"2420\" data-end=\"2432\">Confused</strong> loses <strong data-start=\"2439\" data-end=\"2464\">1 Ticks of Hit Points</strong> each round.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"2011\" data-end=\"2633\"><li data-start=\"2479\" data-end=\"2633\"><p data-start=\"2481\" data-end=\"2553\"><strong data-start=\"2481\" data-end=\"2505\">Psychic-Type </strong><strong data-start=\"1151\" data-end=\"1197\">Creature</strong> ignore all immunities to Psychic-Type damage.</p><ul data-start=\"2556\" data-end=\"2633\"><li data-start=\"2556\" data-end=\"2633\"><p data-start=\"2558\" data-end=\"2633\">If damage would be Neutral, it is instead treated as <strong data-start=\"2611\" data-end=\"2630\">Super Effective</strong>. <span style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;color:rgb(25, 24, 19);font-family:Signika, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:left;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgb(245, 245, 245);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">(if a Move is Resisted, it is now Neutral).</span></p></li></ul></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3396875,
+      "name": "Florelux",
+      "type": "text",
+      "_id": "JVufBdf93caW7Ygi",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.ToZyfLZsQdOGDl1x caption=false]<br /><br />@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.PJaNjrNvJL9pseJU caption=false]<br /><br />@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.fgNdwup2crAIPl4W caption=false]</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3398438,
+      "name": "Verdant (Tier 1)",
+      "type": "text",
+      "_id": "ToZyfLZsQdOGDl1x",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul data-start=\"943\" data-end=\"1244\"><li data-start=\"943\" data-end=\"1025\"><p data-start=\"945\" data-end=\"1025\"><strong data-start=\"945\" data-end=\"965\">Grass-Type Moves</strong> gain <strong data-start=\"971\" data-end=\"980\">+2 DB</strong>.</p></li><li data-start=\"1026\" data-end=\"1151\"><p data-start=\"1028\" data-end=\"1151\"><strong data-start=\"945\" data-end=\"965\">Grass-Type Creature</strong> standing on the ground recover <strong data-start=\"1084\" data-end=\"1122\">1/10th of their Maximum Hit Points</strong> at the start of each turn.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"943\" data-end=\"1244\"><li data-start=\"1152\" data-end=\"1244\"><p data-start=\"1154\" data-end=\"1244\"><strong data-start=\"945\" data-end=\"965\">Grass-Type Creature</strong> gain <strong data-start=\"1194\" data-end=\"1241\">+5 Damage Reduction against Special Attacks</strong>.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3399219,
+      "name": "Overgrowth (Tier 2)",
+      "type": "text",
+      "_id": "PJaNjrNvJL9pseJU",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul data-start=\"943\" data-end=\"1244\"><li data-start=\"943\" data-end=\"1025\"><p data-start=\"945\" data-end=\"1025\"><strong data-start=\"945\" data-end=\"965\">Grass-Type Moves</strong> gain <strong data-start=\"971\" data-end=\"980\">+2 DB</strong>.</p></li><li data-start=\"1152\" data-end=\"1244\"><p data-start=\"1154\" data-end=\"1244\"><strong data-start=\"945\" data-end=\"965\">Grass-Type Creature</strong><strong data-start=\"1179\" data-end=\"1188\">s</strong> gain <strong data-start=\"1194\" data-end=\"1241\">+5 Damage Reduction against Special Attacks</strong>.</p></li><li data-start=\"1426\" data-end=\"1566\"><p data-start=\"1428\" data-end=\"1566\"><strong data-start=\"945\" data-end=\"965\">Grass-Type Creature</strong> recover <strong data-start=\"1536\" data-end=\"1553\">3/10th Max HP</strong> at the start of each turn. Every Creature recover <strong data-start=\"1536\" data-end=\"1553\">1/10th Max HP</strong> at the start of each turn.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"943\" data-end=\"1244\"><li data-start=\"1660\" data-end=\"1797\"><p data-start=\"1662\" data-end=\"1797\"><strong data-start=\"1662\" data-end=\"1682\">Grass-Type Moves</strong> may now inflict <strong data-start=\"1699\" data-end=\"1716\">Slowed and Seeded on 18+</strong>. If the Move already inflicts Slowed or Seeded, the Effect Range is increased by <strong data-start=\"1788\" data-end=\"1794\">+2</strong>.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"943\" data-end=\"1244\"><li data-start=\"1660\" data-end=\"1797\"><p>Creature affected by <strong data-start=\"987\" data-end=\"997\">Seeded</strong> lose <strong data-start=\"1003\" data-end=\"1039\">1 additional Ticks of Hit Points</strong> at the end of their turn</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3399610,
+      "name": "Wild Sylvan (Tier 3)",
+      "type": "text",
+      "_id": "fgNdwup2crAIPl4W",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul data-start=\"943\" data-end=\"1244\"><li data-start=\"943\" data-end=\"1025\"><p data-start=\"945\" data-end=\"1025\"><strong data-start=\"945\" data-end=\"965\">Grass-Type Moves</strong> gain <strong data-start=\"971\" data-end=\"980\">+3 DB</strong>.</p></li><li data-start=\"1152\" data-end=\"1244\"><p data-start=\"1154\" data-end=\"1244\">Grounded Creature of type <strong data-start=\"1179\" data-end=\"1188\">Grass</strong> gain <strong data-start=\"1194\" data-end=\"1241\">+10 Damage Reduction against Special Attacks</strong>.</p></li><li data-start=\"1336\" data-end=\"1425\"><p data-start=\"1338\" data-end=\"1425\">Grass-Type Moves gain an additional <strong data-start=\"1374\" data-end=\"1392\">+10 Flat Damage</strong>.</p></li><li data-start=\"1426\" data-end=\"1566\"><p data-start=\"1428\" data-end=\"1566\"><strong data-start=\"1505\" data-end=\"1527\">Grass-Type </strong><strong>Creature</strong> recover <strong data-start=\"1536\" data-end=\"1553\">3/10th Max HP</strong> each turn. Every Creature recover <strong data-start=\"1536\" data-end=\"1553\">1/10th Max HP</strong> at the start of each turn.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"943\" data-end=\"1244\"><li data-start=\"1660\" data-end=\"1797\"><p data-start=\"1662\" data-end=\"1797\"><strong data-start=\"1662\" data-end=\"1682\">Grass-Type Moves</strong> may now inflict <strong data-start=\"1699\" data-end=\"1716\">Slowed and Seeded on 18+</strong>. If the Move already inflicts Slowed or Seeded, the Effect Range is increased by <strong data-start=\"1788\" data-end=\"1794\">+2</strong>.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"943\" data-end=\"1244\"><li data-start=\"1660\" data-end=\"1797\"><p>Creature affected by <strong data-start=\"987\" data-end=\"997\">Seeded</strong> lose <strong data-start=\"1003\" data-end=\"1039\">2 additional Ticks of Hit Points</strong> at the end of their turn.</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"943\" data-end=\"1244\"><li data-start=\"1660\" data-end=\"1797\"><p>Grass hazards dominate the field:</p><ul data-start=\"2247\" data-end=\"2473\"><li data-start=\"2247\" data-end=\"2339\"><p data-start=\"2249\" data-end=\"2339\">All existing Hazards (Spikes, Toxic Spikes, Stealth Rock) are treated as <strong data-start=\"2322\" data-end=\"2336\">Grass-Type</strong>.</p></li></ul></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote><ul data-start=\"943\" data-end=\"1244\"><li><p>Grass-Type Moves ignore <strong data-start=\"2500\" data-end=\"2526\">one step of Resistance</strong> (treated as Neutral if they would be Resisted).</p></li></ul><blockquote><p>This part of the effect is not Automated!</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3399805,
+      "name": "Electric Static",
+      "type": "text",
+      "_id": "swyXBGcdECpxbFCM",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.Ei1h7xDthEnMbaxN caption=false]<br /><br />@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.zRX1MO9OfGqJcw0F caption=false]<br /><br />@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.n3RxEATkg7YWT9Yj caption=false]</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3399903,
+      "name": "Static Cloud (Tier 1)",
+      "type": "text",
+      "_id": "Ei1h7xDthEnMbaxN",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p data-start=\"550\" data-end=\"607\"><strong data-start=\"550\" data-end=\"575\">Steel and Electric-Type Attacks</strong> gain <strong data-start=\"581\" data-end=\"604\">+2 Damage Base (DB)</strong>.</p></li><li><p data-start=\"610\" data-end=\"699\"><strong data-start=\"610\" data-end=\"638\">All Pokémon and Trainers</strong> touching the ground are <strong data-start=\"663\" data-end=\"696\">immune to the Sleep condition</strong>.</p></li><li><p data-start=\"702\" data-end=\"781\"><strong data-start=\"702\" data-end=\"751\">Flying-Type Pokémon and Pokémon with Levitate</strong> do not gain these benefits.</p><p></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3399952,
+      "name": "Overcharged Cloud (Tier 2)",
+      "type": "text",
+      "_id": "zRX1MO9OfGqJcw0F",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p data-start=\"505\" data-end=\"562\"><strong data-start=\"505\" data-end=\"530\">Steel and Electric-Type Attacks</strong> gain <strong data-start=\"536\" data-end=\"559\">+2 Damage Base (DB)</strong>.</p></li><li><p data-start=\"565\" data-end=\"692\"><strong data-start=\"565\" data-end=\"593\">All Pokémon and Trainers</strong> touching the ground are <strong data-start=\"618\" data-end=\"637\">immune to Sleep</strong> and gain <strong data-start=\"647\" data-end=\"665\">+1 to Accuracy</strong> on all <em data-start=\"673\" data-end=\"683\">Electric</em> Moves.</p></li><li><p><strong data-start=\"1048\" data-end=\"1070\">Steel-Type Pokémon</strong> gain <strong data-start=\"1076\" data-end=\"1107\">+15 Special Damage Reduction</strong> (magnetic shielding),<span style=\"font-family:Signika, sans-serif\">Whenever a </span><strong>Steel-Type</strong><span style=\"font-family:Signika, sans-serif\"> creature under the Veil static is hit by a </span><strong>Melee Move</strong><span style=\"font-family:Signika, sans-serif\">, the attacker takes </span><strong>1 Tick of Hit Points</strong><span style=\"font-family:Signika, sans-serif\">, </span><strong>This effect is considered to be an Electric-Type Melee attack originating from the creature’s ; apply Weakness, Resistance, and applicable Abilities.</strong></p></li><li><p data-start=\"695\" data-end=\"833\"><strong data-start=\"695\" data-end=\"734\">All non-Electric creatures</strong> take <strong data-start=\"740\" data-end=\"764\">1 Tick of Hit Points</strong> at the end of their turn adjacent creature (representing constant static discharge).</p></li><li><p data-start=\"836\" data-end=\"977\"><strong data-start=\"836\" data-end=\"870\">Flying move </strong>feel air distortion ( –1 to Accuracy for ranged moves), If it is Electric-type, the harmful effect is canceled out.</p></li><li><p data-start=\"1662\" data-end=\"1797\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong data-start=\"1662\" data-end=\"1682\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Electric-Type Moves</strong> may now inflict <strong data-start=\"1699\" data-end=\"1716\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Paralyse on 18+</strong>. If the Move already inflicts Paralyse, the Effect Range is increased by <strong data-start=\"1788\" data-end=\"1794\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">+2</strong>.</span></p></li><li><p data-start=\"980\" data-end=\"1045\"><strong data-start=\"980\" data-end=\"998\">Electric Moves</strong> have their<strong data-start=\"1010\" data-end=\"1043\"> Range of up to increased by +2.</strong></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3399976,
+      "name": "Magnetic Maelstrom (Tier 3)",
+      "type": "text",
+      "_id": "n3RxEATkg7YWT9Yj",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p data-start=\"729\" data-end=\"806\"><strong data-start=\"729\" data-end=\"754\">Steel and Electric-Type Attacks</strong> gain <strong data-start=\"760\" data-end=\"783\">+3 Damage Base (DB)</strong> and <strong data-start=\"788\" data-end=\"803\">+1 Accuracy</strong>.</p></li><li><p data-start=\"809\" data-end=\"929\"><strong data-start=\"809\" data-end=\"840\">All Electric-Type Creatures</strong> gain <strong data-start=\"846\" data-end=\"860\">+2 Evasion</strong> and <strong data-start=\"865\" data-end=\"888\">+10 Special Defense</strong> as their auras magnetically stabilize.</p></li><li><p data-start=\"932\" data-end=\"1069\"><strong data-start=\"932\" data-end=\"970\">Non-Electric and Non-Steel Pokémon</strong> take <strong data-start=\"976\" data-end=\"1001\">2 Ticks of Hit Points</strong> at the end of each round, representing massive ambient discharge.</p></li><li><p><strong>Electric-Type</strong> move have Keyword \" <strong>Smite</strong> \".</p></li><li><p data-start=\"1072\" data-end=\"1180\"><strong data-start=\"1072\" data-end=\"1094\">Steel-Type Pokémon</strong> instead take <strong data-start=\"1108\" data-end=\"1128\">1 Tick of Damage</strong>, but gain <strong data-start=\"1139\" data-end=\"1162\">+20 Damage Reduction</strong> on all sources. <span style=\"font-family:Signika, sans-serif\">Whenever a </span><strong>Steel-Type</strong><span style=\"font-family:Signika, sans-serif\"> creature under the Veil static is hit by a </span><strong>Melee Move</strong><span style=\"font-family:Signika, sans-serif\">, the attacker takes </span><strong>2 Tick of Hit Points</strong><span style=\"font-family:Signika, sans-serif\">, </span><strong>This effect is considered to be an Electric-Type Melee attack originating from the creature’s ; apply Weakness, Resistance, and applicable Abilities.</strong></p></li><li><p data-start=\"1183\" data-end=\"1293\"><strong data-start=\"1183\" data-end=\"1237\">All Flying-Type lose Levitation</strong> for the duration (gravity pulses distort their lift), If it is Electric-type, the harmful effect is canceled out.</p></li><li><p data-start=\"1296\" data-end=\"1400\"><strong data-start=\"1296\" data-end=\"1316\">All Ranged Moves</strong> (Physical or Special) suffer <strong data-start=\"1346\" data-end=\"1361\">–2 Accuracy</strong> due to electromagnetic interference.</p></li><li><p>At the beginning of each round, if a Pokémon performs an <strong data-start=\"1494\" data-end=\"1534\">Electric-Type Move that deals damage</strong> on its next turn, it may <strong data-start=\"1562\" data-end=\"1609\">add its Damage Dice Roll an additional time</strong> to the total damage (as if affected by <em data-start=\"1649\" data-end=\"1657\">Charge</em>). If the user has already benefited from <em data-start=\"1701\" data-end=\"1709\">Charge</em>, it instead gains <strong data-start=\"1728\" data-end=\"1755\">+10 to the final damage</strong> after all modifiers.</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3399988,
+      "name": "Luminveil",
+      "type": "text",
+      "_id": "OIUDwhOnmxPeMrEm",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.hDf7x6oKR8i2zCLZ caption=false]<br /><br />@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.ggLxcPYOft6HT8vm caption=false]<br /><br />@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.oC5NiqFd1xKXVPOP caption=false]</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3399994,
+      "name": "Enchanted Mist (Tier 1)",
+      "type": "text",
+      "_id": "hDf7x6oKR8i2zCLZ",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p data-start=\"550\" data-end=\"607\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong data-start=\"550\" data-end=\"575\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Fairy-Type and Normal-Type Attacks</strong> gain <strong data-start=\"581\" data-end=\"604\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">+2 Damage Base (DB)</strong>.</span></p></li><li><p data-start=\"550\" data-end=\"607\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><strong data-start=\"761\" data-end=\"809\">All Pokémon and Trainers touching the ground</strong> ignore the <strong data-start=\"821\" data-end=\"835\">first turn</strong> of all <strong data-start=\"843\" data-end=\"865\">Status Afflictions</strong> (Burn, Poison, Paralysis, Sleep, etc.).</p></li><li><p data-start=\"910\" data-end=\"1024\"><strong data-start=\"910\" data-end=\"933\">Dragon-Type Attacks</strong> targeting or originating from grounded creatures take a <strong data-start=\"990\" data-end=\"1022\">–10 Penalty to Damage Rolls.</strong></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3399997,
+      "name": "Luminous Veil (Tier 2)",
+      "type": "text",
+      "_id": "ggLxcPYOft6HT8vm",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p data-start=\"587\" data-end=\"677\"><strong data-start=\"587\" data-end=\"625\">Fairy-Type and Normal-Type Attacks</strong> gain <strong data-start=\"631\" data-end=\"654\">+2 Damage Base (DB)</strong>, and<strong data-start=\"631\" data-end=\"654\"> </strong><span style=\"font-family:Signika, sans-serif\"><strong>Dark-Type Attacks</strong> have their DB decreased by 2.</span><strong data-start=\"659\" data-end=\"675\">.</strong></p></li><li data-start=\"678\" data-end=\"761\"><p data-start=\"680\" data-end=\"761\"><strong data-start=\"680\" data-end=\"700\">Fairy-Type Moves</strong> gain <strong data-start=\"706\" data-end=\"725\">+2 Effect Range </strong>+1 <strong>Accuracy.</strong></p></li><li data-start=\"762\" data-end=\"888\"><p data-start=\"764\" data-end=\"888\"><strong data-start=\"764\" data-end=\"789\">Normal-Type Creatures</strong> gain <strong data-start=\"795\" data-end=\"816\">+2 to Save Checks</strong>, Whenever a <strong data-start=\"1652\" data-end=\"1667\">Normal-Type</strong> creature under the Veil is hit by a <strong data-start=\"1704\" data-end=\"1722\">Special Attack</strong>, the attacker takes <strong data-start=\"1745\" data-end=\"1769\">1 Tick of Hit Points</strong> as reflective feedback damage <em data-start=\"1800\" data-end=\"1852\">(representing the mist’s backlash of pure energy).</em></p></li><li data-start=\"889\" data-end=\"1049\"><p data-start=\"891\" data-end=\"1049\"><strong data-start=\"891\" data-end=\"939\">All Pokémon and Trainers touching the ground</strong> ignore the <strong data-start=\"951\" data-end=\"968\">first turns</strong> of any <strong data-start=\"976\" data-end=\"997\">Status Affliction</strong> <em data-start=\"998\" data-end=\"1046\">(Burn, Poison, Paralysis, Sleep, Freeze, etc.)</em>.</p></li><li data-start=\"1050\" data-end=\"1166\"><p data-start=\"1052\" data-end=\"1166\"><strong data-start=\"1052\" data-end=\"1075\">Dragon-Type Attacks</strong> targeting or originating from grounded creatures take a <strong data-start=\"1132\" data-end=\"1147\">–10 Penalty</strong> to Damage Rolls.</p></li><li data-start=\"1232\" data-end=\"1402\"><p data-start=\"1234\" data-end=\"1402\"><strong data-start=\"1234\" data-end=\"1268\">At the beginning of each round</strong>, grounded creatures <strong data-start=\"1289\" data-end=\"1321\">recover 1 Tick of Hit Points</strong> if they are <strong data-start=\"1334\" data-end=\"1348\">Fairy-Type</strong> or <strong data-start=\"1352\" data-end=\"1367\">Normal-Type creature adjacent</strong>, as the mist soothes their aura.</p><p data-start=\"1405\" data-end=\"1570\"></p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 3399999,
+      "name": "Sacred Mirage (Tier 3)",
+      "type": "text",
+      "_id": "oC5NiqFd1xKXVPOP",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p data-start=\"843\" data-end=\"933\"><strong data-start=\"843\" data-end=\"881\">Fairy-Type and Normal-Type Attacks</strong> gain <strong data-start=\"887\" data-end=\"910\">+3 Damage Base (DB)</strong>, and <strong>all Dark-Type Attacks fail to activate</strong><strong data-start=\"915\" data-end=\"931\">.</strong></p></li><li><p>Whenever a <strong data-start=\"2384\" data-end=\"2422\">Normal-Type creature</strong> is struck by a <strong data-start=\"2438\" data-end=\"2456\">Special Attack</strong>, the attacker takes <strong data-start=\"2479\" data-end=\"2533\">damage equal to the user’s Special Attack, </strong>This is not direct damage; it bypasses DR and Resistances, and is reduced only by immunity to Normal-Type moves.</p></li><li data-start=\"678\" data-end=\"761\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\"><p data-start=\"680\" data-end=\"761\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto;margin:0.5em 0px\"><span style=\"font-family:Signika, sans-serif\"><strong data-start=\"680\" data-end=\"700\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Fairy-Type Moves</strong> gain <strong data-start=\"706\" data-end=\"725\" style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">+2 Effect Range </strong>+1 <strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:thin;scrollbar-color:auto\">Accuracy, </strong></span><strong data-start=\"936\" data-end=\"973\">Dragon-Type Attacks</strong> <strong data-start=\"1039\" data-end=\"1055\">–1 Accuracy.</strong></p></li><li data-start=\"1058\" data-end=\"1220\"><p data-start=\"1060\" data-end=\"1220\"><strong data-start=\"1060\" data-end=\"1086\">All grounded creatures</strong> are <strong data-start=\"1091\" data-end=\"1101\">immune</strong> to new <strong data-start=\"1109\" data-end=\"1131\">Status Afflictions</strong> <em data-start=\"1132\" data-end=\"1190\">(Burn, Poison, Paralysis, Sleep, Confusion, Curse, etc.)</em> while the Sacred Mirage is active.</p></li><li data-start=\"1221\" data-end=\"1312\"><p data-start=\"1223\" data-end=\"1312\"><strong data-start=\"1223\" data-end=\"1254\">Existing Status Afflictions</strong> are <strong data-start=\"1259\" data-end=\"1281\">instantly cleansed</strong> at the start of the Weather.</p></li><li data-start=\"1313\" data-end=\"1469\"><p data-start=\"1315\" data-end=\"1469\"><strong data-start=\"1315\" data-end=\"1359\">All Fairy-Type and Normal-Type Creatures</strong> recover <strong data-start=\"1414\" data-end=\"1439\">2 Ticks of Hit Points</strong> at the start of each round.</p></li><li data-start=\"1620\" data-end=\"1823\"><p data-start=\"1622\" data-end=\"1823\"><strong data-start=\"1622\" data-end=\"1648\">Any Dark,Shadow or Dragon-Type creature</strong> attempting to use a damaging move must first succeed on a <strong data-start=\"1707\" data-end=\"1728\">DC 8 Save Check</strong>; on failure, the move fails and the user becomes <strong data-start=\"1778\" data-end=\"1802\">Suppressed (1 round)</strong> by the holy light.</p></li><li data-start=\"1824\" data-end=\"1959\"><p data-start=\"1826\" data-end=\"1959\"><strong data-start=\"1826\" data-end=\"1859\">Ghost-Type Abilities or Moves</strong> that rely on emotion or haunting (Curse, Spite, Shadow Sneak, etc.) are <strong data-start=\"1932\" data-end=\"1945\">nullified</strong> completely.</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "flags": {
+    "core": {
+      "sheetClass": "ptu.PTURuleBookJournal"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303239296,
+    "modifiedTime": 1785303239567,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "categories": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "J4Ck0PpnMEnuX6Ri"
+}

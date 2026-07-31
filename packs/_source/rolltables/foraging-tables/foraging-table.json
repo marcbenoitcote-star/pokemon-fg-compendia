@@ -1,0 +1,1445 @@
+{
+  "folder": "FZuWhfqIcbZSSyeO",
+  "name": "Foraging Table",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/rich%20mulch.webp",
+  "description": "<p>Foraging for Berries, Apricorns,Mushroom,Flower and/or Herbs and you succeeded on the Survival check? Roll 1d18.</p>",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "TqvyhOzwRx32BvmN",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "1 Berry",
+      "name": ""
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "6Hjisj8euXB3YrWt",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "1 Apricorn",
+      "name": ""
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "u9vVU4fTyIIawgeU",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "1 Herb",
+      "name": ""
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "qAtuM2OVc7zG4pY8",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "1 Berry &amp; 1 Apricorn",
+      "name": ""
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "Nxed6EAZc1PJowMS",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "1 Berry &amp; 1 Herb",
+      "name": ""
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "iqZwqzT1NnR4Nobf",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "1 Apricorn &amp; 1 Herb",
+      "name": ""
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "_id": "CqLTB1YPb9EA6qAQ",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "1 Berry, 1 Apricorn &amp; 1 Herb",
+      "name": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "ZpF399CfTS9lz7PE",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Berries",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "ZR4PQJeP3zR3L5wi",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Apricorns",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.AqCpXr5kan30Y0OF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "qEpXIWv4wzAX5G5U",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Herbs",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.hKHeP9ynrhTGSY21",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "nGHaQaZdLZHcUOQS",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Berries",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "7WZAK99RzrHLcEdq",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Apricorns",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.AqCpXr5kan30Y0OF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "K4Wp8gltgufVe1tI",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Apricorns",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.AqCpXr5kan30Y0OF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "2mJfgqJu0E1w6oGk",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Berries",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "5LQwsPufCkJ91PQH",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Herbs",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.hKHeP9ynrhTGSY21",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "vwzLm97opGwLyuFn",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Herbs",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.hKHeP9ynrhTGSY21",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "Z78ypOWGsEkUeWCF",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Apricorns",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.AqCpXr5kan30Y0OF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "5Bjh6NQVZhf8Abvz",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Berries",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "7AHVtiW4qV3BolQC",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Herbs",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.hKHeP9ynrhTGSY21",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "ZpF399CfTS9lz7PE",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Berries",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "ZR4PQJeP3zR3L5wi",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Apricorns",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.AqCpXr5kan30Y0OF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "qEpXIWv4wzAX5G5U",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Herbs",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.hKHeP9ynrhTGSY21",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "nGHaQaZdLZHcUOQS",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Berries",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "7WZAK99RzrHLcEdq",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Apricorns",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.AqCpXr5kan30Y0OF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "K4Wp8gltgufVe1tI",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Apricorns",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.AqCpXr5kan30Y0OF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "2mJfgqJu0E1w6oGk",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Berries",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "5LQwsPufCkJ91PQH",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Herbs",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.hKHeP9ynrhTGSY21",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "vwzLm97opGwLyuFn",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Herbs",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.hKHeP9ynrhTGSY21",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "Z78ypOWGsEkUeWCF",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Apricorns",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.AqCpXr5kan30Y0OF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "5Bjh6NQVZhf8Abvz",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Berries",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "7AHVtiW4qV3BolQC",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Herbs",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.hKHeP9ynrhTGSY21",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "_id": "RkOgmXOKKwAZKHU2",
+      "name": "1 Apricorn & 1 Mushroom",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "name": "Mushroom",
+      "img": "icons/consumables/mushrooms/mushroom-spotted-red.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.h7TBY9NoCo583kbG",
+      "_id": "MUa6IrjDk1pgSDC1",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "name": "Apricorns",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/red%20apricorn.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.AqCpXr5kan30Y0OF",
+      "_id": "ndR30hiDU4QSUWKr",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "_id": "xTa23FXOcqEvVzlu",
+      "name": "1 Berry & 1 Mushroom",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "name": "Berries",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/oran%20berry.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "_id": "6NRFp7UhxYnp3djR",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "name": "Mushroom",
+      "img": "icons/consumables/mushrooms/mushroom-spotted-red.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.h7TBY9NoCo583kbG",
+      "_id": "ltvn05rc5oqgdnfa",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "_id": "z7dBGNro3qDMtPyp",
+      "name": "1 Berry, 1 Apricorn & 1 Mushroom",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "name": "Berries",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/oran%20berry.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "_id": "0XD1kGs1WOGfk9di",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "name": "Mushroom",
+      "img": "icons/consumables/mushrooms/mushroom-spotted-red.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.h7TBY9NoCo583kbG",
+      "_id": "dJN8BwOHH3zTz2g6",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "name": "Berries",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/oran%20berry.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "_id": "jDCoEhepKLFW5Cz4",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "_id": "xmDh9CTxcEpe4QNi",
+      "name": "1 Berry, 1 Herbs & 1 Mushroom",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "name": "Herbs",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/revival%20herb.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.hKHeP9ynrhTGSY21",
+      "_id": "QWJT3IJu7zAQ3hSB",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "name": "Berries",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/oran%20berry.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "_id": "gFsNjMnJNCbPNsap",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "name": "Mushroom",
+      "img": "icons/consumables/mushrooms/mushroom-spotted-red.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.h7TBY9NoCo583kbG",
+      "_id": "VvtevfeT3meeogXx",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "_id": "IhQVCD9XSmmjc5g9",
+      "name": "1 Herbs, 1 Flower & 1 Mushroom",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "name": "Flower",
+      "img": "icons/commodities/flowers/daisy-white-teal.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.M321hRvnkMweyPdK",
+      "_id": "3xkmkIWjoA8Mctsk",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "name": "Herbs",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/revival%20herb.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.hKHeP9ynrhTGSY21",
+      "_id": "VWuCgHStlsMTARMi",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "name": "Mushroom",
+      "img": "icons/consumables/mushrooms/mushroom-spotted-red.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.h7TBY9NoCo583kbG",
+      "_id": "cHl80flQHy61HBS4",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "_id": "PhKn39ZrSVWuV5mh",
+      "name": "1 Flower",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "name": "Flower",
+      "img": "icons/commodities/flowers/daisy-white-teal.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.M321hRvnkMweyPdK",
+      "_id": "98zIFj3a4sjEYT0v",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "_id": "r3nO27FmtETLWugZ",
+      "name": "2 Flower",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "name": "Flower",
+      "img": "icons/commodities/flowers/daisy-white-teal.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.M321hRvnkMweyPdK",
+      "_id": "HeibQKsLhFAi02xg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "name": "Flower",
+      "img": "icons/commodities/flowers/daisy-white-teal.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.M321hRvnkMweyPdK",
+      "_id": "RpU6lxcevlw7CQmP",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "_id": "ZybjokVQ0b8zI3nC",
+      "name": "1 Berry & 1 Flower",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "name": "Berries",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/oran%20berry.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "_id": "pHb2GrHPEc8Xo0RC",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "name": "Flower",
+      "img": "icons/commodities/flowers/daisy-white-teal.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.M321hRvnkMweyPdK",
+      "_id": "CBEvtMNh49OhKEW6",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "_id": "WMdaw0nnUE3UBmNQ",
+      "name": "1 Berry, 1 Apricorn & 1 Flower",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "name": "Berries",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/oran%20berry.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "_id": "xGJEICPXPJ2eeUjU",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "name": "Apricorns",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/red%20apricorn.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.AqCpXr5kan30Y0OF",
+      "_id": "V3Px2CxkuaYeViTz",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "name": "Flower",
+      "img": "icons/commodities/flowers/daisy-white-teal.webp",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.M321hRvnkMweyPdK",
+      "_id": "Ff2Gm3RV5XJ5XHDW",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "_id": "40k4M3vsQPJo0KQm",
+      "name": "Lucky Day! Double Results!",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "name": "Foraging Table",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/rich%20mulch.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.diOJAiujB4Kpss3K",
+      "_id": "GjZ1oFgnCrPkscxN",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "name": "Foraging Table",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/rich%20mulch.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.diOJAiujB4Kpss3K",
+      "_id": "c81ODjdF2ORyjvGh",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "_id": "9Avq00uUDhmvnZ0K",
+      "name": "Lucky Day! Triple Results !",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "name": "Foraging Table",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/rich%20mulch.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.diOJAiujB4Kpss3K",
+      "_id": "CnZcXBUwM7fqIbgB",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "name": "Foraging Table",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/rich%20mulch.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.diOJAiujB4Kpss3K",
+      "_id": "DCjq6PU8VtXnAjFm",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "name": "Foraging Table",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/rich%20mulch.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.diOJAiujB4Kpss3K",
+      "_id": "m6C4gOvtlvg95KYi",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303533924,
+    "modifiedTime": 1785303533924,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d18",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Uc2KWKux3HFEJHqX"
+}

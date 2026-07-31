@@ -1,0 +1,104 @@
+{
+  "folder": "QwpVszxpHz1gJOKK",
+  "name": "Field of Study: Scribe",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may craft any Scribe Recipe for which you qualify using a Calligraphy Kit. Gains Edge \" Tag Scribe \" and at level 6, the Edge \" Enhanced Study \".\n\n\n@UUID[Compendium.pokemon-fg-compendia.journals.JournalEntry.1kvfJueuwEyYK6Wd]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "ScribeFeature",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.rVLVOMeSh2i85nos",
+            "predicate": {
+              "not": "Elemental Warding [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.cxCiu4lZDakBPBnA",
+            "predicate": {
+              "not": "Mystic Fortune [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.uAsgzWiHVnHYRMDS",
+            "predicate": {
+              "not": "Hidden Charm [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.dQrHPIfU9Nb1g9EC",
+            "predicate": {
+              "not": "Swift Inscription [UDT]"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.ScribeFeature}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "field-of-study-scribe",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study"
+    ],
+    "frequency": "At-Will - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice General Edu",
+      "Novice Occult Edu"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Scribe) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "qRFPJoTq3VlN6jIf"
+}

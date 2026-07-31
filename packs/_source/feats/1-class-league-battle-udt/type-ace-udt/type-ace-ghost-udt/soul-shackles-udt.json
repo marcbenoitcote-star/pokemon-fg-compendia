@@ -1,0 +1,95 @@
+{
+  "folder": "dihmolvOOOnUgvo8",
+  "name": "Soul Shackles [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible :\nVotre Pokémon de Type Ghost.\n\nEffet :\nTant que cette Feature est liée, chaque fois qu’un ennemi situé à 6 mètres reçoit un dégât à plus -%50 de PV Total ou la cible tombe K.O. ou gagne une Injury, vous pouvez immédiatement placer une Shackle sur la cible situé à 6 mètres ou moins.\n\nUne cible avec une Shackle est Trapped. Un Pokémon ou un Dresseur Trapped ne peut pas être rappelé. Les Pokémon de Type Ghost sont immunisés à la condition Trapped.\n\nTant qu’elle est Shackled, la créature subit aussi une pénalité de -2 à tous ses Save Rolls contre les conditions volatiles, comme Flinch, Confuse, Suppress, Sleep, etc.\n\nUn ennemi ne peut être affecté que par une seule Shackle à la fois.\n\nComme Standard Action, le Pokémon Ghost peut déplacer la Shackle d’un ennemi situé à 6 mètres vers un autre ennemi à portée.\n\nSpecial :\nSi le Pokémon de Type Ghost tombe K.O. pendant que cette Feature est liée, la Shackle est automatiquement transférée à l’ennemi qui a porté le coup final.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "soul-shackles-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch"
+    ],
+    "frequency": "At Will - Standard Action / Special",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type Ace (Ghost) [CR]",
+      "Type-Linked Skill At Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Ghost) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8qv6EqXo5709ZCcp"
+}

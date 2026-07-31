@@ -1,0 +1,76 @@
+{
+  "folder": "F6XjMw7fxU6UbB1w",
+  "name": "Martial Technique: Body Toss",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/UntypedIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You and the Target make opposed Athletics or Combat Checks. If you win the Target Slides into any Space within X meters of you where X is the higher of your Athletic or Combat Rank. If the Target has a Weight Class that is higher than your Power Capability + your Weight Class, X is instead half of your Combat Rank (Rounded Down). If the chosen Space was Occupied by a Combatant, the Target makes a Struggle Attack as a Free Action against the Occupying Combatant. If the Occupying Combatant has a Weight Class that is smaller than the Target’s, they are displaced 1m out of the chosen Space into any Space of your choosing. The Struggle used by the Target cannot be modified by any Capabilities.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "martial-technique-body-toss",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "1 Target"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "At-Will - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Untyped",
+    "category": "Status",
+    "damageBase": "",
+    "ac": "4",
+    "range": "Melee",
+    "contestType": "-",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "NvKGSt4gEI3YxYqP"
+}

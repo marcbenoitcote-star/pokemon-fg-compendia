@@ -1,0 +1,79 @@
+{
+  "name": "Fossilize",
+  "type": "move",
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "effects": [],
+  "system": {
+    "origin": "",
+    "effect": "The Target gains the Rock Type Coat for 3 Full Rounds.This may either add the type if the Target has one or no type, or replace a type of the user’s choice if the Target has two types. If the Target is a Rock Type, this instead increases two different stats of the user’s choice by +1 CS. Fossilize cannot miss if it is Targeting a willing ally. ",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "fossilize",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "1 Target"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene x2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Rock",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "2",
+    "range": "Melee",
+    "contestType": "Tough - Sabotage",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "name": "",
+    "automation": [],
+    "useCount": 0
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/RockIC_Icon.png",
+  "folder": "4z9uT653w4iwwyyX",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "RYJj0SfXcqKrMNEE"
+}

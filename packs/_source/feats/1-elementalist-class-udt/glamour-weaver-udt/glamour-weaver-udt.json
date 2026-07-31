@@ -1,0 +1,104 @@
+{
+  "folder": "B3J1r9I5SiqRosjq",
+  "name": "Glamour Weaver [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Celestial: Excels at Trainer Combat (Debuff and Support) with Moderate Action Usage [Path Skills: Charm or Occult Education] [Class Stat Tag: +Special Attack or Special Defense]\n\n• Path of the Ethereal: Excels at Trainer Combat (Offense and Utility) with Good Action Usage. [Path Skills: Charm or Intimidate] [Class Stat Tag: +HP or Special Attack]\n\n• Path of the Luminary: Excels at Trainer Combat (Utility and Support) with Moderate Action Usage [Path Skills: Charm or Command] [Class Stat Tag: +HP or Special Defense]\n\n• Path of the Pixie: Excels at Trainer Combat (Offense and Debuff) with Good Action Usage. [Path Skills: Charm or Guile] [Class Stat Tag: +Attack or Special Defense]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "FaePath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.ZqKfskKXZ4dH0hNF",
+            "predicate": {
+              "not": "Path of the Celestial"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.1RMys4F9AgG4n8T2",
+            "predicate": {
+              "not": "Path of the Ethereal"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.yd9IMxuI6fRqDeXi",
+            "predicate": {
+              "not": "Path of the Luminary"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.zml0j3m4jyGioXCL",
+            "predicate": {
+              "not": "Path of the Pixie"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.FaePath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "glamour-weaver-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Elemental Connection (Fairy)",
+      "Path Skill at Novice"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Glamour Weaver [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "H1jDyTX7sVMyDzL4"
+}

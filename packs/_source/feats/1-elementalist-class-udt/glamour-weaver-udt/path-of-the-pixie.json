@@ -1,0 +1,162 @@
+{
+  "folder": "B3J1r9I5SiqRosjq",
+  "name": "Path of the Pixie",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Path of the Pixie: [Path Skills: Charm or Guile] [Class Stat Tag: +Attack or Special Defense]\n\nEffect: Choose a Path below for which you qualify. Then choose two Attacks listed below to learn:\n» Draining Kiss, Sweet Kiss, Helping Hand, Glitter Darts (Pixie)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "move1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.8BihXjkV4RVUcbMf",
+            "predicate": {
+              "not": "move:draining-kiss"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0cpoDUWBYwTiDlnG",
+            "predicate": {
+              "not": "move:sweet-kiss"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xhZNseKRJl3pPnTZ",
+            "predicate": {
+              "not": "move:helping-hand"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.vPoivOfpp4tqnJrL",
+            "predicate": {
+              "not": "move:glitter-darts"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "move2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.8BihXjkV4RVUcbMf",
+            "predicate": {
+              "not": "move:draining-kiss"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0cpoDUWBYwTiDlnG",
+            "predicate": {
+              "not": "move:sweet-kiss"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xhZNseKRJl3pPnTZ",
+            "predicate": {
+              "not": "move:helping-hand"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.vPoivOfpp4tqnJrL",
+            "predicate": {
+              "not": "move:glitter-darts"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "path-of-the-pixie",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Path"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Glamour Weaver [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "zml0j3m4jyGioXCL"
+}

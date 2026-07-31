@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Aorato Root",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/alien-spotted-blue.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A soft, watery, nearly imperceptible scent, like a breath of mist that fades before it’s noticed), (Releases silver, translucent spores that drift quietly, scattering like water reflections before vanishing entirely), (Features a long pale-blue root that is almost transparent, lined with faint luminous veins that pulse gently like an aquatic heartbeat), (Water, Ghost, and Psychic Pokémon are peculiarly intrigued by this root that seems to slip out of sight, while Electric and Rock Pokémon react with discomfort to its elusive nature), The user gains the Invisibility Capability for 5 minutes or a Full Round. During this time, the user cannot become Visible again unless they take an Action. This Food Buff may be traded outside Combat.\n([Flora | Tier 4 | Mushroom])\n(Growth Condition: Ocean or Wetlands Terrain [Necessary])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "aorato-root",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 4"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "7SlusgUWaO1VQpOU"
+}

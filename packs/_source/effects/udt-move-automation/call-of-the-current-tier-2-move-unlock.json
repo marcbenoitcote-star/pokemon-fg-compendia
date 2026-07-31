@@ -1,0 +1,741 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Call of the Current — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Maelstrom [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:call-of-the-current:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.O8DwOJXqhrynxm8B",
+            "label": "Aqua Tail",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:aqua-tail"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:aqua-tail"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.pRxBTVSGS7ScdK5s",
+            "label": "Surf",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:surf"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:surf"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.TQrk7QpDTMSD7Ycz",
+            "label": "Rain Dance",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:rain-dance"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:rain-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ywYeIhxlrHb9gOP1",
+            "label": "Aqua Ring",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:aqua-ring"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:aqua-ring"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5ORKWU9EYYyzJOaH",
+            "label": "Brine",
+            "predicate": [
+              "feat:path-of-the-depths",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:brine"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:brine"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.iRpfWZ1PSCAeyUEX",
+            "label": "Liquidation",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-depths",
+                  "feat:path-of-the-waves"
+                ]
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:liquidation"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:liquidation"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.uynF69VcwXlz6pKN",
+            "label": "Aqua Infusion",
+            "predicate": [
+              "feat:path-of-the-tides",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:aqua-infusion"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:aqua-infusion"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r0p0BWOvtgMZRQSl",
+            "label": "Hydro Cleanse",
+            "predicate": [
+              "feat:path-of-the-tides",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:hydro-cleanse"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:hydro-cleanse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Nu3QmPfiZVzOccNU",
+            "label": "Scald",
+            "predicate": [
+              "feat:path-of-the-vapor",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:scald"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:scald"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.W5zjZAT5KjkootFP",
+            "label": "Steam Blast",
+            "predicate": [
+              "feat:path-of-the-vapor",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:steam-blast"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:steam-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XNmCCgclMJf0MP6C",
+            "label": "Wave Crash",
+            "predicate": [
+              "feat:path-of-the-waves",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:wave-crash"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:wave-crash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.tknAJB26ncveIhY7",
+            "label": "Crabhammer",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:crabhammer"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:crabhammer"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oRu76Vk1LfE93pky",
+            "label": "Hydro Pump",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:hydro-pump"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:hydro-pump"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.kwB3joRklUtREHzx",
+            "label": "Torrential Typhoon",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:torrential-typhoon"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:torrential-typhoon"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sKWmTZ2uB6fKrhmo",
+            "label": "Soak",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:soak"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:soak"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.D74cXkXg5Ly3Bl4g",
+            "label": "Hydro Cannon",
+            "predicate": [
+              "feat:path-of-the-depths",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:hydro-cannon"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:hydro-cannon"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.rZgIZf9T7B47nXDR",
+            "label": "Riptide",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-depths",
+                  "feat:path-of-the-waves"
+                ]
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:riptide"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:riptide"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fE2BuVxFLhYDbTn1",
+            "label": "Sparkling Aria",
+            "predicate": [
+              "feat:path-of-the-tides",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:sparkling-aria"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:sparkling-aria"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.aL1lXUkorazmJ3l9",
+            "label": "Tidal Surge",
+            "predicate": [
+              "feat:path-of-the-tides",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:tidal-surge"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:tidal-surge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.sS2bSsDObNXoHNlD",
+            "label": "Geyser Surge",
+            "predicate": [
+              "feat:path-of-the-vapor",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:geyser-surge"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:geyser-surge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Nwh51csVMKXOHWDp",
+            "label": "Water Spout",
+            "predicate": [
+              "feat:path-of-the-vapor",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:water-spout"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:water-spout"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.y9PZuM04KadjdK4i",
+            "label": "Torpedo Smash",
+            "predicate": [
+              "feat:path-of-the-waves",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:torpedo-smash"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:torpedo-smash"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:call-of-the-current:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.O8DwOJXqhrynxm8B",
+            "label": "Aqua Tail",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:aqua-tail"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:aqua-tail"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:aqua-tail"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.pRxBTVSGS7ScdK5s",
+            "label": "Surf",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:surf"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:surf"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:surf"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.TQrk7QpDTMSD7Ycz",
+            "label": "Rain Dance",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:rain-dance"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:rain-dance"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:rain-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ywYeIhxlrHb9gOP1",
+            "label": "Aqua Ring",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:aqua-ring"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:aqua-ring"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:aqua-ring"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5ORKWU9EYYyzJOaH",
+            "label": "Brine",
+            "predicate": [
+              "feat:path-of-the-depths",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:brine"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:brine"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:brine"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.iRpfWZ1PSCAeyUEX",
+            "label": "Liquidation",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-depths",
+                  "feat:path-of-the-waves"
+                ]
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:liquidation"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:liquidation"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:liquidation"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.uynF69VcwXlz6pKN",
+            "label": "Aqua Infusion",
+            "predicate": [
+              "feat:path-of-the-tides",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:aqua-infusion"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:aqua-infusion"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:aqua-infusion"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r0p0BWOvtgMZRQSl",
+            "label": "Hydro Cleanse",
+            "predicate": [
+              "feat:path-of-the-tides",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:hydro-cleanse"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:hydro-cleanse"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:hydro-cleanse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Nu3QmPfiZVzOccNU",
+            "label": "Scald",
+            "predicate": [
+              "feat:path-of-the-vapor",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:scald"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:scald"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:scald"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.W5zjZAT5KjkootFP",
+            "label": "Steam Blast",
+            "predicate": [
+              "feat:path-of-the-vapor",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:steam-blast"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:steam-blast"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:steam-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XNmCCgclMJf0MP6C",
+            "label": "Wave Crash",
+            "predicate": [
+              "feat:path-of-the-waves",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:wave-crash"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:wave-crash"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:wave-crash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.tknAJB26ncveIhY7",
+            "label": "Crabhammer",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:crabhammer"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:crabhammer"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:crabhammer"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oRu76Vk1LfE93pky",
+            "label": "Hydro Pump",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:hydro-pump"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:hydro-pump"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:hydro-pump"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.kwB3joRklUtREHzx",
+            "label": "Torrential Typhoon",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:torrential-typhoon"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:torrential-typhoon"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:torrential-typhoon"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sKWmTZ2uB6fKrhmo",
+            "label": "Soak",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:soak"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:soak"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:soak"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.D74cXkXg5Ly3Bl4g",
+            "label": "Hydro Cannon",
+            "predicate": [
+              "feat:path-of-the-depths",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:hydro-cannon"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:hydro-cannon"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:hydro-cannon"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.rZgIZf9T7B47nXDR",
+            "label": "Riptide",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-depths",
+                  "feat:path-of-the-waves"
+                ]
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:riptide"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:riptide"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:riptide"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fE2BuVxFLhYDbTn1",
+            "label": "Sparkling Aria",
+            "predicate": [
+              "feat:path-of-the-tides",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:sparkling-aria"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:sparkling-aria"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:sparkling-aria"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.aL1lXUkorazmJ3l9",
+            "label": "Tidal Surge",
+            "predicate": [
+              "feat:path-of-the-tides",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:tidal-surge"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:tidal-surge"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:tidal-surge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.sS2bSsDObNXoHNlD",
+            "label": "Geyser Surge",
+            "predicate": [
+              "feat:path-of-the-vapor",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:geyser-surge"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:geyser-surge"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:geyser-surge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Nwh51csVMKXOHWDp",
+            "label": "Water Spout",
+            "predicate": [
+              "feat:path-of-the-vapor",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:water-spout"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:water-spout"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:water-spout"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.y9PZuM04KadjdK4i",
+            "label": "Torpedo Smash",
+            "predicate": [
+              "feat:path-of-the-waves",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:torpedo-smash"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-2:torpedo-smash"
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier2-1:torpedo-smash"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "call-of-the-current-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "2mhEGHGvaI8hxDsM"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "d1361edf32acf24a"
+}

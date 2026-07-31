@@ -1,0 +1,101 @@
+{
+  "name": "Celerity [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Un Pokémon de Type Flying, ou un Pokémon possédant une vitesse de déplacement Sky ou Levitate.\n\nEffet :\nTant que cette Feature est liée, l’Initiative de la cible est doublée.\n\nLa cible gagne également une Speed Evasion égale à la moitié de votre rang en Type-Linked Skill.\n\nDe plus, si la cible utilise une Disengage Maneuver, elle peut ensuite effectuer une Shift Action comme si elle possédait la moitié de sa vitesse de déplacement.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "celerity-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Bind 2 AP – Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type Ace",
+      "Flying as Chosen Type"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Flying) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "kMW7MPQQ2NKXANGo",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "VBbGeqyHhikqqRp1"
+}

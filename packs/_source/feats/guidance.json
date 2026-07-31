@@ -1,0 +1,86 @@
+{
+  "name": "Guidance",
+  "system": {
+    "origin": "",
+    "effect": "Your Pokémon’s base Move List limit is increased by +1 (Reminder: The default Move List Limit is 6).",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "guidance",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:29.941Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "static",
+      "max": null,
+      "custom": "Static",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "prerequisites": [
+      "Mentor"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Mentor",
+    "name": "Guidance",
+    "useCount": 0,
+    "automation": [],
+    "contentSet": "",
+    "replacesSlug": ""
+  },
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Mentor"
+    }
+  },
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.16",
+    "coreVersion": "13.351",
+    "createdTime": 1683368081686,
+    "modifiedTime": 1778200830013,
+    "lastModifiedBy": "ptubuilder000000",
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": null,
+  "sort": 26300000,
+  "_id": "OQv1XsuHhMWe96lf"
+}

@@ -1,0 +1,76 @@
+{
+  "folder": "9IRYYJldZLin89jb",
+  "name": "Path of Ego",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Vanguard who follow the Path of Ego are seen as a deadly, often sociopathic force. While the other paths have some principles to follow, those who focus on the Ego are entirely self centered and instead lose their powers if they were to ever gain a set of principles to believe in. Vanguard who follow this path excel in empowering themselves and taking down all who stand in their way, even using their own strength against them. These Trainers see Virtues in general as a weakness and only see power as true goals.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.wBmXo9vtrNFbhadA",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.4U3gy2TkfrvYL6x6",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "path-of-ego",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Path"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Vanguard [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "SQfbaXvelchRlcFx"
+}

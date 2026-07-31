@@ -1,0 +1,103 @@
+{
+  "folder": "FoCIdKXUHeqAfDbg",
+  "name": "Superior Intellect [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effet : Votre Pokémon gagne un Move Slot supplémentaire. Ce slot doit contenir une attaque avec le Smart Style Tag.\n\n[Contest Moment]\nVotre Pokémon ayant au moins 3d6 dans son Smart Stat via les Poffins peut activer Smart Scheme comme Standard Action pour effectuer l’un des Moves suivants.\nIls doivent toujours respecter les limitations de fréquence habituelles de ces Moves.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Style-Expert",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Cool)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Tough)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Beauty)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Smart)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Cute)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Style-Expert}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "superior-intellect-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "At Will - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Style Expert [UDT]",
+      "Smart Ace Style Tag"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Style Expert [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "uyhsqEjDkewvSgeb"
+}

@@ -1,0 +1,61 @@
+{
+  "folder": "ilz7gltHSaz3q1BJ",
+  "name": "Combat Technique Rank 2: Massive Strike",
+  "type": "feat",
+  "img": "icons/skills/melee/weapons-crossed-swords-purple.webp",
+  "system": {
+    "origin": "",
+    "effect": "Condition: The Triggering Weapon Attack was a 1 Target, Melee Range Attack used as a Standard Action.\n\nEffect: Your declared Attack is not used this turn, but still expends the Action. During your next turn, you may use Standard Action to perform the triggering Attack. If it hits, adds its Damage Dice Roll an extra time to the Damage and it affects all Enemies in Burst 1 Range as if they been hit by it. If it missed, treat the Attack as if it had Smite keyword (if it didn’t already) but doesn’t affect other Enemies.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "combat-technique-rank-2-massive-strike",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Trigger Feature (See \"Trained Technique\" or \" Ultimate Technique\")",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Weapon Master [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "nVmOF20iE1lSPN8H"
+}

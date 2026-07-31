@@ -1,0 +1,94 @@
+{
+  "folder": "HpSzdjjtbjHQ3NSe",
+  "name": "Subzero Veil",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "You create a Zone of Cold Energy in a Burst 2 Range which persists and follows you until the end of the encounter or until it becomes unbound. All allies within this Range are immune to Snow Weather, Resist Ice Type Damage one additional Step, and gain a Tick of Temporary Hit Points when starting their turn in this Range while the Field is affected by Snow Weather.\n\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.YQpWsKKQvkIO166i]\n\nBonus: You gain the Snow Warning[Weather Playtest] Ability",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Frost Touched",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.FrostTouched}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.8ir445iJCuUzYicQ",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "subzero-veil",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Bind 2 AP - Shift action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Aurora"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Frost Touched [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "JyNqXFW2tWSk5pWn"
+}

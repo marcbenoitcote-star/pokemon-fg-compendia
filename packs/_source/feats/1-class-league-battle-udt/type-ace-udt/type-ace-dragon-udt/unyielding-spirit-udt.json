@@ -1,0 +1,99 @@
+{
+  "name": "Unyielding Spirit [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon de Type Dragon est affecté par une Status Affliction.\n\nEffet :\nL’Affliction déclencheuse est guérie, et la prochaine attaque infligeant des dégâts du Pokémon gagne le mot-clé Smite.\n\nUn combattant ne peut bénéficier de cette Feature qu’une seule fois par Scène.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "unyielding-spirit-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch"
+    ],
+    "frequency": "Scene x3 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Tyrant’s Roar",
+      "Type Linked Skill at\r\nAdept"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Dragon) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "9wiLu9UjQK6hXPqv",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "qE4yeT8w3Gxim7bN"
+}

@@ -1,0 +1,703 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Fire Breather — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Firebringer [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:fire-breather:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.EA2vavVCPlHFLvwf",
+            "label": "Fire Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:fire-punch"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:fire-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.m01FTVITfrqlu0Kn",
+            "label": "Flamethrower",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:flamethrower"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:flamethrower"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.m787MkYyENqNyGOb",
+            "label": "Sunny Day",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:sunny-day"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:sunny-day"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.p8Da6xBPRStYoPiu",
+            "label": "Wildfire",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:wildfire"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:wildfire"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8nXnXB5yivLS5UgU",
+            "label": "Twin Flames",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-cursed-flame",
+                  "feat:path-of-the-phoenix"
+                ]
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:twin-flames"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:twin-flames"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.L3CLHVqdWQbUBvod",
+            "label": "Mystical Fire",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-cursed-flame",
+                  "feat:path-of-the-phoenix"
+                ]
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:mystical-fire"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:mystical-fire"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eKo8Aq43yTIs1tus",
+            "label": "Burning Jealousy",
+            "predicate": [
+              "feat:path-of-the-inferno",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:burning-jealousy"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:burning-jealousy"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.hzYZEHIAljLFjmgD",
+            "label": "Ignition",
+            "predicate": [
+              "feat:path-of-the-inferno",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:ignition"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:ignition"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.zUecgKRlrBEGDSJ1",
+            "label": "Lava Armor",
+            "predicate": [
+              "feat:path-of-the-volcanics",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:lava-armor"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:lava-armor"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.WpFzl62EYkpKipF5",
+            "label": "Lava Plume",
+            "predicate": [
+              "feat:path-of-the-volcanics",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:lava-plume"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:lava-plume"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.VxO7N8CbFaW3889w",
+            "label": "Flare Blitz",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:flare-blitz"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:flare-blitz"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.2J0IU5MKdpEwtTfM",
+            "label": "Fire Blast",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:fire-blast"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:fire-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.rLd5IpH2OyTEmJyv",
+            "label": "Blazing Sun",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:blazing-sun"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:blazing-sun"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.9I3J0Y4TyOfVInIX",
+            "label": "Fire Wall",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:fire-wall"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:fire-wall"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.toRlf5f4b5Z4GrrQ",
+            "label": "Spectral Flame",
+            "predicate": [
+              "feat:path-of-the-cursed-flame",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:spectral-flame"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:spectral-flame"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Qcbxs2MxW32ilNov",
+            "label": "Cleansing Flames",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-cursed-flame",
+                  "feat:path-of-the-phoenix"
+                ]
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:cleansing-flames"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:cleansing-flames"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.TPm4Ml8gUM4sjXL6",
+            "label": "Overheat",
+            "predicate": [
+              "feat:path-of-the-inferno",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:overheat"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:overheat"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.gLqFRZRe2KdriHSi",
+            "label": "Firestorm",
+            "predicate": [
+              "feat:path-of-the-inferno",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:firestorm"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:firestorm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Z0jlIyTMOL1QXcDb",
+            "label": "Heat Wave",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-phoenix",
+                  "feat:path-of-the-volcanics"
+                ]
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:heat-wave"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:heat-wave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Mmjh1FNVMsGEYklr",
+            "label": "Eruption",
+            "predicate": [
+              "feat:path-of-the-volcanics",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:eruption"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:eruption"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:fire-breather:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.EA2vavVCPlHFLvwf",
+            "label": "Fire Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:fire-punch"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:fire-punch"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:fire-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.m01FTVITfrqlu0Kn",
+            "label": "Flamethrower",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:flamethrower"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:flamethrower"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:flamethrower"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.m787MkYyENqNyGOb",
+            "label": "Sunny Day",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:sunny-day"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:sunny-day"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:sunny-day"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.p8Da6xBPRStYoPiu",
+            "label": "Wildfire",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:wildfire"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:wildfire"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:wildfire"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8nXnXB5yivLS5UgU",
+            "label": "Twin Flames",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-cursed-flame",
+                  "feat:path-of-the-phoenix"
+                ]
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:twin-flames"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:twin-flames"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:twin-flames"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.L3CLHVqdWQbUBvod",
+            "label": "Mystical Fire",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-cursed-flame",
+                  "feat:path-of-the-phoenix"
+                ]
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:mystical-fire"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:mystical-fire"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:mystical-fire"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eKo8Aq43yTIs1tus",
+            "label": "Burning Jealousy",
+            "predicate": [
+              "feat:path-of-the-inferno",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:burning-jealousy"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:burning-jealousy"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:burning-jealousy"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.hzYZEHIAljLFjmgD",
+            "label": "Ignition",
+            "predicate": [
+              "feat:path-of-the-inferno",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:ignition"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:ignition"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:ignition"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.zUecgKRlrBEGDSJ1",
+            "label": "Lava Armor",
+            "predicate": [
+              "feat:path-of-the-volcanics",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:lava-armor"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:lava-armor"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:lava-armor"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.WpFzl62EYkpKipF5",
+            "label": "Lava Plume",
+            "predicate": [
+              "feat:path-of-the-volcanics",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:lava-plume"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:lava-plume"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:lava-plume"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.VxO7N8CbFaW3889w",
+            "label": "Flare Blitz",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:flare-blitz"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:flare-blitz"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:flare-blitz"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.2J0IU5MKdpEwtTfM",
+            "label": "Fire Blast",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:fire-blast"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:fire-blast"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:fire-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.rLd5IpH2OyTEmJyv",
+            "label": "Blazing Sun",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:blazing-sun"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:blazing-sun"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:blazing-sun"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.9I3J0Y4TyOfVInIX",
+            "label": "Fire Wall",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:fire-wall"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:fire-wall"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:fire-wall"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.toRlf5f4b5Z4GrrQ",
+            "label": "Spectral Flame",
+            "predicate": [
+              "feat:path-of-the-cursed-flame",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:spectral-flame"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:spectral-flame"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:spectral-flame"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Qcbxs2MxW32ilNov",
+            "label": "Cleansing Flames",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-cursed-flame",
+                  "feat:path-of-the-phoenix"
+                ]
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:cleansing-flames"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:cleansing-flames"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:cleansing-flames"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.TPm4Ml8gUM4sjXL6",
+            "label": "Overheat",
+            "predicate": [
+              "feat:path-of-the-inferno",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:overheat"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:overheat"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:overheat"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.gLqFRZRe2KdriHSi",
+            "label": "Firestorm",
+            "predicate": [
+              "feat:path-of-the-inferno",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:firestorm"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:firestorm"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:firestorm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Z0jlIyTMOL1QXcDb",
+            "label": "Heat Wave",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-phoenix",
+                  "feat:path-of-the-volcanics"
+                ]
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:heat-wave"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:heat-wave"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:heat-wave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Mmjh1FNVMsGEYklr",
+            "label": "Eruption",
+            "predicate": [
+              "feat:path-of-the-volcanics",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:eruption"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-2:eruption"
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier2-1:eruption"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "fire-breather-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "UeI4EArIF4ILnr7y"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "b5b1f3312b0dc5f3"
+}

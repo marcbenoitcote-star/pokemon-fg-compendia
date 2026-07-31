@@ -1,0 +1,139 @@
+{
+  "folder": "QAcAf1nqSRf08iI0",
+  "name": "Domain Link",
+  "type": "edge",
+  "img": "/systems/ptu/static/css/images/icons/edge_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Choose an Channel Type. You gain a +2 bonus to Skill, depending on the chosen domain.\n• Souls, Death, Balance - Occult Ed.\n• Astral, Aura, Creation - Focus\n• Desires - Intuition\n• Time, Space - Perception\n• Life, Knowledge - General Ed\n• Land, Sea, Sky - Survival\n• Justice, Morality - Command",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "elementalConnection",
+        "adjustName": true,
+        "choices": [
+          {
+            "label": "Souls",
+            "value": "target:types:Souls"
+          },
+          {
+            "label": "Death",
+            "value": "target:types:Death"
+          },
+          {
+            "label": "Balance",
+            "value": "target:types:Balance"
+          },
+          {
+            "label": "Astral",
+            "value": "target:types:Astral"
+          },
+          {
+            "label": "Aura",
+            "value": "target:types:Aura"
+          },
+          {
+            "label": "Justice",
+            "value": "target:types:Justice"
+          },
+          {
+            "label": "Creation",
+            "value": "target:types:Creation"
+          },
+          {
+            "label": "Desires",
+            "value": "target:types:Desires"
+          },
+          {
+            "label": "Time",
+            "value": "target:types:Time"
+          },
+          {
+            "label": "Space",
+            "value": "target:types:Space"
+          },
+          {
+            "label": "Life",
+            "value": "target:types:Life"
+          },
+          {
+            "label": "Knowledge",
+            "value": "target:types:Knowledge"
+          },
+          {
+            "label": "Land",
+            "value": "target:types:Land"
+          },
+          {
+            "label": "Sea",
+            "value": "target:types:Sea"
+          },
+          {
+            "label": "Sky",
+            "value": "target:types:Sky"
+          },
+          {
+            "label": "Morality",
+            "value": "target:types:Morality"
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "slug": "domain-link",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "Please manually add the bonus to your skill",
+    "free": false
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302098795,
+    "modifiedTime": 1785302098795,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "lWv7SfTcsLgQMucl"
+}

@@ -1,0 +1,104 @@
+{
+  "folder": "MhBPGmzo7KGG5f2c",
+  "name": "Miasmic [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Path of the Corruptor: Excels at Trainer Combat (Debuff) with Good Action Usage. [Path Skills: Guile or Intuition] [Class Stat Tag: +Special Attack or Special Defense]\n\n• Path of the Plague: Excels at Trainer Combat (Defense and Debuff) with Good Action Usage. [Path Skills: Focus or Guile] [Class Stat Tag: +HP or Special Attack]\n\n• Path of the Sludge: Excels at Trainer Combat (Defense and Debuff) with Good Action Usage[Path Skills: Command or Survival] [Class Stat Tag: +HP or Attack]\n\n• Path of the Venomous: Excels at Trainer Combat (Offense and Debuff) with Moderate Action Usage.[Path Skills: Guile or Stealth] [Class Stat Tag: +HP or Attack]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "PoisonPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.rM9t2bfYf5gr6BVA",
+            "predicate": {
+              "not": "Path of the Corruptor"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.WE2WM5U9wQmmDfg5",
+            "predicate": {
+              "not": "Path of the Plague"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.sNsWMH4mHSxQKzZS",
+            "predicate": {
+              "not": "Path of the Sludge"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.DBdaiuu05P6Mt9hk",
+            "predicate": {
+              "not": "Path of the Venomous"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.PoisonPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "miasmic-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Elemental Connection (Poison)",
+      "Path Skill at Novice"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Miasmic [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6uAgcrsfNrs04NwL"
+}

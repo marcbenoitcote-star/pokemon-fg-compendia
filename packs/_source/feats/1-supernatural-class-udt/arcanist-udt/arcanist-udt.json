@@ -1,0 +1,94 @@
+{
+  "folder": "LmVnh0d1RaIXpudW",
+  "name": "Arcanist [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: An Arcane or Musical Weapon\nEffect: You create a Soul Bond with the target Weapon. You may make a Soul Bond with only one weapon at a time. Others do not benefit from your Soul Bond, even if they wield your weapon. If you create a new Soul Bond, previously Soul Bound weapons lose the Bond.\n\nSoul Bound Weapons gain the following benefits:\n\n» Select an Adept Weapon Attack from any non-defensive weapon. If you have Master Rank Occult Education, you can select a Master Weapon attack from any non-defensive weapon instead. Your Weapon adds that Attack to your Attack List while it is wielded until the Soul Bond is lost. If the Weapon Attack is Physical it is instead treated as the Special Category and becomes an Arcane Weapon Attack.\n\n» Your Soul Bound Weapon gains an additional +2 Runic Energy (RE)\n---\nMechanic: Soul Fragments\n\nOnce per Attack, your Soul Bound Weapon can harvest a Soul Fragment when it hits an Enemy Combatant. The fragment is harvested after the attack is resolved.\n\nAll Soul Fragments are removed at the end of the Scene.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Arcanist",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Arcanist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "arcanist-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "Weapon",
+      "[Class Stat Tag is +Special Attack or Special Defense]"
+    ],
+    "frequency": "Bind 2 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Combat",
+      "Occult Education",
+      "Domaine Link(Soul)"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Arcanist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "RMOqlBX5RTyo78NK"
+}

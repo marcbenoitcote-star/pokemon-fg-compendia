@@ -1,0 +1,299 @@
+{
+  "folder": "MhBPGmzo7KGG5f2c",
+  "name": "Toxic Expertise",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Miasmic] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nPoison Jab\nSludge Bomb\nToxic Mist\nToxic\nVenom Drench (Corruptor)\nSulfur Plume (Corruptor)\nAcid Breath (Plague)\nSmog Cloud (Plague)\nNumbing Venom (Sludge)\nToxin Drain (Sludge)\nCross Poison (Venomous)\nDire Claw (Venomous)\n\nTier 2 Moves :\nGunk Shot\nSludge Wave\nAcid Rain\nAcid Armor\nGastro Acid (Corruptor)\nBlighted Touch (Corruptor)\nCorrosive Gas (Plague)\nPlague Breath (Plague)\nBaleful Bunker (Sludge)\nSeeping Venom (Sludge)\nAcidic Impact (Venomous)\nVenom Claw (Venomous)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Miasmic [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:toxic-expertise:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:toxic-expertise:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.TFFIb8CygY9dB625",
+            "label": "Poison Jab"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.T4KEAGNoEIpiO0G5",
+            "label": "Sludge Bomb"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.wrlmcUCtDbkPFMlG",
+            "label": "Toxic Mist"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eFxRUdqQgdnJybY4",
+            "label": "Toxic"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oYlTFgi4c74YPeW6",
+            "label": "Venom Drench",
+            "predicate": [
+              "feat:path-of-the-corruptor"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.IFYWn39pWCv7KMwJ",
+            "label": "Sulfur Plume",
+            "predicate": [
+              "feat:path-of-the-corruptor"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.WPNKHiiWcpA5lD8U",
+            "label": "Acid Breath",
+            "predicate": [
+              "feat:path-of-the-plague"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.gktL2Ld6cTB1FIkP",
+            "label": "Smog Cloud",
+            "predicate": [
+              "feat:path-of-the-plague"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.VSzLH5vVDQBnQnPJ",
+            "label": "Numbing Venom",
+            "predicate": [
+              "feat:path-of-the-sludge"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.NS1ggcCeIAeya8SY",
+            "label": "Toxin Drain",
+            "predicate": [
+              "feat:path-of-the-sludge"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.md1c7GNgdwPlyKQL",
+            "label": "Cross Poison",
+            "predicate": [
+              "feat:path-of-the-venomous"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ltef9Qa7iTb0LMow",
+            "label": "Dire Claw",
+            "predicate": [
+              "feat:path-of-the-venomous"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:toxic-expertise:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.TFFIb8CygY9dB625",
+            "label": "Poison Jab",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:poison-jab"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.T4KEAGNoEIpiO0G5",
+            "label": "Sludge Bomb",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:sludge-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.wrlmcUCtDbkPFMlG",
+            "label": "Toxic Mist",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:toxic-mist"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eFxRUdqQgdnJybY4",
+            "label": "Toxic",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:toxic"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oYlTFgi4c74YPeW6",
+            "label": "Venom Drench",
+            "predicate": [
+              "feat:path-of-the-corruptor",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:venom-drench"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.IFYWn39pWCv7KMwJ",
+            "label": "Sulfur Plume",
+            "predicate": [
+              "feat:path-of-the-corruptor",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:sulfur-plume"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.WPNKHiiWcpA5lD8U",
+            "label": "Acid Breath",
+            "predicate": [
+              "feat:path-of-the-plague",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:acid-breath"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.gktL2Ld6cTB1FIkP",
+            "label": "Smog Cloud",
+            "predicate": [
+              "feat:path-of-the-plague",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:smog-cloud"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.VSzLH5vVDQBnQnPJ",
+            "label": "Numbing Venom",
+            "predicate": [
+              "feat:path-of-the-sludge",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:numbing-venom"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.NS1ggcCeIAeya8SY",
+            "label": "Toxin Drain",
+            "predicate": [
+              "feat:path-of-the-sludge",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:toxin-drain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.md1c7GNgdwPlyKQL",
+            "label": "Cross Poison",
+            "predicate": [
+              "feat:path-of-the-venomous",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:cross-poison"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ltef9Qa7iTb0LMow",
+            "label": "Dire Claw",
+            "predicate": [
+              "feat:path-of-the-venomous",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:dire-claw"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.159392bba36c3cf7",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:toxic-expertise:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "toxic-expertise",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Miasmic [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0AAMCGkypvrk2zgu"
+}

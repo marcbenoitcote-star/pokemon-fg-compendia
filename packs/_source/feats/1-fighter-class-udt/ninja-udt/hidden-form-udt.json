@@ -1,0 +1,91 @@
+{
+  "folder": "9YUdAsrZZpkzDfHt",
+  "name": "Hidden Form [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You form an Illusion around yourself. This illusion may be used to hide yourself in a shroud of darkness, if in darkness, or to make yourself look like a mundane object (Such as a crate or potted plant).\n\nYour Aura is invisible in the duration of this Feature. Using this feature requires complete concentration and can be used as an extended action or in combat if a DC 12 Focus Check is passed (Before activating the feature). Anyone that interacts with the illusion directly may make a Perception or Intuition Check with a DC equal to 10 plus your Stealth Rank. If they succeed the Illusion is broken, otherwise they will be unaware of where you are and won’t target you. If you perform any Action while the Illusion is active, it becomes broken. The DC may be modified by the GM depending on the surrounding area and how easy it is to hide.\n\nBonus: You gain the Blender Capability.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "hidden-form-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Attack or Speed"
+    ],
+    "frequency": "At Will - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Ninja [UDT]",
+      "Adept Stealth"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Ninja [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "oA9f5L5fTeqDPLG1"
+}

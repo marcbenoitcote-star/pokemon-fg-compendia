@@ -1,0 +1,598 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Draconic Strength — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Herald of Pride [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:draconic-strength:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.lA7uzkBcGhFOexAT",
+            "label": "Breaking Swipe",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:breaking-swipe"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:breaking-swipe"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.qOem2TUbrvmdG1Fu",
+            "label": "Dragon Pulse",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-pulse"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-pulse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.yuMomqle95vhgQaY",
+            "label": "Draconic Aura",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:draconic-aura"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:draconic-aura"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.gaDfks4ItVcxINU5",
+            "label": "Dragon Force",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-force"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-force"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Pc8ykAZKyoc4NaKS",
+            "label": "Primal Energy",
+            "predicate": [
+              "feat:path-of-the-ascendant",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:primal-energy"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:primal-energy"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.dJm387VzcoJlHf8I",
+            "label": "Dragon Dance",
+            "predicate": [
+              "feat:path-of-the-slayer",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-dance"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jvtENU2Q9nhemWwU",
+            "label": "Dragon Rush",
+            "predicate": [
+              "feat:path-of-the-slayer",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-rush"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-rush"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2Ie9qrsJqSuSxgi8",
+            "label": "Breath Blast",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-wyvern",
+                  "feat:path-of-the-ascendant"
+                ]
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:breath-blast"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:breath-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.tFw8411Xn9jAMx8j",
+            "label": "Dragon Spirit",
+            "predicate": [
+              "feat:path-of-the-wyvern",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-spirit"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-spirit"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.68LkLCV1pIeMOLId",
+            "label": "Ancestral Fury",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:ancestral-fury"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:ancestral-fury"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.fcWN0IMjpJHY49ns",
+            "label": "Scorching Breath",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:scorching-breath"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:scorching-breath"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.bIwc5zT7jFoucZRY",
+            "label": "Scale Shield",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:scale-shield"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:scale-shield"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.9JSf8hMGxjAwRdtw",
+            "label": "Mystic Aura",
+            "predicate": [
+              "feat:path-of-the-ascendant",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:special"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:special"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fyPQ73PudZoy588D",
+            "label": "Dragon Hammer",
+            "predicate": [
+              "feat:path-of-the-slayer",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-hammer"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-hammer"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Pc0fIapOkBRR4J8L",
+            "label": "Outrage",
+            "predicate": [
+              "feat:path-of-the-slayer",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:outrage"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:outrage"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.BFGQXQGO2EeO8mpK",
+            "label": "Draco Meteor",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-wyvern",
+                  "feat:path-of-the-ascendant"
+                ]
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:draco-meteor"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:draco-meteor"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UDjm8bXAfBrx4J2B",
+            "label": "Scorched Earth",
+            "predicate": [
+              "feat:path-of-the-wyvern",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:scorched-earth"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:scorched-earth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:draconic-strength:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.lA7uzkBcGhFOexAT",
+            "label": "Breaking Swipe",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:breaking-swipe"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:breaking-swipe"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:breaking-swipe"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.qOem2TUbrvmdG1Fu",
+            "label": "Dragon Pulse",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-pulse"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-pulse"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:dragon-pulse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.yuMomqle95vhgQaY",
+            "label": "Draconic Aura",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:draconic-aura"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:draconic-aura"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:draconic-aura"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.gaDfks4ItVcxINU5",
+            "label": "Dragon Force",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-force"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-force"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:dragon-force"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Pc8ykAZKyoc4NaKS",
+            "label": "Primal Energy",
+            "predicate": [
+              "feat:path-of-the-ascendant",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:primal-energy"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:primal-energy"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:primal-energy"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.dJm387VzcoJlHf8I",
+            "label": "Dragon Dance",
+            "predicate": [
+              "feat:path-of-the-slayer",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-dance"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-dance"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:dragon-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jvtENU2Q9nhemWwU",
+            "label": "Dragon Rush",
+            "predicate": [
+              "feat:path-of-the-slayer",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-rush"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-rush"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:dragon-rush"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2Ie9qrsJqSuSxgi8",
+            "label": "Breath Blast",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-wyvern",
+                  "feat:path-of-the-ascendant"
+                ]
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:breath-blast"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:breath-blast"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:breath-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.tFw8411Xn9jAMx8j",
+            "label": "Dragon Spirit",
+            "predicate": [
+              "feat:path-of-the-wyvern",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-spirit"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-spirit"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:dragon-spirit"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.68LkLCV1pIeMOLId",
+            "label": "Ancestral Fury",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:ancestral-fury"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:ancestral-fury"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:ancestral-fury"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.fcWN0IMjpJHY49ns",
+            "label": "Scorching Breath",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:scorching-breath"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:scorching-breath"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:scorching-breath"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.bIwc5zT7jFoucZRY",
+            "label": "Scale Shield",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:scale-shield"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:scale-shield"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:scale-shield"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.9JSf8hMGxjAwRdtw",
+            "label": "Mystic Aura",
+            "predicate": [
+              "feat:path-of-the-ascendant",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:special"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:special"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:special"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fyPQ73PudZoy588D",
+            "label": "Dragon Hammer",
+            "predicate": [
+              "feat:path-of-the-slayer",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-hammer"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:dragon-hammer"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:dragon-hammer"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Pc0fIapOkBRR4J8L",
+            "label": "Outrage",
+            "predicate": [
+              "feat:path-of-the-slayer",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:outrage"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:outrage"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:outrage"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.BFGQXQGO2EeO8mpK",
+            "label": "Draco Meteor",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-wyvern",
+                  "feat:path-of-the-ascendant"
+                ]
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:draco-meteor"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:draco-meteor"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:draco-meteor"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UDjm8bXAfBrx4J2B",
+            "label": "Scorched Earth",
+            "predicate": [
+              "feat:path-of-the-wyvern",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:scorched-earth"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-2:scorched-earth"
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier2-1:scorched-earth"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "draconic-strength-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "Z2yBpDEfYHWxZDW1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "28dddd239e5249b5"
+}

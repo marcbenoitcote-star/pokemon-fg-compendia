@@ -1,0 +1,58 @@
+{
+  "folder": "TYwmOXfby0cQGpiU",
+  "name": "Battle Bond: Fiercely Protective",
+  "type": "ability",
+  "img": "/systems/ptu/static/css/images/icons/ability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: The user and the bestowing Empath may intercept for one another as a Shift Action. When intercepting for their Partner, no Skill Roll is required and these Combatants gain Damage Reduction equal to the bestowing Empath’s Intuition Rank against that Attack. Innate",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "battle-bond",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "tier": ""
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785301766102,
+    "modifiedTime": 1785301766102,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "kpXeRvZvWVobZ3Yl"
+}

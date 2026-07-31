@@ -1,0 +1,123 @@
+{
+  "folder": "9IRYYJldZLin89jb",
+  "name": "Vanguard [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Pick a Vanguard Path from the following: Path of Order, Path of Rebellion, Path of Ego. \n\nChoose one of the following combat maneuvers to become your Vanguard Maneuver, depending on your Path. (Order - Hinder or Terrorize), (Rebellion - Blind or Flirt), (Ego - Low Blow or Provoke).\n\nWhen you have 5 features in this Class, you gain the other Combat Maneuver as a Vanguard Maneuver. When making an opposed check with your Vanguard Maneuver, you may use a Vanguard Skill instead of the listed one.\n\nBonus: You gain the Confidence Ability.\n\nNote: The Vanguard Skills are Combat, Command, Charm, or Intimidate",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "guardian-udt",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.guardian-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "Oath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.x9rLjcTf5JdIZKBq",
+            "predicate": {
+              "not": "Path of Order"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.tEGUtOZcX2KALpxV",
+            "predicate": {
+              "not": "Path of Rebellion"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.SQfbaXvelchRlcFx",
+            "predicate": {
+              "not": "Path of Ego"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.Oath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "vanguard-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "+Attack or Defense"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Domain Link(Morality)",
+      "Two Vanguard Skills at Novice or Higher"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Vanguard [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "OZ0zvZ4GnLm1EI79"
+}

@@ -1,0 +1,92 @@
+{
+  "folder": "pl6mXGH9MB1ESXWg",
+  "name": "Scoundrel’s Strike [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Until the start of your next turn, your Rogue Attacks gain additional effects based on which Ability you chose from the Underhanded Tactics Feature.\n\n» Ambush: After you hit with a Rogue Attack, the target is Slowed, cannot make Attacks of Opportunity, and takes a -2 penalty to Accuracy Checks, Save Checks, Skill Checks, and Damage Rolls for a Full Round.\n\n» Defiant: If a target of your Rogue Attack has more current Hit Points than you do, the attack deals an additional tick of damage and lowers their Defense Stat by -2 CS.\n\n» Frisk: When you target a foe with a Rogue Attack, roll your Accuracy Check Twice. If you use the lesser result and it hits the target, the target suffers a -2 penalty to Evasion for the rest of the Scene.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "scoundrels-strike-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Attack or Speed"
+    ],
+    "frequency": "Scene x3 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Rogue [UDT]",
+      "Master\r\nAcrobatics or Stealth",
+      "Underhanded Tactics"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Rogue [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "baNPXOOpS9ungZkN"
+}

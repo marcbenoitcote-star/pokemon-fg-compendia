@@ -1,0 +1,234 @@
+{
+  "folder": "Rd39quTYoJNVhCNj",
+  "name": "Swordsmanship [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 Swordman Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. If an Attack has a Prerequisite you must have taken that Path to learn that Attack. You may use these Attacks as a Weapon Attack when wielding Melee Weapons.\n\nTier 1:\nChip Away\nCut\nSlash\nSharpen\nBide (Batto)\nIron Blade (Iaido)\nHorn Attack (Kendo)\nSacred Sword (Knight)\n\nTier 2:\nCrush Claw\nFeint\nLast Resort\nSwords Dance\nEndure (Batto)\nExecution (Iaido)\nRetaliate (Kendo)\nKnightly Sword (Knight)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Swordman [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:swordsmanship-udt:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:swordsmanship-udt:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.jA1lUJTWb7izUm2l",
+            "label": "Chip Away"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.UkCThqEzC82ABM7h",
+            "label": "Cut"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sm3q5D8SkQcEmiGB",
+            "label": "Slash"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0T6UdFilX3WHVIyg",
+            "label": "Sharpen"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3vdmhkXenPgplUwb",
+            "label": "Bide",
+            "predicate": [
+              "udt:swordman-path:batto"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.h0tPiWirGtPEQoXP",
+            "label": "Iron Blade",
+            "predicate": [
+              "udt:swordman-path:iaido"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sP4zLbwVgUQyO2Sp",
+            "label": "Horn Attack",
+            "predicate": [
+              "udt:swordman-path:kendo"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Bj83ViTwIr0TcaX6",
+            "label": "Sacred Sword",
+            "predicate": [
+              "udt:swordman-path:knight"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:swordsmanship-udt:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.jA1lUJTWb7izUm2l",
+            "label": "Chip Away",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:chip-away"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.UkCThqEzC82ABM7h",
+            "label": "Cut",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:cut"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sm3q5D8SkQcEmiGB",
+            "label": "Slash",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:slash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0T6UdFilX3WHVIyg",
+            "label": "Sharpen",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:sharpen"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3vdmhkXenPgplUwb",
+            "label": "Bide",
+            "predicate": [
+              "udt:swordman-path:batto",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:bide"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.h0tPiWirGtPEQoXP",
+            "label": "Iron Blade",
+            "predicate": [
+              "udt:swordman-path:iaido",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:iron-blade"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sP4zLbwVgUQyO2Sp",
+            "label": "Horn Attack",
+            "predicate": [
+              "udt:swordman-path:kendo",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:horn-attack"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Bj83ViTwIr0TcaX6",
+            "label": "Sacred Sword",
+            "predicate": [
+              "udt:swordman-path:knight",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:sacred-sword"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.28af06550ae1dea0",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:swordsmanship-udt:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "swordsmanship-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Attack",
+      "Weapon"
+    ],
+    "frequency": "1 AP – Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Swordman [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Swordman [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "lKSoHnoVGePfXwrl"
+}

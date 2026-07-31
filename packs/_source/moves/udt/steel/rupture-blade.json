@@ -1,0 +1,77 @@
+{
+  "folder": "oglUTyxB62zOgD3Z",
+  "name": "Rupture Blade",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/SteelIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Rupture Blade ignores all protective effects, including Reflect, Light Screen, Protect, Detect, Aurora Veil, Endure, Wide Guard, and any similar effects that reduce or prevent damage.\n\nThis move ignores temporary Damage Reduction from Features, Items, or Scene-based effects (but not passive ones like Abilities such as Solid Rock or Filter).",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "rupture-blade",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Interruption",
+      "Piercing"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Daily",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Steel",
+    "category": "Physical",
+    "damageBase": "12",
+    "ac": "4",
+    "range": "Melee",
+    "contestType": "Tough - Desperation",
+    "stab": false,
+    "damageBonus": null,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Z4KHfBJIZlP9sJl0"
+}

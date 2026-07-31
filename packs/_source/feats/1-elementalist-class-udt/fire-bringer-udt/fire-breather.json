@@ -1,0 +1,285 @@
+{
+  "folder": "Z0TblM5jv71Rn1VQ",
+  "name": "Fire Breather",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Fire Bringer] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nFire Punch\nFlamethrower\nSunny Day\nWildfire\nTwin Flames (Cursed Flame, Phoenix)\nMystical Fire (Cursed Flame, Phoenix)\nBurning Jealousy (Inferno)\nIgnition (Inferno)\nLava Armor (Volcanics)\nLava Plume (Volcanics)\n\nTier 2 Moves :\nFlare Blitz\nFire Blast\nBlazing Sun\nFire Wall\nSpectral Flame (Cursed Flame)\nCleansing Flame (Cursed Flame, Phoenix)\nOverheat (Inferno)\nFirestorm (Inferno)\nHeat Wave (Phoenix, Volcanics)\nEruption (Volcanics)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Firebringer [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:fire-breather:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:fire-breather:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.EA2vavVCPlHFLvwf",
+            "label": "Fire Punch"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.m01FTVITfrqlu0Kn",
+            "label": "Flamethrower"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.m787MkYyENqNyGOb",
+            "label": "Sunny Day"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.p8Da6xBPRStYoPiu",
+            "label": "Wildfire"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8nXnXB5yivLS5UgU",
+            "label": "Twin Flames",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-cursed-flame",
+                  "feat:path-of-the-phoenix"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.L3CLHVqdWQbUBvod",
+            "label": "Mystical Fire",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-cursed-flame",
+                  "feat:path-of-the-phoenix"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eKo8Aq43yTIs1tus",
+            "label": "Burning Jealousy",
+            "predicate": [
+              "feat:path-of-the-inferno"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.hzYZEHIAljLFjmgD",
+            "label": "Ignition",
+            "predicate": [
+              "feat:path-of-the-inferno"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.zUecgKRlrBEGDSJ1",
+            "label": "Lava Armor",
+            "predicate": [
+              "feat:path-of-the-volcanics"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.WpFzl62EYkpKipF5",
+            "label": "Lava Plume",
+            "predicate": [
+              "feat:path-of-the-volcanics"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:fire-breather:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.EA2vavVCPlHFLvwf",
+            "label": "Fire Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:fire-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.m01FTVITfrqlu0Kn",
+            "label": "Flamethrower",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:flamethrower"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.m787MkYyENqNyGOb",
+            "label": "Sunny Day",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:sunny-day"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.p8Da6xBPRStYoPiu",
+            "label": "Wildfire",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:wildfire"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8nXnXB5yivLS5UgU",
+            "label": "Twin Flames",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-cursed-flame",
+                  "feat:path-of-the-phoenix"
+                ]
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:twin-flames"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.L3CLHVqdWQbUBvod",
+            "label": "Mystical Fire",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-cursed-flame",
+                  "feat:path-of-the-phoenix"
+                ]
+              },
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:mystical-fire"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eKo8Aq43yTIs1tus",
+            "label": "Burning Jealousy",
+            "predicate": [
+              "feat:path-of-the-inferno",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:burning-jealousy"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.hzYZEHIAljLFjmgD",
+            "label": "Ignition",
+            "predicate": [
+              "feat:path-of-the-inferno",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:ignition"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.zUecgKRlrBEGDSJ1",
+            "label": "Lava Armor",
+            "predicate": [
+              "feat:path-of-the-volcanics",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:lava-armor"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.WpFzl62EYkpKipF5",
+            "label": "Lava Plume",
+            "predicate": [
+              "feat:path-of-the-volcanics",
+              {
+                "not": "udt:move-choice:fire-breather:tier1-1:lava-plume"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.b5b1f3312b0dc5f3",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:fire-breather:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "fire-breather",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Firebringer [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "UeI4EArIF4ILnr7y"
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Blur",
+  "system": {
+    "origin": "",
+    "effect": "Attacks and Moves targeting you that don’t require an Accuracy Check now require one, as though they had Accuracy Check of 2. You may only apply half of your Evasion to these Attacks and Moves.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.spd.mod",
+        "value": 1,
+        "predicate": [],
+        "phase": "applyAEs",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "blur",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Speed"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Expert Acrobatics",
+      "Expert Stealth"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "",
+    "automation": [],
+    "name": "Blur",
+    "useCount": 0
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Expert Acrobatics, Expert Stealth",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302320584,
+    "modifiedTime": 1785302340220,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "A5mjAhYTTXhAczxd",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Oclviccd6dorTga0"
+}

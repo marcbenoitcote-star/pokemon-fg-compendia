@@ -1,0 +1,292 @@
+{
+  "folder": "l8bjLXXi0ZZIEV0R",
+  "name": "Rainbow Surge",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Prism] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nRadiant Beam\nTri Attack\nSolstice Dance\nLight Daze\nAgility (Photon)\nExtreme Speed (Photon)\nBurning Light (Hypernova, Radiant)\nSolar Flare (Hypernova)\nFlashbang (Radiant)\nReflect Type (Refracted)\nTerrain Pulse (Refracted)\n\nTier 2 Moves :\nHyper Beam\nPrismatic Shot\nBlinding Radiance\nMorning Sun\nHyper Whirlwind (Photon)\nLight Dash (Photon)\nFinal Flash (Hypernova)\nSupernove (Hypernova, Radiant)\nSolar Eclipse (Radiant)\nPrismatic Pulse (Refracted)\nSynchronoise (Refracted)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Prism [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:rainbow-surge:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:rainbow-surge:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.kmdGv6IDyZ2fERoh",
+            "label": "Radiant Beam"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IWDclyABMiQ3puo0",
+            "label": "Tri Attack"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Gu6UfP49kIqq2Yni",
+            "label": "Solstice Dance"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.J6gZqj2lF9PBAlxg",
+            "label": "Light Daze"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.aS33KlxhRCP0s5Zd",
+            "label": "Agility",
+            "predicate": [
+              "feat:path-of-the-photon"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.d4ZmIYX6ghY0hw7p",
+            "label": "Extreme Speed",
+            "predicate": [
+              "feat:path-of-the-photon"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.1mbM2htbc88r7KEg",
+            "label": "Burning Light",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-hypernova",
+                  "feat:path-of-the-radiant"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.vRCKpbJ1mqZO0ofl",
+            "label": "Solar Flare",
+            "predicate": [
+              "feat:path-of-the-hypernova"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RIvGZj1uOlCA3F69",
+            "label": "Flashbang",
+            "predicate": [
+              "feat:path-of-the-radiant"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xk1nwxIL49MK8h2R",
+            "label": "Reflect Type",
+            "predicate": [
+              "feat:path-of-the-refracted"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.AXMNhbrXPIaoOCyl",
+            "label": "Terrain Pulse",
+            "predicate": [
+              "feat:path-of-the-refracted"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:rainbow-surge:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.kmdGv6IDyZ2fERoh",
+            "label": "Radiant Beam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:radiant-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IWDclyABMiQ3puo0",
+            "label": "Tri Attack",
+            "predicate": [
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:tri-attack"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Gu6UfP49kIqq2Yni",
+            "label": "Solstice Dance",
+            "predicate": [
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:solstice-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.J6gZqj2lF9PBAlxg",
+            "label": "Light Daze",
+            "predicate": [
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:light-daze"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.aS33KlxhRCP0s5Zd",
+            "label": "Agility",
+            "predicate": [
+              "feat:path-of-the-photon",
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:agility"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.d4ZmIYX6ghY0hw7p",
+            "label": "Extreme Speed",
+            "predicate": [
+              "feat:path-of-the-photon",
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:extreme-speed"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.1mbM2htbc88r7KEg",
+            "label": "Burning Light",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-hypernova",
+                  "feat:path-of-the-radiant"
+                ]
+              },
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:burning-light"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.vRCKpbJ1mqZO0ofl",
+            "label": "Solar Flare",
+            "predicate": [
+              "feat:path-of-the-hypernova",
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:solar-flare"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RIvGZj1uOlCA3F69",
+            "label": "Flashbang",
+            "predicate": [
+              "feat:path-of-the-radiant",
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:flashbang"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xk1nwxIL49MK8h2R",
+            "label": "Reflect Type",
+            "predicate": [
+              "feat:path-of-the-refracted",
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:reflect-type"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.AXMNhbrXPIaoOCyl",
+            "label": "Terrain Pulse",
+            "predicate": [
+              "feat:path-of-the-refracted",
+              {
+                "not": "udt:move-choice:rainbow-surge:tier1-1:terrain-pulse"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.39da8924066d5767",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:rainbow-surge:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rainbow-surge",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Prism [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "7DPAPnwn97ih7xnf"
+}

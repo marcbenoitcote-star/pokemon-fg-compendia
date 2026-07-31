@@ -1,0 +1,299 @@
+{
+  "folder": "5Bjxh9aiq4mwdvty",
+  "name": "Nature’s Embrace",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Druid] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nSeed Bomb\nEnergy Bomb\nWild Growth\nSynthesis\nLeaf Blade (Forest Lord)\nIngrain (Forest Lord)\nFloral Burst (Gracidea)\nAromatherapy (Gracidea)\nBurn Powder (Parasite)\nStrenght Sap (Parasite)\nGiga Drain (Roots)\nGrass Knot (Roots)\n\nTier 2 Moves :\nLeaf Storm\nSolar Beam\nPollen Storm\nGrassy Terrain[Weather Playtest]\nSpiky Shield (Forest Lord)\nWood Hammer (Forest Lord)\nFloral Healing (Gracidea)\nPetal Dance (Gradidea)\nMystic Powder (Parasite)\nSpore (Parasite)\nIvy Leech (Roots)\nVine Shield (Roots)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Druid [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:natures-embrace:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:natures-embrace:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.b18uGrjFdKGy0rBU",
+            "label": "Seed Bomb"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.lmM2VYI2442T1kDB",
+            "label": "Energy Bomb"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.GcbIkWgaqMrQS9F6",
+            "label": "Wild Growth"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zO24D3CxJw7guk2Y",
+            "label": "Synthesis"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0wyKb3JsjxCnVsr6",
+            "label": "Leaf Blade",
+            "predicate": [
+              "feat:path-of-the-forest-lord"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.2ky0KrGcz81tQ5X3",
+            "label": "Ingrain",
+            "predicate": [
+              "feat:path-of-the-forest-lord"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.BcbraWuSQ9YgoEQX",
+            "label": "Floral Burst",
+            "predicate": [
+              "feat:path-of-the-gracidea"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QzP3iamQFsN5S4FS",
+            "label": "Aromatherapy",
+            "predicate": [
+              "feat:path-of-the-gracidea"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.eTEmHSZux7M3JpYv",
+            "label": "Burn Powder",
+            "predicate": [
+              "feat:path-of-the-parasite"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.SXOzsTxC6DllLznC",
+            "label": "Strength Sap",
+            "predicate": [
+              "feat:path-of-the-parasite"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.mGvVlposKAYCa15m",
+            "label": "Giga Drain",
+            "predicate": [
+              "feat:path-of-the-roots"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jh2qDsk9mirEzqvu",
+            "label": "Grass Knot",
+            "predicate": [
+              "feat:path-of-the-roots"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:natures-embrace:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.b18uGrjFdKGy0rBU",
+            "label": "Seed Bomb",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:seed-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.lmM2VYI2442T1kDB",
+            "label": "Energy Bomb",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:energy-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.GcbIkWgaqMrQS9F6",
+            "label": "Wild Growth",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:wild-growth"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zO24D3CxJw7guk2Y",
+            "label": "Synthesis",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:synthesis"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0wyKb3JsjxCnVsr6",
+            "label": "Leaf Blade",
+            "predicate": [
+              "feat:path-of-the-forest-lord",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:leaf-blade"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.2ky0KrGcz81tQ5X3",
+            "label": "Ingrain",
+            "predicate": [
+              "feat:path-of-the-forest-lord",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:ingrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.BcbraWuSQ9YgoEQX",
+            "label": "Floral Burst",
+            "predicate": [
+              "feat:path-of-the-gracidea",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:floral-burst"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QzP3iamQFsN5S4FS",
+            "label": "Aromatherapy",
+            "predicate": [
+              "feat:path-of-the-gracidea",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:aromatherapy"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.eTEmHSZux7M3JpYv",
+            "label": "Burn Powder",
+            "predicate": [
+              "feat:path-of-the-parasite",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:burn-powder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.SXOzsTxC6DllLznC",
+            "label": "Strength Sap",
+            "predicate": [
+              "feat:path-of-the-parasite",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:strength-sap"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.mGvVlposKAYCa15m",
+            "label": "Giga Drain",
+            "predicate": [
+              "feat:path-of-the-roots",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:giga-drain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jh2qDsk9mirEzqvu",
+            "label": "Grass Knot",
+            "predicate": [
+              "feat:path-of-the-roots",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:grass-knot"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.ebd86043c7b0b9dc",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:natures-embrace:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "natures-embrace",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Druid [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "UtafeoLmfkfdpzBn"
+}

@@ -1,0 +1,196 @@
+{
+  "folder": "As30k4sJKuXQ7n0e",
+  "name": "Earthen Bond",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You gain the Groundshaper and Tremorsense\nCapability. You cannot become Tripped. Choose two of the following Naturewalk Capabilities to gain and while in those Terrains you gain +10 Damage Reduction and a +10 Bonus to Damage Rolls:\n» Cave, Desert, Forest, Grassland, Mountain, Tundra, Wetlands",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "allowduplicate": false,
+        "uuid": "Compendium.ptu.capabilities.Item.gneJRPErFFv5Kz3g"
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "allowduplicate": false,
+        "uuid": "Compendium.ptu.capabilities.Item.3dWZglNbT0uCCQmQ"
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "Naturewalk1",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.xHwhxzqj0rykFax2",
+            "label": "Naturewalk: Cave"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.L2gVFCeSXedx7aQh",
+            "label": "Naturewalk: Desert"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.evYNCTeWN5olycgc",
+            "label": "Naturewalk: Forest"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.FTHLSwkALVZapFF4",
+            "label": "Naturewalk: Grassland"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.O8mDJiKMN12BLboK",
+            "label": "Naturewalk: Mountain"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.GrGjkZ6gqesZcnnW",
+            "label": "Naturewalk: Tundra"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.Rmpk2CJKGSyfGVqf",
+            "label": "Naturewalk: Wetlands"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "allowduplicate": false,
+        "uuid": "{item|flags.ptu.rulesSelections.Naturewalk1}"
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "Naturewalk2",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.xHwhxzqj0rykFax2",
+            "label": "Naturewalk: Cave"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.L2gVFCeSXedx7aQh",
+            "label": "Naturewalk: Desert"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.evYNCTeWN5olycgc",
+            "label": "Naturewalk: Forest"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.FTHLSwkALVZapFF4",
+            "label": "Naturewalk: Grassland"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.O8mDJiKMN12BLboK",
+            "label": "Naturewalk: Mountain"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.GrGjkZ6gqesZcnnW",
+            "label": "Naturewalk: Tundra"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.Rmpk2CJKGSyfGVqf",
+            "label": "Naturewalk: Wetlands"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "allowduplicate": false,
+        "uuid": "{item|flags.ptu.rulesSelections.Naturewalk2}"
+      }
+    ],
+    "enabled": true,
+    "slug": "earthen-bond",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Earth Shaker [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "VjPgdUcuHewg9Jvd"
+}

@@ -1,0 +1,265 @@
+{
+  "folder": "Rew3tebxUZO6gLg5",
+  "name": "Spectre Strikes",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Apparition] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nShadow Punch\nShadow Ball\nDark Fog\nCurse\nEerie Spell (Banshee)\nCackle (Banshee)\nHaunting Aura (Puppeteer)\nDestiny Bond (Puppeteer)\nDevious Strike (Revenant)\nVengeance (Revenant)\n\nTier 2 Moves :\nPhantom Fury\nSpectral Storm\nShadow Realm\nGrudge\nPerish Song (Banshee)\nHypervoice (Banshee)\nDeception (Puppeteer)\nPain Split (Puppeteer)\nBaneful Claw (Revenant)\nWrathful Blitz (Revenant)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Apparition [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:spectre-strikes:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:spectre-strikes:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.TXPzXlSA5R7gCowi",
+            "label": "Shadow Punch"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.66w0oT6I80QzeAMr",
+            "label": "Shadow Ball"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.4PLjA5SQryYRAl9o",
+            "label": "Dark Fog"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5A0ZjnRjOwj1i7n8",
+            "label": "Curse"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gjrrxDeAFMHxQZVd",
+            "label": "Eerie Spell",
+            "predicate": [
+              "feat:path-of-the-banshee"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.lJyNGfj9wtkSXVZj",
+            "label": "Cackle",
+            "predicate": [
+              "feat:path-of-the-banshee"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.O3aUeVYw8PDagFRT",
+            "label": "Haunting Aura",
+            "predicate": [
+              "feat:path-of-the-puppeteer"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jam3Tqd8arclLpHn",
+            "label": "Destiny Bond",
+            "predicate": [
+              "feat:path-of-the-puppeteer"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.KYEayHPycyRec4OK",
+            "label": "Devious Strike",
+            "predicate": [
+              "feat:path-of-the-revenant"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r17e5KuxhRyAsJNZ",
+            "label": "Vengeance",
+            "predicate": [
+              "feat:path-of-the-revenant"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:spectre-strikes:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.TXPzXlSA5R7gCowi",
+            "label": "Shadow Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:shadow-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.66w0oT6I80QzeAMr",
+            "label": "Shadow Ball",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:shadow-ball"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.4PLjA5SQryYRAl9o",
+            "label": "Dark Fog",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:dark-fog"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5A0ZjnRjOwj1i7n8",
+            "label": "Curse",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:curse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gjrrxDeAFMHxQZVd",
+            "label": "Eerie Spell",
+            "predicate": [
+              "feat:path-of-the-banshee",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:eerie-spell"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.lJyNGfj9wtkSXVZj",
+            "label": "Cackle",
+            "predicate": [
+              "feat:path-of-the-banshee",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:cackle"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.O3aUeVYw8PDagFRT",
+            "label": "Haunting Aura",
+            "predicate": [
+              "feat:path-of-the-puppeteer",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:haunting-aura"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jam3Tqd8arclLpHn",
+            "label": "Destiny Bond",
+            "predicate": [
+              "feat:path-of-the-puppeteer",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:destiny-bond"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.KYEayHPycyRec4OK",
+            "label": "Devious Strike",
+            "predicate": [
+              "feat:path-of-the-revenant",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:devious-strike"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r17e5KuxhRyAsJNZ",
+            "label": "Vengeance",
+            "predicate": [
+              "feat:path-of-the-revenant",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:vengeance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.7d3b38272431910c",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:spectre-strikes:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "spectre-strikes",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Apparition [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "29xVsYJMQ6sjfnMc"
+}

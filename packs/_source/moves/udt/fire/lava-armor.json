@@ -1,0 +1,83 @@
+{
+  "folder": "IB2ofc9lsdQ1pwss",
+  "name": "Lava Armor",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/6464e7dd7cb6da75187d728c/systems/ptu/css/images/types2/FireIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Set-Up Effect: The user gains +1 CS in Defense. Until the Resolution Effect occurs, the user Resists all Physical Damage by one additional Step and all Melee Attacks that hit the user cause the Attacker to become Burned.\nResolution Effect: The user gains +1 CS in Defense and restores Hit Points equal to ½ of their Maximum Hit Points.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "lava-armor",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.112,
+      "lastMigration": {
+        "datetime": "2024-01-15T01:45:48.311Z",
+        "version": {
+          "schema": null,
+          "foundry": "11.315",
+          "system": "4.0.9"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Set-Up"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Fire",
+    "category": "Status",
+    "damageBase": "",
+    "ac": "",
+    "range": "Self",
+    "contestType": "",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "zUecgKRlrBEGDSJ1"
+}

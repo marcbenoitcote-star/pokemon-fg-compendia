@@ -1,0 +1,99 @@
+{
+  "name": "Trail Blazer [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon de Type Fire se déplace avec une Shift Action.\n\nEffet :Chaque case à travers laquelle le Pokémon déclencheur se déplace crée un Fire Hazard. Maximum : 6 Fire Hazards.\n\nMécanique — Fire Hazard\n\nTout combattant qui termine son tour sur un Fire Hazard ou qui se déplace à travers un Fire Hazard devient Burned.\n\nLes Pokémon de Type Ground et Rock sont immunisés aux Fire Hazards et les détruisent lorsqu’ils se déplacent à travers eux.\n\nLes attaques de Type Ground, Rock et Water qui affectent ces cases détruisent également ces Hazards.\n\nLes Pokémon de Type Fire et les Fire Bringers sont immunisés aux effets de ce Hazard.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "trail-blazer-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch"
+    ],
+    "frequency": "At-Will – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Brightest Flame",
+      "Type Linked Skill at\r\nAdept"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Fire) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "SXVZgRulNvUKPsHu",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "qeHrdDztQzW9dY7u"
+}

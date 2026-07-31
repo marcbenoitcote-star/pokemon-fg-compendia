@@ -1,0 +1,99 @@
+{
+  "name": "Fairy Lights [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon utilise une attaque de Type Fairy, ou votre Pokémon de Type Fairy utilise une attaque de Status Category.\n\nEffet :\nLe Pokémon déclencheur invoque une Fairy Light pour un coût de 0 AP. Vous pouvez dépenser 1 AP pour qu’il invoque plutôt deux Fairy Lights.\n\nBonus : Une Fairy Light peut être utilisée sur un allié pour lui faire gagner 1 Tick de Temporary Hit Points.\n\nMécanique — Fairy Lights\n\nLes Fairy Lights flottent dans la case de leur invocateur jusqu’à ce qu’elles soient dépensées, et se déplacent avec lui.\n\nLes Fairy Lights sont considérées comme ayant la Glow Capability en tant que petite source de lumière.\n\nL’invocateur peut utiliser une Fairy Light comme Free Action pendant son tour.\n\nUtiliser une Fairy Light a une portée de 3 mètres.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "fairy-lights-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch"
+    ],
+    "frequency": "X AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type Ace",
+      "Fairy as Chosen Type"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Fairy) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "Y2Bd8pu0vxm4U7xo",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "QdWT9lMMc23Suttf"
+}

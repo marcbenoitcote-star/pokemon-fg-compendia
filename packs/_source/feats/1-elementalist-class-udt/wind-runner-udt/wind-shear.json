@@ -1,0 +1,89 @@
+{
+  "folder": "WPiBGPx1f7DjRBNb",
+  "name": "Wind Shear",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use a Ranged Flying Type attack\nEffect: Select one of the following effects to apply for the associated cost:\n\n» If the attack is Ranged Blast, increase the size of the Blast by 1 for each AP spent on this feature, up to a maximum size of half the higher of your Path Skill Ranks.\n\n» If the attack is Ranged, X target, it instead becomes Ranged Blast 2 if 1 AP is spent on this feature, or Ranged Blast 3 if 2 AP is spent.\n\n» If the attack has the Set Up keyword you may ignore it and immediately use the Resolution effect for 1 AP.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Attack"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "wind-shear",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "X AP - Free Action, Interrupt",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Gales",
+      "Expert Acrobatics or\r\nStealth"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Wind Runnder [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "UEsSXu9jpVw3IPaf"
+}

@@ -1,0 +1,92 @@
+{
+  "name": "Savage Strike [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Cible :\nVotre Pokémon ayant au moins 2 Tutor Points.\n\nEffet :\nLa cible perd 2 Tutor Points et gagne l’Ability Cruelty.\n\nBonus — Master Intimidate :\nToutes les Abilities Cruelty de vos Pokémon gagnent l’effet suivant :\n\nChaque fois que vous déclenchez Cruelty, la cible gagne 1 Weary. (Ceci veut dire -1 Spirit à la cible)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Taskmaster",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Taskmaster}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "savage-strike-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "At-Will - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Taskmaster [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Taskmaster [UDT]",
+    "name": "Perseverance [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "8RnIFo7sA7rAfcD7",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "TNDV65aaUAuXPZhv"
+}

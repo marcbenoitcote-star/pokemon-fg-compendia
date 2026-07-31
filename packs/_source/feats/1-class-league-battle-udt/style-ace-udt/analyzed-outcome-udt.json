@@ -1,0 +1,105 @@
+{
+  "folder": "FoCIdKXUHeqAfDbg",
+  "name": "Analyzed Outcome [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon utilise une Smart-Tag Attack.\n\nEffet :\nLe bonus à l’Accuracy Roll de l’attaque déclencheuse est doublé. Vous pouvez dépasser la limite de +6 Accuracy avec cette attaque.\n\nSi l’attaque touche, la cible perd des Points de Vie égaux au double du résultat de l’Accuracy Roll.\nSi plusieurs Accuracy Rolls ont été effectués, utilisez le résultat le plus élevé.\n\n[Contest Moment]\nDéclencheur : Votre Pokémon rate un Skill Check.\n\nVotre Pokémon peut relancer ce Skill Check avec un bonus égal à son nombre de Smart Dice provenant des Poffins. \n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Style-Expert",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Cool)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Tough)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Beauty)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Smart)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Cute)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Style-Expert}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "analyzed-outcome-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "Scene x2 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Style Expert [UDT]",
+      "Smart Ace Style Tag",
+      "Superior Intellect",
+      "Style Skill at Master"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Style Expert [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "vVT3kJzWGqViXP4z"
+}

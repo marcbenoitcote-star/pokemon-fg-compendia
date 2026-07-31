@@ -1,0 +1,119 @@
+{
+  "folder": "hHHoTKxxHANafnXc",
+  "name": "Initiative Stage",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "initiativeBonus",
+        "prompt": "Choisir le bonus ou malus d'Initiative",
+        "choices": [
+          {
+            "label": "Initiative +2",
+            "value": 2
+          },
+          {
+            "label": "Initiative +4",
+            "value": 4
+          },
+          {
+            "label": "Initiative +6",
+            "value": 6
+          },
+          {
+            "label": "Initiative +8",
+            "value": 8
+          },
+          {
+            "label": "Initiative +10",
+            "value": 10
+          },
+          {
+            "label": "Initiative -2",
+            "value": -2
+          },
+          {
+            "label": "Initiative -4",
+            "value": -4
+          },
+          {
+            "label": "Initiative -6",
+            "value": -6
+          },
+          {
+            "label": "Initiative -8",
+            "value": -8
+          },
+          {
+            "label": "Initiative -10",
+            "value": -10
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.initiative.mod",
+        "phase": "applyAEs",
+        "value": "floor(@item.flags.ptu.rulesSelections.initiativeBonus)",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "initiative-stage",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "lMjw4zd9cYfXaBVY"
+}

@@ -1,0 +1,624 @@
+{
+  "folder": "iqDcWm7TAypOYnT6",
+  "name": "Pickup Table",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/pokegear%20hgss%20m.webp",
+  "description": "<p>Table to be used with @Compendium[ptu.abilities.mPHOvZFG51lOB2Tf]{Pickup} ability.</p><p></p><p>This is an unofficial community created table.</p>",
+  "results": [
+    {
+      "type": "text",
+      "weight": 4,
+      "range": [
+        1,
+        5
+      ],
+      "drawn": false,
+      "_id": "Q9Vjopy6kn3YfNPN",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "You find nothing",
+      "name": ""
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "_id": "woIelH6GpMNIZiPS",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "Random X-Item",
+      "name": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "_id": "yw9U1CNF3SMJxpZu",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X-Items",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.lxTuzJBSGZRyBsAA",
+      "description": ""
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        8,
+        10
+      ],
+      "drawn": false,
+      "_id": "1IWUgbeQxXk8ymMI",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "Random Berry",
+      "name": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        8,
+        10
+      ],
+      "drawn": false,
+      "_id": "fqEN8FCjnoJuzgqS",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Berries",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "description": ""
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        11,
+        13
+      ],
+      "drawn": false,
+      "_id": "PtbNjtm01GA6q59N",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "Random Pokeball",
+      "name": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        11,
+        13
+      ],
+      "drawn": false,
+      "_id": "MIJbqHP065Rg0Wdz",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Pokeballs",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.w8CSPcS7XUtTKQxw",
+      "description": ""
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        14,
+        16
+      ],
+      "drawn": false,
+      "_id": "KgwjmbjUzyz3SAXJ",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "Random Restorative",
+      "name": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        14,
+        16
+      ],
+      "drawn": false,
+      "_id": "rxk0VhKhJvuU2wTE",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Restoratives",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.YgeeOFNtOR1ywSbW",
+      "description": ""
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "_id": "8oCvvy8WYfGUepyV",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "Random Evolutionary Stone",
+      "name": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "_id": "hPi9Ooj4CQvzADF9",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Evolutionary Stones",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.wdOETkq5aY7M7hJg",
+      "description": ""
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": true,
+      "_id": "I23hQLGnNBM1oX2K",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "Random Vitamin",
+      "name": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": true,
+      "_id": "W6eBiRnSjTylldr4",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Vitamins",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.Jz6VDOAcaGNtMA0v",
+      "description": ""
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "_id": "JEO6rJzFpQefNKKt",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "Random Held Item",
+      "name": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "_id": "m4JHqqzTbGQLWacw",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Held Items",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.MlmOVH32wiSuP3sh",
+      "description": ""
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "_id": "6cF7TEEpmOPxMds4",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "Random TM",
+      "name": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "_id": "dekJa54q9tSxW875",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "TMs",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.Hir8FWBHOgL0enD3",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "_id": "yw9U1CNF3SMJxpZu",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X-Items",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.lxTuzJBSGZRyBsAA",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        8,
+        10
+      ],
+      "drawn": false,
+      "_id": "fqEN8FCjnoJuzgqS",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Berries",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.VGT1XpKrVSjqueBr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        11,
+        13
+      ],
+      "drawn": false,
+      "_id": "MIJbqHP065Rg0Wdz",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Pokeballs",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.w8CSPcS7XUtTKQxw",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        14,
+        16
+      ],
+      "drawn": false,
+      "_id": "rxk0VhKhJvuU2wTE",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Restoratives",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.YgeeOFNtOR1ywSbW",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "_id": "hPi9Ooj4CQvzADF9",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Evolutionary Stones",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.wdOETkq5aY7M7hJg",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": true,
+      "_id": "W6eBiRnSjTylldr4",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Vitamins",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.Jz6VDOAcaGNtMA0v",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "_id": "m4JHqqzTbGQLWacw",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Held Items",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.MlmOVH32wiSuP3sh",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "_id": "dekJa54q9tSxW875",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "TMs",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.Hir8FWBHOgL0enD3",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        21,
+        21
+      ],
+      "_id": "RxMPAgWFJ6Qr6njm",
+      "name": "Random Shards",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        22,
+        22
+      ],
+      "name": "Shards Table",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/green%20shard.webp",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.ddYBtN5sIfEAku9l",
+      "_id": "FuCBSqqb9XN48ijp",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        23,
+        23
+      ],
+      "_id": "KOqssA9iOmY7oUiZ",
+      "name": "Random Poke",
+      "img": "icons/svg/d20-black.svg",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        24,
+        24
+      ],
+      "name": "Poke",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/Pok%C3%A9mon_Dollar_sign.svg",
+      "documentUuid": "Compendium.pokemon-fg-compendia.rolltables.RollTable.QEnQIcCZMSLbQhwh",
+      "_id": "AhnKf1arD84INi9z",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303539956,
+    "modifiedTime": 1785303539956,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d20",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "s0b5aT318cnMx8fX"
+}

@@ -1,0 +1,290 @@
+{
+  "folder": "ojpPvB9JjhwJv3mM",
+  "name": "Specialist [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Choisissez deux Specialist Fields of Study. Vous pouvez prendre des Features provenant de ces deux domaines avec cette instance de Specialist.\n\nNote :\nLa liste des domaines d’étude disponibles se trouve ci-dessous avec les compétence requis\n\nBonus:\nSi vous appliquez 2 Features dans l’un de vos Fields of Study, votre deuxième domaine d’étude gagne aussi 1 Feature gratuitement. Vous obtenez un troisième Field of Study si l’un de vos deux domaines est complété, c’est-à-dire lorsqu’il possède 6 Features. Ce troisième domaine bénéficie de 2 Features bonus.\n\nFields of Study:\n→ Alchemist - Compétence liée : Medicine Education\n\n→ Artificer - Compétence liée : Occult Education ou Technology Education\n\n→ Gadget - Compétence liée : Technology Education\n\n→ Herbalist - Compétence liée : General Education, Medicine Education ou Survival\n\n→ Innovator - Compétence liée : Technology Education\n\n→ Apothecary - Compétence liée : Medicine Education\n\n→ Chemist - Compétence liée : Stealth ou Technology Education\n\n→ Scribe - Compétence liée : General Education ou Occult Education\n\n→ Chef - Compétence liée : General Education ou Intuition\n\n→ Fashionist  - Compétences liées : Choisissez deux compétences parmi : Charm, Command, Guile, Intimidate ou Intuition\n\n→ Runemaster - Compétence liée : Domain Link — Creation, Occult Education ou Intuition",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "FieldOfStudy1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.WCUm6lEYmfKtueL1",
+            "predicate": {
+              "not": "Field of Study: Chemist"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.DNptPA26NZ8dpwcc",
+            "predicate": {
+              "not": "Field of Study: Paleontology"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.5pHb1q5YxPW67K0l",
+            "predicate": {
+              "not": "Field of Study: Alchimist"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.M06fcIdh6q2HK12y",
+            "predicate": {
+              "not": "Field of Study: Apothecary"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.p8k78ybuwIGnTMBU",
+            "predicate": {
+              "not": "Field of Study: Artificer"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.HQv7UCBtcYU9ttPj",
+            "predicate": {
+              "not": "Field of Study: Chef"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.utK15TTyvnpisxGy",
+            "predicate": {
+              "not": "Field of Study: Climatology"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.GHE5OI1y3RLtO3FU",
+            "predicate": {
+              "not": "Field of Study: Fashionnist"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.gL8oVKiDGCaJG2ox",
+            "predicate": {
+              "not": "Field of Study: Gadget"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.mqrj9ZtE4gya3IRm",
+            "predicate": {
+              "not": "Field of Study: Herbalist"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.b5sHfeji8Con4RVk",
+            "predicate": {
+              "not": "Field of Study: Innovator"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.qRFPJoTq3VlN6jIf",
+            "predicate": {
+              "not": "Field of Study: Scribe"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.xcK9kBBsZTmDkDYT",
+            "predicate": {
+              "not": "Field of Study: Runemaster"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.A9kJNKqYwu7Q6US6",
+            "predicate": {
+              "not": "Field of Study: Upgrader"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.FieldOfStudy1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "FieldOfStudy2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.WCUm6lEYmfKtueL1",
+            "predicate": {
+              "not": "Field of Study: Chemist"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.DNptPA26NZ8dpwcc",
+            "predicate": {
+              "not": "Field of Study: Paleontology"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.5pHb1q5YxPW67K0l",
+            "predicate": {
+              "not": "Field of Study: Alchimist"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.M06fcIdh6q2HK12y",
+            "predicate": {
+              "not": "Field of Study: Apothecary"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.p8k78ybuwIGnTMBU",
+            "predicate": {
+              "not": "Field of Study: Artificer"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.HQv7UCBtcYU9ttPj",
+            "predicate": {
+              "not": "Field of Study: Chef"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.utK15TTyvnpisxGy",
+            "predicate": {
+              "not": "Field of Study: Climatology"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.GHE5OI1y3RLtO3FU",
+            "predicate": {
+              "not": "Field of Study: Fashionnist"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.gL8oVKiDGCaJG2ox",
+            "predicate": {
+              "not": "Field of Study: Gadget"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.mqrj9ZtE4gya3IRm",
+            "predicate": {
+              "not": "Field of Study: Herbalist"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.b5sHfeji8Con4RVk",
+            "predicate": {
+              "not": "Field of Study: Innovator"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.qRFPJoTq3VlN6jIf",
+            "predicate": {
+              "not": "Field of Study: Scribe"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.A9kJNKqYwu7Q6US6",
+            "predicate": {
+              "not": "Field of Study: Upgrader"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.FieldOfStudy2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "specialist-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "The skill depends on the choice of study"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "HB3pnwAmI1Vm8CRx"
+}

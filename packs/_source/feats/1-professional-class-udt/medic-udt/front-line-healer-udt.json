@@ -1,0 +1,88 @@
+{
+  "name": "Front Line Healer [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Effect:\nWhenever you apply a Restorative Item or use First Aid Expertise, you gain +5 Damage Reduction per Medicine Education Rank above Novice until the end of your next turn.\n\n►Novice: +5 Damage Reduction◄\n►Expert: +10 Damage Reduction◄\n►Master: +15 Damage Reduction◄\n\nEnhanced Bonus (if you possess both books):\nEach time you activate this Feature, you may also grant an adjacent ally +5 Damage Reduction until the end of their next turn.\n\nThis bonus does not stack with itself, but can be granted to different allies if repeated on subsequent rounds.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "front-line-healer-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Medic [UD]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Medic [UDT]",
+    "name": "Front Line Healer",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Medic",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "QWccz9bxpgp14g9m",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "84p6h1FsTuMwgpYY"
+}

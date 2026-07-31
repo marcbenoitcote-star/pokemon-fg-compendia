@@ -1,0 +1,77 @@
+{
+  "name": "Amp Aura",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/FightingIC_Icon.png",
+  "folder": "DiX8FelMb4Edwaca",
+  "system": {
+    "origin": "",
+    "effect": "Raise the user's Defense by +1 CS. The user's next Damaging Attack with the Aura Keyword that successfully hits a Target adds its Damage Dice Roll an extra time to the Damage. If that hit is changed to a miss via a Defensive Ability, a Feature, or an Attack with the Shield Keyword, this effect is still expended.\n\nNote: This effect does not stack with other additional Damage Dice Rolls except for Critical Hits.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "amp-aura",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Aura"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "EOT",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Fighting",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "Self",
+    "contestType": "Cool - Good Show",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "YImdIznLCqpVxWV4"
+}

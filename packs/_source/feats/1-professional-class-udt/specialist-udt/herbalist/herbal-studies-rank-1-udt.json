@@ -1,0 +1,213 @@
+{
+  "folder": "RF91b2VKuPYhLc3s",
+  "name": "Herbal Studies Rank 1 [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Each Rank, you learn two Herbalism Techniques from the list on the next page. You must meet any prerequisites of the Technique.\n\nYou can may grow tier 2 in Farming Action.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "HerbalismTechniques1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.vgoQ3l64wPb6o8Ub",
+            "predicate": {
+              "not": "Herbalism Techniques - Efficient Farmhand"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.kqSBYJyYTDvDOm6D",
+            "predicate": {
+              "not": "Herbalism Techniques - Fungal Boost"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.oUK1FFLCK3iJitND",
+            "predicate": {
+              "not": "Herbalism Techniques - Herbal Restoration"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.T7qp9bEXenGfIKm3",
+            "predicate": {
+              "not": "Herbalism Techniques - Natural Specialty"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.wh6VUdRocilUYZbK",
+            "predicate": {
+              "not": "Herbalism Techniques - Residual Roots"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.tPogswkrnVFjnLg5",
+            "predicate": {
+              "not": "Herbalism Techniques - Seed Splicer"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.pCZpBuJKTw4zChfQ",
+            "predicate": {
+              "not": "Herbalism Techniques - Spreading Roots"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.vkXvQaXaHJQo9KkE",
+            "predicate": {
+              "not": "Herbalism Techniques - Swift Seeds"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.HerbalismTechniques1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "HerbalismTechniques2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.vgoQ3l64wPb6o8Ub",
+            "predicate": {
+              "not": "Herbalism Techniques - Efficient Farmhand"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.kqSBYJyYTDvDOm6D",
+            "predicate": {
+              "not": "Herbalism Techniques - Fungal Boost"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.oUK1FFLCK3iJitND",
+            "predicate": {
+              "not": "Herbalism Techniques - Herbal Restoration"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.T7qp9bEXenGfIKm3",
+            "predicate": {
+              "not": "Herbalism Techniques - Natural Specialty"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.wh6VUdRocilUYZbK",
+            "predicate": {
+              "not": "Herbalism Techniques - Residual Roots"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.tPogswkrnVFjnLg5",
+            "predicate": {
+              "not": "Herbalism Techniques - Seed Splicer"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.pCZpBuJKTw4zChfQ",
+            "predicate": {
+              "not": "Herbalism Techniques - Spreading Roots"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.vkXvQaXaHJQo9KkE",
+            "predicate": {
+              "not": "Herbalism Techniques - Swift Seeds"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.HerbalismTechniques2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "herbal-studies-rank-1-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Herbalist",
+      "Stat Tag: HP or Special Defense"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Herbalist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "F2In4LX01Kl0kyam"
+}

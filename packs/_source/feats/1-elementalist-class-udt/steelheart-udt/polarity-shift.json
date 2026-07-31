@@ -1,0 +1,94 @@
+{
+  "folder": "K8RHDDuSqG7s4mpM",
+  "name": "Polarity Shift",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use an Electric or Steel Type Attack\n\nEffect: After the Triggering Attack resolves, you may choose any number of Targets of the Triggering Attack and/or Allies within a Burst 2 Range and grant them the Magnetic Capability until the end of the Scene. In addition you may assign any of them a Polarity Coat listed below:\n\nBonus: You gain the Magnetic Capability.\n\nPositive Polarity\nThis Coat may be Expended when an Electric or Steel Type Attack is used by the user or a Combatant within 3m in order to gain +1 CS in a Stat of the user’s choice. While the user has this Coat they may resist an Electric or Steel Type Attacks an additional damage step, however if they do this Coat is removed after Damage Calculations.\n\nNegative Polarity\nThis Coat is Expended when the user is hit with an Electric or Steel Type Attack. Once Expended, the Attacker chooses one of the Effects to apply to the user: \n» The user loses -2 CS in a Random Stat.\n» The user resists the Triggering Attack one less damage Step(to a maximum of neutral).",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.capabilities.Item.O00WEaCeKskK8vY4",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "polarity-shift",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "2 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Magnetic"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Steelheart [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "87XHtdGi2bXeJEnj"
+}

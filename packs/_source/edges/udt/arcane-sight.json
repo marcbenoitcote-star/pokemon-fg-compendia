@@ -1,0 +1,73 @@
+{
+  "folder": "QAcAf1nqSRf08iI0",
+  "name": "Arcane Sight",
+  "type": "edge",
+  "img": "/systems/ptu/static/css/images/icons/edge_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "You gain the True Sight Capability. You are also able to see Arcane Residue. Arcane Residue is a light transparent dust left whenever a supernatural effect occurs. \n\nAny instance of Arcane Residue leaves behind a distinct signature, and can be identified if you find the source. Supernatural Events include any Pokemon Attack and any usage of a Feature from a Supernatural or Elementalist Category Class.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "1",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT",
+      "Static"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Master Occult Education",
+      "Expert Perception or Intuition"
+    ],
+    "notes": "",
+    "free": false
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302098795,
+    "modifiedTime": 1785302098795,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ZJjQI7U242RgUjJT"
+}

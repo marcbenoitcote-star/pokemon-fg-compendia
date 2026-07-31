@@ -1,0 +1,65 @@
+{
+  "folder": "rZo4s8jCCUvKubBf",
+  "name": "Distract them!",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Un Pokémon allié\n\nEffet :\nLa cible peut utiliser une Dirty Trick Maneuver ou une Manipulate Maneuver contre un ennemi adjacent à elle.\n\nSi cet ennemi a utilisé une attaque qui n’a pas touché la cible ce round-ci, la Maneuver touche automatiquement.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "distract-them",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "Scene - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Mastermind Basic Tactics"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Tactician [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "qdDDuTbV8mSX6g5m"
+}

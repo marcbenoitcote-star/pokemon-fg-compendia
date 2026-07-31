@@ -1,0 +1,1662 @@
+{
+  "folder": "lGAWv04D6f3ONnmW",
+  "name": "Pokeballs",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/basic%20ball.webp",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/moon%20ball.webp",
+      "_id": "ir2uDWOkcvQ6Hbss",
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Moon Ball",
+      "documentUuid": "Compendium.ptu.items.Item.0OIuj8vmHHahGdmu",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/heavy%20ball.webp",
+      "_id": "Wrkkm2OOu4RFVyR3",
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Heavy Ball",
+      "documentUuid": "Compendium.ptu.items.Item.0W7lg1gF7uWIYtsU",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/gossamer%20ball.webp",
+      "_id": "Wb4ZWCuGT7sVFnpz",
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Gossamer Ball",
+      "documentUuid": "Compendium.ptu.items.Item.0YRlOGROIh3g5pyh",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/nest%20ball.webp",
+      "_id": "mM2bIReXrW0lhmDf",
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Nest Ball",
+      "documentUuid": "Compendium.ptu.items.Item.2CqsSkD7AQQPDcgl",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/heal%20ball.webp",
+      "_id": "J2oztKPgdQ2AwEiQ",
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Heal Ball",
+      "documentUuid": "Compendium.ptu.items.Item.2kThT4G7lRriGgkb",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/quick%20ball.webp",
+      "_id": "fJJVV5MPfEfAQs51",
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Quick Ball",
+      "documentUuid": "Compendium.ptu.items.Item.3WZ1SjFAF8nSQfBn",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/net%20ball.webp",
+      "_id": "fZKx9CzRQtkMft7C",
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Net Ball",
+      "documentUuid": "Compendium.ptu.items.Item.BVXqYbshv4HIgOmA",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/dive%20ball.webp",
+      "_id": "ptCtd0zJL4aOKelq",
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Dive Ball",
+      "documentUuid": "Compendium.ptu.items.Item.Be5yPkNoR5HYkp9h",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/solid%20ball.webp",
+      "_id": "00fywZUjzGWgfNJE",
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Solid Ball",
+      "documentUuid": "Compendium.ptu.items.Item.BxaZEobXcjiiI1HB",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/earth%20ball.webp",
+      "_id": "rcJ7jOoH7iL7ujdl",
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Earth Ball",
+      "documentUuid": "Compendium.ptu.items.Item.Cdo6z6GWoZ6EKNS8",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/timer%20ball.webp",
+      "_id": "6kpS0pISH6Fh1tnH",
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Timer Ball",
+      "documentUuid": "Compendium.ptu.items.Item.DHGOva7RuJIosngC",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/level%20ball.webp",
+      "_id": "zT2L10dT4dgjoQgG",
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Level Ball",
+      "documentUuid": "Compendium.ptu.items.Item.I1tZvsAzQgTNSPib",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/fast%20ball.webp",
+      "_id": "WgkoVvJVTe0x3uko",
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Fast Ball",
+      "documentUuid": "Compendium.ptu.items.Item.IVEtmfZSgjCrhAkP",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/lure%20ball.webp",
+      "_id": "ieXrV7L5EOXPG2Zv",
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Lure Ball",
+      "documentUuid": "Compendium.ptu.items.Item.J1ZZKx19Jm46RSJ4",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/mold%20ball.webp",
+      "_id": "y2fDALD6rXJlNrEf",
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Mold Ball",
+      "documentUuid": "Compendium.ptu.items.Item.KPQtcd2yWdetmck0",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/premier%20ball.webp",
+      "_id": "UadLgGf3BwDKB3A4",
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Premier Ball",
+      "documentUuid": "Compendium.ptu.items.Item.PzZGjwgU4rh8NeU7",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/heat%20ball.webp",
+      "_id": "j9pcQ73T38Q5sUdY",
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Heat Ball",
+      "documentUuid": "Compendium.ptu.items.Item.Qbu0j8OSXygKJLzo",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/rain%20ball.webp",
+      "_id": "wFniIzsXYuq4FWxw",
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Rain Ball",
+      "documentUuid": "Compendium.ptu.items.Item.QsrRnjkh1RRTfiRn",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/park%20ball.webp",
+      "_id": "ysGCTW5T2Y07Mm5u",
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Park Ball",
+      "documentUuid": "Compendium.ptu.items.Item.S2VCT7wkPNu4QCGi",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/air%20ball.webp",
+      "_id": "WpdndLfxLYfoCeVH",
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Air Ball",
+      "documentUuid": "Compendium.ptu.items.Item.Sy3rPHhhNa0ZjGaq",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/haunt%20ball.webp",
+      "_id": "PKJkDT6PkMe20tre",
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Haunt Ball",
+      "documentUuid": "Compendium.ptu.items.Item.U9MTnq3y1K7mvwcP",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/sun%20ball.webp",
+      "_id": "zviWIxW4lx0BU54O",
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Sun Ball",
+      "documentUuid": "Compendium.ptu.items.Item.UzHgwPWUeA3NRKVH",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/friend%20ball.webp",
+      "_id": "xtSFUUq3TF7EFCZ2",
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Friend Ball [F&amp;S Playtest]",
+      "documentUuid": "Compendium.ptu.items.Item.Z9stmwTRxJ1mSJkz",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/sand%20ball.webp",
+      "_id": "D04O19SsKZcxMjEW",
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Sand Ball",
+      "documentUuid": "Compendium.ptu.items.Item.ZMvZKSvurYXBCaxU",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/repeat%20ball.webp",
+      "_id": "YPdReWAPPN3diP5X",
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Repeat Ball",
+      "documentUuid": "Compendium.ptu.items.Item.ZnKwJTJTk5p5S6LV",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/power%20ball.webp",
+      "_id": "tYgVUS2uxsv0z5tg",
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Power Ball",
+      "documentUuid": "Compendium.ptu.items.Item.ZrKtdENMsgK0IwAy",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/sport%20ball.webp",
+      "_id": "I7AoYwYWQlmTK0CV",
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Sport Ball",
+      "documentUuid": "Compendium.ptu.items.Item.a5eburXZhzwHQ2W2",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/hail%20ball.webp",
+      "_id": "Tdj0AveQ7y6krEBG",
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Hail Ball",
+      "documentUuid": "Compendium.ptu.items.Item.bzxiRfiHN2Nnnyol",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/cherish%20ball.webp",
+      "_id": "VFUAdLdb4sW8jP6A",
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Cherish Ball",
+      "documentUuid": "Compendium.ptu.items.Item.cWJvyfb9gAmWkuBB",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/great%20ball.webp",
+      "_id": "iLFXr0A2GGQrtzy6",
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Great Ball",
+      "documentUuid": "Compendium.ptu.items.Item.dQLYYQDlmCbgFHz6",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/safari%20ball.webp",
+      "_id": "ed1947TEJH4fEKkP",
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Safari Ball",
+      "documentUuid": "Compendium.ptu.items.Item.eZK0E0wJRtzFIyKh",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/learning%20ball.webp",
+      "_id": "1k3mXLGgA0IRTxHn",
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Learning Ball",
+      "documentUuid": "Compendium.ptu.items.Item.g2ukc9h9uooLHFTr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/love%20ball.webp",
+      "_id": "kMPlVT5z5N3YdCBr",
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Love Ball",
+      "documentUuid": "Compendium.ptu.items.Item.h1pK58XM9nHYktm1",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/mystic%20ball.webp",
+      "_id": "TVVtgzW078YL7F94",
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Mystic Ball",
+      "documentUuid": "Compendium.ptu.items.Item.j73NDpHlQCGPJqZ2",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/luxury%20ball.webp",
+      "_id": "WoehOzyEGwxrHCmP",
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Luxury Ball",
+      "documentUuid": "Compendium.ptu.items.Item.okhcdkoCYYKcNHMD",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/basic%20ball.webp",
+      "_id": "U9G38NmQTXlWm0bG",
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Basic Ball",
+      "documentUuid": "Compendium.ptu.items.Item.slWfCt4O8yD0cXuC",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/dusk%20ball.webp",
+      "_id": "b80C0k6p4MumyocJ",
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Dusk Ball",
+      "documentUuid": "Compendium.ptu.items.Item.vwGtLLZ0U1mbHzEk",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/ultra%20ball.webp",
+      "_id": "v9R1KNm0iveipi5n",
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Ultra Ball",
+      "documentUuid": "Compendium.ptu.items.Item.yJco0xyHka0Bfk0C",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/fabulous%20ball.webp",
+      "_id": "QuU2DLWyInWSIpRJ",
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Fabulous Ball",
+      "documentUuid": "Compendium.ptu.items.Item.z2DDshlESqmTvkyx",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/moon%20ball.webp",
+      "_id": "ir2uDWOkcvQ6Hbss",
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Moon Ball",
+      "documentUuid": "Compendium.ptu.items.Item.0OIuj8vmHHahGdmu",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/heavy%20ball.webp",
+      "_id": "Wrkkm2OOu4RFVyR3",
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Heavy Ball",
+      "documentUuid": "Compendium.ptu.items.Item.0W7lg1gF7uWIYtsU",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/gossamer%20ball.webp",
+      "_id": "Wb4ZWCuGT7sVFnpz",
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Gossamer Ball",
+      "documentUuid": "Compendium.ptu.items.Item.0YRlOGROIh3g5pyh",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/nest%20ball.webp",
+      "_id": "mM2bIReXrW0lhmDf",
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Nest Ball",
+      "documentUuid": "Compendium.ptu.items.Item.2CqsSkD7AQQPDcgl",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/heal%20ball.webp",
+      "_id": "J2oztKPgdQ2AwEiQ",
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Heal Ball",
+      "documentUuid": "Compendium.ptu.items.Item.2kThT4G7lRriGgkb",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/quick%20ball.webp",
+      "_id": "fJJVV5MPfEfAQs51",
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Quick Ball",
+      "documentUuid": "Compendium.ptu.items.Item.3WZ1SjFAF8nSQfBn",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/net%20ball.webp",
+      "_id": "fZKx9CzRQtkMft7C",
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Net Ball",
+      "documentUuid": "Compendium.ptu.items.Item.BVXqYbshv4HIgOmA",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/dive%20ball.webp",
+      "_id": "ptCtd0zJL4aOKelq",
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Dive Ball",
+      "documentUuid": "Compendium.ptu.items.Item.Be5yPkNoR5HYkp9h",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/solid%20ball.webp",
+      "_id": "00fywZUjzGWgfNJE",
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Solid Ball",
+      "documentUuid": "Compendium.ptu.items.Item.BxaZEobXcjiiI1HB",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/earth%20ball.webp",
+      "_id": "rcJ7jOoH7iL7ujdl",
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Earth Ball",
+      "documentUuid": "Compendium.ptu.items.Item.Cdo6z6GWoZ6EKNS8",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/timer%20ball.webp",
+      "_id": "6kpS0pISH6Fh1tnH",
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Timer Ball",
+      "documentUuid": "Compendium.ptu.items.Item.DHGOva7RuJIosngC",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/level%20ball.webp",
+      "_id": "zT2L10dT4dgjoQgG",
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Level Ball",
+      "documentUuid": "Compendium.ptu.items.Item.I1tZvsAzQgTNSPib",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/fast%20ball.webp",
+      "_id": "WgkoVvJVTe0x3uko",
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Fast Ball",
+      "documentUuid": "Compendium.ptu.items.Item.IVEtmfZSgjCrhAkP",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/lure%20ball.webp",
+      "_id": "ieXrV7L5EOXPG2Zv",
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Lure Ball",
+      "documentUuid": "Compendium.ptu.items.Item.J1ZZKx19Jm46RSJ4",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/mold%20ball.webp",
+      "_id": "y2fDALD6rXJlNrEf",
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Mold Ball",
+      "documentUuid": "Compendium.ptu.items.Item.KPQtcd2yWdetmck0",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/premier%20ball.webp",
+      "_id": "UadLgGf3BwDKB3A4",
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Premier Ball",
+      "documentUuid": "Compendium.ptu.items.Item.PzZGjwgU4rh8NeU7",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/heat%20ball.webp",
+      "_id": "j9pcQ73T38Q5sUdY",
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Heat Ball",
+      "documentUuid": "Compendium.ptu.items.Item.Qbu0j8OSXygKJLzo",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/rain%20ball.webp",
+      "_id": "wFniIzsXYuq4FWxw",
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Rain Ball",
+      "documentUuid": "Compendium.ptu.items.Item.QsrRnjkh1RRTfiRn",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/park%20ball.webp",
+      "_id": "ysGCTW5T2Y07Mm5u",
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Park Ball",
+      "documentUuid": "Compendium.ptu.items.Item.S2VCT7wkPNu4QCGi",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/air%20ball.webp",
+      "_id": "WpdndLfxLYfoCeVH",
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Air Ball",
+      "documentUuid": "Compendium.ptu.items.Item.Sy3rPHhhNa0ZjGaq",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/haunt%20ball.webp",
+      "_id": "PKJkDT6PkMe20tre",
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Haunt Ball",
+      "documentUuid": "Compendium.ptu.items.Item.U9MTnq3y1K7mvwcP",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/sun%20ball.webp",
+      "_id": "zviWIxW4lx0BU54O",
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Sun Ball",
+      "documentUuid": "Compendium.ptu.items.Item.UzHgwPWUeA3NRKVH",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/friend%20ball.webp",
+      "_id": "xtSFUUq3TF7EFCZ2",
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Friend Ball [F&amp;S Playtest]",
+      "documentUuid": "Compendium.ptu.items.Item.Z9stmwTRxJ1mSJkz",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/sand%20ball.webp",
+      "_id": "D04O19SsKZcxMjEW",
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Sand Ball",
+      "documentUuid": "Compendium.ptu.items.Item.ZMvZKSvurYXBCaxU",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/repeat%20ball.webp",
+      "_id": "YPdReWAPPN3diP5X",
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Repeat Ball",
+      "documentUuid": "Compendium.ptu.items.Item.ZnKwJTJTk5p5S6LV",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/power%20ball.webp",
+      "_id": "tYgVUS2uxsv0z5tg",
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Power Ball",
+      "documentUuid": "Compendium.ptu.items.Item.ZrKtdENMsgK0IwAy",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/sport%20ball.webp",
+      "_id": "I7AoYwYWQlmTK0CV",
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Sport Ball",
+      "documentUuid": "Compendium.ptu.items.Item.a5eburXZhzwHQ2W2",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/hail%20ball.webp",
+      "_id": "Tdj0AveQ7y6krEBG",
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Hail Ball",
+      "documentUuid": "Compendium.ptu.items.Item.bzxiRfiHN2Nnnyol",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/cherish%20ball.webp",
+      "_id": "VFUAdLdb4sW8jP6A",
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Cherish Ball",
+      "documentUuid": "Compendium.ptu.items.Item.cWJvyfb9gAmWkuBB",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/great%20ball.webp",
+      "_id": "iLFXr0A2GGQrtzy6",
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Great Ball",
+      "documentUuid": "Compendium.ptu.items.Item.dQLYYQDlmCbgFHz6",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/safari%20ball.webp",
+      "_id": "ed1947TEJH4fEKkP",
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Safari Ball",
+      "documentUuid": "Compendium.ptu.items.Item.eZK0E0wJRtzFIyKh",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/learning%20ball.webp",
+      "_id": "1k3mXLGgA0IRTxHn",
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Learning Ball",
+      "documentUuid": "Compendium.ptu.items.Item.g2ukc9h9uooLHFTr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/love%20ball.webp",
+      "_id": "kMPlVT5z5N3YdCBr",
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Love Ball",
+      "documentUuid": "Compendium.ptu.items.Item.h1pK58XM9nHYktm1",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/mystic%20ball.webp",
+      "_id": "TVVtgzW078YL7F94",
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Mystic Ball",
+      "documentUuid": "Compendium.ptu.items.Item.j73NDpHlQCGPJqZ2",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/luxury%20ball.webp",
+      "_id": "WoehOzyEGwxrHCmP",
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Luxury Ball",
+      "documentUuid": "Compendium.ptu.items.Item.okhcdkoCYYKcNHMD",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/basic%20ball.webp",
+      "_id": "U9G38NmQTXlWm0bG",
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Basic Ball",
+      "documentUuid": "Compendium.ptu.items.Item.slWfCt4O8yD0cXuC",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/dusk%20ball.webp",
+      "_id": "b80C0k6p4MumyocJ",
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Dusk Ball",
+      "documentUuid": "Compendium.ptu.items.Item.vwGtLLZ0U1mbHzEk",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/ultra%20ball.webp",
+      "_id": "v9R1KNm0iveipi5n",
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Ultra Ball",
+      "documentUuid": "Compendium.ptu.items.Item.yJco0xyHka0Bfk0C",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/fabulous%20ball.webp",
+      "_id": "QuU2DLWyInWSIpRJ",
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Fabulous Ball",
+      "documentUuid": "Compendium.ptu.items.Item.z2DDshlESqmTvkyx",
+      "description": ""
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303539956,
+    "modifiedTime": 1785303539956,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d39",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "w8CSPcS7XUtTKQxw"
+}

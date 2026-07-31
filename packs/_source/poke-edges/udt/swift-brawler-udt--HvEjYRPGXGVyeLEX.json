@@ -1,0 +1,71 @@
+{
+  "folder": "nDFPVL6YDEF7uYWk",
+  "name": "Swift Brawler [UDT]",
+  "type": "pokeedge",
+  "img": "/systems/ptu/static/css/images/icons/pokeedge_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Action: Scene x2 - Free Action\n\nTrigger: The user starts their Turn\nEffect: During this turn, the user’s Damaging Attacks that have the Melee Keyword gain the Pass Keyword.\n\nNote: This Poke Edge is not League Battle.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "-",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Tutor Point 2"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Skill Improvement:Acrobatics or Combat",
+      "Level 50"
+    ],
+    "cost": 0
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302911036,
+    "modifiedTime": 1785302911036,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "HvEjYRPGXGVyeLEX"
+}

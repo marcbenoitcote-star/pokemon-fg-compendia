@@ -1,0 +1,89 @@
+{
+  "folder": "k0YrkR5qsOjz8gLN",
+  "name": "Lucid Dream [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: A Combatant is cured of the Sleep Affliction.\n\nDream Effect: The Triggering Combatant becomes Infatuation. You may choose yourself or an Ally as the Fixation. If the Triggering Combatant was yourself or an Ally, they may instead gain +2 Evasion @UUID[Compendium.pokemon-fg-compendia.effects.Item.vBiex63aqzArKYpm]. This may only affect an Ally once per scene per ally.\n\nNightmare Effect: The Triggering Combatant becomes Provoked for a Full Round with yourself or an Ally of your choice and becomes Suppressed. If the Triggering Combatant was yourself or an Ally, they may instead increase their Critical-Hit Range by +2 @UUID[Compendium.ptu.effects.Item.S6HPnUwePesar48A]. This may only affect an Ally once per scene per ally.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "astral-mage",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.astral-mage}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "lucid-dream-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x2 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Astral Mage",
+      "Expert Focus or Occult\r\nEducation"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Astral Mage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "3A7JyHuqzl0sDTvf"
+}

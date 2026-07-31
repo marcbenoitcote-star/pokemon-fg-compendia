@@ -1,0 +1,71 @@
+{
+  "folder": "nDFPVL6YDEF7uYWk",
+  "name": "Runic Student [UDT]",
+  "type": "pokeedge",
+  "img": "/systems/ptu/static/css/images/icons/pokeedge_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: This Pokemon may hold any Enchanting Rune. While held the Rune is considered to have a Runic Energy Limit of 2 RE. If their highest Base Stat is Attack, Special Attack or Speed they’re considered Offensive. If their highest Base Stat is HP, Defense or Special Defense they’re considered Defensive (Choose on tie). Anytime a Weapon Attack is referenced by a rune, replace it with “Damaging Attack”. Any time AP were to be used, the Trainer must spend the cost.\n\nNote: This Poke Edge is not League Battle.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "-",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Tutor Point 2"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Skill Improvement:Technology Edu or Occult Edu",
+      "Level 50"
+    ],
+    "cost": 0
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302911036,
+    "modifiedTime": 1785302911036,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "VZmJsP5MFN2pKlxt"
+}

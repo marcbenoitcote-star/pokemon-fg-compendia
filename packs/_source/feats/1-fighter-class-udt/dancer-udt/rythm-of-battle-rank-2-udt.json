@@ -1,0 +1,189 @@
+{
+  "folder": "GXgQrcHNY6LgZCat",
+  "name": "Rythm of Battle Rank 2 [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Choose a Dance Technique to perform that corresponds to this Feature’s Rank or lower.\nIf a Dance Technique has a Trigger, Rhythm of Fancy Battle is considered to have the Interrupt Keyword. You cannot perform more than one Dance Technique in a round in which you have used a Damaging Attack, nor can you use Dance Techniques for the remainder of that Round. Each Dance Technique may only be used once per Round, excluding uses granted by Focused Performance.\n\nYou learn two Dance Moves with a Rank equal to this Feature’s Rank or lower.\nRank 1: Voltage Step, Fiery Dance, Teeter Dance, Quiver Dance\nRank 2: Feather Dance, Dragon Dance, Petal Dance, Tempest Pirouette\n\nIf you spend a Full Action, you may combine:\nOne Dance Move and One Dance Technique, both effects resolve in the order of your choice.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Dancer",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Dancer}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.nIgyWo0eRV1E3Lrh",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.T5WSMopYAbavl9fW",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.11oAc41D67wiOT9s",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.Ga79Yvf2J64kQA0Y",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "DanceMove3",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.etQ46pkobBuyW3Xx",
+            "predicate": {
+              "not": "Feather Dance"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.dJm387VzcoJlHf8I",
+            "predicate": {
+              "not": "Dragon Dance"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.JEquTUzbVYPNvhNp",
+            "predicate": {
+              "not": "Petal Dance"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UBqetJufZZUBj5Ki",
+            "predicate": {
+              "not": "Tempest Pirouette"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.DanceMove3}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "DanceMove4",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.etQ46pkobBuyW3Xx",
+            "predicate": {
+              "not": "Feather Dance"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.dJm387VzcoJlHf8I",
+            "predicate": {
+              "not": "Dragon Dance"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.JEquTUzbVYPNvhNp",
+            "predicate": {
+              "not": "Petal Dance"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UBqetJufZZUBj5Ki",
+            "predicate": {
+              "not": "Tempest Pirouette"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.DanceMove4}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rythm-of-battle-rank-2-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Speed"
+    ],
+    "frequency": "At-Will - Shift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Dancer [UDT]",
+      "Expert Acrobatics and a Dancer Skill at Adept"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Dancer [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "XK9F6Llm67JIZgGF"
+}

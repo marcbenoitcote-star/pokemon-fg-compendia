@@ -1,0 +1,65 @@
+{
+  "folder": "rZo4s8jCCUvKubBf",
+  "name": "Show your Flair!",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Un Pokémon allié\n\nEffet :\nJusqu’à la fin de votre prochain tour, la cible ajoute son Non-Stat Evasion à ses Movement Capabilities.\n\nElle traite les cases occupées par un combattant comme du terrain normal au lieu de terrain ralenti.\n\nDe plus, la cible peut immédiatement utiliser une Shift Action pour se déplacer d’un nombre de cases égal à sa plus haute Movement Capability.\n\nLorsqu’elle se déplace de cette manière à travers une case occupée par un ennemi, cet ennemi subit une pénalité de -3 à l’Accuracy et à l’Evasion jusqu’à la fin de son prochain tour.\n\nCette Feature ne peut affecter un ennemi qu’une seule fois par Scène.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "show-your-flair",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "At-Will - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Trickster Basic Tactics"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Tactician [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jdFXJBv6JzTDJ3EQ"
+}

@@ -1,0 +1,89 @@
+{
+  "folder": "K8RHDDuSqG7s4mpM",
+  "name": "Armament Diversity",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You create a Replica Weapon\n\nEffect: When you create a Replica Weapon, you may assign the Replica Weapon one of the Forms listed below. You can expend a Replica Weapon as a Swift Action, Interrupt to activate its Form’s associated effect.\n\n» Blade - This may be expended when you or an Ally use a Damaging Attack to increase its effectiveness by one Damage Step (Max: up to x1.5)\n\n» Flail - This may be expended when you or an Ally hit with a Damaging Attack to inflict Bleeding on the target(s).\n\n» Lance - This may be expended when you or an Ally uses a Melee Attack to grant it the Pass Keyword.\n\n» Projectile - This may be expended when you or an Ally use a Ranged Attack to grant it the Smite Keyword. \n\n» Shield - This may be expended when you or an Ally are hit by a Damaging Attack to grant them Damage Reduction against the Attack equal to their Tick Value.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "armament-diversity",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "At-Will - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Arsenal",
+      "Expert Combat or\r\nTech Edu"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Steelheart [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "VHHd1wxzkvWGkdSp"
+}

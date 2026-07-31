@@ -1,0 +1,77 @@
+{
+  "name": "Artisan Balls",
+  "type": "edge",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/edge_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Allows you to craft Ultra Balls or Specialty Balls for 375 Yen.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "artisan-balls",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.112,
+      "lastMigration": {
+        "datetime": "2024-01-15T01:45:48.310Z",
+        "version": {
+          "schema": null,
+          "foundry": "11.315",
+          "system": "4.0.9"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Basic Balls Or Apricorn Balls",
+      "Expert Tech Education Or Expert Survival"
+    ],
+    "notes": "",
+    "free": false
+  },
+  "effects": [],
+  "folder": "QAcAf1nqSRf08iI0",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302098795,
+    "modifiedTime": 1785302098795,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Ue3OQPNC87MVAOsV"
+}

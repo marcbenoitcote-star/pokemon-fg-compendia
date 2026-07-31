@@ -1,0 +1,17 @@
+{
+  "module": "pokemon-fg-compendia",
+  "version": "0.2.0",
+  "archive": "dist/pokemon-fg-compendia-v0.2.0.zip",
+  "installArchive": "dist/module.zip",
+  "installManifest": "dist/module.json",
+  "archiveBytes": 9204235,
+  "archiveSha256": "645a791e1a119bafa77686191adf744fa469384316888459f56ab615eab1e068",
+  "stagedFiles": 148,
+  "stagedBytes": 10373497,
+  "excludedDevelopmentDirectories": [
+    "node_modules",
+    "packs/_source",
+    "scripts except manifest esmodules",
+    "reports"
+  ]
+}

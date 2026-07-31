@@ -1,0 +1,779 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Toxic Expertise — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Miasmic [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:toxic-expertise:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.TFFIb8CygY9dB625",
+            "label": "Poison Jab",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:poison-jab"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:poison-jab"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.T4KEAGNoEIpiO0G5",
+            "label": "Sludge Bomb",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:sludge-bomb"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:sludge-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.wrlmcUCtDbkPFMlG",
+            "label": "Toxic Mist",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:toxic-mist"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:toxic-mist"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eFxRUdqQgdnJybY4",
+            "label": "Toxic",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:toxic"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:toxic"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oYlTFgi4c74YPeW6",
+            "label": "Venom Drench",
+            "predicate": [
+              "feat:path-of-the-corruptor",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:venom-drench"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:venom-drench"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.IFYWn39pWCv7KMwJ",
+            "label": "Sulfur Plume",
+            "predicate": [
+              "feat:path-of-the-corruptor",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:sulfur-plume"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:sulfur-plume"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.WPNKHiiWcpA5lD8U",
+            "label": "Acid Breath",
+            "predicate": [
+              "feat:path-of-the-plague",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:acid-breath"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:acid-breath"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.gktL2Ld6cTB1FIkP",
+            "label": "Smog Cloud",
+            "predicate": [
+              "feat:path-of-the-plague",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:smog-cloud"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:smog-cloud"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.VSzLH5vVDQBnQnPJ",
+            "label": "Numbing Venom",
+            "predicate": [
+              "feat:path-of-the-sludge",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:numbing-venom"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:numbing-venom"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.NS1ggcCeIAeya8SY",
+            "label": "Toxin Drain",
+            "predicate": [
+              "feat:path-of-the-sludge",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:toxin-drain"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:toxin-drain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.md1c7GNgdwPlyKQL",
+            "label": "Cross Poison",
+            "predicate": [
+              "feat:path-of-the-venomous",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:cross-poison"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:cross-poison"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ltef9Qa7iTb0LMow",
+            "label": "Dire Claw",
+            "predicate": [
+              "feat:path-of-the-venomous",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:dire-claw"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:dire-claw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.WBkN88g7D8ruzV02",
+            "label": "Gunk Shot",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:gunk-shot"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:gunk-shot"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.HisedpFvMgmEqsbV",
+            "label": "Sludge Wave",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:sludge-wave"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:sludge-wave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DCkAucGSEBcq5a7v",
+            "label": "Acid Rain",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:acid-rain"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:acid-rain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.joCaLnLmgcLh36ym",
+            "label": "Acid Armor",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:acid-armor"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:acid-armor"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.MDlLKeBdiKEtjK3o",
+            "label": "Gastro Acid",
+            "predicate": [
+              "feat:path-of-the-corruptor",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:gastro-acid"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:gastro-acid"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.khBNqkgsSHus03TG",
+            "label": "Blighted Touch",
+            "predicate": [
+              "feat:path-of-the-corruptor",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:blighted-touch"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:blighted-touch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xBfoYzf7sJYoVu2Z",
+            "label": "Corrosive Gas",
+            "predicate": [
+              "feat:path-of-the-plague",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:corrosive-gas"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:corrosive-gas"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.cUnC5G1A8VIKhw3j",
+            "label": "Plague Breath",
+            "predicate": [
+              "feat:path-of-the-plague",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:plague-breath"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:plague-breath"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.7ljNeJrRpucuLTSr",
+            "label": "Baneful Bunker",
+            "predicate": [
+              "feat:path-of-the-sludge",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:baneful-bunker"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:baneful-bunker"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nt1gEzJo0f75r2fk",
+            "label": "Seeping Venom",
+            "predicate": [
+              "feat:path-of-the-sludge",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:seeping-venom"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:seeping-venom"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.xaR1nLetlwLNIUbR",
+            "label": "Acidic Impact",
+            "predicate": [
+              "feat:path-of-the-venomous",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:acidic-impact"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:acidic-impact"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Yczv9P2PZhx1XIIV",
+            "label": "Venom Claw",
+            "predicate": [
+              "feat:path-of-the-venomous",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:venom-claw"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:venom-claw"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:toxic-expertise:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.TFFIb8CygY9dB625",
+            "label": "Poison Jab",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:poison-jab"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:poison-jab"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:poison-jab"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.T4KEAGNoEIpiO0G5",
+            "label": "Sludge Bomb",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:sludge-bomb"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:sludge-bomb"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:sludge-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.wrlmcUCtDbkPFMlG",
+            "label": "Toxic Mist",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:toxic-mist"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:toxic-mist"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:toxic-mist"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eFxRUdqQgdnJybY4",
+            "label": "Toxic",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:toxic"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:toxic"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:toxic"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oYlTFgi4c74YPeW6",
+            "label": "Venom Drench",
+            "predicate": [
+              "feat:path-of-the-corruptor",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:venom-drench"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:venom-drench"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:venom-drench"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.IFYWn39pWCv7KMwJ",
+            "label": "Sulfur Plume",
+            "predicate": [
+              "feat:path-of-the-corruptor",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:sulfur-plume"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:sulfur-plume"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:sulfur-plume"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.WPNKHiiWcpA5lD8U",
+            "label": "Acid Breath",
+            "predicate": [
+              "feat:path-of-the-plague",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:acid-breath"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:acid-breath"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:acid-breath"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.gktL2Ld6cTB1FIkP",
+            "label": "Smog Cloud",
+            "predicate": [
+              "feat:path-of-the-plague",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:smog-cloud"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:smog-cloud"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:smog-cloud"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.VSzLH5vVDQBnQnPJ",
+            "label": "Numbing Venom",
+            "predicate": [
+              "feat:path-of-the-sludge",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:numbing-venom"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:numbing-venom"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:numbing-venom"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.NS1ggcCeIAeya8SY",
+            "label": "Toxin Drain",
+            "predicate": [
+              "feat:path-of-the-sludge",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:toxin-drain"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:toxin-drain"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:toxin-drain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.md1c7GNgdwPlyKQL",
+            "label": "Cross Poison",
+            "predicate": [
+              "feat:path-of-the-venomous",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:cross-poison"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:cross-poison"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:cross-poison"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ltef9Qa7iTb0LMow",
+            "label": "Dire Claw",
+            "predicate": [
+              "feat:path-of-the-venomous",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:dire-claw"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:dire-claw"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:dire-claw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.WBkN88g7D8ruzV02",
+            "label": "Gunk Shot",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:gunk-shot"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:gunk-shot"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:gunk-shot"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.HisedpFvMgmEqsbV",
+            "label": "Sludge Wave",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:sludge-wave"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:sludge-wave"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:sludge-wave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DCkAucGSEBcq5a7v",
+            "label": "Acid Rain",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:acid-rain"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:acid-rain"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:acid-rain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.joCaLnLmgcLh36ym",
+            "label": "Acid Armor",
+            "predicate": [
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:acid-armor"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:acid-armor"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:acid-armor"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.MDlLKeBdiKEtjK3o",
+            "label": "Gastro Acid",
+            "predicate": [
+              "feat:path-of-the-corruptor",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:gastro-acid"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:gastro-acid"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:gastro-acid"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.khBNqkgsSHus03TG",
+            "label": "Blighted Touch",
+            "predicate": [
+              "feat:path-of-the-corruptor",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:blighted-touch"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:blighted-touch"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:blighted-touch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xBfoYzf7sJYoVu2Z",
+            "label": "Corrosive Gas",
+            "predicate": [
+              "feat:path-of-the-plague",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:corrosive-gas"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:corrosive-gas"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:corrosive-gas"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.cUnC5G1A8VIKhw3j",
+            "label": "Plague Breath",
+            "predicate": [
+              "feat:path-of-the-plague",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:plague-breath"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:plague-breath"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:plague-breath"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.7ljNeJrRpucuLTSr",
+            "label": "Baneful Bunker",
+            "predicate": [
+              "feat:path-of-the-sludge",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:baneful-bunker"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:baneful-bunker"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:baneful-bunker"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nt1gEzJo0f75r2fk",
+            "label": "Seeping Venom",
+            "predicate": [
+              "feat:path-of-the-sludge",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:seeping-venom"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:seeping-venom"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:seeping-venom"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.xaR1nLetlwLNIUbR",
+            "label": "Acidic Impact",
+            "predicate": [
+              "feat:path-of-the-venomous",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:acidic-impact"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:acidic-impact"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:acidic-impact"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Yczv9P2PZhx1XIIV",
+            "label": "Venom Claw",
+            "predicate": [
+              "feat:path-of-the-venomous",
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-1:venom-claw"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier1-2:venom-claw"
+              },
+              {
+                "not": "udt:move-choice:toxic-expertise:tier2-1:venom-claw"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "toxic-expertise-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "0AAMCGkypvrk2zgu"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "159392bba36c3cf7"
+}

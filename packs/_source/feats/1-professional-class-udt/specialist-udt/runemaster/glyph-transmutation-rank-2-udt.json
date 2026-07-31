@@ -1,0 +1,121 @@
+{
+  "folder": "mWTINBiio2akCBb8",
+  "name": "Glyph Transmutation Rank 2[UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Rank 2 Effect: Choose one Greater Glyph. Spend a number of Unown from your Runic Vortex equal to the associated cost, then apply the effect.\n\nRank 2 Bonus: You may choose to use Glyph Transmutation Rank 1 as a 1 AP - Swift Action. Glyphs used this way cannot be Empowered.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "rune-master-udt",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.rune-master-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.0AWJ0VyBpBxdTKpB",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.ykLrn0MYCArniepy",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.4gewtQ77b3n5IUGb",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.umx69dBolmQlRH5l",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.i1H6mcBm4VwTDT9a",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "glyph-transmutation-rank-2-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Special Attack or Special Defense"
+    ],
+    "frequency": "At-Will - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Expert Intuition\r\nor Occult Education",
+      "Specialist(Runemaster) [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Runemaster) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ds93BVihsM1L6bOF"
+}

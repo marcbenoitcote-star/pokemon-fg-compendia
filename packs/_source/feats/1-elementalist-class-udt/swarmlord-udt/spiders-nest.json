@@ -1,0 +1,95 @@
+{
+  "folder": "iPeAr4auUC36yJm0",
+  "name": "Spider’s Nest",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use a Bug-Type Attack against an Enemy standing on a Web Hazard or that is Slowed as a result of a Web Hazard.\n\nEffect: The Target of the Triggering Attack is treated as Vulnerable.\n\nBonus: You gain the Wallclimber Capability and the Sticky Web Attack.\n\nMechanic - Web Hazard\nSpaces with Web Hazards are treated as Slow Terrain. A Grounded Enemy that moves into a Space affected by this Hazard has their Speed lowered by -3 CS and becomes Slowed. Bug Type Pokemon and Swarmlords are Immune to this Hazard and may destroy it when shifting over a space with the Hazard.” [Removed Destroy upon applying]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.vOj9bt7G9I4GixBZ",
+        "flag": "udtPermanentMove1",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "spiders-nest",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "At-Will - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Swarmlord",
+      "Path of the Arachnid"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Swarmlord [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "nG6BnTcHrPx5eQ9c"
+}

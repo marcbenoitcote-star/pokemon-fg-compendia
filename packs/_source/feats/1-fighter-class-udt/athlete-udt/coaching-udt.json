@@ -1,0 +1,107 @@
+{
+  "folder": "eb5YVK8iaTzR4tZY",
+  "name": "Coaching [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Your Pokémon gains a bonus based on the type of Combat Maneuver they are making.\n\n» Your Pokémon gains a +1 bonus to its Accuracy Roll, and a +1d6 bonus to any Opposed Acrobatics, Athletics, Combat, or Stealth Skill Checks.\n\n» If your Pokémon was Sprinting, they double their Movement Capabilities instead of increasing by 50%, and they may make a Struggle Attack any time during their Sprint as a Free Action. If they do, they may not make a Dash keyword attack this turn. They may continue their Movement afterwards if they wish.\n\n» If your Pokémon was making an Attack of Opportunity, they automatically hit.\n\n» You may also activate this Feature to let your Pokémon Intercept for any Ally regardless of Loyalty, and they automatically succeed on the Skill Check to do so. They gain DR equal to your Athletics Rank for this Intercept.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "coaching-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Any stat"
+    ],
+    "frequency": "1 AP – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Athlete [UDT]",
+      "Adept Athletic"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Athlete [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6cbNoqOWRfDkuP42"
+}

@@ -1,0 +1,91 @@
+{
+  "folder": "8RnIFo7sA7rAfcD7",
+  "name": "Taskmaster [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur :\nVous appliquez Brutal Training comme Training Action.\n\nEffet :\nVous pouvez donner jusqu’à deux Injuries à votre Pokémon.\n\nSi votre Pokémon possède au moins une Injury, il devient Hardened pendant la durée du Brutal Training déclencheur.\n\nMécanique — Hardened [UDT]\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.6fXoGXyCZD1oEp5P]\nLes Pokémon Hardened reçoivent les bénéfices suivants.\n\nLes Pokémon Hardened possèdent une autre série de bénéfices. Ils ne perdent pas de Points de Vie lorsqu’ils agissent en étant Heavily Injured. Les Injuries au-delà de la 5e ne réduisent pas leurs Points de Vie maximum. De plus, Il ne peuvent pas tomber de façon permanente Inconscient si son injury est supérieur à 7 et il peut seulement perdre un membre à partir de 9 Injury.\n\nNote : ce n’est pas automatisé ; il faut mettre 1 Tick de Temporary Health Point pour représenter les PV au-delà du seuil.\n\n► S’ils ont 1 Injury ou plus, ils gagnent +1 à leur Critical Hit Range et +1 à leur Effect Range.\n► S’ils ont 2 Injuries ou plus, ils gagnent +1 Evasion et +5 Initiative.\n► S’ils ont 3 Injuries ou plus, ils gagnent +5 Damage Reduction.\n► S’ils ont 4 Injuries ou plus, ils gagnent +10 Damage Reduction supplémentaire.\n► S’ils ont 5 Injuries ou plus, ils sont immunisés aux pertes de Points de Vie venant de tous les effets, mais pas aux dégâts, et ils résistent à tous les dégâts d’un palier supplémentaire. Maximum : Double Resisted.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Taskmaster",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Taskmaster}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "taskmaster-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "At-Will – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Brutal Training",
+      "Novice Intimidate"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Taskmaster [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2AT0HKxhRpv4aRZJ"
+}

@@ -1,0 +1,103 @@
+{
+  "folder": "FoCIdKXUHeqAfDbg",
+  "name": "Style Expert [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effet :\nVos Pokémon gagnent un bonus aux Damage Rolls égal au plus élevé de vos rangs de Style Skill pour les attaques correspondant à votre Chosen Style Tag.\n\nVos Pokémon gagnent également un bonus aux Accuracy Rolls pour les Status Category Attacks correspondant à votre Chosen Style Tag, égal au plus élevé de vos rangs de Style Skill, divisé par 3 (arrondi au supérieur).\n\nNote :\nLorsque vous prenez Style Expert, choisissez parmi Beauty, Cool, Cute, Smart ou Tough.\nLa classe aura un ensemble différent de Features, de Style Skill et de Style Stat basé sur le Chosen Style Tag choisi.\nVotre choix de Style est définitif pour toutes les Features suivantes de votre classe Style Expert.\n\n► Beauty — Charm ou Intuition ; Special Attack\n► Cool — Command ou Focus ; Attack\n► Cute — Charm ou Guile ; Speed\n► Smart — General Education ou Guile ; Special Defense\n► Tough — Command ou Intimidate ; Defense\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Style-Expert",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Cool)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Tough)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Beauty)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Smart)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Cute)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Style-Expert}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/11)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "style-expert-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Pokemon Education",
+      "Novice Style Skill"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Style Expert [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bKBZEMQC8JPLNowa"
+}

@@ -1,0 +1,92 @@
+{
+  "name": "Perseverance [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Déclencheur :\nVotre Pokémon gagne une Injury.\n\nEffet :\nLa cible ne gagne pas l’Injury à la place.\n\nPendant un round complet, la cible résiste à toutes les attaques d’un palier de dégâts supplémentaire.\n\nPerseverance ne peut être activée qu’une seule fois par Scène par cible.\n\nSi le coup déclencheur reçu dépasse 50 % des PV maximum de la cible en un seul coup, elle gagne des Temporary Hit Points égaux au double de votre rang en Command.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Ace-Trainer",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Ace-Trainer}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "perseverance-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "2 AP – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Ace Trainer"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Ace Trainer [UDT]",
+    "name": "Perseverance [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "JaPDXpNCcjl2zf0b",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6UAvmmKeCcj0aEE5"
+}

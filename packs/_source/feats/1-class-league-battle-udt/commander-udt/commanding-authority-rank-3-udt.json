@@ -1,0 +1,211 @@
+{
+  "folder": "1ulAyVK3J6dvi3wf",
+  "name": "Commanding Authority Rank 3 [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "À chaque rang, vous apprenez deux Protocols.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Commander",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Commander}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "Protocol1rank3",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.UjYbqM7C4zZFVX7F",
+            "predicate": {
+              "not": "Protocol: Charge"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.sDwc4l1KcChZI2Sa",
+            "predicate": {
+              "not": "Protocol: Complex Orders"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.miKB4X3qYHcRJSJ7",
+            "predicate": {
+              "not": "Protocol: Defense"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.yWAm6KxQHKF4j9vK",
+            "predicate": {
+              "not": "Protocol: Focus"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.LWT3N5yF3AFK3bX0",
+            "predicate": {
+              "not": "Protocol: General’s Influence"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.jDufoF7wwa3ZypKZ",
+            "predicate": {
+              "not": "Protocol: Inspire"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.W2b8iTpHkLBCj1bQ",
+            "predicate": {
+              "not": "Protocol: Offense"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.9KbRKDUJ80irGjEC",
+            "predicate": {
+              "not": "Protocol: Reposition"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.Protocol1rank3}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "Protocol2rank3",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.UjYbqM7C4zZFVX7F",
+            "predicate": {
+              "not": "Protocol: Charge"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.sDwc4l1KcChZI2Sa",
+            "predicate": {
+              "not": "Protocol: Complex Orders"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.miKB4X3qYHcRJSJ7",
+            "predicate": {
+              "not": "Protocol: Defense"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.yWAm6KxQHKF4j9vK",
+            "predicate": {
+              "not": "Protocol: Focus"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.LWT3N5yF3AFK3bX0",
+            "predicate": {
+              "not": "Protocol: General’s Influence"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.jDufoF7wwa3ZypKZ",
+            "predicate": {
+              "not": "Protocol: Inspire"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.W2b8iTpHkLBCj1bQ",
+            "predicate": {
+              "not": "Protocol: Offense"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.9KbRKDUJ80irGjEC",
+            "predicate": {
+              "not": "Protocol: Reposition"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.Protocol2rank3}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "commanding-authority-rank-3-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Commander[UDT]",
+      "Expert Command"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Commander [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "x4ar5OhV3m6GMUnr"
+}

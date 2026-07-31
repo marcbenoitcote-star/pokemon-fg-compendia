@@ -1,0 +1,22 @@
+{
+  "name": "Sync Dexes",
+  "type": "script",
+  "scope": "global",
+  "author": "ODt7FhFvbVjW9f1k",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/up-grade.webp",
+  "command": "// Syncs all trainer dexes their Owned & Seen list\ngame.ptu.macros.dexSync();",
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.0.0.release-candidate.1",
+    "coreVersion": "13.351",
+    "createdTime": 1693414322120,
+    "modifiedTime": 1775018992343,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1RNSAw20k8gBHhUd"
+}

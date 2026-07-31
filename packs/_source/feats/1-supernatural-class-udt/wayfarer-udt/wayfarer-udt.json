@@ -1,0 +1,332 @@
+{
+  "folder": "PzwGfPdEUatbOqAB",
+  "name": "Wayfarer [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Choose two Terrains. You gain the Naturewalk Capability for the chosen Terrains and they become your Linked Terrain. At Expert Rank Survival, you may gain a third Linked Terrain and At Master Rank Survival, you may gain a fourth Linked Terrain\nTerrain Note: Grassland, Forest, Wetlands, Ocean, Tundra, Mountain, Cave, Urban, Desert, Space",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "wayfarer-udt",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.wayfarer-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "Naturewalk1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.xHwhxzqj0rykFax2",
+            "label": "Cave",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-cave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.L2gVFCeSXedx7aQh",
+            "label": "Desert",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-desert"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.evYNCTeWN5olycgc",
+            "label": "Forest",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-forest"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.FTHLSwkALVZapFF4",
+            "label": "Grassland",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-grassland"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.O8mDJiKMN12BLboK",
+            "label": "Mountain",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-mountain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.Wqx80MLnQ7Q96l8C",
+            "label": "Ocean",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-ocean"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.olyROXnnOHJcIA0V",
+            "label": "Space",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-space"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.GrGjkZ6gqesZcnnW",
+            "label": "Tundra",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-tundra"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.0zvjeFGWW6ONzKi3",
+            "label": "Urban",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-urban"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.Rmpk2CJKGSyfGVqf",
+            "label": "Wetlands",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-wetlands"
+              }
+            ]
+          }
+        ],
+        "prompt": "Choose Linked Terrain 1",
+        "rollOption": "udt:wayfarer-terrain:one"
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.Naturewalk1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "Naturewalk2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.xHwhxzqj0rykFax2",
+            "label": "Cave",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-cave"
+              },
+              {
+                "not": "udt:wayfarer-terrain:one:naturewalk-cave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.L2gVFCeSXedx7aQh",
+            "label": "Desert",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-desert"
+              },
+              {
+                "not": "udt:wayfarer-terrain:one:naturewalk-desert"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.evYNCTeWN5olycgc",
+            "label": "Forest",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-forest"
+              },
+              {
+                "not": "udt:wayfarer-terrain:one:naturewalk-forest"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.FTHLSwkALVZapFF4",
+            "label": "Grassland",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-grassland"
+              },
+              {
+                "not": "udt:wayfarer-terrain:one:naturewalk-grassland"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.O8mDJiKMN12BLboK",
+            "label": "Mountain",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-mountain"
+              },
+              {
+                "not": "udt:wayfarer-terrain:one:naturewalk-mountain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.Wqx80MLnQ7Q96l8C",
+            "label": "Ocean",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-ocean"
+              },
+              {
+                "not": "udt:wayfarer-terrain:one:naturewalk-ocean"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.olyROXnnOHJcIA0V",
+            "label": "Space",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-space"
+              },
+              {
+                "not": "udt:wayfarer-terrain:one:naturewalk-space"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.GrGjkZ6gqesZcnnW",
+            "label": "Tundra",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-tundra"
+              },
+              {
+                "not": "udt:wayfarer-terrain:one:naturewalk-tundra"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.0zvjeFGWW6ONzKi3",
+            "label": "Urban",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-urban"
+              },
+              {
+                "not": "udt:wayfarer-terrain:one:naturewalk-urban"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.capabilities.Item.Rmpk2CJKGSyfGVqf",
+            "label": "Wetlands",
+            "predicate": [
+              {
+                "not": "capability:naturewalk-wetlands"
+              },
+              {
+                "not": "udt:wayfarer-terrain:one:naturewalk-wetlands"
+              }
+            ]
+          }
+        ],
+        "prompt": "Choose Linked Terrain 2",
+        "rollOption": "udt:wayfarer-terrain:two"
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.Naturewalk2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "wayfarer-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "+Health or Special Attack"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Domain Link(Land or Sea)",
+      "Novice Survival"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Wayfarer [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "AmI8F5cYsRQvyc05"
+}

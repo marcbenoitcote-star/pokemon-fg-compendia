@@ -1,0 +1,88 @@
+{
+  "folder": "nN9AznGxG2f2QVdk",
+  "name": "Playing God [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Coût : 5000 $\n\nEffet :\nChoisissez l’un des Pokémon suivants :\nCastform, Grimer, Koffing, Magnemite, Porygon, Solosis, Trubbish, Voltorb, Neureka, Vectol, Atomite, Icetope, Hagoop, Phlask, Praseopunk ou Neopunk\n\nEn utilisant votre Chemistry Set, vous créez un œuf artificiel du Pokémon choisi. Cet œuf éclot durant la semaine. Le Pokémon obtenu naît au niveau 5, avec la Nature et l’Ability de votre choix. L’Ability doit provenir des Basic Abilities de son espèce. De plus, vous pouvez améliorer le Pokémon de plusieurs façons. Choisissez un nombre d’améliorations ci-dessous égal à votre rang en Technology Education.\n\n[Améliorations possibles]\n→ Le Pokémon possède une coloration inhabituelle, gagnant un bonus de +2d6 à l’Introduction Stage d’un Contest pour un seul Contest Stat.\n\n→ Le Pokémon ajoute une Move de sa liste Egg Move ou Move Tutor à sa Inheritance List. Cette amélioration peut être choisie jusqu’à 3 fois.\n\n→ Augmentez l’un des Base Stats du Pokémon de +1. Cela compte comme l’utilisation d’une Vitamin. Cette amélioration peut être choisie jusqu’à 5 fois.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "playing-god-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Chemist",
+      "Class Stat Tag is +Speed"
+    ],
+    "frequency": "Special - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Master Stealth or\r\nTechnology Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Chemist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "vwXpS98ZBEKjQftE"
+}

@@ -1,0 +1,258 @@
+{
+  "folder": "9nfoCPUpB9GnPVDt",
+  "name": "Draconic Strength",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Herald Of Pride] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nBreaking Swipe\nDragon Pulse\nDraconic Aura\nDragon Force\nPrimal Energy (Ascendant)\nDragon Dance (Slayer)\nDragon Rush (Slayer)\nBreath Blast (Wyvern, Ascendant)\nDragon Spirit (Wyvern)\nTier 2 Moves :\nAncestral Fury\nScorching Breath\nPrimal Storm\nScale Shield\nMystic Aura (Ascendant)\nDragon Hammer (Slayer)\nOutrage (Slayer)\nDraco Meteor (Wyvern, Ascendant)\nScorched Earth (Wyvern)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Herald of Pride [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:draconic-strength:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:draconic-strength:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.lA7uzkBcGhFOexAT",
+            "label": "Breaking Swipe"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.qOem2TUbrvmdG1Fu",
+            "label": "Dragon Pulse"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.yuMomqle95vhgQaY",
+            "label": "Draconic Aura"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.gaDfks4ItVcxINU5",
+            "label": "Dragon Force"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Pc8ykAZKyoc4NaKS",
+            "label": "Primal Energy",
+            "predicate": [
+              "feat:path-of-the-ascendant"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.dJm387VzcoJlHf8I",
+            "label": "Dragon Dance",
+            "predicate": [
+              "feat:path-of-the-slayer"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jvtENU2Q9nhemWwU",
+            "label": "Dragon Rush",
+            "predicate": [
+              "feat:path-of-the-slayer"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2Ie9qrsJqSuSxgi8",
+            "label": "Breath Blast",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-wyvern",
+                  "feat:path-of-the-ascendant"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.tFw8411Xn9jAMx8j",
+            "label": "Dragon Spirit",
+            "predicate": [
+              "feat:path-of-the-wyvern"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:draconic-strength:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.lA7uzkBcGhFOexAT",
+            "label": "Breaking Swipe",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:breaking-swipe"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.qOem2TUbrvmdG1Fu",
+            "label": "Dragon Pulse",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-pulse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.yuMomqle95vhgQaY",
+            "label": "Draconic Aura",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:draconic-aura"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.gaDfks4ItVcxINU5",
+            "label": "Dragon Force",
+            "predicate": [
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-force"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Pc8ykAZKyoc4NaKS",
+            "label": "Primal Energy",
+            "predicate": [
+              "feat:path-of-the-ascendant",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:primal-energy"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.dJm387VzcoJlHf8I",
+            "label": "Dragon Dance",
+            "predicate": [
+              "feat:path-of-the-slayer",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jvtENU2Q9nhemWwU",
+            "label": "Dragon Rush",
+            "predicate": [
+              "feat:path-of-the-slayer",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-rush"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2Ie9qrsJqSuSxgi8",
+            "label": "Breath Blast",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-wyvern",
+                  "feat:path-of-the-ascendant"
+                ]
+              },
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:breath-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.tFw8411Xn9jAMx8j",
+            "label": "Dragon Spirit",
+            "predicate": [
+              "feat:path-of-the-wyvern",
+              {
+                "not": "udt:move-choice:draconic-strength:tier1-1:dragon-spirit"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.28dddd239e5249b5",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:draconic-strength:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "draconic-strength",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Herald of Pride [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Z2yBpDEfYHWxZDW1"
+}

@@ -1,0 +1,40 @@
+{
+  "folder": "GXgQrcHNY6LgZCat",
+  "name": "Dance Techniques",
+  "type": "reference",
+  "img": "/systems/ptu/static/css/images/icons/reference_icon.png",
+  "system": {
+    "origin": "Dancer [UDT]",
+    "effect": "Rank 1 Dance Techniques\nBeguiling Dance Target: An Enemy within 5m\nEffect: The Target loses -1 CS in a Stat of your Choosing.\n\nDazzling Flair \nEffect: You gain +1 CS in a Stat of your Choosing.\n\nInspiring Dance \nEffect: You gain +2 to your next Save Check or gain a Bonus to your next Attack’s Damage Roll equal to the higher of your Acrobatics or Dancer Skill Rank.\n\nSly Footwork \nEffect: You gain +2 Accuracy to your next Attack or the next Attack that targets you takes a -2 Penalty to its Accuracy Roll.\n\nRank 2 :\nRank 2 Dance Techniques\nDance of Temptation \nTarget: An Enemy within 5m\nEffect: The Target suffers -3 to their next Save Check. If the Target is affected by a Mental Status Affliction\nyou may convert that Affliction into the Entranced or Suppressed Affliction.\n\nEnduring Performance \nEffect: You gain a Tick of Temporary Hit Points. You also gain Damage Reduction equal to your Acrobatics Rank for a Full Round. If this is used through Focused Performance, Temporary HP gained this way stacks.\n\nSalsa Swap \nTrigger: An Adjacent Ally would be hit by an Attack.\nEffect: You may perform an Intercept Maneuver as a Free Action Interrupt instead of a Full Action Interrupt. The Intercept Maneuver must be legal to use against the triggering attack\n\nSolo Spotlight \nTarget: An Enemy within 5m\nEffect: The Target suffers a -3 to Accuracy Checks for one Full Round against any target that did not perform this Dance Technique. If this Dance Technique is used through Passing Waltz, the Target suffers the debuff against any target that isn’t the chosen Ally through Passing Waltz. If this Dance Technique is used through Focused Performance and Passing Waltz you target three enemies to receive the debuff and one Ally to have “performed” the technique.\n\nDazzling Flair [Rank 2 ]\nEffect: You gain +2 CS in a Stat or +1 CS in two different Stat of your Choosing.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": null,
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": []
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "uLkRpIunWZCjJpXH"
+}

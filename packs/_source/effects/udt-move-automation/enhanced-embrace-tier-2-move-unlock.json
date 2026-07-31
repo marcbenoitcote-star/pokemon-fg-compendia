@@ -1,0 +1,779 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Enhanced Embrace — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Swarmlord [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:enhanced-embrace:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.oxBlIL3xxTpZFy8u",
+            "label": "X-Scissor",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:x-scissor"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:x-scissor"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.bcsWRY4r1zLfmPQ8",
+            "label": "Pheromone Spray",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:pheromone-spray"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:pheromone-spray"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.NsuieWb6kXP9vvCp",
+            "label": "Pheromone Haze",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:pheromone-haze"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:pheromone-haze"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oY92cZyfclUEtNVa",
+            "label": "Powder",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:powder"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:powder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.RjTMjxxZSdIu2xZL",
+            "label": "Fell Stinger",
+            "predicate": [
+              "feat:path-of-the-arachnid",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:fell-stinger"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:fell-stinger"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xSWKEGt7GbGNhXw8",
+            "label": "Skitter Smack",
+            "predicate": [
+              "feat:path-of-the-arachnid",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:skitter-smack"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:skitter-smack"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8LRp6Y4EfKvP03V5",
+            "label": "Insect Cleave",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:insect-cleave"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:insect-cleave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GVdOLqamIf4d7wJU",
+            "label": "Lunge",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:lunge"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:lunge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IqR2d6OPYZMNbYYl",
+            "label": "Leech Life",
+            "predicate": [
+              "feat:path-of-the-locust",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:leech-life"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:leech-life"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Vw24aXumiUVNg0CF",
+            "label": "Attack Order",
+            "predicate": [
+              "feat:path-of-the-locust",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:attack-order"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:attack-order"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XkVx9ch1TmBWwuwP",
+            "label": "Signal Beam",
+            "predicate": [
+              "feat:path-of-the-monarch",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:signal-beam"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:signal-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.pn6JmfHRLpLv3rMe",
+            "label": "Quiver Dance",
+            "predicate": [
+              "feat:path-of-the-monarch",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:quiver-dance"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:quiver-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.773AmVCPQxgECAbq",
+            "label": "Powder Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:powder-storm"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:powder-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.e6iWUraE813j6eXu",
+            "label": "Bug Buzz",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:bug-buzz"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:bug-buzz"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.ryKYrOGqcMldSBGM",
+            "label": "Locust Swarm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:locust-swarm"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:locust-swarm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.7FUc97tQYUljUKbV",
+            "label": "Silk Weave",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:silk-weave"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:silk-weave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.cVvKcL3mPp6NRRPG",
+            "label": "Spider Web",
+            "predicate": [
+              "feat:path-of-the-arachnid",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:spider-web"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:spider-web"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.4VQKNeVYzrUKvyIL",
+            "label": "Spider Fang",
+            "predicate": [
+              "feat:path-of-the-arachnid",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:spider-fang"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:spider-fang"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nGH5wZs0JCYqpLfb",
+            "label": "Lance Stinger",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:lance-stinger"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:lance-stinger"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.StGpIzCBfyxbhlSv",
+            "label": "Megahorn",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:megahorn"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:megahorn"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.lYydIF2POi0UEhsd",
+            "label": "Giga Leech",
+            "predicate": [
+              "feat:path-of-the-locust",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:giga-leech"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:giga-leech"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.KSxmShLI0Gh8slev",
+            "label": "Heal Order",
+            "predicate": [
+              "feat:path-of-the-locust",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:heal-order"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:heal-order"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.ZPIOtRJAtoT6Iekn",
+            "label": "Silver Cyclone",
+            "predicate": [
+              "feat:path-of-the-monarch",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:silver-cyclone"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:silver-cyclone"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GFnHPgKrM7fZd7LX",
+            "label": "Pollen Puff",
+            "predicate": [
+              "feat:path-of-the-monarch",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:pollen-puff"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:pollen-puff"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:enhanced-embrace:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.oxBlIL3xxTpZFy8u",
+            "label": "X-Scissor",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:x-scissor"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:x-scissor"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:x-scissor"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.bcsWRY4r1zLfmPQ8",
+            "label": "Pheromone Spray",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:pheromone-spray"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:pheromone-spray"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:pheromone-spray"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.NsuieWb6kXP9vvCp",
+            "label": "Pheromone Haze",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:pheromone-haze"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:pheromone-haze"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:pheromone-haze"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oY92cZyfclUEtNVa",
+            "label": "Powder",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:powder"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:powder"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:powder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.RjTMjxxZSdIu2xZL",
+            "label": "Fell Stinger",
+            "predicate": [
+              "feat:path-of-the-arachnid",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:fell-stinger"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:fell-stinger"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:fell-stinger"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xSWKEGt7GbGNhXw8",
+            "label": "Skitter Smack",
+            "predicate": [
+              "feat:path-of-the-arachnid",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:skitter-smack"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:skitter-smack"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:skitter-smack"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8LRp6Y4EfKvP03V5",
+            "label": "Insect Cleave",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:insect-cleave"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:insect-cleave"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:insect-cleave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GVdOLqamIf4d7wJU",
+            "label": "Lunge",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:lunge"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:lunge"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:lunge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IqR2d6OPYZMNbYYl",
+            "label": "Leech Life",
+            "predicate": [
+              "feat:path-of-the-locust",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:leech-life"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:leech-life"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:leech-life"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Vw24aXumiUVNg0CF",
+            "label": "Attack Order",
+            "predicate": [
+              "feat:path-of-the-locust",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:attack-order"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:attack-order"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:attack-order"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XkVx9ch1TmBWwuwP",
+            "label": "Signal Beam",
+            "predicate": [
+              "feat:path-of-the-monarch",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:signal-beam"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:signal-beam"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:signal-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.pn6JmfHRLpLv3rMe",
+            "label": "Quiver Dance",
+            "predicate": [
+              "feat:path-of-the-monarch",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:quiver-dance"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:quiver-dance"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:quiver-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.773AmVCPQxgECAbq",
+            "label": "Powder Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:powder-storm"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:powder-storm"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:powder-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.e6iWUraE813j6eXu",
+            "label": "Bug Buzz",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:bug-buzz"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:bug-buzz"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:bug-buzz"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.ryKYrOGqcMldSBGM",
+            "label": "Locust Swarm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:locust-swarm"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:locust-swarm"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:locust-swarm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.7FUc97tQYUljUKbV",
+            "label": "Silk Weave",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:silk-weave"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:silk-weave"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:silk-weave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.cVvKcL3mPp6NRRPG",
+            "label": "Spider Web",
+            "predicate": [
+              "feat:path-of-the-arachnid",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:spider-web"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:spider-web"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:spider-web"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.4VQKNeVYzrUKvyIL",
+            "label": "Spider Fang",
+            "predicate": [
+              "feat:path-of-the-arachnid",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:spider-fang"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:spider-fang"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:spider-fang"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nGH5wZs0JCYqpLfb",
+            "label": "Lance Stinger",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:lance-stinger"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:lance-stinger"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:lance-stinger"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.StGpIzCBfyxbhlSv",
+            "label": "Megahorn",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:megahorn"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:megahorn"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:megahorn"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.lYydIF2POi0UEhsd",
+            "label": "Giga Leech",
+            "predicate": [
+              "feat:path-of-the-locust",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:giga-leech"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:giga-leech"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:giga-leech"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.KSxmShLI0Gh8slev",
+            "label": "Heal Order",
+            "predicate": [
+              "feat:path-of-the-locust",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:heal-order"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:heal-order"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:heal-order"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.ZPIOtRJAtoT6Iekn",
+            "label": "Silver Cyclone",
+            "predicate": [
+              "feat:path-of-the-monarch",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:silver-cyclone"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:silver-cyclone"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:silver-cyclone"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GFnHPgKrM7fZd7LX",
+            "label": "Pollen Puff",
+            "predicate": [
+              "feat:path-of-the-monarch",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:pollen-puff"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-2:pollen-puff"
+              },
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier2-1:pollen-puff"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "enhanced-embrace-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "HF40sIs6dwZ6ZUOO"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "367ca8dcd623732e"
+}

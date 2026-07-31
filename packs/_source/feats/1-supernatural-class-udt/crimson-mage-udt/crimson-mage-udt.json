@@ -1,0 +1,94 @@
+{
+  "folder": "yabIUm5EVDCj4OO2",
+  "name": "Crimson Mage [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Effect: Choose to lose one or two Ticks of Hit Points. If you lose one Tick, you gain one Temporary AP that lasts\nuntil the end of your next turn. If you lose two Ticks, you gain two Temporary AP that lasts until the end of your\nnext turn. This Feature may only be used once per round.\nBonus: When you start your turn, all of your Temporary Hit Points are removed.\nNote: All HP Loss inflicted by Crimson Mage cannot be negated or reduced in any way.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "crimsonmage",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.crimsonmage}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "crimson-mage-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "[Class]",
+      "[Class Stat Tag is +HP or Special Defense]",
+      "GM Permission"
+    ],
+    "frequency": "At-Will - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Intimidate",
+      "Novice Occult Education",
+      "Domain Link(Life)"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Crimson Mage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "KPHWrDyYiFLnAmYN"
+}

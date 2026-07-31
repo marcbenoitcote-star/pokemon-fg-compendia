@@ -1,0 +1,94 @@
+{
+  "folder": "As30k4sJKuXQ7n0e",
+  "name": "Earth Surfing",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use an Attack with the Dash Keyword or the Sprint Maneuver\n\nEffect: Apply one of the Effects listed below to the Spaces shifted through before using the Triggering Attack:\n» All Spaces have a Spike Hazard (As per the Spikes Attack) created on it.\n» Up to 4 Connecting Spaces that were Shifted through have Wall Hazards created on it. If the Space was Occupied, they Slide 1m in any direction.\n» All Spaces are transformed into Rough Terrain.\n\nBonus: You gain Run Away Ability\n\nMechanic - Spike Hazards\nSpaces with Spike Hazards are treated as Slow Terrain. Any Grounded Enemy that passes through a Spike Hazard loses a Tick of Hit Points and cannot gain Hit Points or Temporary Hit Points until the end of their next Turn.\n\nMechanic - Wall Hazards\nSpaces with Wall Hazards are treated as Blocking Terrain. If this Hazard is Targeted by an Attack and hits, it is destroyed. (This is considered to have no Evasion).",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.G9hF2ZJDvnrp7Ezx",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "earth-surfing",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "At-Will - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Sand Surfer"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Earth Shaker [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "EvBib0nipFEh1k1q"
+}

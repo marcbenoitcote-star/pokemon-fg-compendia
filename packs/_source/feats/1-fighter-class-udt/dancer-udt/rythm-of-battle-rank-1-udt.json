@@ -1,0 +1,188 @@
+{
+  "folder": "GXgQrcHNY6LgZCat",
+  "name": "Rythm of Battle Rank 1 [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Choose a Dance Technique to perform that corresponds to this Feature’s Rank or lower.\nIf a Dance Technique has a Trigger, Rhythm of Fancy Battle is considered to have the Interrupt Keyword. You cannot perform more than one Dance Technique in a round in which you have used a Damaging Attack, nor can you use Dance Techniques for the remainder of that Round. Each Dance Technique may only be used once per Round, excluding uses granted by Focused Performance.\n\nYou learn two Dance Moves with a Rank equal to this Feature’s Rank or lower.\nRank 1: Voltage Step, Fiery Dance, Teeter Dance, Quiver Dance\nRank 2: Feather Dance, Dragon Dance, Petal Dance, Tempest Pirouette\n\nIf you spend a Full Action, you may combine:\nOne Dance Move and One Dance Technique, both effects resolve in the order of your choice.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Dancer",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Dancer}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.vbteyn2zNTvviPsD",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.bsTffkUxG495wlT7",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.Et7bmMnmF67FtCOh",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.fcTHb7jh8AtvyQEF",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "DanceMove1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.AzIziEbL7y826G5N",
+            "predicate": {
+              "not": "Voltage Step"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.TjyskB7OEbBoJ819",
+            "predicate": {
+              "not": "Fiery Dance"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.bcsQuXZz2B9Jnpmt",
+            "predicate": {
+              "not": "Teeter Dance"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.pn6JmfHRLpLv3rMe",
+            "predicate": {
+              "not": "Quiver Dance"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.DanceMove1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "DanceMove2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.AzIziEbL7y826G5N",
+            "predicate": {
+              "not": "Voltage Step"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.TjyskB7OEbBoJ819",
+            "predicate": {
+              "not": "Fiery Dance"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.bcsQuXZz2B9Jnpmt",
+            "predicate": {
+              "not": "Teeter Dance"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.pn6JmfHRLpLv3rMe",
+            "predicate": {
+              "not": "Quiver Dance"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.DanceMove2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rythm-of-battle-rank-1-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Speed"
+    ],
+    "frequency": "At-Will - Shift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Dancer [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Dancer [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2zCt4dYKUXLAvmMz"
+}

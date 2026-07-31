@@ -1,0 +1,89 @@
+{
+  "folder": "1ulAyVK3J6dvi3wf",
+  "name": "Field Command [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur :\nVous ou votre Pokémon terminez votre tour.\n\nCible :\nUn Pokémon allié qui n’est pas le combattant déclencheur.\n\nEffet :\nLa cible peut prendre son prochain tour avec Priority.\n\nSi le combattant déclencheur avait encore des actions non dépensées, et qu’il aurait pu effectuer ces actions, la cible gagne ces actions comme actions supplémentaires pendant ce tour en Priority.\n\nCes actions restent soumises à toutes les restrictions auxquelles les actions ou le tour précédent étaient soumis.\n\nCet effet n’est pas affecté par General’s Influence.\n\nVous ne pouvez pas cibler un Pokémon qui a déjà pris un tour ce round-ci.\n\nExemple :\nSpinda termine son tour sans avoir utilisé de Standard Action. Son Dresseur utilise cette Feature, et la cible prend alors deux Standard Actions pendant ce tour en Priority.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Commander",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Commander}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "field-command-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x2 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Commanding Authority Rank 1",
+      "Expert Command"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Commander [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "vyAuaQkyS25wLXi2"
+}

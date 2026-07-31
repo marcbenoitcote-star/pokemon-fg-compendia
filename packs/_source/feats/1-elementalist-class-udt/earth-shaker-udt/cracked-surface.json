@@ -1,0 +1,88 @@
+{
+  "folder": "As30k4sJKuXQ7n0e",
+  "name": "Cracked Surface",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use a Ground Type Damaging Attack or the Groundshaper Capability\n\nEffect: You may create a Fissure Hazard in one Space affected by that Attack or Capability or in the Space under the Target.\n\nBonus: When using the Groundshaper Capability, the Range may be changed to 5m, Ranged Blast 3. In addition, you may destroy hazards on spaces you affect with Groundshaper.\n\nMechanic - Fissure Hazard\nWhenever an Enemy would use a Shift Action on a Space with Fissure Hazard they must make an Acrobatics or Survival Check with a DC of 12. On a Failure they become Tripped instead. Combatants with the Groundshaper Capability are Immune to this Effect and may destroy this Hazard when shifting over it, however it cannot be Destroyed in any other way other than by the one who created it.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "cracked-surface",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "At-Will - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Tectonics"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Earth Shaker [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "NBWUR1bCNE62FMne"
+}

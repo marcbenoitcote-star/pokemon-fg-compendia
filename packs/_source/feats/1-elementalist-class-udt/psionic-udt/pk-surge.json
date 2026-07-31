@@ -1,0 +1,90 @@
+{
+  "folder": "5f1GChyZIKJXGnNh",
+  "name": "PK Surge",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Condition: You have PSI Gauge Bound\n\nTrigger: You use a Psychic Type Damaging Attack\n\nEffect: Declare any amount of PK you currently have in your Meter to expend, then gain the following Bonuses depending on how much you Declared. After the Attack’s Resolution, the Declared amount of PK is removed from your Meter.\n\n25 - The Attack gains either the Friendly or Smite Keyword\n\n50 - The Attack has its Area of Effect Range increased by +1. If it is Single Target, it instead changes to 6, Ranged Blast 2.\n\n75 - The Attack cannot Miss and ignores Abilities with the Defensive Keyword.\n\n100 - The Attack is automatically a Critical Hit.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "pk-surge",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Esper",
+      "PSI Gauge",
+      "Master Focus or Occult Edu"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Psionic [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "xdHfyJMLOaGRDOLI"
+}

@@ -1,0 +1,300 @@
+{
+  "folder": "iPeAr4auUC36yJm0",
+  "name": "Enhanced Embrace",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [-] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nX-Scissor\nPheromone Spray\nPheromone Haze\nPowder\nFell Stringer(Arachnid)\nSkitter Smack(Arachnid)\nInsect Cleave(Beetle)\nLunge(Beetle)\nLeech Life(Locust)\nAttack Order(Locust)\nSignal Beam(Monarch)\nQuiver Dance(Monarch)\n\nTier 2 Moves:\nPowder Storm\nBug Buzz\nLocust Swarm\nSilk Weave\nSpider Web(Arachnid)\nSpider Fang(Arachnid)\nLance Stinger(Beetle)\nMegahorn(Beetle)\nGiga Leech(Locust)\nHeal Order(Locust)\nSilver Cyclone(Monarch)\nPollen Puff(Monarch)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Swarmlord [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:enhanced-embrace:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:enhanced-embrace:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.oxBlIL3xxTpZFy8u",
+            "label": "X-Scissor"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.bcsWRY4r1zLfmPQ8",
+            "label": "Pheromone Spray"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.NsuieWb6kXP9vvCp",
+            "label": "Pheromone Haze"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oY92cZyfclUEtNVa",
+            "label": "Powder"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.RjTMjxxZSdIu2xZL",
+            "label": "Fell Stinger",
+            "predicate": [
+              "feat:path-of-the-arachnid"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xSWKEGt7GbGNhXw8",
+            "label": "Skitter Smack",
+            "predicate": [
+              "feat:path-of-the-arachnid"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8LRp6Y4EfKvP03V5",
+            "label": "Insect Cleave",
+            "predicate": [
+              "feat:path-of-the-beetle"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GVdOLqamIf4d7wJU",
+            "label": "Lunge",
+            "predicate": [
+              "feat:path-of-the-beetle"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IqR2d6OPYZMNbYYl",
+            "label": "Leech Life",
+            "predicate": [
+              "feat:path-of-the-locust"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Vw24aXumiUVNg0CF",
+            "label": "Attack Order",
+            "predicate": [
+              "feat:path-of-the-locust"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XkVx9ch1TmBWwuwP",
+            "label": "Signal Beam",
+            "predicate": [
+              "feat:path-of-the-monarch"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.pn6JmfHRLpLv3rMe",
+            "label": "Quiver Dance",
+            "predicate": [
+              "feat:path-of-the-monarch"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:enhanced-embrace:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.oxBlIL3xxTpZFy8u",
+            "label": "X-Scissor",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:x-scissor"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.bcsWRY4r1zLfmPQ8",
+            "label": "Pheromone Spray",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:pheromone-spray"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.NsuieWb6kXP9vvCp",
+            "label": "Pheromone Haze",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:pheromone-haze"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oY92cZyfclUEtNVa",
+            "label": "Powder",
+            "predicate": [
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:powder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.RjTMjxxZSdIu2xZL",
+            "label": "Fell Stinger",
+            "predicate": [
+              "feat:path-of-the-arachnid",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:fell-stinger"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xSWKEGt7GbGNhXw8",
+            "label": "Skitter Smack",
+            "predicate": [
+              "feat:path-of-the-arachnid",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:skitter-smack"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8LRp6Y4EfKvP03V5",
+            "label": "Insect Cleave",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:insect-cleave"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GVdOLqamIf4d7wJU",
+            "label": "Lunge",
+            "predicate": [
+              "feat:path-of-the-beetle",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:lunge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IqR2d6OPYZMNbYYl",
+            "label": "Leech Life",
+            "predicate": [
+              "feat:path-of-the-locust",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:leech-life"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Vw24aXumiUVNg0CF",
+            "label": "Attack Order",
+            "predicate": [
+              "feat:path-of-the-locust",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:attack-order"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XkVx9ch1TmBWwuwP",
+            "label": "Signal Beam",
+            "predicate": [
+              "feat:path-of-the-monarch",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:signal-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.pn6JmfHRLpLv3rMe",
+            "label": "Quiver Dance",
+            "predicate": [
+              "feat:path-of-the-monarch",
+              {
+                "not": "udt:move-choice:enhanced-embrace:tier1-1:quiver-dance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.367ca8dcd623732e",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:enhanced-embrace:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "enhanced-embrace",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert",
+      "Swarmlord"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Swarmlord [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "HF40sIs6dwZ6ZUOO"
+}

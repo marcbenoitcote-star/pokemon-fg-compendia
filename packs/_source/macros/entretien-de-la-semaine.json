@@ -1,0 +1,22 @@
+{
+  "name": "Entretien de la semaine",
+  "type": "script",
+  "command": "game.pfgMaintenance.open();",
+  "img": "icons/svg/book.svg",
+  "author": "EJY4QJrJZg5Q26uZ",
+  "scope": "global",
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3",
+    "createdTime": 1782131506197,
+    "modifiedTime": 1782131506197,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "wJ9z4GbJM6Y98Vd7"
+}

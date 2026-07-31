@@ -1,0 +1,103 @@
+{
+  "folder": "umSPLM4WpdQeRYNn",
+  "name": "Stat Ace [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Vos Pokémon voient leur Stat de Base choisi augmenté de +5, puis de +1 supplémentaire tous les 10 niveaux qu’ils possèdent. Par exemple, un Pokémon de niveau 20 verrait la valeur de base de son Stat choisi augmentée de +7.\n\nDe plus, vos Pokémon peuvent choisir que le Stat augmenté par cet effet soit exclu des calculs de Base Stat.\n\nNote importante :\nLorsque vous prenez Stat Ace, choisissez entre Attack, Defense, Special Attack, Special Defense ou Speed. Ce Stat devient le Stat choisi de vos Pokémon. De plus vous ne pouvez pas choisir un seconde Classe Stat Ace ni Enduring Soul. \n\nVotre choix de Stat est définitif pour toutes les Features suivantes de votre classe Stat Ace.\n\n@UUID[Compendium.ptu.effects.Item.1nxph1eBRlqpr3xd]\n@UUID[Compendium.ptu.effects.Item.MyYrBqIyO9fbUcoZ]\n@UUID[Compendium.ptu.effects.Item.Picrxhf78VAPO6kx]\n@UUID[Compendium.ptu.effects.Item.UnvYG2084ke5reQE]\n@UUID[Compendium.ptu.effects.Item.03DmSaMMMaulcXYe]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Stat-Ace",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Stat)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Stat)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Stat)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Stat)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Stat)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Stat-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/11)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "stat-ace-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Command or Focus",
+      "3 Pokemon with the chosen stat at 15 or highter"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Stat Ace [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "GZMcC6Quv5DJgqeE"
+}

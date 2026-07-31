@@ -1,0 +1,189 @@
+{
+  "folder": "GGSWQPESsk2hBSPM",
+  "name": "Lyrical Style [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 Musician Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List.\n\nTier 1:\nEchoed Voice\nMetal Sound\nRound\nSonic Boom\nSing\nSupersonic\n\nTier 2:\nBoomburst\nHeal Bell\nHyper Voice\nMoral Support\nScreech\nUproar",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Musician [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:lyrical-style-udt:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:lyrical-style-udt:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.gOhBiJMpOl84MLaX",
+            "label": "Echoed Voice"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FrDQDljR3YE3roFi",
+            "label": "Metal Sound"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GgdkAr3gDO6snP7r",
+            "label": "Round"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.kLwGOMnWIIl2m3sU",
+            "label": "Sonic Boom"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.YD9PPN6tPaLMrvvm",
+            "label": "Sing"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.I8d7of2dA9eAP0OG",
+            "label": "Supersonic"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:lyrical-style-udt:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.gOhBiJMpOl84MLaX",
+            "label": "Echoed Voice",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:echoed-voice"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FrDQDljR3YE3roFi",
+            "label": "Metal Sound",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:metal-sound"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GgdkAr3gDO6snP7r",
+            "label": "Round",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:round"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.kLwGOMnWIIl2m3sU",
+            "label": "Sonic Boom",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:sonic-boom"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.YD9PPN6tPaLMrvvm",
+            "label": "Sing",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:sing"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.I8d7of2dA9eAP0OG",
+            "label": "Supersonic",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:supersonic"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.0677b11c8fdc4a2a",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:lyrical-style-udt:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "lyrical-style-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Musician [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Musician [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "pQvLuWXhiiFJ45DL"
+}

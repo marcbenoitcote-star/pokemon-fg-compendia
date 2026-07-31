@@ -1,0 +1,102 @@
+{
+  "folder": "umSPLM4WpdQeRYNn",
+  "name": "Attack Supremacy [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon utilise une attaque physique infligeant des dégâts.\n\nEffet :\nSi l’attaque déclencheuse touche, elle est traitée comme si l’adversaire n’avait aucun Defense CS positif. Les Defensive Abilities de la cible sont désactivées jusqu’après le calcul des dégâts, et les attaques ou Abilities ennemies de type Reaction ou Interrupt ne peuvent pas être déclarées en réponse à l’attaque de votre Pokémon.\n\nSi l’attaque déclencheuse rate, la fréquence de cette Feature n’est pas dépensée et ses effets ne sont pas appliqués.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Stat-Ace",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Stat)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Stat)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Stat)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Stat)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Stat)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Stat-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "attack-supremacy-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x2 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Stat Ace [UDT]",
+      "Attack Ace",
+      "Master Focus or\r\nCommand"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Stat Ace [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ZzRqUh9yNmifUVFq"
+}

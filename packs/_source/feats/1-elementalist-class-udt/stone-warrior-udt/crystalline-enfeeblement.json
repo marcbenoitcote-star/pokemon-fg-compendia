@@ -1,0 +1,90 @@
+{
+  "folder": "CYNjlBwHGaDHAi9d",
+  "name": "Crystalline Enfeeblement",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: For each Shard Cluster on the Field, choose one Type associated with its Color. Then choose one Ally (Or Yourself) or Enemy within 3m. If an Enemy was chosen, for the rest of the Scene damage of the Chosen Type is one step more effective against them(Max 1.5x). If Your or an Ally was chosen, for the rest of the Scene they resist the chosen Type one additional damage step.\n\nShards:\n|Red:Fire,Fairy,Psychic |\n|Orange:Normal,Fighting,Dragon |\n|Yellow:Electric,Rock,Steel |\n|Green:Grass,Bug,Ground |\n|Blue:Water,Ice,Flying |\n|Violet:Poison,Dark,Ghost |",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "crystalline-enfeeblement",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x3 - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Crystals",
+      "Crystalline Overgrowth",
+      "Master Athletics or\r\nOccult Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Stone Warrior [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ecNLhtEImBrMzOWa"
+}

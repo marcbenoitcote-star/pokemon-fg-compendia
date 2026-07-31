@@ -1,0 +1,149 @@
+{
+  "name": "Warper [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Pick an Space Path from the following: Path of Distortion, Path of Overdrive, and Path of Archor.\nYou gain an Ability based on your chosen path: Fade Away (Distortion), Transporter (Overdrive), or Mind Invader (Archor). \n\nBonus: You gain the Moves Ally Switch & Teleport, you gain Teleporter Capability. For every 1 Warper class features you possess, you gain +1 to to your Teleporter Speed.\n\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "spatk",
+            "label": "Sp.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "WarpPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.5TcofpmmLNsoxysK",
+            "predicate": {
+              "not": "Path of the Anchor"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.qrfgU3x5lKLRIdC9",
+            "predicate": {
+              "not": "Path of the Distorsion"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.98IdkFR3mucOheYJ",
+            "predicate": {
+              "not": "Path of the Overdrive"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.WarpPath}",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.moves.Item.RJi8fqc4Kx3yZnVJ",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.moves.Item.BFyiKFMmD0rwvIl7",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.capabilities.Item.ylhIk5i0Xtp65asH",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "warper-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "+Special Attack or Special Defense or Speed"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Domaine Link - Space",
+      "Novice Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Warper [UDT]",
+    "automation": [],
+    "name": "Warper",
+    "useCount": 0
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Elemental Connection (Psychic), Novice Guile",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "9mVlRkk8sn5u0K8P",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "BRfv9Yjyf3Z7H6B1"
+}

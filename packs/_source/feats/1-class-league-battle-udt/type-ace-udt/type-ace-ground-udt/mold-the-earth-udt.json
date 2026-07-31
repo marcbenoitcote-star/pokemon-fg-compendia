@@ -1,0 +1,99 @@
+{
+  "name": "Mold the Earth [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon possédant la Capability Groundshaper utilise une attaque de Type Ground.\n\nEffet :\nCréez une zone de 3x3 incluant une cible de l’attaque déclencheuse. Des Spike Hazards sont créés dans toutes les cases de cette zone. Si vous le souhaitez, votre Pokémon peut utiliser la Capability Groundshaper comme Free Action, appliquant ses effets à toutes les cases de cette zone.\n\nBonus :\nLorsqu’un ennemi déclenche un Spike Hazard créé par vous ou votre Pokémon, vous pouvez faire en sorte que ce Hazard soit détruit. Si vous le faites, l’ennemi devient Embedded.\n\nTant qu’un ennemi est Embedded, il perd 1 Tick de PV chaque fois qu’il utilise une Shift Action. Cette condition peut être retirée avec une Shift Action.\n\nMécanique — Spike Hazards\nLes cases contenant des Spike Hazards sont traitées comme du Slow Terrain.\n\nTout ennemi au sol qui traverse un Spike Hazard perd 2 Ticks de PV et ne peut pas gagner de PV ni de Temporary Hit Points jusqu’à la fin de son prochain tour.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "mold-the-earth-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch"
+    ],
+    "frequency": "Scene x2 – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type Ace",
+      "Ground as Chosen Type"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Ground) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "GYnNjAJg6tIu9owD",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "DmMOHUJyC1VrdF8R"
+}

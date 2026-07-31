@@ -1,0 +1,96 @@
+{
+  "folder": "CYNjlBwHGaDHAi9d",
+  "name": "Crystalline Infusion",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Condition: There is a Shard Cluster within 2m of you or a Target of the Triggering Attack\n\nTrigger: You hit with a Rock Type Damaging Attack\n\nEffect: When this Feature is Triggered, destroy a Shard Cluster within 2m of you or the Target(s) of the Triggering Attack. The Triggering Attack changes its Type to match one of the Types associated with the color of the Shard you destroyed. Refer to the list below to determine what type the Attack is changed to.\n\nBonus: When using a Dowsing Kit you may replace all instances of Occult Education Rank with your Athletics Rank. You gain the Gem Lore Edge even if you do not qualify for it.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.edges.Item.KjZ1VN3rZpnoSRVk",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "crystalline-infusion",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "At-Will - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Crystals",
+      "Crystalline Overgrowth",
+      "Expert Athletics or\r\nOccult Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Stone Warrior [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "y1LcBUxSUP7V0hDB"
+}

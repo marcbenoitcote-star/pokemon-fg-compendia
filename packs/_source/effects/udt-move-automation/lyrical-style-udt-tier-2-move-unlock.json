@@ -1,0 +1,423 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Lyrical Style [UDT] — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Musician [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:lyrical-style-udt:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.gOhBiJMpOl84MLaX",
+            "label": "Echoed Voice",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:echoed-voice"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:echoed-voice"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FrDQDljR3YE3roFi",
+            "label": "Metal Sound",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:metal-sound"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:metal-sound"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GgdkAr3gDO6snP7r",
+            "label": "Round",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:round"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:round"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.kLwGOMnWIIl2m3sU",
+            "label": "Sonic Boom",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:sonic-boom"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:sonic-boom"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.YD9PPN6tPaLMrvvm",
+            "label": "Sing",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:sing"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:sing"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.I8d7of2dA9eAP0OG",
+            "label": "Supersonic",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:supersonic"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:supersonic"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.D6jojqxcGzhoRDwL",
+            "label": "Boomburst",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:boomburst"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:boomburst"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.v8vXs3oV4YimX2AZ",
+            "label": "Heal Bell",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:heal-bell"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:heal-bell"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.1Zrse7wrjRftpdXD",
+            "label": "Hyper Voice",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:hyper-voice"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:hyper-voice"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UvfASYKcEbSLa6P4",
+            "label": "Moral Support",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:moral-support"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:moral-support"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.TD9T2QEalKGQZicp",
+            "label": "Screech",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:screech"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:screech"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Si0MaGpUCvDBY8Gd",
+            "label": "Uproar",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:uproar"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:uproar"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:lyrical-style-udt:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.gOhBiJMpOl84MLaX",
+            "label": "Echoed Voice",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:echoed-voice"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:echoed-voice"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:echoed-voice"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FrDQDljR3YE3roFi",
+            "label": "Metal Sound",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:metal-sound"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:metal-sound"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:metal-sound"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.GgdkAr3gDO6snP7r",
+            "label": "Round",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:round"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:round"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:round"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.kLwGOMnWIIl2m3sU",
+            "label": "Sonic Boom",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:sonic-boom"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:sonic-boom"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:sonic-boom"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.YD9PPN6tPaLMrvvm",
+            "label": "Sing",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:sing"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:sing"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:sing"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.I8d7of2dA9eAP0OG",
+            "label": "Supersonic",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:supersonic"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:supersonic"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:supersonic"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.D6jojqxcGzhoRDwL",
+            "label": "Boomburst",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:boomburst"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:boomburst"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:boomburst"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.v8vXs3oV4YimX2AZ",
+            "label": "Heal Bell",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:heal-bell"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:heal-bell"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:heal-bell"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.1Zrse7wrjRftpdXD",
+            "label": "Hyper Voice",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:hyper-voice"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:hyper-voice"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:hyper-voice"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UvfASYKcEbSLa6P4",
+            "label": "Moral Support",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:moral-support"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:moral-support"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:moral-support"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.TD9T2QEalKGQZicp",
+            "label": "Screech",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:screech"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:screech"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:screech"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Si0MaGpUCvDBY8Gd",
+            "label": "Uproar",
+            "predicate": [
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-1:uproar"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier1-2:uproar"
+              },
+              {
+                "not": "udt:move-choice:lyrical-style-udt:tier2-1:uproar"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "lyrical-style-udt-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "pQvLuWXhiiFJ45DL"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0677b11c8fdc4a2a"
+}

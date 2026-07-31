@@ -1,0 +1,90 @@
+{
+  "folder": "As30k4sJKuXQ7n0e",
+  "name": "The Consuming Sands",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Condition: You have Desert Storm bound\n\nEffect: You may choose one of the following Effects to apply to all Desert Storm caused by you if applicable. These Effects end if you unbind Desert Storm at any point during its duration, and last for X rounds. X is equal to half the higher of your Focus or Perception Ranks.\n» The effects of the Boosting Weather to Tier 3. When you use Sand Attack through the effect of Desert Storm, you may target 2 enemies in range instead of one.\n» Enemies who start their turn inside a Desert Storm and would use a Shift Action to move must first make a Focus or Perception Check, becoming Tripped on a Failure. The DC is equal to double the higher of your Focus or Perception Rank.\n» You create 2 additional 3x3 areas of Desert Storm within 5 meters. You may move these up to 8 meters as a Free Action once per turn. The effects of multiple Desert Storms do not stack.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "the-consuming-sands",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene 2x - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Desert",
+      "Desert Storm",
+      "Master Focus or\r\nPerception"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Earth Shaker [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "RcQ21u6S79E5jYZw"
+}

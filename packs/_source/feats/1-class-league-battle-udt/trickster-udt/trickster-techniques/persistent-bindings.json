@@ -1,0 +1,63 @@
+{
+  "folder": "UW1z9IqqpAKcOXj7",
+  "name": "Persistent Bindings",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur :\nUn Coat qui n’est pas Substitute ou Misty, appliqué par l’un de vos Pokémon, devrait être retiré ou dépensé.\n\nEffet :\nLe Coat ou son Activation n’est pas retiré ou dépensé. Cependant, tout effet gagné en dépensant ce Coat se produit quand même.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "persistent-bindings",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Bag of Tricks Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Trickster [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2BZUWUg4SfueOSpt"
+}

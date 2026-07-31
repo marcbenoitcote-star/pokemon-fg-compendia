@@ -1,0 +1,130 @@
+{
+  "folder": "2AAwvt8PqFgQWpDt",
+  "name": "Combat Momentum [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You faint an enemy with a Weapon Attack\n\nEffect: You may immediately shift, then use a Weapon Attack as a Free Action. You are counted as Slowed when shifting this way and the Weapon Attack’s damage is reduced by one Damage Step. \n\nYou may use Perfect Counter before using an Attack through this Feature if desired.\n\nBonus: You learn one Rank 1 Combat Technique.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "CombatTechnique",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.4MfP7vloMAVpMJSz",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Adaptive Measures"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.9uWB0gmXWJPzvDIH",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Brute Force"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.ngQj9hpT9sCl9OVX",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Fast Reaction"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Y21nVxqvAp0XhDcI",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Martial Concentration"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.CombatTechnique}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "combat-momentum-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Attack or Special Attack or Speed",
+      "Weapon"
+    ],
+    "frequency": "Scene 2x - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Weapon Master [UDT]",
+      "4 Weapon Master Features",
+      "Master Combat"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Weapon Master [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "PZF9Y2IDWQRRXj8r"
+}

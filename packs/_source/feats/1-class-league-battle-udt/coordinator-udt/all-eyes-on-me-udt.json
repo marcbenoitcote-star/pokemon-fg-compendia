@@ -1,0 +1,101 @@
+{
+  "folder": "Xyx4kiyCqGUGLFXr",
+  "name": "All Eyes on Me [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effet :\nTant que Radiant Spotlight est actif, chaque fois que sa cible utilise une Innovation Attack, tous les alliés à l’intérieur du Spotlight gagnent les bonus suivants selon le Template utilisé.\n\n[Template #1]\nChaque allié gagne 1 Flair Boon.\n\n[Template #2]\nPendant un round complet, lorsqu’un allié attaque la cible de cette attaque, il gagne une Effect Range 15+ permettant de réduire le Stat correspondant de -1 CS.\n\n[Template #3]\nLorsque l’Effect Range est déclenchée, tous les alliés à l’intérieur du Radiant Spotlight gagnent aussi +1 CS dans le Stat correspondant.\n\nVous gagnez +1 CS supplémentaire dans le Stat correspondant.\n\n[Template #4]\nTous les alliés à l’intérieur du Radiant Spotlight voient aussi tous leurs CS négatifs remontés à leur Default Stage.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Coordinator",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Cool)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Tough)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Beauty)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Smart)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Cute)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Coordinator}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "all-eyes-on-me-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Coordinator [UDT]",
+      "One Coordinator Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Coordinator [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "yb23S5Aiq3MCCvQU"
+}

@@ -1,0 +1,90 @@
+{
+  "folder": "mWTINBiio2akCBb8",
+  "name": "Unown Conjuration [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You summon X Unown which orbits you in a Runic Vortex. X is equal to the higher of your Intuition or Occult Edu Rank\n\nBonus: You gain +1 to Save Checks for every 2 Unown in your Runic Vortex.\n\nMechanic: Runic Vortex\nThe Runic Vortex is a spiral of Unown that orbits around you. Unown in this Vortex are not treated as targetable Pokémon and may only be used for Rune Master Features. Additionally, there is no limit to the number Unown that can be in your Vortex. Whenever an Unown is used as a cost it disappears from the Mortal Plane.  Unown may be summoned at any point during a Scene (Not only Combat) but disappear at the end of the Encounter.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "rune-master-udt",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.rune-master-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "sacred-studies-udt-copy",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Special Attack or Special Defense"
+    ],
+    "frequency": "Scene - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist(Runemaster) [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Runemaster) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "D8UcCzVSQ8amP76L"
+}

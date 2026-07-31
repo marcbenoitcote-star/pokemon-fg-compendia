@@ -1,0 +1,82 @@
+{
+  "name": "Shining Shroud",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/NormalIC_Icon.png",
+  "folder": "KryVHKokPZHnOyYK",
+  "system": {
+    "origin": "",
+    "effect": "Shining Shourd creates a very bright mist that covers the target area; the Shroud persists until the end of the encounter, or until Defog or Whirlwind are used. All targets attacking from or into the Shroud receive a -3 penalty to Accuracy unless they have the Blindsense Capability. The target area is treated as natural light as well, eliminating the effects of low lighting or total darkness. *Grants: Glow ",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.capabilities.Item.v4OOr4KlIO0DKw5r",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "shining-shroud",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "EOT",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Normal",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "Range 5, Ranged Blast 3",
+    "contestType": "Smart - Tease",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "epu2mB3bcUkSRvyv"
+}

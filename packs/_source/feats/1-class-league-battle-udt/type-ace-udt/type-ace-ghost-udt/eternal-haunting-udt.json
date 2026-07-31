@@ -1,0 +1,98 @@
+{
+  "folder": "dihmolvOOOnUgvo8",
+  "name": "Eternal Haunting [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "@UUID[Compendium.pokemon-fg-compendia.effects.Item.72ZwpdFUn9vD6Em3] (Your Pokemon)\n\nDéclencheur : Vous passez au moins une demi-heure à entraîner vos Pokémon.\n\nCible : Tous les Pokémon de Type Ghost de votre équipe.\n\nEffet :\nTant que cette Feature est liée, vous gagnez un Curse Token chaque fois qu’une cible :\n\n• Utilise une Move de Type Ghost ;\n• Commence ou termine son tour dans la météo New Moon ;\n• Est touchée par une attaque ;\n• Force un ennemi à rater un Save Roll ;\n• Utilise Ghost Step, ce qui donne 2 Haunt Tokens ;\n• Utilise une Move de Type Ghost avec des phases Set-Up / Resolution, ce qui donne 1 Haunt Token pour chaque phase.\n\nLimite de génération de Tokens\nVous pouvez gagner un maximum de 2 Type Ace Tokens par tour grâce à cette Feature. Si une météo pertinente est active, comme New Moon ou une autre météo synergique avec le Type approuvée par le MJ, vous gagnez plutôt 3 Type Ace Tokens par tour.\n\nVous pouvez posséder un nombre maximum de Tokens égal à :\n4 + la moitié de votre rang en Type-Linked Skill, arrondi à l’inférieur.\n\nDépenser les Curse Tokens\nComme Standard Action pendant son tour du Dresseur, ou comme Reaction Interrupt en dépensant 1 AP, l’utilisateur peut dépenser n’importe quel nombre de ses Tokens pour appliquer des conditions à un ennemi situé à X mètres ou moins de la cible liée.\n\nX est égal à votre rang en Type-Linked Skill + 2.\n\n\n► 1 Token ◄\nLa cible perd 1 Combat Stage dans un Stat de votre choix.\n\n► 2 Token ◄\nLa cible devient, au choix, Flinched ou Suppressed. Elle subit aussi le statut Shaken, ce qui l’empêche de gagner des Combat Stages, tant que le statut Suppressed n’est pas retiré. Un Save Check à la fin de chacun de ses tours met fin à cet effet.\n\n► 3 Token ◄\nLa cible devient Cursed.\n\n► 4 Token ◄\nInterrupt Reaction: lorsque la cible est touchée par une attaque, vous pouvez dépenser 4 Tokens. L’attaque rate automatiquement, et la cible est considérée comme ayant utilisé Ghost Step, même si elle a déjà utilisé cette Capability ce round-ci.\n\n► 5 Token ◄\nLa cible gagne Bad Sleep, et subit 1 Injury, alors que la hantise s’accroche à son âme.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "eternal-haunting-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Playtest",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Bind Drain 2 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Ghost Step [CR]",
+      "Type-Linked Skill at Adept Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Ghost) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4GNPTvAizmTwhjm0"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Noctem [Weather Playtest]",
+  "type": "ability",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/ability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Connection - New Moon. The user uses New Moon, ignoring Frequency. The user can choose to consume an additional use of this Ability as a Free Action to have New Moon instead set @UUID[Compendium.pokemon-fg-compendia.journals.JournalEntry.J4Ck0PpnMEnuX6Ri.JournalEntryPage.IbEa7GRGTQS4wjb6].",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "noctem-weather-playtest",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "Compendium.ptu.effects.Item.0AFgft7HHsIp6gdQ",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Weather",
+      "Playtest",
+      "Connection"
+    ],
+    "frequency": "Scene x3 - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "tier": "",
+    "automation": []
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785301841985,
+    "modifiedTime": 1785301896069,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "TlhCdmfZZXbro20U"
+}

@@ -1,0 +1,99 @@
+{
+  "folder": "K2d7anW5kkaNqPSS",
+  "name": "Maelstrom [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Depths: Excels at Trainer Combat (Offense and Debuff) with Good Action Usage. [Path Skills: Athletics or Survival] [Class Stat Tag: +Attack or Special Attack]\n\n• Path of the Tides: Excels at Trainer Combat (Support) with Good Action Usage. [Path Skills: Athletics or Med Edu] [Class Stat Tag: +HP or Special Defense]\n\n• Path of the Vapor: Excels at Trainer Combat (Offense and Debuff) with Moderate Action Usage [Path Skills: Athletics or Gen Edu] [Class Stat Tag: +Attack or Special Attack]\n\n• Path of the Waves: Excels at Trainer Combat (Offense) with Moderate Action Usage [Path Skills: Acrobatics or Athletics] [Class Stat Tag: +Attack or Speed]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "WaterPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.bONoHBPvXz6giiGB",
+            "predicate": {
+              "not": "Path of the Depths"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.g3kcFgUAADnRSxJA",
+            "predicate": {
+              "not": "Path of the Tides"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.vawp1LwXTFLZMysJ",
+            "predicate": {
+              "not": "Path of the Vapor"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.c30oCcSMO5NRugSz",
+            "predicate": {
+              "not": "Path of the Waves"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.WaterPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "maelstrom-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Maelstrom [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bb5LYk1oA5d4vGvb"
+}

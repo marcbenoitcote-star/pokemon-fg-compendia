@@ -1,0 +1,360 @@
+{
+  "folder": "lGAWv04D6f3ONnmW",
+  "name": "X-Items",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/x%20attack.webp",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20attack.webp",
+      "_id": "rDuGA5WzctsvA3ZB",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Attack",
+      "documentUuid": "Compendium.ptu.items.Item.SJE1aCqXMglgmTNW",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20defend.webp",
+      "_id": "tbY7hHZdCWI3Hcum",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Defend",
+      "documentUuid": "Compendium.ptu.items.Item.kG8qoD4ueWURGPOt",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20special.webp",
+      "_id": "TthMs7fbYkn7l8ET",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Special",
+      "documentUuid": "Compendium.ptu.items.Item.HPEjXiFe6Av2AItM",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20sp.%20def..webp",
+      "_id": "42bkuFSGe4T1RyBd",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Sp. Def.",
+      "documentUuid": "Compendium.ptu.items.Item.HFDBaQaQAGJn6KjT",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20speed.webp",
+      "_id": "Imb2oEVm2OCkbMxC",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Speed",
+      "documentUuid": "Compendium.ptu.items.Item.wBC8ufbk1MnjXquq",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/dire%20hit.webp",
+      "_id": "ecvXUUdQNB5vGoPO",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Dire Hit",
+      "documentUuid": "Compendium.ptu.items.Item.GRNFFXDGwgfFxqeh",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20accuracy.webp",
+      "_id": "30VJm0U1U3J6PdAx",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Accuracy",
+      "documentUuid": "Compendium.ptu.items.Item.NwiLizlZ4VbqhoCf",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/guard%20spec.webp",
+      "_id": "WOuEtWXfK6PgmxZo",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Guard Spec",
+      "documentUuid": "Compendium.ptu.items.Item.eAgBzYWiZUMOqWwb",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20attack.webp",
+      "_id": "rDuGA5WzctsvA3ZB",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Attack",
+      "documentUuid": "Compendium.ptu.items.Item.SJE1aCqXMglgmTNW",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20defend.webp",
+      "_id": "tbY7hHZdCWI3Hcum",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Defend",
+      "documentUuid": "Compendium.ptu.items.Item.kG8qoD4ueWURGPOt",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20special.webp",
+      "_id": "TthMs7fbYkn7l8ET",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Special",
+      "documentUuid": "Compendium.ptu.items.Item.HPEjXiFe6Av2AItM",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20sp.%20def..webp",
+      "_id": "42bkuFSGe4T1RyBd",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Sp. Def.",
+      "documentUuid": "Compendium.ptu.items.Item.HFDBaQaQAGJn6KjT",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20speed.webp",
+      "_id": "Imb2oEVm2OCkbMxC",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Speed",
+      "documentUuid": "Compendium.ptu.items.Item.wBC8ufbk1MnjXquq",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/dire%20hit.webp",
+      "_id": "ecvXUUdQNB5vGoPO",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Dire Hit",
+      "documentUuid": "Compendium.ptu.items.Item.GRNFFXDGwgfFxqeh",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/x%20accuracy.webp",
+      "_id": "30VJm0U1U3J6PdAx",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "X Accuracy",
+      "documentUuid": "Compendium.ptu.items.Item.NwiLizlZ4VbqhoCf",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/guard%20spec.webp",
+      "_id": "WOuEtWXfK6PgmxZo",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Guard Spec",
+      "documentUuid": "Compendium.ptu.items.Item.eAgBzYWiZUMOqWwb",
+      "description": ""
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303539956,
+    "modifiedTime": 1785303539956,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d8",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "lxTuzJBSGZRyBsAA"
+}

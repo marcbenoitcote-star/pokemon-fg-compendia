@@ -1,0 +1,92 @@
+{
+  "folder": "G469AGHem4lchbZn",
+  "name": "Play Them Like a Fiddle [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use an Attack with the Social Keyword\n\nEffect: The Attack gains one of the following effects. You can only use each effect of Play Them Like a Fiddle only once per Scene.\n\n» All Targets become Provoked by you for a Full Round.\n\n» All Targets that avoided the Attack become Enraged or Suppressed of your choice.\n\n» All Targets hit by your Attack lose an additional -2 CS in all stats lowered by this Attack.\n\n» All Targets hit by your Attack cannot cure the Status Afflictions inflicted by the Triggering Attack during their next Save Check.\n\n» Choose one Target hit by this Attack. Select one of their Attacks or Abilities to be Disabled.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "play-them-like-a-fiddle-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Special Defense or Speed"
+    ],
+    "frequency": "Scene x3 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Provocateur [UDT]",
+      "Powerful Motivator",
+      "a Provocateur Skill at\r\nExpert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Provocateur [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Hjsd9CA7dPvEwutr"
+}

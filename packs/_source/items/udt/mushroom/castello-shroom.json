@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Castello Shroom",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/cluster-red-brown.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A dense, mineral, slightly sharp scent reminiscent of heated wet stone deep underground), (Releases heavy dark-gray spores that fall quickly to the ground, forming an opaque layer around its base like a suffocating haze), (Features a thick, rounded slate-colored cap with a surface that looks chiseled like carved rock; its sturdy stem, ribbed with dark lines, resembles a pillar of living stone), (Rock, Steel, and Dark Pokémon are drawn to its oppressive presence, sensing silent strength within it, while Fairy, Flying, and more claustrophobic species withdraw, disturbed by its confining aura), When the user is hit with an Adjacent Attack, the Attacker becomes Suppressed.\n([Flora | Tier 4 | Mushroom])\n(Growth Condition: Low Lighting or Cave Terrain [Necessary])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "castello-shroom",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 4"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "PM22YVGxB6jxEA4Q"
+}

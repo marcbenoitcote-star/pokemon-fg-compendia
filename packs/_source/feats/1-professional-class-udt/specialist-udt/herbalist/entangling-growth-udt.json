@@ -1,0 +1,93 @@
+{
+  "folder": "RF91b2VKuPYhLc3s",
+  "name": "Entangling Growth [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You hit a Target with a Seed Item\n\nEffect: Choose one of the following Effects to Apply to the Target. If multiple are hit you may choose different Effects for each:\n\n» The Target becomes Badly Poisoned until the Coat is expended.\n\n» While the Target is affected by the Coat, all Attacks against them that match the corresponding Type gain a +2 to Effect Ranges\n\n» When the Target gains the Triggering Item’s Coat, its effect is replaced with, “The user’s Types are replaced with the X Type until the end of the Scene or until the Coat becomes Expended. This Coat is expended when the user takes Super Effective Damage. “ X is replaced with the corresponding Type of the Seed.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "entangling-growth-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Herbalist",
+      "Stat Tag: HP or Special Defense"
+    ],
+    "frequency": "Scene x3 - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Herbal Studies Rank 2",
+      "A Herbalist Skill\r\nat Master Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Herbalist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "pZpGavrqXWxeVfLz"
+}

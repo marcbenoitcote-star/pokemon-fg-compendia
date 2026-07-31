@@ -1,0 +1,111 @@
+{
+  "folder": "hHHoTKxxHANafnXc",
+  "name": "Effect Accuracy",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "accuracyBonus",
+        "prompt": "Choisir le bonus ou malus d'Accuracy",
+        "choices": [
+          {
+            "label": "Accuracy +1",
+            "value": 1
+          },
+          {
+            "label": "Accuracy +2",
+            "value": 2
+          },
+          {
+            "label": "Accuracy +3",
+            "value": 3
+          },
+          {
+            "label": "Accuracy +4",
+            "value": 4
+          },
+          {
+            "label": "Accuracy -1",
+            "value": -1
+          },
+          {
+            "label": "Accuracy -2",
+            "value": -2
+          },
+          {
+            "label": "Accuracy -3",
+            "value": -3
+          },
+          {
+            "label": "Accuracy -4",
+            "value": -4
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.acBonus.mod",
+        "phase": "applyAEs",
+        "value": "floor(@item.flags.ptu.rulesSelections.accuracyBonus)",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "accuracy",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "eTzduY0HbkHx6nAS"
+}

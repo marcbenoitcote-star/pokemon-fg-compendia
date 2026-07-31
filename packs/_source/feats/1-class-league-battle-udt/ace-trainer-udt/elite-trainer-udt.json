@@ -1,0 +1,129 @@
+{
+  "name": "Elite Trainer [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Effet :\nChoisissez Agility Training, Brutal Training, Focused Training ou Inspired Training. Vous gagnez la Feature choisie, même si vous ne remplissez pas ses prérequis.\n\nLorsque vous entraînez vos Pokémon, vous pouvez appliquer jusqu’à deux Features [Training] différentes sur chacun de vos Pokémon.\n\nSi vous possédez déjà toutes ces Features, choisissez à la place une autre Feature pour laquelle vous remplissez les conditions.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "move",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.TQ6scoBM3iZKMuZT",
+            "predicate": {
+              "not": "feat:agility-training"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.MolTHMn3UrNiIZ3h",
+            "predicate": {
+              "not": "feat:brutal-training"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.FLSt79Zix8j69T07",
+            "predicate": {
+              "not": "feat:focused-training"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.WfLcIrUmRwblAaYr",
+            "predicate": {
+              "not": "feat:inspired-training"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Ace-Trainer",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Ace-Trainer}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "elite-trainer-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Ace Trainer"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Ace Trainer [UDT]",
+    "name": "Elite Trainer [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "JaPDXpNCcjl2zf0b",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "r55lluLLTeenmgH0"
+}

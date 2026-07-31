@@ -1,0 +1,94 @@
+{
+  "name": "Nurse [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Target: Your Pokémon with at least 2 Tutor Points remaining.\nEffect: The target loses 2 Tutor Points and learns Blessed Touch Ability.\n\nBonus: \nBonus: You gain the Blessed Touch Ability.\n\nScaling Effect: For every rank above Expert in Medicine Education, the group removes +1 additional Injury (maximum of 3 at Master Rank).\n\nInjury Limit Increase: Normally, a character may only recover from a maximum of 2 Injuries through rest. With Nurse, this cap is raised to 4 Injuries.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.1XxCmfuerxn6eMFl",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "nurse-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Adept Medicine Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Medic [UDT]",
+    "name": "Nurse",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Expert Medicine Education",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "QWccz9bxpgp14g9m",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ZtGqJ4v9sHcTWTHr"
+}

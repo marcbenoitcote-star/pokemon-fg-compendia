@@ -1,0 +1,71 @@
+{
+  "folder": "nDFPVL6YDEF7uYWk",
+  "name": "Medical Assistant [UDT]",
+  "type": "pokeedge",
+  "img": "/systems/ptu/static/css/images/icons/pokeedge_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Action: Scene x2 - Free Action\nTrigger: The user causes an ally to regain Hit Points.\n\nEffect: The user makes a Medicine Edu Check, then the ally restores that much more Hit Points or gains that much Temporary Hit Points.\n\nBonus: The user may hold and use Restorative Items. As a Standard Action when Adjacent to their Trainer, they may equip a Restorative Item to an Empty Held Item Slot.\n\nNote: This Poke Edge is not League Battle.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "-",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Tutor Point 2"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Skill Improvement:General Edu or Medecine Edu",
+      "Level 45"
+    ],
+    "cost": 0
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302911036,
+    "modifiedTime": 1785302911036,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "aU1Dk61SELdyEXEJ"
+}

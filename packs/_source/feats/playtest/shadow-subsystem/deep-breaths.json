@@ -1,0 +1,85 @@
+{
+  "folder": null,
+  "name": "Deep Breaths",
+  "type": "feat",
+  "_id": "9vH1XDjLABkJoZ1o",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: A Shadow Pokémon you own is about to enter Hyper Mode\nEffect: The target does not enter Hyper Mode, gains two Ticks of Temporary HP, and is healed of any Volatile Status ailments.\nBonus: Your Purified Pokémon gain a +3 bonus to their Save rolls.  when they are cured of a status condition, they gain a Tick of Temporary HP.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "deep-breaths",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:28.932Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Defense or Special Defense"
+    ],
+    "frequency": {
+      "type": "scene",
+      "max": 2,
+      "custom": "Scene x2 - Free Action, Interrupt",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": true
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": true,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "prerequisites": [
+      "Redeemer"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Redeemer",
+    "contentSet": "",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.16",
+    "coreVersion": "13.351",
+    "createdTime": 1697669108909,
+    "modifiedTime": 1778200829000,
+    "lastModifiedBy": "ptubuilder000000",
+    "duplicateSource": null,
+    "exportSource": null
+  }
+}

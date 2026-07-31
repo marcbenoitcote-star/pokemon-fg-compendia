@@ -1,0 +1,117 @@
+{
+  "folder": "Rd39quTYoJNVhCNj",
+  "name": "Swordman [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Choose one of the paths listed below. You gain an effect based on your chosen path, You gain the Chosen Ability. Once you have 5 Swordman Features you gain the Ability that wasn’t chosen:\n\nKnight - You gain the Intrepid Sword Ability \nBatto - You gain the Spinning Dance Ability\nIaido - You gain the Rivalry Ability\nKendo - You gain the Celebrate Ability\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtSwordmanPath",
+        "prompt": "Choose your Swordman path",
+        "rollOption": "udt:swordman-path",
+        "choices": [
+          {
+            "value": "batto",
+            "label": "Batto"
+          },
+          {
+            "value": "iaido",
+            "label": "Iaido"
+          },
+          {
+            "value": "kendo",
+            "label": "Kendo"
+          },
+          {
+            "value": "knight",
+            "label": "Knight"
+          }
+        ]
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "atk",
+            "label": "Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "swordman-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "+HP or Attack"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Combat",
+      "Novice Intuition"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Swordman [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "n0lPjpaooJuMGyPq"
+}

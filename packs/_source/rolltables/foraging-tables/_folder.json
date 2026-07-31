@@ -1,0 +1,18 @@
+{
+  "type": "RollTable",
+  "folder": null,
+  "name": "Foraging Tables",
+  "color": null,
+  "sorting": "a",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303494257,
+    "modifiedTime": 1785303494257,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "_id": "FZuWhfqIcbZSSyeO"
+}

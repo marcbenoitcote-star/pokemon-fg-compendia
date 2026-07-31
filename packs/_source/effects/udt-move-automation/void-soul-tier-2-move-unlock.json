@@ -1,0 +1,644 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Void Soul — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Shade Caller [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:void-soul:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.WRDjP0nlxlzd20a5",
+            "label": "Night Slash",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:night-slash"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:night-slash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.M9VSBteeyEya9Qcf",
+            "label": "Dark Pulse",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:dark-pulse"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:dark-pulse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.JimXmGi2lPrj7Zcc",
+            "label": "New Moon",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:new-moon"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:new-moon"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PPcOINwAtEYByNNN",
+            "label": "Taunt",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:taunt"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:taunt"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.S4iliKMoFr7Ge4Zs",
+            "label": "Beat Up",
+            "predicate": [
+              "feat:path-of-the-lurker",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:beat-up"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:beat-up"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.UHM3jig6NFhqO8Of",
+            "label": "Mimic",
+            "predicate": [
+              "feat:path-of-the-mimic",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:mimic"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:mimic"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.OMQnUhJqRf8u3Qgp",
+            "label": "Siphon Life",
+            "predicate": [
+              "feat:path-of-the-mimic",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:siphon-life"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:siphon-life"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5NnEEmuRDHEQTh0p",
+            "label": "Shadow Strike",
+            "predicate": [
+              "feat:path-of-the-shadow-walker",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:shadow-strike"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:shadow-strike"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.KD7g36rkCujh9RtJ",
+            "label": "Scornful Vortex",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:scornful-vortex"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:scornful-vortex"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jzkJl5WWIowPQs2b",
+            "label": "Night Daze",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:night-daze"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:night-daze"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.w8UQFdJwwcZ1EJ5M",
+            "label": "Ripping Abyss",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:ripping-abyss"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:ripping-abyss"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.z0iMHqLi2ctCy2nb",
+            "label": "Nasty Plot",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:nasty-plot"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:nasty-plot"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Qe2MiW7BsbZFbvh1",
+            "label": "Lunar Beam",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-abyss",
+                  "feat:path-of-the-shadow-walker"
+                ]
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:lunar-beam"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:lunar-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.JHL6IOMkH7qdgIG0",
+            "label": "Solar Eclipse",
+            "predicate": [
+              "feat:path-of-the-abyss",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:solar-eclipse"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:solar-eclipse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.uTnkRHxfqneH1tNb",
+            "label": "Carrion Feast",
+            "predicate": [
+              "feat:path-of-the-lurker",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:carrion-feast"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:carrion-feast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.CTJntAWAFF9zTbPX",
+            "label": "Void Blow",
+            "predicate": [
+              "feat:path-of-the-lurker",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:void-blow"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:void-blow"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ckL9G6vvS6TUl57i",
+            "label": "Foul Play",
+            "predicate": [
+              "feat:path-of-the-mimic",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:foul-play"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:foul-play"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.WIodahizi5Rkqd1d",
+            "label": "Obstruct",
+            "predicate": [
+              "feat:path-of-the-mimic",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:obstruct"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:obstruct"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.7SYAGpMVlguoEJvs",
+            "label": "Shadow Bolt",
+            "predicate": [
+              "feat:path-of-the-shadow-walker",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:shadow-bolt"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:shadow-bolt"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:void-soul:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.WRDjP0nlxlzd20a5",
+            "label": "Night Slash",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:night-slash"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:night-slash"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:night-slash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.M9VSBteeyEya9Qcf",
+            "label": "Dark Pulse",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:dark-pulse"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:dark-pulse"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:dark-pulse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.JimXmGi2lPrj7Zcc",
+            "label": "New Moon",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:new-moon"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:new-moon"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:new-moon"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PPcOINwAtEYByNNN",
+            "label": "Taunt",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:taunt"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:taunt"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:taunt"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.S4iliKMoFr7Ge4Zs",
+            "label": "Beat Up",
+            "predicate": [
+              "feat:path-of-the-lurker",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:beat-up"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:beat-up"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:beat-up"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.UHM3jig6NFhqO8Of",
+            "label": "Mimic",
+            "predicate": [
+              "feat:path-of-the-mimic",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:mimic"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:mimic"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:mimic"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.OMQnUhJqRf8u3Qgp",
+            "label": "Siphon Life",
+            "predicate": [
+              "feat:path-of-the-mimic",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:siphon-life"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:siphon-life"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:siphon-life"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5NnEEmuRDHEQTh0p",
+            "label": "Shadow Strike",
+            "predicate": [
+              "feat:path-of-the-shadow-walker",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:shadow-strike"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:shadow-strike"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:shadow-strike"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.KD7g36rkCujh9RtJ",
+            "label": "Scornful Vortex",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:scornful-vortex"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:scornful-vortex"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:scornful-vortex"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jzkJl5WWIowPQs2b",
+            "label": "Night Daze",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:night-daze"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:night-daze"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:night-daze"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.w8UQFdJwwcZ1EJ5M",
+            "label": "Ripping Abyss",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:ripping-abyss"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:ripping-abyss"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:ripping-abyss"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.z0iMHqLi2ctCy2nb",
+            "label": "Nasty Plot",
+            "predicate": [
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:nasty-plot"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:nasty-plot"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:nasty-plot"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Qe2MiW7BsbZFbvh1",
+            "label": "Lunar Beam",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-abyss",
+                  "feat:path-of-the-shadow-walker"
+                ]
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:lunar-beam"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:lunar-beam"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:lunar-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.JHL6IOMkH7qdgIG0",
+            "label": "Solar Eclipse",
+            "predicate": [
+              "feat:path-of-the-abyss",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:solar-eclipse"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:solar-eclipse"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:solar-eclipse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.uTnkRHxfqneH1tNb",
+            "label": "Carrion Feast",
+            "predicate": [
+              "feat:path-of-the-lurker",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:carrion-feast"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:carrion-feast"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:carrion-feast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.CTJntAWAFF9zTbPX",
+            "label": "Void Blow",
+            "predicate": [
+              "feat:path-of-the-lurker",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:void-blow"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:void-blow"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:void-blow"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ckL9G6vvS6TUl57i",
+            "label": "Foul Play",
+            "predicate": [
+              "feat:path-of-the-mimic",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:foul-play"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:foul-play"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:foul-play"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.WIodahizi5Rkqd1d",
+            "label": "Obstruct",
+            "predicate": [
+              "feat:path-of-the-mimic",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:obstruct"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:obstruct"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:obstruct"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.7SYAGpMVlguoEJvs",
+            "label": "Shadow Bolt",
+            "predicate": [
+              "feat:path-of-the-shadow-walker",
+              {
+                "not": "udt:move-choice:void-soul:tier1-1:shadow-bolt"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier1-2:shadow-bolt"
+              },
+              {
+                "not": "udt:move-choice:void-soul:tier2-1:shadow-bolt"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "void-soul-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "uH3jB1cgWmkZOrPH"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c43496d5e791c8dd"
+}

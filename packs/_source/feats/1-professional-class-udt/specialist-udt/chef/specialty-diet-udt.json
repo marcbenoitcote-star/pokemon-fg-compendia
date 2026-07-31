@@ -1,0 +1,88 @@
+{
+  "folder": "hVxf292k6In3p0z7",
+  "name": "Specialty Diet [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: Your Pokemon\nEffect: Apply one of the Effects listed below. You can only choose an Effect if the Target has at least 3 Vitamins of that type in their Vitamin Slots. A Pokemon can only be Targeted by this Feature once per Scene:\n\n» HP Up: The Target gains 6 Ticks of Temporary Hit Points.\n\n» Protein: The next two Physical Attacks that the Target uses deals damage as if they were one step more effective (Max: up to x1.5).\n\n» Iron: The next two Physical Attacks that hit the Target are reduced by an additional Damage Step.\n\n» Calcium: The next two Special Attacks that the Target uses deal damage as if they were one step more effective (Max: up to x1.5).\n\n» Zinc: The next two Special Attacks that hit the Target are reduced by an additional Damage Step.\n\n» Carbos: The next two Attacks that hit the Target instead miss them.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.hp.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "specialty-diet-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Chef",
+      "Class Stat Tag is +HP"
+    ],
+    "frequency": "Scene x2 - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Expert Gen Edu or Intuition"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Chef) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "hHV86fKjZ30tO2G7"
+}

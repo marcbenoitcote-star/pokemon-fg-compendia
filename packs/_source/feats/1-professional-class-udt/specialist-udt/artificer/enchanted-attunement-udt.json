@@ -1,0 +1,93 @@
+{
+  "folder": "JHLN03zY2xqTNCV5",
+  "name": "Enchanted Attunement [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Condition: You and the Target are Standing in a Transmutation Circle\n\nTarget: A Target with a Type Plate, Type Booster or Type Brace equipped\n\nEffect: You may expend a Shard from your Inventory, then choose one of the listed Items that target has equipped. The chosen Item has its Type changed to all Types that corresponds with the Expended Shard until the end of the scene.\n\nBonus: Your Pokemon gain an additional Held Item Slot which can only be used to hold a Type Plate, Type Booster, or Type Brace.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "enchanted-attunement-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Artificer",
+      "Class Stat Tag is +HP or Special Attack"
+    ],
+    "frequency": "Scene x2 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Transmutation Circle",
+      "Adept Occult or\r\nTech Edu"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Artificer) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "qrmtrfHi6bKw9xwu"
+}

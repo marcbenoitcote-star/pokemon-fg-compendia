@@ -1,0 +1,88 @@
+{
+  "folder": "nN9AznGxG2f2QVdk",
+  "name": "Versatile Explosion [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Vous lancez une Pocket Bomb, une Pester Ball, ou vous utilisez une attaque d’arme avec une Technology Weapon.\n\nEffet :\nLes dégâts infligés par l’attaque ou l’objet déclencheur sont traités comme étant, au choix, Physical ou Special.\n\nCela change uniquement la défense appliquée, pas la Category de l’attaque.\n\nBonus :\nChaque fois que vous lancez un Chemist Item, les cibles ne peuvent pas appliquer leur Speed Evasion.\n\nLorsque vous effectuez une attaque avec une Offensive Item Chemist, vous pouvez ajouter 1,5 fois votre niveau de Dresseur aux dégâts au lieu d’appliquer le Stat offensif approprié en Flat Damage.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "Versatile Explosion [UDT]",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Chemist",
+      "Class Stat Tag is +Speed"
+    ],
+    "frequency": "Scene x2 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Expert Stealth or Technology\r\nEducation"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Chemist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6lPnjx5VPwbcSBwK"
+}

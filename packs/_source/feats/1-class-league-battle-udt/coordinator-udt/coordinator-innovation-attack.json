@@ -1,0 +1,40 @@
+{
+  "folder": "Xyx4kiyCqGUGLFXr",
+  "name": "Coordinator - Innovation Attack",
+  "type": "reference",
+  "img": "/systems/ptu/static/css/images/icons/reference_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Ces attaques peuvent servir à combler des manques dans les listes d’attaques afin d’offrir davantage d’utilité.\n\nPour créer une attaque :\nChoisissez un Style Tag. Choisissez l’un des quatre Templates ci-dessous pour déterminer l’effet de l’attaque. Donnez un nom à votre attaque.\n\nCes attaques sont modifiées par le Style Tag choisi.\n\nRappel :\n\nCool est associé à Attack\nTough est associé à Defense\nBeauty est associé à Special Attack\nSmart est associé à Special Defense\nCute est associé à Speed\n\n[Template #1]\nType : Normal\nFréquence : Scene\nAC : None\nClasse : Status\nPortée : Self\nEffet :\nL’utilisateur génère 3 Flair Boons. Un utilisateur ne peut utiliser qu’1 Flair Boon par tour.\n\nCes Flair Boons peuvent être utilisés comme Free Action pendant son tour pour gagner l’un des effets ci-dessous, selon le Style Tag de cette attaque.\n\n►Beauty◄\nÀ utiliser lorsque vous déclarez une attaque, avant l’Accuracy Roll.\n\nVous gagnez un bonus de +3 à l’Effect Range pour cette attaque.\n\n►Cool◄\nÀ utiliser lorsque vous déclarez une attaque, avant l’Accuracy Roll.\n\nVous gagnez un bonus de +3 à la Critical Hit Range pour cette attaque.\n\n►Cute◄\nÀ utiliser pendant votre tour. Vous gagnez +3 Evasion pendant un round complet.\n\n►Smart◄\nÀ utiliser lorsque vous déclarez une attaque, avant l’Accuracy Roll. Vous gagnez un bonus de +3 à l’Accuracy pour cette attaque.\n\n►Tough◄\nÀ utiliser au début d’un tour. Vous évitez toute perte de Points de Vie provenant des Status Afflictions, de la Météo et du Recoil pendant ce tour.\n\n[Template #2]\nType : Normal\nFréquence : Scene x2\nAC : None\nClasse : Status\nPortée : 6, 1 Target\nEffet :\nLa cible voit le Stat associé au Style Tag de cette attaque réduit de -2 Combat Stages. Cette attaque ne peut pas rater.\n\n[Template #3]\nType : Varies\nFréquence : EOT\nAC : Varies\nClasse : Varies\nPortée : Varies, Spirit Surge\nEffet :\nEffectuez une Struggle Attack. Lancez deux Accuracy Rolls pour cette Struggle Attack et gardez le meilleur résultat. La Struggle Attack gagne également une Effect Range 16+ permettant d’augmenter de +1 Combat Stage le Stat associé au Style Tag de cette attaque.\n\n[Template #4]\nType : Normal\nFréquence : Scene\nAC : None\nClasse : Status\nPortée : Burst 4\nEffet :\nTous les alliés dans le Burst, sauf l’utilisateur, gagnent 1 Tick de Temporary Hit Points et +1 Combat Stage dans le Stat associé au Style Tag de cette attaque.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": null,
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": []
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "LPbgzQ2Dk9G22HbI"
+}

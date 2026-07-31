@@ -1,0 +1,185 @@
+{
+  "folder": "hPLiV7gvAavd8jSC",
+  "name": "Apothecary Techniques Rank 1 [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Each Rank, you learn two Apothecary Techniques from the list on the next page. You must meet any prerequisites of the Technique.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "MedicalTechniques1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.TEghmx9QUZaVFCrl",
+            "predicate": {
+              "not": "Medical Techniques - Booster Shot"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.kJDUYFo1rEXAnOjb",
+            "predicate": {
+              "not": "Medical Techniques - Enhanced Concoctions"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.7UMjUnkfWVi1bFGV",
+            "predicate": {
+              "not": "Medical Techniques - Immunizing Vaccine"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Wp9Cc9DklbdtQ9h5",
+            "predicate": {
+              "not": "Medical Techniques - Protective Serum"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.FgySpFaxzR1qAyeq",
+            "predicate": {
+              "not": "Medical Techniques - Quick Booster"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.3VbF20ijR6uTNi3f",
+            "predicate": {
+              "not": "Medical Techniques - Emergency Procedure"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.MedicalTechniques1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "MedicalTechniques2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.TEghmx9QUZaVFCrl",
+            "predicate": {
+              "not": "Medical Techniques - Booster Shot"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.kJDUYFo1rEXAnOjb",
+            "predicate": {
+              "not": "Medical Techniques - Enhanced Concoctions"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.7UMjUnkfWVi1bFGV",
+            "predicate": {
+              "not": "Medical Techniques - Immunizing Vaccine"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Wp9Cc9DklbdtQ9h5",
+            "predicate": {
+              "not": "Medical Techniques - Protective Serum"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.FgySpFaxzR1qAyeq",
+            "predicate": {
+              "not": "Medical Techniques - Quick Booster"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.3VbF20ijR6uTNi3f",
+            "predicate": {
+              "not": "Medical Techniques - Emergency Procedure"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.MedicalTechniques2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "apothecary-techniques-rank-1-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Apothecary",
+      "Class Stat Tag is +HP"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Apothecary) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "FefyYt0gB6ZjPAdS"
+}

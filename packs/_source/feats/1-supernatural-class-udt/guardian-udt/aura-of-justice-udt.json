@@ -1,0 +1,92 @@
+{
+  "folder": "v5anw23Fe5up6OX9",
+  "name": "Aura of Justice [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Condition: You have Marching Orders Bound\n\nEffect: At the start of each round, allies that are within a Burst 3 gain the following Effects until the end of the round. A Combatant cannot benefit from more than one instance of Aura of Justice at a time (If in multiple, pick one).\n\n» Altruism - As a Free Action when hit by a Damaging Attack, the ally can gain a Temporary Tick of HP after the attack is resolved.\n\n» Resolution - The ally gains a +2 bonus to Accuracy Rolls and a +1 bonus to their Critical Hit Range.\n\n» Vengeance - The ally gains a +10 Damage Bonus to all Damaging Attacks.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "guardian-udt",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.guardian-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "aura-of-justice-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Attack"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Guardian [UDT]",
+      "Marching Order",
+      "Adept Combat or\r\nCommand"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Guardian [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "u50Gj9IQefl7K7AG"
+}

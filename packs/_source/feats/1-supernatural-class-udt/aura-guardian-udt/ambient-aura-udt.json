@@ -1,0 +1,89 @@
+{
+  "folder": "bsj5k8Qm4x2GmjQP",
+  "name": "Ambient Aura [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use an Attack with the Aura Keyword, Intercept an Attack or gain an Injury from an Attack or Ability\n\nEffect: An Aura Blessing enters the field. Only one Aura Blessing may be activated at a time per Trigger. An Aura Blessing can be triggered as a Free Action, Interrupt by any of the conditions below and gains the corresponding effects:\n\n» Trigger: Your or an Ally within 5m is hit with an Attack. Effect: They gain Damage Reduction equal to double your Focus or Intuition Rank until the end of your next turn.\n\n» Trigger: You or an Ally gains a Mental Status Affliction. Effect: The Affliction is cured. A Combatant can only be cured this way once per Scene.\n\n» Trigger: You or an Ally within 5m gains an Injury. Effect: The Injury is not gained and they gain Temporary Hit Points equal to double your Focus or Intuition Rank",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "auraguardian",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.auraguardian}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "ambient-aura-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Aura Guardian",
+      "Expert Focus or Intuition"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Aura Guardian [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "20vD2yQDV9APzkuY"
+}

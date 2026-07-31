@@ -1,0 +1,547 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Swordsmanship [UDT] — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Swordman [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:swordsmanship-udt:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.jA1lUJTWb7izUm2l",
+            "label": "Chip Away",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:chip-away"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:chip-away"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.UkCThqEzC82ABM7h",
+            "label": "Cut",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:cut"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:cut"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sm3q5D8SkQcEmiGB",
+            "label": "Slash",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:slash"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:slash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0T6UdFilX3WHVIyg",
+            "label": "Sharpen",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:sharpen"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:sharpen"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3vdmhkXenPgplUwb",
+            "label": "Bide",
+            "predicate": [
+              "udt:swordman-path:batto",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:bide"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:bide"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.h0tPiWirGtPEQoXP",
+            "label": "Iron Blade",
+            "predicate": [
+              "udt:swordman-path:iaido",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:iron-blade"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:iron-blade"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sP4zLbwVgUQyO2Sp",
+            "label": "Horn Attack",
+            "predicate": [
+              "udt:swordman-path:kendo",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:horn-attack"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:horn-attack"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Bj83ViTwIr0TcaX6",
+            "label": "Sacred Sword",
+            "predicate": [
+              "udt:swordman-path:knight",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:sacred-sword"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:sacred-sword"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eVSyXXrYk7ylFc13",
+            "label": "Crush Claw",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:crush-claw"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:crush-claw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0LzmFA1iAyCrMaqh",
+            "label": "Feint",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:feint"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:feint"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.syEhvBKtqQTBqyct",
+            "label": "Last Resort",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:last-resort"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:last-resort"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.z5hgetbLhLvsd800",
+            "label": "Swords Dance",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:swords-dance"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:swords-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IAFYzSRQGxZM1SSQ",
+            "label": "Endure",
+            "predicate": [
+              "udt:swordman-path:batto",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:endure"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:endure"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.XArBwXF5WlRNWCpN",
+            "label": "Execution",
+            "predicate": [
+              "udt:swordman-path:iaido",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:execution"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:execution"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.P0VBbEO76A1KyQIM",
+            "label": "Retaliate",
+            "predicate": [
+              "udt:swordman-path:kendo",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:retaliate"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:retaliate"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.uyu1qvSqEihdWjYc",
+            "label": "Knightly Sword",
+            "predicate": [
+              "udt:swordman-path:knight",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:smart-strike"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:smart-strike"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:swordsmanship-udt:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.jA1lUJTWb7izUm2l",
+            "label": "Chip Away",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:chip-away"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:chip-away"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:chip-away"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.UkCThqEzC82ABM7h",
+            "label": "Cut",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:cut"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:cut"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:cut"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sm3q5D8SkQcEmiGB",
+            "label": "Slash",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:slash"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:slash"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:slash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0T6UdFilX3WHVIyg",
+            "label": "Sharpen",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:sharpen"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:sharpen"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:sharpen"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3vdmhkXenPgplUwb",
+            "label": "Bide",
+            "predicate": [
+              "udt:swordman-path:batto",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:bide"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:bide"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:bide"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.h0tPiWirGtPEQoXP",
+            "label": "Iron Blade",
+            "predicate": [
+              "udt:swordman-path:iaido",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:iron-blade"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:iron-blade"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:iron-blade"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sP4zLbwVgUQyO2Sp",
+            "label": "Horn Attack",
+            "predicate": [
+              "udt:swordman-path:kendo",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:horn-attack"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:horn-attack"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:horn-attack"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Bj83ViTwIr0TcaX6",
+            "label": "Sacred Sword",
+            "predicate": [
+              "udt:swordman-path:knight",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:sacred-sword"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:sacred-sword"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:sacred-sword"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eVSyXXrYk7ylFc13",
+            "label": "Crush Claw",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:crush-claw"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:crush-claw"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:crush-claw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0LzmFA1iAyCrMaqh",
+            "label": "Feint",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:feint"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:feint"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:feint"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.syEhvBKtqQTBqyct",
+            "label": "Last Resort",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:last-resort"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:last-resort"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:last-resort"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.z5hgetbLhLvsd800",
+            "label": "Swords Dance",
+            "predicate": [
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:swords-dance"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:swords-dance"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:swords-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IAFYzSRQGxZM1SSQ",
+            "label": "Endure",
+            "predicate": [
+              "udt:swordman-path:batto",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:endure"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:endure"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:endure"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.XArBwXF5WlRNWCpN",
+            "label": "Execution",
+            "predicate": [
+              "udt:swordman-path:iaido",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:execution"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:execution"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:execution"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.P0VBbEO76A1KyQIM",
+            "label": "Retaliate",
+            "predicate": [
+              "udt:swordman-path:kendo",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:retaliate"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:retaliate"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:retaliate"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.uyu1qvSqEihdWjYc",
+            "label": "Knightly Sword",
+            "predicate": [
+              "udt:swordman-path:knight",
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-1:smart-strike"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier1-2:smart-strike"
+              },
+              {
+                "not": "udt:move-choice:swordsmanship-udt:tier2-1:smart-strike"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "swordsmanship-udt-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "lKSoHnoVGePfXwrl"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "28af06550ae1dea0"
+}

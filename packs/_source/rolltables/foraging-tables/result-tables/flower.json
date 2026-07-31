@@ -1,0 +1,339 @@
+{
+  "folder": "ZqQnJF0bvYuzEBau",
+  "name": "Flower",
+  "img": "icons/commodities/flowers/daisy-white-teal.webp",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "name": "Aqua Lotus",
+      "img": "icons/commodities/flowers/lily-water-pink.webp",
+      "documentUuid": "Item.wTAQOibSFe2ZGvki",
+      "_id": "6kGGPZBDH0atdhcU",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "name": "Arcane Wildgrass",
+      "img": "icons/commodities/flowers/strawberry-trio-white.webp",
+      "documentUuid": "Item.wkQQQsCK3uOoSFqV",
+      "_id": "PDSCZNFOuS5PdStl",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "name": "Assorted Carnations",
+      "img": "icons/commodities/flowers/daisies-pink.webp",
+      "documentUuid": "Item.Pri3gzRvnJQaFWWu",
+      "_id": "fJ4CswvZJgl9Dwm0",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "name": "Fae Flower",
+      "img": "icons/commodities/flowers/bouquet-pink.webp",
+      "documentUuid": "Item.FinQbSgOetjvUAyZ",
+      "_id": "igp70y2bpXHi3has",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "name": "Frost Moss",
+      "img": "icons/commodities/flowers/cornflower-blue.webp",
+      "documentUuid": "Item.lIlOOoUJuI2vuO6B",
+      "_id": "XviX37bTyhMn0PRa",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "name": "Glimmering Lily",
+      "img": "icons/commodities/flowers/lotus-pink.webp",
+      "documentUuid": "Item.tOXtl1MhTRfW2bvm",
+      "_id": "G4S5qc9tkYYE41gk",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "name": "Mandrake Root",
+      "img": "icons/commodities/flowers/flower-grey-orange.webp",
+      "documentUuid": "Item.0EGwxTJFghptJFNi",
+      "_id": "8bKRpqS7SHufdi9I",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "name": "Powderpuff",
+      "img": "icons/commodities/flowers/dandelion-pod-white.webp",
+      "documentUuid": "Item.ZgweH7wDqsRByb7l",
+      "_id": "M8f0r37N9z4BwZXa",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "name": "Ruby Blushrose",
+      "img": "icons/commodities/flowers/clover-purple.webp",
+      "documentUuid": "Item.CPrsYz9wXQTB7Dh1",
+      "_id": "Fhhy1tuGUh55WgAG",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "name": "Scrap Orchid",
+      "img": "icons/commodities/flowers/lily-grey-orange.webp",
+      "documentUuid": "Item.dk1yflhPYdpDQp1c",
+      "_id": "E4BuJbI70jmR6hGj",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "name": "Spatial Camellia",
+      "img": "icons/commodities/flowers/blooms-purple.webp",
+      "documentUuid": "Item.O132T7BNUN0TLW0H",
+      "_id": "RzfNcvJmVUI9ECEf",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "name": "Spirit Sap",
+      "img": "icons/commodities/flowers/lily-pink.webp",
+      "documentUuid": "Item.BHpwtV53hHx3yptO",
+      "_id": "Fr6DJj2MJc6sd6Lw",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "name": "Titan Arum",
+      "img": "icons/commodities/flowers/cornflower-gold.webp",
+      "documentUuid": "Item.NLbGpmbcnZmoP4DI",
+      "_id": "UQd30kiZORvgPTqj",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "name": "Twilight Moss",
+      "img": "icons/commodities/flowers/lily-bloom-purple.webp",
+      "documentUuid": "Item.3rDf7DHnf6MWLowZ",
+      "_id": "fHBjUp0nQbArdxFZ",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "name": "Volcanic Lichen",
+      "img": "icons/commodities/flowers/rosaecia-red.webp",
+      "documentUuid": "Item.zCqDRvNI0BYHQiZy",
+      "_id": "zTtxa85xXFPXWGuz",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303514649,
+    "modifiedTime": 1785303514898,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d16",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "M321hRvnkMweyPdK"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Naturewalk",
+  "color": null,
+  "sorting": "a",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "lastModifiedBy": "ptubuilder000000",
+    "modifiedTime": 1785302011458
+  },
+  "_id": "jrr1tm36kWPxesyE"
+}

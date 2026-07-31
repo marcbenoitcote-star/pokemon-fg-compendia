@@ -1,0 +1,381 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Warping Trick [UDT] — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Warper [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:warping-trick-udt:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.Qf0AYdgiA57EEU8j",
+            "label": "Instant Crush",
+            "predicate": [
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:instant-crush"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:instant-crush"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.d4NM08zV3rXXoINS",
+            "label": "Psycho Shift",
+            "predicate": [
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:psycho-shift"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:psycho-shift"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IuGk58XiaSA0Gypi",
+            "label": "Gravity",
+            "predicate": [
+              "feat:path-of-the-distorsion",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:gravity"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:gravity"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Uut6FpUzRObtZvBm",
+            "label": "Trick Room",
+            "predicate": [
+              "feat:path-of-the-anchor",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:trick-room"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:trick-room"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sc65MsNIR00dmyTY",
+            "label": "Heal Block",
+            "predicate": [
+              "feat:path-of-the-overdrive",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:heal-block"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:heal-block"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.4gPfx0ONfNK8vio2",
+            "label": "Future Sight",
+            "predicate": [
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:future-sight"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:future-sight"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.8SwtCsUUCbHbGWo6",
+            "label": "Kinesis",
+            "predicate": [
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:kinesis"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:kinesis"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oZW7peinTFoJ7cim",
+            "label": "Wonder Room",
+            "predicate": [
+              "feat:path-of-the-distorsion",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:wonder-room"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:wonder-room"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gkHbjclskfbhxEZs",
+            "label": "Magic Room",
+            "predicate": [
+              "feat:path-of-the-anchor",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:magic-room"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:magic-room"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.qfZVvzSa9Pytij7O",
+            "label": "Magic Coat",
+            "predicate": [
+              "feat:path-of-the-overdrive",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:magic-coat"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:magic-coat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:warping-trick-udt:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.Qf0AYdgiA57EEU8j",
+            "label": "Instant Crush",
+            "predicate": [
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:instant-crush"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:instant-crush"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier2-1:instant-crush"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.d4NM08zV3rXXoINS",
+            "label": "Psycho Shift",
+            "predicate": [
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:psycho-shift"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:psycho-shift"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier2-1:psycho-shift"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IuGk58XiaSA0Gypi",
+            "label": "Gravity",
+            "predicate": [
+              "feat:path-of-the-distorsion",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:gravity"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:gravity"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier2-1:gravity"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Uut6FpUzRObtZvBm",
+            "label": "Trick Room",
+            "predicate": [
+              "feat:path-of-the-anchor",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:trick-room"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:trick-room"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier2-1:trick-room"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.sc65MsNIR00dmyTY",
+            "label": "Heal Block",
+            "predicate": [
+              "feat:path-of-the-overdrive",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:heal-block"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:heal-block"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier2-1:heal-block"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.4gPfx0ONfNK8vio2",
+            "label": "Future Sight",
+            "predicate": [
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:future-sight"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:future-sight"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier2-1:future-sight"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.8SwtCsUUCbHbGWo6",
+            "label": "Kinesis",
+            "predicate": [
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:kinesis"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:kinesis"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier2-1:kinesis"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oZW7peinTFoJ7cim",
+            "label": "Wonder Room",
+            "predicate": [
+              "feat:path-of-the-distorsion",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:wonder-room"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:wonder-room"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier2-1:wonder-room"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gkHbjclskfbhxEZs",
+            "label": "Magic Room",
+            "predicate": [
+              "feat:path-of-the-anchor",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:magic-room"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:magic-room"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier2-1:magic-room"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.qfZVvzSa9Pytij7O",
+            "label": "Magic Coat",
+            "predicate": [
+              "feat:path-of-the-overdrive",
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-1:magic-coat"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier1-2:magic-coat"
+              },
+              {
+                "not": "udt:move-choice:warping-trick-udt:tier2-1:magic-coat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "warping-trick-udt-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "mBiAHnpbVKwhT251"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "33e569b79f166a33"
+}

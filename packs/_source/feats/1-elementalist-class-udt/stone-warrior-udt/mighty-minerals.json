@@ -1,0 +1,299 @@
+{
+  "folder": "CYNjlBwHGaDHAi9d",
+  "name": "Mighty Minerals",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Stone Warrior] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nRock Slide\nPower Gem\nDiamond Dust\nWide Guard\nAncient Strike (Ancients)\nStone Axe (Ancients)\nCrystal Rupture (Crystal)\nGleaming 0re (Crystal)\nStone Pillar (Dweller)\nTerra Burst (Dweller)\nTerraform (Sculptor)\nGeode Beam (Sculptor)\n\nTier 2 Moves :\nStone Edge\nMeteor Shower\nSandstorm\nFossilize\nHead Smash (Ancients)\nRock Wrecker (Ancients)\nCrystal Cyclone (Crystal)\nCrystal Prison (Crystal)\nCave Collapse (Dweller)\nSubterranean Strike (Dweller)\nMeteor Beam (Sculptor)\nTar Blast (Sculptor)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Stone Warrior [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:mighty-minerals:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:mighty-minerals:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.AvGyaqir7qFsEzxk",
+            "label": "Rock Slide"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.supS2UO9UHy5af12",
+            "label": "Power Gem"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.xT7lWaLXyHDkpM1l",
+            "label": "Diamond Dust"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.x0Ma0IW8uk7gyQ8z",
+            "label": "Wide Guard"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UqbBsqZjq3yhdUz3",
+            "label": "Ancient Strike",
+            "predicate": [
+              "feat:path-of-the-ancients"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IrfEKVczeuebISxf",
+            "label": "Stone Axe",
+            "predicate": [
+              "feat:path-of-the-ancients"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Jte5xROWDm2VbYNQ",
+            "label": "Crystal Rupture",
+            "predicate": [
+              "feat:path-of-the-crystals"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.te3IHBwmvJxo1Sfy",
+            "label": "Gleaming Ore",
+            "predicate": [
+              "feat:path-of-the-crystals"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.58p3LAUh9cgvyUv6",
+            "label": "Stone Pillar",
+            "predicate": [
+              "feat:path-of-the-dweller"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.rol7hOJ4HiaPKQTD",
+            "label": "Terra Burst",
+            "predicate": [
+              "feat:path-of-the-dweller"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.o6JtQAwUdDnzp67U",
+            "label": "Terraform",
+            "predicate": [
+              "feat:path-of-the-sculptor"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.LVKYOgjjbmEVAIo9",
+            "label": "Geode Beam",
+            "predicate": [
+              "feat:path-of-the-sculptor"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:mighty-minerals:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.AvGyaqir7qFsEzxk",
+            "label": "Rock Slide",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:rock-slide"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.supS2UO9UHy5af12",
+            "label": "Power Gem",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:power-gem"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.xT7lWaLXyHDkpM1l",
+            "label": "Diamond Dust",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:diamond-dust"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.x0Ma0IW8uk7gyQ8z",
+            "label": "Wide Guard",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:wide-guard"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UqbBsqZjq3yhdUz3",
+            "label": "Ancient Strike",
+            "predicate": [
+              "feat:path-of-the-ancients",
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:ancient-strike"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IrfEKVczeuebISxf",
+            "label": "Stone Axe",
+            "predicate": [
+              "feat:path-of-the-ancients",
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:stone-axe"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Jte5xROWDm2VbYNQ",
+            "label": "Crystal Rupture",
+            "predicate": [
+              "feat:path-of-the-crystals",
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:crystal-rupture"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.te3IHBwmvJxo1Sfy",
+            "label": "Gleaming Ore",
+            "predicate": [
+              "feat:path-of-the-crystals",
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:gleaming-ore"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.58p3LAUh9cgvyUv6",
+            "label": "Stone Pillar",
+            "predicate": [
+              "feat:path-of-the-dweller",
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:stone-pillar"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.rol7hOJ4HiaPKQTD",
+            "label": "Terra Burst",
+            "predicate": [
+              "feat:path-of-the-dweller",
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:terra-burst"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.o6JtQAwUdDnzp67U",
+            "label": "Terraform",
+            "predicate": [
+              "feat:path-of-the-sculptor",
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:terraform"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.LVKYOgjjbmEVAIo9",
+            "label": "Geode Beam",
+            "predicate": [
+              "feat:path-of-the-sculptor",
+              {
+                "not": "udt:move-choice:mighty-minerals:tier1-1:geode-beam"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.0de8fc1f7c54f480",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:mighty-minerals:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "mighty-minerals",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Stone Warrior [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "G9vYnXDGf42WBvxd"
+}

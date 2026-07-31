@@ -1,0 +1,104 @@
+{
+  "folder": "af62SGBlPUCiDZso",
+  "name": "Shade Caller [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Abyss: Excels at Trainer Combat (Utility and Debuff) with Moderate Action Usage.[Path Skills: Intimidate or Stealth] [Class Stat Tag: +Special Attack or Special Defense]\n\n• Path of the Lurker: Excels at Trainer Combat (Offense and Utility) with Good Action Usage [Path Skills: Intuition or Stealth] [Class Stat Tag: +Attack or Speed]\n\n• Path of the Mimic: Excels at Trainer Combat (Offense and Utility) with Demanding Action Usage[Path Skills: Guile or Stealth] [Class Stat Tag: +HP or Special Attack]\n\n• Path of the Shadow Walker: Excels at Trainer Combat (Defense and Utility) with Good Action Usage. [Path Skills: Occult Edu or Stealth] [Class Stat Tag: +HP or Special Attack]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "ShadowPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.dKIPLAKkpd8Z6a4n",
+            "predicate": {
+              "not": "Path of the Abyss"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.hwE3i4lHMOvoSYX6",
+            "predicate": {
+              "not": "Path of the Lurker"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.HYnJkzIp5NAeJJSD",
+            "predicate": {
+              "not": "Path of the Mimic"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Vnk0dDviIFrIjpyu",
+            "predicate": {
+              "not": "Path of the Shadow Walker"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.ShadowPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "shade-caller-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Elemental Connection (Dark)",
+      "Path Skill at Novice"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Shade Caller [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ixkXwwvYOXH2e5KA"
+}

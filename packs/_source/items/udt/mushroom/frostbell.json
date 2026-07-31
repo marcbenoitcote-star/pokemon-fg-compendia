@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Frostbell",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/ovate-blue.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A fresh, crystalline scent like a cold breath mixed with wild mint), (Releases fine pale-blue spores resembling frost dust, scattering with a sparkling snowflake-like shimmer), (Features a small bell-shaped cap of icy blue-white with frosted edges and a translucent stem filled with tiny crystalline specks), (Ice and Fairy Pokémon are naturally drawn to its invigorating chill, while Fire and Grass Pokémon avoid it, clearly uncomfortable with its biting cold), The user does not lose Evasion from Harsh Cold and is not Damaged by Snow Weather until the end of the Scene. This Food Buff may be traded outside Combat.\n([Flora | Tier 2 | Mushroom])\n(Growth Condition: Tundra Terrain [Preferred])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "frostbell",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 2"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "OpjkBKNH4tB4LwRK"
+}

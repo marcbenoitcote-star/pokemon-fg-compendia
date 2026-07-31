@@ -1,0 +1,90 @@
+{
+  "folder": "kfuDOIBES5W6RViv",
+  "name": "Enduring Soul [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effet :\nVos Pokémon voient leur HP Base Stat augmenté de +5, puis de +1 supplémentaire tous les 10 niveaux qu’ils possèdent.\n\nDe plus, les Enduring Souls ne peuvent pas faire bénéficier leurs Pokémon de l’Ability Abominable. De plus, le Dresseur ne peut choisir la Classe Stat Ace.\n\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.9SDlG14sHQN3KLM8]\n\nVous et votre équipe Pokémon commencez chaque jour avec des Temporary Hit Points égaux à la somme de vos rangs en Athletics et en Focus.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Duelist",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.hp.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/11)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "commander-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Athletics and Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Enduring Soul [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "z4CdMYIR8kWcBrSl"
+}

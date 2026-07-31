@@ -1,0 +1,289 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Sacred Studies [UDT] — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Sage [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2tier1Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:sacred-studies-udt:tier2-tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.weEc5wlOZ5H7Tguh",
+            "label": "Light Screen",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:light-screen"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-2:light-screen"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XKcx5LB3MJwO3rkS",
+            "label": "Lucky Chant",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:lucky-chant"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-2:lucky-chant"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eDFWwKCjaJ7vNNbJ",
+            "label": "Reflect",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:reflect"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-2:reflect"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DkpT2ACVxH31hpo0",
+            "label": "Safeguard",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:safeguard"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-2:safeguard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2tier1Choice1}",
+        "flag": "udtMovetier2tier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2tier1Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:sacred-studies-udt:tier2-tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.weEc5wlOZ5H7Tguh",
+            "label": "Light Screen",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:light-screen"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-2:light-screen"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier2-tier1-1:light-screen"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XKcx5LB3MJwO3rkS",
+            "label": "Lucky Chant",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:lucky-chant"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-2:lucky-chant"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier2-tier1-1:lucky-chant"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eDFWwKCjaJ7vNNbJ",
+            "label": "Reflect",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:reflect"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-2:reflect"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier2-tier1-1:reflect"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DkpT2ACVxH31hpo0",
+            "label": "Safeguard",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:safeguard"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-2:safeguard"
+              },
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier2-tier1-1:safeguard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2tier1Choice2}",
+        "flag": "udtMovetier2tier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:sacred-studies-udt:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.uaOHYAjzdGsqGBJ0",
+            "label": "Mist"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Dkph559rYigC08UK",
+            "label": "Cleansing Aurora"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.x0Ma0IW8uk7gyQ8z",
+            "label": "Wide Guard"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.YQop7srTB4Y9HXby",
+            "label": "Mystic Circle"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:sacred-studies-udt:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.uaOHYAjzdGsqGBJ0",
+            "label": "Mist",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier2-1:mist"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Dkph559rYigC08UK",
+            "label": "Cleansing Aurora",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier2-1:cleansing-aurora"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.x0Ma0IW8uk7gyQ8z",
+            "label": "Wide Guard",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier2-1:wide-guard"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.YQop7srTB4Y9HXby",
+            "label": "Mystic Circle",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier2-1:mystic-circle"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "sacred-studies-udt-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "8tA7xuGrwwKB9NMD"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "aba94b61b7953c69"
+}

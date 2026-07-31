@@ -1,0 +1,78 @@
+{
+  "name": "Cleansing Flames",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/FireIC_Icon.png",
+  "folder": "IB2ofc9lsdQ1pwss",
+  "system": {
+    "origin": "",
+    "effect": "All Targets have all Status Afflictions removed except for Burn. Any Enemies that have an Status removed this way take one step more effective damage from this Attack. Allies within the range of Cleansing Flames take no damage from this Attack. ",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "cleansing-flames",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Target 1",
+      "Ranged Blast 3"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene x2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Fire",
+    "category": "Special",
+    "damageBase": "7",
+    "ac": "2",
+    "range": "Ranged 6",
+    "contestType": "Beauty - Steady Performance",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Qcbxs2MxW32ilNov"
+}

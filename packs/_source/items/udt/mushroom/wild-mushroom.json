@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Wild Mushroom",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/umbonate-brown.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A woody, lightly fermented scent, like damp leaves mixed with overripe fruit), (Releases golden-brown spores that swirl gently when disturbed, forming a thin, unstable haze), (Features a broad, uneven cap in shades of light brown and orange, with a thick stem marked by natural patterns resembling tree rings), (Grass and Bug Pokémon are naturally curious about this unpredictable fungus, while Psychic and Steel Pokémon keep their distance, unsettled by its chaotic aura), The user suffers -2d6 to all Skill Checks until the end of the Scene, then gains +1 CS in a random Stat afterward.\n([Flora | Tier 1 | Mushroom])\n(Growth Condition: Low Lighting or Forest Terrain [Preferred])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "wild-mushroom",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 1"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1TBjjJri5XxrkuVT"
+}

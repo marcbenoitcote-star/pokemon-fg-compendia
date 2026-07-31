@@ -1,0 +1,221 @@
+{
+  "id": "pokemon-fg-compendia",
+  "title": "Pokemon FG Compendia",
+  "description": "Compendiums personnalisés Pokemon FG, séparés du système PTR afin de pouvoir être activés, masqués ou retirés indépendamment.",
+  "version": "0.2.0",
+  "url": "https://github.com/marcbenoitcote-star/pokemon-fg-compendia",
+  "manifest": "https://github.com/marcbenoitcote-star/pokemon-fg-compendia/releases/latest/download/module.json",
+  "download": "https://github.com/marcbenoitcote-star/pokemon-fg-compendia/releases/latest/download/module.zip",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Pokemon FG"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "ptu",
+        "type": "system",
+        "manifest": "https://github.com/righthandofvecna/fvtt-ptr/releases/latest/download/system.json",
+        "compatibility": {
+          "minimum": "4.4.3.37",
+          "verified": "4.4.3.37"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "ptr1e-status-afflictions",
+        "type": "module",
+        "manifest": "https://github.com/marcbenoitcote-star/ptr1e-status-afflictions/releases/latest/download/module.json",
+        "compatibility": {
+          "minimum": "0.3.14",
+          "verified": "0.3.14"
+        }
+      },
+      {
+        "id": "ptr1e-tick-health",
+        "type": "module",
+        "manifest": "https://github.com/marcbenoitcote-star/ptr1e-tick-health/releases/latest/download/module.json",
+        "compatibility": {
+          "minimum": "0.3.2",
+          "verified": "0.3.2"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "abilities",
+      "label": "Pokemon FG Abilities",
+      "path": "packs/abilities",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "capabilities",
+      "label": "Pokemon FG Capabilities",
+      "path": "packs/capabilities",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "edges",
+      "label": "Pokemon FG Edges",
+      "path": "packs/edges",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "effects",
+      "label": "Pokemon FG Effects",
+      "path": "packs/effects",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "feats",
+      "label": "Pokemon FG Feats",
+      "path": "packs/feats",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "items",
+      "label": "Pokemon FG Items",
+      "path": "packs/items",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "journals",
+      "label": "Pokemon FG Journals",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "macros",
+      "label": "Pokemon FG Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "moves",
+      "label": "Pokemon FG Moves",
+      "path": "packs/moves",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "poke-edges",
+      "label": "Pokemon FG Poke Edges",
+      "path": "packs/poke-edges",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rolltables",
+      "label": "Pokemon FG RollTables",
+      "path": "packs/rolltables",
+      "type": "RollTable",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "species",
+      "label": "Pokemon FG Species",
+      "path": "packs/species",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Pokemon FG Compendia",
+      "sorting": "a",
+      "color": "#8e5bb7",
+      "packs": [
+        "abilities",
+        "capabilities",
+        "edges",
+        "effects",
+        "feats",
+        "items",
+        "journals",
+        "macros",
+        "moves",
+        "poke-edges",
+        "rolltables",
+        "species"
+      ]
+    }
+  ]
+}

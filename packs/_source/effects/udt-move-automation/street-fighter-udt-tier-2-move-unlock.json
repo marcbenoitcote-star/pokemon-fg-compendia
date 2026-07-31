@@ -1,0 +1,369 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Street Fighter [UDT] — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Rogue [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:street-fighter-udt:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.sMl8pCzfjtvf4fAj",
+            "label": "Blindside",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:blindside"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:blindside"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.4zyVHZ1t6PJsYzGX",
+            "label": "Pursuit",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:pursuit"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:pursuit"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QGRRWu7evV8MKgs4",
+            "label": "Sucker Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:sucker-punch"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:sucker-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.s6hVuNnG75HkMapT",
+            "label": "Snatch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:snatch"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:snatch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.lh8CZDIXVYVWsbCF",
+            "label": "Throat Chop",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:throat-chop"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:throat-chop"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eQqKpKRD5wG1Hg7d",
+            "label": "Assurance",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:assurance"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:assurance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0LzmFA1iAyCrMaqh",
+            "label": "Feint",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:feint"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:feint"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.bOBPY0myijt2DJf8",
+            "label": "Gash",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:gash"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:gash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.8frJ1rnKqBmGvKC0",
+            "label": "Payback",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:payback"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:payback"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.EIPvcavZN9cZIXET",
+            "label": "Punishment",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:punishment"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:punishment"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:street-fighter-udt:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.sMl8pCzfjtvf4fAj",
+            "label": "Blindside",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:blindside"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:blindside"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier2-1:blindside"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.4zyVHZ1t6PJsYzGX",
+            "label": "Pursuit",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:pursuit"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:pursuit"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier2-1:pursuit"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QGRRWu7evV8MKgs4",
+            "label": "Sucker Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:sucker-punch"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:sucker-punch"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier2-1:sucker-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.s6hVuNnG75HkMapT",
+            "label": "Snatch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:snatch"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:snatch"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier2-1:snatch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.lh8CZDIXVYVWsbCF",
+            "label": "Throat Chop",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:throat-chop"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:throat-chop"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier2-1:throat-chop"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eQqKpKRD5wG1Hg7d",
+            "label": "Assurance",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:assurance"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:assurance"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier2-1:assurance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0LzmFA1iAyCrMaqh",
+            "label": "Feint",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:feint"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:feint"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier2-1:feint"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.bOBPY0myijt2DJf8",
+            "label": "Gash",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:gash"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:gash"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier2-1:gash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.8frJ1rnKqBmGvKC0",
+            "label": "Payback",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:payback"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:payback"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier2-1:payback"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.EIPvcavZN9cZIXET",
+            "label": "Punishment",
+            "predicate": [
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-1:punishment"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier1-2:punishment"
+              },
+              {
+                "not": "udt:move-choice:street-fighter-udt:tier2-1:punishment"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "street-fighter-udt-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "RUcFMuIrNOjrSkE2"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "f71432a9bff06ccc"
+}

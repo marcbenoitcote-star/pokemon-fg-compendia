@@ -1,0 +1,104 @@
+{
+  "folder": "RF91b2VKuPYhLc3s",
+  "name": "Floral Eruption [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "You learn @UUID[Compendium.pokemon-fg-compendia.moves.Item.L7nJWdlZM95znAEz] and @UUID[Compendium.pokemon-fg-compendia.moves.Item.lSJhBaZdJn4OfVNc].\n\nTrigger: You use a Seed Item or a Herb Item that would Target an Enemy with an Attack\n\nEffect: Choose one of the following Effects to Apply:\n\n» The Triggering Item cannot Miss.\n» If a Herb Item; the Attack’s Range is changed from 1 Target to Ranged Blast 3 or has its AOE increased by +1. \n» If a Seed Item; all Enemies within a Burst 3 Range of the Target are also affected by the Seed Item.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.L7nJWdlZM95znAEz",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.lSJhBaZdJn4OfVNc",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "floral-eruption-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Herbalist",
+      "Stat Tag: HP or Special Defense"
+    ],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "A Herbalist Skill at Adept Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Herbalist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "gqEiqgLSzeoGKxKr"
+}

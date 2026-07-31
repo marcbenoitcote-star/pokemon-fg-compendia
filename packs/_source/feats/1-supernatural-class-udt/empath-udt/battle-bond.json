@@ -1,0 +1,95 @@
+{
+  "folder": "US2QcYpyHvxIwqta",
+  "name": "Battle Bond",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: A Pokemon with 4+ Friendship or a Willing Trainer.\n\nEffect: You form a Battle Bond with the Target. Upon the formation of a Battle Bond, choose one of the Abilities on the next Page to grant it while this Feature is Bound. In addition, they gain the Symbiotic Partner Ability.\n\n@UUID[Compendium.pokemon-fg-compendia.abilities.Item.w6gb8QY88Z1inpWS]\n@UUID[Compendium.pokemon-fg-compendia.abilities.Item.ZUtnWVvkgIFcnb63]\n@UUID[Compendium.pokemon-fg-compendia.abilities.Item.kpXeRvZvWVobZ3Yl]\n@UUID[Compendium.pokemon-fg-compendia.abilities.Item.Ar2fhDy64t7Br7sp]\n@UUID[Compendium.pokemon-fg-compendia.abilities.Item.AhavvG8bvwAYCrTu]\n@UUID[Compendium.pokemon-fg-compendia.abilities.Item.JG2s2TFdPShkMCbP]\n\nTargets of this Feature always start a Scene Channeled, and cannot be Unchanneled as a result of distance. You may have up to X Battle Bonds at a time with different Targets for each Bind, where X is equal to half your Intuition Rank.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "empath",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.empath}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.abilities.Item.AhavvG8bvwAYCrTu",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "battle-bond",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Bind 1 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Battle Synchronization",
+      "Master Intuition"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Empath [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "7b2XzhTQvc8kpcjz"
+}

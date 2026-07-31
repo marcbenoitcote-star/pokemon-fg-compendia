@@ -1,0 +1,104 @@
+{
+  "folder": "FoCIdKXUHeqAfDbg",
+  "name": "Missing isn’t Cool! [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon rate avec une Cool-Tag Damaging Attack.\n\nEffet :\nL’attaque déclencheuse agit comme si elle possédait le mot-clé Smite.\n\n[Contest Moments]\nVotre Pokémon effectue un Skill Check pour une action dramatique et très risquée.\nAu lieu d’utiliser une compétence pour ce jet, votre Pokémon lance ses Cool Dice provenant des Poffins et ajoute son nombre de Cool Dice issus des Stats comme modificateur.\n\nExemple : un Pokémon avec 5d6 Cool via les Poffins et 2d6 depuis l’Attack lance 5d6+2.\nUn exemple de déclencheur serait foncer dans un bâtiment en feu pour un sauvetage héroïque.\n\nLes Skill Checks invoqués par des Intercepting attacks, Combat Maneuvers, Moves et Abilities ne déclenchent pas cette Feature.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Style-Expert",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack(Cool)"
+          },
+          {
+            "value": "def",
+            "label": "Defense(Tough)"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack(Beauty)"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense(Smart)"
+          },
+          {
+            "value": "spd",
+            "label": "Speed(Cute)"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Style-Expert}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "missing-isnt-cool-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Style Expert [UDT]",
+      "Cool Ace Style Tag",
+      "Style Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Style Expert [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0WG6djgSzCp8tb7O"
+}

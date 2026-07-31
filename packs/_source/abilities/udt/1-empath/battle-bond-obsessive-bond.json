@@ -1,0 +1,58 @@
+{
+  "folder": "TYwmOXfby0cQGpiU",
+  "name": "Battle Bond: Obsessive Bond",
+  "type": "ability",
+  "img": "/systems/ptu/static/css/images/icons/ability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Whenever the bestowing Empath is targeted with an Attack, the user becomes Provoked by the Triggering Enemy for a Full Round. When Targeting an Enemy that Provoked this way, the user gains +3 DB to their Damaging Attacks and the Smite Keyword. Innate",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "battle-bond-obsessive-bond",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "tier": ""
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785301766102,
+    "modifiedTime": 1785301766102,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Ar2fhDy64t7Br7sp"
+}

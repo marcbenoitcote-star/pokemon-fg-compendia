@@ -1,0 +1,101 @@
+{
+  "name": "Fishbowl Technique [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Target: Your Pokémon\nEffect: While this Stratagem is bound, the Target is treated as being in Water Rain Weather Tier 1.  If the Target Pokémon is a Water Type, they may also use their Swim Speed when performing a Shift Action regardless of the Terrain. Your Pokemon may activate Moves and Abilities as if they were in a Rain Weather Condition, gains +1 Accuracy and deals +10 Bonus Damage with their Damaging Attacks.\n\n@UUID[Item.0pm3yDrUFCZWYBSw]\n\nBonus:\nTarget: Your Water-Type Pokémon.\nEffect: The target loses 2 Tutor Points, and gains the Swift Swim Ability.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "fishbowl-technique-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Bind 2 AP – Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Flood!",
+      "Type Linked Skill at Adept"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Water) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "P1gcwSZmhDeZaYwu",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "AVIq33MrNVJyZnK9"
+}

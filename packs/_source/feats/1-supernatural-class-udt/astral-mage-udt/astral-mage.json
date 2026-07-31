@@ -1,0 +1,93 @@
+{
+  "folder": "k0YrkR5qsOjz8gLN",
+  "name": "Astral Mage [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You enter your Astral Form. While in your Astral Form, your appearance is reflected on either the Dream Plane or Nightmare Plane. Based on the chosen Plane, your features gain different effects.\n\nWhile in Dream Form, you gain a bonus to Save Checks equal to half the higher of your Focus/Occult. While in Nightmare Form, you gain a Damage Bonus equal to the higher of your Focus/Occult.\n\nWhile Astral Mage is bound, as an At-Will Swift Action you may switch between your Dream or Nightmare Form.\n\nNote: Dream Effects and Nightmare Effects are only usable while you are Bound in that Form.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "astral-mage",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.astral-mage}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "astral-mage",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "[Class Stat Tag is +HP or Special Attack]"
+    ],
+    "frequency": "Bind 1 AP - Shift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Focus",
+      "Novice Occult Education",
+      "Domain Link(Astral)"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Astral Mage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "xvpJ9Rak9TevNG5h"
+}

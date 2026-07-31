@@ -1,0 +1,77 @@
+{
+  "name": "Ion Capture",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/ElectricIC_Icon.png",
+  "folder": "hlKRScK4T9QzRTND",
+  "system": {
+    "origin": "",
+    "effect": "The user regains Hit Points equal to half of its full Hit Points if both of the following conditions were fulfilled, or neither of them were. If the Weather is Electric Terrain or the user is standing in an Ion Deluge Hazard, the user gains 2/3 of its full Hit Points. If there is Weather that is not Electric Terrain, the user gains 1/4 of its full Hit Points. If this Attack is used as an Extended Action it instead gains the Daily Frequency.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "ion-capture",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Healing"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Electric",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "Self",
+    "contestType": "Smart - Big Show",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Y9XXJeCl9thIIwgh"
+}

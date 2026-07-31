@@ -1,0 +1,66 @@
+{
+  "folder": "rZo4s8jCCUvKubBf",
+  "name": "Perfect Stance",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Un Pokémon allié\n\nEffet :\nTant que cette Feature est liée, la cible gagne un modificateur de +2 à l’Accuracy, aux Save Checks et à l’Evasion.\n\nLa cible peut utiliser une Swift Action au début de son tour pour augmenter ce modificateur à +4 pour l’une de ces trois options pendant un round complet.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "perfect-stance",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Bind 2 AP - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Mastermind Basic Tactics"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Tactician [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "YcpyROzHMc6vP54R"
+}

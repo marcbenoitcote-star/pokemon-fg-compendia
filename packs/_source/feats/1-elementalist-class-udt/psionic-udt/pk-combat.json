@@ -1,0 +1,286 @@
+{
+  "folder": "5f1GChyZIKJXGnNh",
+  "name": "PK Combat",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Psionic] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nForce Punch\nPsychic\nPsychic Terrain\nPsyshock (Esper)\nExtrasensory (Esper)\nLight Screen (Kineticist)\nReflect (Kineticist)\nMental Boost (Mystic)\nImprison (Mystic)\nZen Headbutt (Psi Blade)\nPsycho Cut (Psi Blade)\n\nTier 2 Moves :\nMind Flay\nStored Power\nPsychic Sotrm\nPsycho Shift\nMystical Overload (Esper)\nPsycho Boost (Esper)\nTelekinesis (Kineticist)\nMagic Coat (Kineticist)\nMigraine (Mystic)\nEerie Spell (Mystic)\nPsycho Slash (Psi Blade)\nPsionic Bash (Psi Blade)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Psionic [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:pk-combat:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:pk-combat:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.yPmpZGeq8V8yz2G2",
+            "label": "Force Punch"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.mw0PcwRSYEbxYyWs",
+            "label": "Psychic"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ZUrSRt9zs9UJZgJG",
+            "label": "Psychic Terrain"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.cpRMxzdrs7dfFuC4",
+            "label": "Psyshock",
+            "predicate": [
+              "feat:path-of-the-esper"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.a71ua5UPPcL0IxqO",
+            "label": "Extrasensory",
+            "predicate": [
+              "feat:path-of-the-esper"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.weEc5wlOZ5H7Tguh",
+            "label": "Light Screen",
+            "predicate": [
+              "feat:path-of-the-kineticist"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eDFWwKCjaJ7vNNbJ",
+            "label": "Reflect",
+            "predicate": [
+              "feat:path-of-the-kineticist"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.CBoTYEZI0XzcdqG6",
+            "label": "Mental Boost",
+            "predicate": [
+              "feat:path-of-the-mystic"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.rmcnLyXMgD9aKb21",
+            "label": "Imprison",
+            "predicate": [
+              "feat:path-of-the-mystic"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.bbYMsmddMV20isEx",
+            "label": "Zen Headbutt",
+            "predicate": [
+              "feat:path-of-the-psi-blade"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3OlN4vy8m6QbHNYo",
+            "label": "Psycho Cut",
+            "predicate": [
+              "feat:path-of-the-psi-blade"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:pk-combat:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.yPmpZGeq8V8yz2G2",
+            "label": "Force Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:cognition-strike"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.mw0PcwRSYEbxYyWs",
+            "label": "Psychic",
+            "predicate": [
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:psychic"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ZUrSRt9zs9UJZgJG",
+            "label": "Psychic Terrain",
+            "predicate": [
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:psychic-terrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.cpRMxzdrs7dfFuC4",
+            "label": "Psyshock",
+            "predicate": [
+              "feat:path-of-the-esper",
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:psyshock"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.a71ua5UPPcL0IxqO",
+            "label": "Extrasensory",
+            "predicate": [
+              "feat:path-of-the-esper",
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:extrasensory"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.weEc5wlOZ5H7Tguh",
+            "label": "Light Screen",
+            "predicate": [
+              "feat:path-of-the-kineticist",
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:light-screen"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eDFWwKCjaJ7vNNbJ",
+            "label": "Reflect",
+            "predicate": [
+              "feat:path-of-the-kineticist",
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:reflect"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.CBoTYEZI0XzcdqG6",
+            "label": "Mental Boost",
+            "predicate": [
+              "feat:path-of-the-mystic",
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:mental-boost"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.rmcnLyXMgD9aKb21",
+            "label": "Imprison",
+            "predicate": [
+              "feat:path-of-the-mystic",
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:imprison"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.bbYMsmddMV20isEx",
+            "label": "Zen Headbutt",
+            "predicate": [
+              "feat:path-of-the-psi-blade",
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:zen-headbutt"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3OlN4vy8m6QbHNYo",
+            "label": "Psycho Cut",
+            "predicate": [
+              "feat:path-of-the-psi-blade",
+              {
+                "not": "udt:move-choice:pk-combat:tier1-1:psycho-cut"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.6002f5e437fc3a4f",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:pk-combat:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "pk-combat",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Psionic [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "JyPurv3CEq8TC3Xb"
+}

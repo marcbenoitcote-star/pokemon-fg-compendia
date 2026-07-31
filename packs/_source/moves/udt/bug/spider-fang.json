@@ -1,0 +1,76 @@
+{
+  "folder": "QOEIRqqX0YrA7FT1",
+  "name": "Spider Fang",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/BugIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "On a 17+, roll a 1d3. The Target gains that Status Affliction. On a 1, the Target is Paralyzed. On a 2, the Target is Poisoned. On a 3, the Target is Weakened for a Full Round.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "spider-fang",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "1 Target"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "EOT",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Bug",
+    "category": "Physical",
+    "damageBase": "8",
+    "ac": "2",
+    "range": "Melee",
+    "contestType": "Tough - Catching Up",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4VQKNeVYzrUKvyIL"
+}

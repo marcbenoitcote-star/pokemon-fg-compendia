@@ -1,0 +1,81 @@
+{
+  "name": "Ravager Basic Tactics",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "You gain \"Reckless Stance\" et \"All Out Attack!\"",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.zi4dCYZclaimbChA",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.feats.Item.IGtJxi4xJC5f5x8D",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "ravager-basic-tactics",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Tactician [UDT]",
+      "Combat Tactic Rank 1 ou 2"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Tactician [UDT]",
+    "name": "Perseverance [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/reference_icon.png",
+  "type": "feat",
+  "folder": "rZo4s8jCCUvKubBf",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "uv5GFaOgL35U2fbQ"
+}

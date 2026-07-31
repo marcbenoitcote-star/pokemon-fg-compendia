@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Kimai Shroom",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/conical-bell-green.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A soft, sleep-inducing scent reminiscent of dried flowers and damp moss), (Releases pale violet spores that drift downward like sleep-dust, creating a peaceful yet dangerously drowsy atmosphere), (Features a rounded lavender cap speckled with darker lilac spots; the lighter stem seems to exhale a faint mist when touched), (Psychic, Fairy, and Grass Pokémon feel unusually calm around it, while Fighting and Electric Pokémon grow sluggish or irritated by the sedative ambiance), When the user is hit with an Adjacent Attack, the Attacker becomes Unsleep.\n([Flora | Tier 3 | Mushroom])\n(Growth Condition: Low Lighting or Cave Terrain [Preferred])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "kimai-shroom",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 3"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "WrMbjnLcKN5SqsRU"
+}

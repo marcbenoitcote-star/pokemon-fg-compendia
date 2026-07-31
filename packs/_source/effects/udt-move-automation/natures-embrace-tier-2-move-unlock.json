@@ -1,0 +1,779 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Nature’s Embrace — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Druid [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:natures-embrace:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.b18uGrjFdKGy0rBU",
+            "label": "Seed Bomb",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:seed-bomb"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:seed-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.lmM2VYI2442T1kDB",
+            "label": "Energy Bomb",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:energy-bomb"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:energy-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.GcbIkWgaqMrQS9F6",
+            "label": "Wild Growth",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:wild-growth"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:wild-growth"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zO24D3CxJw7guk2Y",
+            "label": "Synthesis",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:synthesis"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:synthesis"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0wyKb3JsjxCnVsr6",
+            "label": "Leaf Blade",
+            "predicate": [
+              "feat:path-of-the-forest-lord",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:leaf-blade"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:leaf-blade"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.2ky0KrGcz81tQ5X3",
+            "label": "Ingrain",
+            "predicate": [
+              "feat:path-of-the-forest-lord",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:ingrain"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:ingrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.BcbraWuSQ9YgoEQX",
+            "label": "Floral Burst",
+            "predicate": [
+              "feat:path-of-the-gracidea",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:floral-burst"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:floral-burst"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QzP3iamQFsN5S4FS",
+            "label": "Aromatherapy",
+            "predicate": [
+              "feat:path-of-the-gracidea",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:aromatherapy"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:aromatherapy"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.eTEmHSZux7M3JpYv",
+            "label": "Burn Powder",
+            "predicate": [
+              "feat:path-of-the-parasite",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:burn-powder"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:burn-powder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.SXOzsTxC6DllLznC",
+            "label": "Strength Sap",
+            "predicate": [
+              "feat:path-of-the-parasite",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:strength-sap"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:strength-sap"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.mGvVlposKAYCa15m",
+            "label": "Giga Drain",
+            "predicate": [
+              "feat:path-of-the-roots",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:giga-drain"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:giga-drain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jh2qDsk9mirEzqvu",
+            "label": "Grass Knot",
+            "predicate": [
+              "feat:path-of-the-roots",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:grass-knot"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:grass-knot"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FBj8VAFE3YZoI8C1",
+            "label": "Leaf Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:leaf-storm"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:leaf-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Oa9NuYFi7yvPQTIO",
+            "label": "Solar Beam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:solar-beam"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:solar-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.exICAPq1MIqQhWbq",
+            "label": "Pollen Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:pollen-storm"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:pollen-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.dXNYCLtPWarypUld",
+            "label": "Grassy Terrain",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:grassy-terrain"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:grassy-terrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FvTnYPJPje5PF7sJ",
+            "label": "Spiky Shield",
+            "predicate": [
+              "feat:path-of-the-forest-lord",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:spiky-shield"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:spiky-shield"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.EOjVWwZLa33n8M7P",
+            "label": "Wood Hammer",
+            "predicate": [
+              "feat:path-of-the-forest-lord",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:wood-hammer"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:wood-hammer"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zPCkyhq4uUs9FnXd",
+            "label": "Floral Healing",
+            "predicate": [
+              "feat:path-of-the-gracidea",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:floral-healing"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:floral-healing"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.JEquTUzbVYPNvhNp",
+            "label": "Petal Dance",
+            "predicate": [
+              "feat:path-of-the-gracidea",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:petal-dance"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:petal-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.7DvwwouV0xDV3LFx",
+            "label": "Mystic Powder",
+            "predicate": [
+              "feat:path-of-the-parasite",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:mystic-powder"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:mystic-powder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.soZ40VFFxCDiniJu",
+            "label": "Spore",
+            "predicate": [
+              "feat:path-of-the-parasite",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:spore"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:spore"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.GI0xfMRcWURTlDv3",
+            "label": "Ivy Leech",
+            "predicate": [
+              "feat:path-of-the-roots",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:ivy-leech"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:ivy-leech"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pcVmx0kHNN0mxsYA",
+            "label": "Vine Shield",
+            "predicate": [
+              "feat:path-of-the-roots",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:vine-shield"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:vine-shield"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:natures-embrace:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.b18uGrjFdKGy0rBU",
+            "label": "Seed Bomb",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:seed-bomb"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:seed-bomb"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:seed-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.lmM2VYI2442T1kDB",
+            "label": "Energy Bomb",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:energy-bomb"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:energy-bomb"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:energy-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.GcbIkWgaqMrQS9F6",
+            "label": "Wild Growth",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:wild-growth"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:wild-growth"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:wild-growth"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zO24D3CxJw7guk2Y",
+            "label": "Synthesis",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:synthesis"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:synthesis"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:synthesis"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0wyKb3JsjxCnVsr6",
+            "label": "Leaf Blade",
+            "predicate": [
+              "feat:path-of-the-forest-lord",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:leaf-blade"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:leaf-blade"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:leaf-blade"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.2ky0KrGcz81tQ5X3",
+            "label": "Ingrain",
+            "predicate": [
+              "feat:path-of-the-forest-lord",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:ingrain"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:ingrain"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:ingrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.BcbraWuSQ9YgoEQX",
+            "label": "Floral Burst",
+            "predicate": [
+              "feat:path-of-the-gracidea",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:floral-burst"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:floral-burst"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:floral-burst"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QzP3iamQFsN5S4FS",
+            "label": "Aromatherapy",
+            "predicate": [
+              "feat:path-of-the-gracidea",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:aromatherapy"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:aromatherapy"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:aromatherapy"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.eTEmHSZux7M3JpYv",
+            "label": "Burn Powder",
+            "predicate": [
+              "feat:path-of-the-parasite",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:burn-powder"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:burn-powder"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:burn-powder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.SXOzsTxC6DllLznC",
+            "label": "Strength Sap",
+            "predicate": [
+              "feat:path-of-the-parasite",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:strength-sap"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:strength-sap"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:strength-sap"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.mGvVlposKAYCa15m",
+            "label": "Giga Drain",
+            "predicate": [
+              "feat:path-of-the-roots",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:giga-drain"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:giga-drain"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:giga-drain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jh2qDsk9mirEzqvu",
+            "label": "Grass Knot",
+            "predicate": [
+              "feat:path-of-the-roots",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:grass-knot"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:grass-knot"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:grass-knot"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FBj8VAFE3YZoI8C1",
+            "label": "Leaf Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:leaf-storm"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:leaf-storm"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:leaf-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Oa9NuYFi7yvPQTIO",
+            "label": "Solar Beam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:solar-beam"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:solar-beam"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:solar-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.exICAPq1MIqQhWbq",
+            "label": "Pollen Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:pollen-storm"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:pollen-storm"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:pollen-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.dXNYCLtPWarypUld",
+            "label": "Grassy Terrain",
+            "predicate": [
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:grassy-terrain"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:grassy-terrain"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:grassy-terrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FvTnYPJPje5PF7sJ",
+            "label": "Spiky Shield",
+            "predicate": [
+              "feat:path-of-the-forest-lord",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:spiky-shield"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:spiky-shield"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:spiky-shield"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.EOjVWwZLa33n8M7P",
+            "label": "Wood Hammer",
+            "predicate": [
+              "feat:path-of-the-forest-lord",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:wood-hammer"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:wood-hammer"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:wood-hammer"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zPCkyhq4uUs9FnXd",
+            "label": "Floral Healing",
+            "predicate": [
+              "feat:path-of-the-gracidea",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:floral-healing"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:floral-healing"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:floral-healing"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.JEquTUzbVYPNvhNp",
+            "label": "Petal Dance",
+            "predicate": [
+              "feat:path-of-the-gracidea",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:petal-dance"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:petal-dance"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:petal-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.7DvwwouV0xDV3LFx",
+            "label": "Mystic Powder",
+            "predicate": [
+              "feat:path-of-the-parasite",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:mystic-powder"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:mystic-powder"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:mystic-powder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.soZ40VFFxCDiniJu",
+            "label": "Spore",
+            "predicate": [
+              "feat:path-of-the-parasite",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:spore"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:spore"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:spore"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.GI0xfMRcWURTlDv3",
+            "label": "Ivy Leech",
+            "predicate": [
+              "feat:path-of-the-roots",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:ivy-leech"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:ivy-leech"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:ivy-leech"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pcVmx0kHNN0mxsYA",
+            "label": "Vine Shield",
+            "predicate": [
+              "feat:path-of-the-roots",
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-1:vine-shield"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier1-2:vine-shield"
+              },
+              {
+                "not": "udt:move-choice:natures-embrace:tier2-1:vine-shield"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "natures-embrace-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "UtafeoLmfkfdpzBn"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ebd86043c7b0b9dc"
+}

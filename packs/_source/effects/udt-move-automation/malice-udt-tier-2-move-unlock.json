@@ -1,0 +1,423 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Malice [UDT] — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Roughneck [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:malice-udt:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.jAWzTcuVWv9j5jYE",
+            "label": "Double Hit",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:double-hit"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:double-hit"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.4a68jMGmkXi2pkfF",
+            "label": "Headbutt",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:headbutt"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:headbutt"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.99QTjxycWPkoSfze",
+            "label": "Stomp",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:stomp"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:stomp"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.v7BArKd17sdkD59s",
+            "label": "Strength",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:strength"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:strength"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.du6VccHCQ2VjQ0D8",
+            "label": "Bulk Up",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:bulk-up"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:bulk-up"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.mddjD9rQYW5169un",
+            "label": "Mean Look",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:mean-look"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:mean-look"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3vdmhkXenPgplUwb",
+            "label": "Bide",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:bide"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:bide"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DzD1pun72sIQFQle",
+            "label": "Body Slam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:body-slam"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:body-slam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jA1lUJTWb7izUm2l",
+            "label": "Chip Away",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:chip-away"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:chip-away"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QhQ2vUo3KMKo4Xou",
+            "label": "Facade",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:facade"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:facade"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.USJx4QKRdpmiRYKv",
+            "label": "Skull Bash",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:skull-bash"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:skull-bash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.VUD1mCjhImVmtttd",
+            "label": "Glare",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:glare"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:glare"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:malice-udt:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.jAWzTcuVWv9j5jYE",
+            "label": "Double Hit",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:double-hit"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:double-hit"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:double-hit"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.4a68jMGmkXi2pkfF",
+            "label": "Headbutt",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:headbutt"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:headbutt"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:headbutt"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.99QTjxycWPkoSfze",
+            "label": "Stomp",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:stomp"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:stomp"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:stomp"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.v7BArKd17sdkD59s",
+            "label": "Strength",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:strength"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:strength"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:strength"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.du6VccHCQ2VjQ0D8",
+            "label": "Bulk Up",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:bulk-up"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:bulk-up"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:bulk-up"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.mddjD9rQYW5169un",
+            "label": "Mean Look",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:mean-look"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:mean-look"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:mean-look"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3vdmhkXenPgplUwb",
+            "label": "Bide",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:bide"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:bide"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:bide"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DzD1pun72sIQFQle",
+            "label": "Body Slam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:body-slam"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:body-slam"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:body-slam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jA1lUJTWb7izUm2l",
+            "label": "Chip Away",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:chip-away"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:chip-away"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:chip-away"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QhQ2vUo3KMKo4Xou",
+            "label": "Facade",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:facade"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:facade"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:facade"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.USJx4QKRdpmiRYKv",
+            "label": "Skull Bash",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:skull-bash"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:skull-bash"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:skull-bash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.VUD1mCjhImVmtttd",
+            "label": "Glare",
+            "predicate": [
+              {
+                "not": "udt:move-choice:malice-udt:tier1-1:glare"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier1-2:glare"
+              },
+              {
+                "not": "udt:move-choice:malice-udt:tier2-1:glare"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "malice-udt-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "hW6vynDDKHsBygoz"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "650c6cbeac19a130"
+}

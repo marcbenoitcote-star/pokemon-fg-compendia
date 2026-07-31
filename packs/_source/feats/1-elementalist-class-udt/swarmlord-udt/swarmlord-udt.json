@@ -1,0 +1,104 @@
+{
+  "folder": "iPeAr4auUC36yJm0",
+  "name": "Swarmlord [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Arachnid: Excels at Trainer Combat (Offense and Utility) with Moderate Action Usage. [Path Skills: Stealth or Survival] [Class Stat Tag: +Attack or Speed]\n\n• Path of the Beetle: Excels at Trainer Combat (Offense and Defense) with Moderate Action Usage [Path Skills: Combat or Survival] [Class Stat Tag: +Attack or Defense] \n\n• Path of the Locust: Excels at Trainer Combat (Debuff and Utility) with Good Action Usage. [Path Skills: Command or Survival] [Class Stat Tag: +HP or Attack]\n\n• Path of the Monarch: Excels at Trainer Combat (Debuff and Offense) with Good Action Usage. [Path Skills: Charm or Survival] [Class Stat Tag: +Special Attack or Special Defense]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "BugPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.AapibyZk5m13iiRN",
+            "predicate": {
+              "not": "Path of the Arachnid"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.7ayQGvH3DXdFd3Sn",
+            "predicate": {
+              "not": "Path of the Beetle"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.RB7m1PpjOePInsO0",
+            "predicate": {
+              "not": "Path of the Locust"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.UePoMCO9HXqdbrGQ",
+            "predicate": {
+              "not": "Path of the Monarch"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.BugPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "swarmlord-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Elemental Connection (Bug)",
+      "Path Skill at Novice"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Swarmlord [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "cH5oGemaW6TFVSmP"
+}

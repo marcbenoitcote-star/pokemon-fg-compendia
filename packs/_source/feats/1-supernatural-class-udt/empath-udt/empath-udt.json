@@ -1,0 +1,92 @@
+{
+  "folder": "US2QcYpyHvxIwqta",
+  "name": "Empath [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Target: A Creature.\n\nEffect: You Channel the target until the end of the encounter. If the Target is not willing, you must make a contested Skill Check of your Intuition vs their Focus in order to Channel the target. The Target takes a -2 Penalty to their Skill Check for each unique Status Affliction they’re affected by. If you fail the check, you do not spend the AP.\n\nYou may stop Channeling a Combatant as a Free Action at any time. If a Channeled Combatant goes further than X meters away where X is 2+Intuition Rank from you, they stop being Channeled. You are always considered a Channeled Combatant. You may only use this Feature on an Enemy once per Round, the ennemy use action to Take a Breather, he can remove channeling with Save check DD 11 in Free action, furthermore, the AP bind on the enemy is lost either due to distance or Take an Breather, which also becomes an AP drain instead.\n\nMechanic - Channeling\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.MLJPs0eVGfzYPnBU]\nWhile Channeling a Creature, it may communicate its intentions, emotions, and motivations to you, and you may communicate similarly with them; neither party may be deceitful in this exchange. If you become Fainted, anything you were Channeling is no longer Channeled. If a Channeled Creature Faints, they are no longer Channeled by you.\n\nYou can have a maximum of X Creatures Channeled at a time, excluding yourself, where X is equal to  Half to Intuition Rank+1.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "empath",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.empath}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "empath-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "[Class]",
+      "[Class Stat Tag is +HP or Special Defense]"
+    ],
+    "frequency": "1 Bind AP – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Intuition",
+      "Domaine Link(Desires)"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Empath [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "cjH8oqMJ2ooqx29Y"
+}

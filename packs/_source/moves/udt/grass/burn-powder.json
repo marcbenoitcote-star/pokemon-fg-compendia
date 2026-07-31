@@ -1,0 +1,78 @@
+{
+  "name": "Burn Powder",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/GrassIC_Icon.png",
+  "folder": "xoC2fpTFZLE3K23v",
+  "system": {
+    "origin": "",
+    "effect": "The Target gains a Burn Powder Coat. Whenever a Combatant with this Coat starts their Turn, they become Burned (Then Affliction Effects apply). When the Target is hit with a Fire Type Attack this Coat is expended and the Attack becomes one step more effective. This Coat is also Expended after the Combatant's ends their 3rd Turn since gaining this Coat.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "burn-powder",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "1 Target",
+      "Powder"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene x2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Grass",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "3",
+    "range": "Range 6",
+    "contestType": "Smart - Reflective Appeal",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "eTEmHSZux7M3JpYv"
+}

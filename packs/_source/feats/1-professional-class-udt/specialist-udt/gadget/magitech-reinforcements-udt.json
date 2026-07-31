@@ -1,0 +1,104 @@
+{
+  "folder": "vp3CwS7uunA7hfi8",
+  "name": "Magitech Reinforcements [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: Body Armor you own\nEffect: You may give the Targeted Armor X of the effects listed below. While this Feature is bound, the selected effects are added to the current effect of the Armor.\n\n» Once per Scene as a Free Action, Interrupt, the user resists a Special Attack an additional Damage Step\n\n» Once per Scene as a Free Action, Interrupt, the user resists a Physical Attack an additional Damage Step.\n\n» Once per Round as a 1 AP - Free Action, the user gains a Tick of Temporary Hit Points\n\n» Once per Round as a 1 AP - Swift Action, the user gains two Ticks of Hit Points.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "magitech-reinforcements-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Gadget",
+      "Class Stat Tag is +Any Stat"
+    ],
+    "frequency": "Bind X AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Adept Technology\r\nEducation"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Gadget) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "PQUk6kTnCKNpR2NN"
+}

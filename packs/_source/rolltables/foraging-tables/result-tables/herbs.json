@@ -1,0 +1,423 @@
+{
+  "folder": "ZqQnJF0bvYuzEBau",
+  "name": "Herbs",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/revival%20herb.webp",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/energy%20root.webp",
+      "_id": "jah4XUcbHDUt6pfu",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Energy Root",
+      "documentUuid": "Compendium.ptu.items.Item.7rq6umzCl1cTm5ny",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/revival%20herb.webp",
+      "_id": "3cklVvWXWTJZE4r9",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Revival Herb",
+      "documentUuid": "Compendium.ptu.items.Item.Qr4cNnGJVou1A9yQ",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "DQObTjMeaoC3mBLq",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Mental Herb",
+      "documentUuid": "Compendium.ptu.items.Item.cV0b4kZaHh5OuGC8",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "w8d29Lo3Rlsn4EoO",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Power Herb",
+      "documentUuid": "Compendium.ptu.items.Item.5IJIFPkP9KOMGQvx",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "KvcTxQ3N4k7HU1wI",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "White Herb",
+      "documentUuid": "Compendium.ptu.items.Item.nk3lnYxEsX1KqeAU",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/energy%20root.webp",
+      "_id": "jah4XUcbHDUt6pfu",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Energy Root",
+      "documentUuid": "Compendium.ptu.items.Item.7rq6umzCl1cTm5ny",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/revival%20herb.webp",
+      "_id": "3cklVvWXWTJZE4r9",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Revival Herb",
+      "documentUuid": "Compendium.ptu.items.Item.Qr4cNnGJVou1A9yQ",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "DQObTjMeaoC3mBLq",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Mental Herb",
+      "documentUuid": "Compendium.ptu.items.Item.cV0b4kZaHh5OuGC8",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "w8d29Lo3Rlsn4EoO",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Power Herb",
+      "documentUuid": "Compendium.ptu.items.Item.5IJIFPkP9KOMGQvx",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "KvcTxQ3N4k7HU1wI",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "White Herb",
+      "documentUuid": "Compendium.ptu.items.Item.nk3lnYxEsX1KqeAU",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "name": "Amnesia Herb",
+      "img": "icons/consumables/plants/aloe-succulent-green-purple.webp",
+      "documentUuid": "Item.UkgdDF9bSd4SqPMR",
+      "_id": "BDLDCLu0evLhM9Is",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "name": "Curative Herb",
+      "img": "icons/consumables/plants/aloe-succulent-green.webp",
+      "documentUuid": "Item.d8RZUTzu5CafzH6C",
+      "_id": "TjJO6w8fmCpyW2xL",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "name": "Insomnia Herb",
+      "img": "icons/consumables/plants/herb-tied-bundle-green.webp",
+      "documentUuid": "Item.MjcTJBICWLvqxYxw",
+      "_id": "36oVl1os6wqLRcAT",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "name": "Mirror Herb",
+      "img": "icons/consumables/plants/sprout-seed-yellow-green.webp",
+      "documentUuid": "Item.AqMPrap4hvRJUSEG",
+      "_id": "eQkIoB44kGXBYSDU",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "name": "Mystic Herb",
+      "img": "icons/consumables/plants/fern-sprig-stem-leaf-herb-green.webp",
+      "documentUuid": "Item.bZfG8CVRgnSnRBhX",
+      "_id": "r5z1TxYLqXV4wRJO",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "name": "Numbing Herb",
+      "img": "icons/consumables/plants/flax-leaves-spiked-bundle-orange.webp",
+      "documentUuid": "Item.qHZa9PTqkXzYy2FF",
+      "_id": "I06tIeChiBJj5nhm",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "name": "Soothing Herb",
+      "img": "icons/consumables/plants/herb-marjoram-basil-oregano-leaf-bunch-green.webp",
+      "documentUuid": "Item.Fwa2lwhQmusxSG1n",
+      "_id": "sadr9nI7rcy0syC6",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "name": "Spicy Herb",
+      "img": "icons/consumables/plants/fern-sword-green.webp",
+      "documentUuid": "Item.AGvejC38tOoxMtTS",
+      "_id": "akAIYRvjbJzPPmrS",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "name": "Toxic Herb",
+      "img": "icons/consumables/plants/mint-dried-green.webp",
+      "documentUuid": "Item.wbCNWWic17XsCRMY",
+      "_id": "DClBw5gzGUrtggKH",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303515866,
+    "modifiedTime": 1785303515866,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d14",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "smwxezLeoZOHWaBo"
+}

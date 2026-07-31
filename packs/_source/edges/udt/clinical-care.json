@@ -1,0 +1,72 @@
+{
+  "folder": "QAcAf1nqSRf08iI0",
+  "name": "Clinical Care",
+  "type": "edge",
+  "img": "/systems/ptu/static/css/images/icons/edge_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• When a Bandage is applied to a Pokémon or Trainer, they recover 1/4 of their Maximum Hit Points every 30 minutes instead of the usual 1/8.\n\n• If, after a 30-minute recovery period while bandaged, the target is at full Hit Points, they immediately recover 1 Injury.\n\n• A target that has already benefited from First Aid Expertise may receive one additional application of this Feature, but only if they still have at least 1 untreated Injury.\n\n• When using an item with the [Medicine] Keyword, the target restores an additional +5 Hit Points per rank of the user’s Medicine Education.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "clinical-care",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Adept Medicine Education",
+      "Medic Training"
+    ],
+    "notes": "",
+    "free": false
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302098795,
+    "modifiedTime": 1785302098795,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "QoyOwxAEEwSuwftq"
+}

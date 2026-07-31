@@ -1,0 +1,76 @@
+{
+  "folder": "LDPpRqaeFycT2Yyc",
+  "name": "Cleansing Aurora",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/IceIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Blessing - Any user affected by Cleansing Aurora may activate it when gaining a Physical or Volatile Status Affliction to instead not gain that affliction. Cleansing Aurora may be activated two times before disappearing.\nSpecial: Cleansing Aurora can only be used when the user is in Snow or Luminveil Weather. The Blessings persist even after the Weather has ended, however.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "cleansing-aurora",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Blessing"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Ice",
+    "category": "Status",
+    "damageBase": "",
+    "ac": "--",
+    "range": "Field",
+    "contestType": "",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Dkph559rYigC08UK"
+}

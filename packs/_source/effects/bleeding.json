@@ -1,0 +1,71 @@
+{
+  "name": "Bleeding",
+  "type": "condition",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Lose 1 Tick of Hit Points at the end of the turn, or 2 Ticks after a Heavy Shift. Healing received is halved. The ptr1e-status-afflictions module automates the damage and immunity rules when enabled.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "bleeding",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": {
+        "datetime": "2026-07-30T00:00:00.000Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": true
+    },
+    "contentSet": "",
+    "replacesSlug": ""
+  },
+  "folder": null,
+  "_id": "FGbleeding000001",
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "coreVersion": "13.351",
+    "createdTime": 1785376800000,
+    "modifiedTime": 1785376800000,
+    "lastModifiedBy": "ptubuilder000000",
+    "duplicateSource": null,
+    "exportSource": null
+  }
+}

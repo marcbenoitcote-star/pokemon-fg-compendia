@@ -1,0 +1,75 @@
+{
+  "name": "Poke Ball Repair",
+  "system": {
+    "origin": "",
+    "effect": "You may attempt to fix any Poké Ball that has failed to capture a Pokémon and broke. Make a Technology Check with a DC of 15. If you succeed, the Poké Ball is fixed and is treated as if it had not broken. If you fail, the ball is permanently broken. Requires access to a Poké Ball Tool Box.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "poke-ball-repair",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Basic Balls or Apricorn Balls"
+    ],
+    "notes": "",
+    "free": false,
+    "name": "Poke Ball Repair",
+    "useCount": 0
+  },
+  "type": "edge",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/edge_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Basic Balls or Apricorn Balls"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302098795,
+    "modifiedTime": 1785302098795,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "QAcAf1nqSRf08iI0",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0RcsE8QznKmcVYF9"
+}

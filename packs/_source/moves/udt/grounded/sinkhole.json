@@ -1,0 +1,75 @@
+{
+  "name": "Sinkhole",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/GroundIC_Icon.png",
+  "folder": "1P5GrOZ9J1RFGLbc",
+  "system": {
+    "origin": "",
+    "effect": "\"Sinkhole creates Sinking Hazards within the Range of this Attack. Combatants with the Naturewalk (Desert) or Naturewalk (Wetlands) Capability are Immune to the Effects of Sinking Hazards created this way.\n\nSinking Hazards - Spaces with Sinking Hazards are treated as Slow Terrain. Any Grounded Combatant who ends their Turn on a Sinking Hazard becomes Slowed and Weakened while slowed this way. The Slowed Affliction cannot be cured by Grounded Combatants on this Hazard. If any Grounded Combatant ends their Turn within 1m of this Hazard, they are displaced into a Space affected by this Hazard.\"",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "sinkhole",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "EOT",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Ground",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "Range 6, Ranged Blast 5, Hazard",
+    "contestType": "Smart - Sabotage",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8I46bCoUAZrvlKIv"
+}

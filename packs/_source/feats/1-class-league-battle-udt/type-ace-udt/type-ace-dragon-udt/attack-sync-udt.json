@@ -1,0 +1,65 @@
+{
+  "folder": "9wiLu9UjQK6hXPqv",
+  "name": "Attack Sync [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon touche avec une attaque de votre Chosen Type.\n\nEffet : L’attaque est résistée d’un palier de moins, jusqu’à un maximum d’efficacité neutre.\n\nSi la ou les cibles étaient immunisées contre l’attaque déclencheuse, l’attaque devient plutôt à efficacité résistée.\n\nBonus :\nVos Pokémon du Chosen Type gagnent une Damage Reduction contre les attaques d’un type qui inflige des dégâts super efficaces à votre Chosen Type.\n\nCette Damage Reduction est égale à votre rang de compétence Type-Linked le plus élevé.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "attack-sync-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch"
+    ],
+    "frequency": "Scène x3 — Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "3 Features Type Ace"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Dragon) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "KlhtrQpQXBr2G315"
+}

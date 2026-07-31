@@ -1,0 +1,92 @@
+{
+  "folder": "9IRYYJldZLin89jb",
+  "name": "Abhor the Weak [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You hit an Enemy with an attack or Vanguard Maneuver, or you use Moral Supremacy.\n\nEffect: One legal target gains the Victim Mark. If you activated this feature with Moral Supremacy, choose one Enemy to become Marked. Attacks and Vanguard Maneuvers made by you against an Enemy with the Victim Mark gain a +2 to Crit and Effect Range if the combatant has over 50% of their hit points or +3 to Crit and Effect Range if below 50%.\n\nBonus: Each time an ally faints, roll a 1d5. You gain +1 CS in the corresponding Stat. (1 - Attack, 2 - Defence, 3 - Special Attack, 4 - Special Defence, 5 - Speed)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "guardian-udt",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.guardian-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "abhor-the-weak-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Defense or Attack"
+    ],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Vanguard",
+      "Vanguard (Path of Ego)",
+      "a Vanguard Skill at Adept Rank or Higher"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Vanguard [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "GDrmwajnGtbU22AK"
+}

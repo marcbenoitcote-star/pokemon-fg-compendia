@@ -1,0 +1,83 @@
+{
+  "folder": "IB2ofc9lsdQ1pwss",
+  "name": "Fire Wall",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/6464e7dd7cb6da75187d728c/systems/ptu/css/images/types2/FireIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Choose 8 Spaces within the Range of this Attack to create Fire Hazards in, such that all 8 Spaces are Adjacent to at least one other Fire Hazard.\n\nFire Hazards - Any Combatant who ends their turn on or moves through a Fire Hazard becomes Burned. Ground and Rock Type Pokemon are immune to Fire Hazards and destroy them when shifting through them. Ground, Rock, and Water Type Attacks that affect these Spaces also destroy these Hazards. Fire Type Pokémon and Fire Bringers are Immune to this Hazard’s effects.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "fire-wall",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.112,
+      "lastMigration": {
+        "datetime": "2024-01-15T01:45:48.311Z",
+        "version": {
+          "schema": null,
+          "foundry": "11.315",
+          "system": "4.0.9"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Hazard"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene x2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Fire",
+    "category": "Status",
+    "damageBase": "",
+    "ac": "",
+    "range": "Range 6",
+    "contestType": "",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "9I3J0Y4TyOfVInIX"
+}

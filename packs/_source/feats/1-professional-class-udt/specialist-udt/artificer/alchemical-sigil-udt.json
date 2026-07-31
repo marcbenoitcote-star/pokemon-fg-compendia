@@ -1,0 +1,93 @@
+{
+  "folder": "JHLN03zY2xqTNCV5",
+  "name": "Alchemical Sigil [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Condition: You’re Standing in a Transmutation Circle\n\nEffect: You may expend one Shard of any color from your Inventory. When you do, the Transmutation Circle gains an effect based on the color of the expended Shard. A Transmutation Circle may only have a maximum of 3 Sigils at a time and Sigils of the same Color Stack their Effects. At the start of your or an allies’ turn, if they’re within the Transmutation Circle, they gain all bonuses of each Sigil applied to that circle. Any Bonuses gained from Alchemical Sigil are lost at the start of their next turn. Alchemical Sigil can only be used once per Round.\n\n» Red: You gain a Damage Bonus to Physical Attacks equal to the higher of the Transmutation Circle’s user’s Occult or Tech Edu Rank.\n\n» Orange: You gain Damage Reduction against Physical Attacks equal to the higher of the Transmutation Circle’s user’s Occult or Tech Edu Rank.\n\n» Yellow: You gain Temporary Hit Points equal to Triple the higher of the Transmutation Circle’s user’s Occult or Tech Edu Rank. This effect does not stack with itself, unlike other Sigils.\n\n» Green: You gain Evasion equal to half the higher of the Transmutation Circle’s user’s Occult or Tech Edu Rank.\n\n» Blue: You gain a Damage Bonus to Special Attacks equal to the higher of the Transmutation Circle’s user’s Occult or Tech Edu Rank.\n\n» Violet: You gain Damage Reduction against Special Attacks equal to the higher of the Transmutation Circle’s user’s Occult or Tech Edu Rank.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "alchemical-sigil-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Artificer",
+      "Class Stat Tag is +HP or Special Attack"
+    ],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Transmutation Circle",
+      "Adept Occult or\r\nTech Edu"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Artificer) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "pibceNMTjQ6iTzvr"
+}

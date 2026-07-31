@@ -1,0 +1,92 @@
+{
+  "folder": "PzwGfPdEUatbOqAB",
+  "name": "Terrain Specialty [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: The effect of Terrain Specialty is dependent on the effects corresponding to your Linked Terrain(s):\n\n- Grassland: You gain the Sol Veil Ability. Your Overland Speed is increased by +3.\n\n- Forest: You gain the Leaf Guard Ability. Leaf Guard’s Frequency is also ignored once per Scene when in the Forest Terrain. You also become Immune to Attacks with the Powder Keyword.\n\n- Ocean: You gain the Hydration Ability. Hydration’s Frequency is also ignored once per Scene when in Ocean Terrain. Your Swim Speed is increased by +2.\n\nWetland: You gain the Ability Mud Shield. You also become Immune to the Poisoned Affliction.\n\nDesert: You gain the Sand Veil and Sand Force Ability.\n\nTundra: You gain the Chilled Capability and gain the Snow Cloak Ability. You also become Immune to the Frozen Affliction.\n\nMountain: You gain the Sturdy Ability. Additionally you gain a +5 Bonus to Damage Rolls when you’re standing in Linked Terrain.\n\nCave: You gain the Darkvision Capability and the Keen Eye Ability.\n\nUrban: You gain the Stealth Capability and the Infiltrator Ability.\n\nSpace: You gain the Perception Ability.  You do not need any Equipment to enter Areas with the Space Terrain",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "wayfarer-udt",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.wayfarer-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "terrain-specialty-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Health or Special Attack"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Wayfarer",
+      "4 Geomancer Features",
+      "Master Survival"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Wayfarer [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "sLzMQHUrPX12sC08"
+}

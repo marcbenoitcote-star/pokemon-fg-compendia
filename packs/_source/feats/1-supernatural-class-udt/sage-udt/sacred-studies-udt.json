@@ -1,0 +1,165 @@
+{
+  "folder": "Dy2zIVp3mT41ml6T",
+  "name": "Sacred Studies [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 Sage Features you may learn the other Two Attacks from Tier 1 you didn’t choose and two Attacks from the Tier 2 Attack List.\n\nTier 1:\nLight Screen\nLucky Chant\nReflect\nSafeguard\n\nTier 2:\nMist\nCleansing Aurora\nWide Guard\nMystic Circle",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Sage [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:sacred-studies-udt:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:sacred-studies-udt:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.weEc5wlOZ5H7Tguh",
+            "label": "Light Screen"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XKcx5LB3MJwO3rkS",
+            "label": "Lucky Chant"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eDFWwKCjaJ7vNNbJ",
+            "label": "Reflect"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DkpT2ACVxH31hpo0",
+            "label": "Safeguard"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:sacred-studies-udt:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.weEc5wlOZ5H7Tguh",
+            "label": "Light Screen",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:light-screen"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XKcx5LB3MJwO3rkS",
+            "label": "Lucky Chant",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:lucky-chant"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eDFWwKCjaJ7vNNbJ",
+            "label": "Reflect",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:reflect"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DkpT2ACVxH31hpo0",
+            "label": "Safeguard",
+            "predicate": [
+              {
+                "not": "udt:move-choice:sacred-studies-udt:tier1-1:safeguard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.aba94b61b7953c69",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:sacred-studies-udt:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "sacred-studies-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Health or Special Defense"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Sage [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Sage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8tA7xuGrwwKB9NMD"
+}

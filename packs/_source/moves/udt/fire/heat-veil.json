@@ -1,0 +1,79 @@
+{
+  "name": "Heat Veil",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/FireIC_Icon.png",
+  "folder": "IB2ofc9lsdQ1pwss",
+  "system": {
+    "origin": "",
+    "effect": "Heat Veil covers the user in a Coat that grants them 1 Step of Resistance to Water Type Attacks. If the user is hit by a Water Type Attack, the coast is removed. If the user is hit by a Melee Attack, they may remove the Coat and target becomes Burned.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "heat-veil",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Self",
+      "Coat",
+      "; Or Ranged 4 and 1 Target"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "2x Scene",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Fire",
+    "category": "Status",
+    "damageBase": "0",
+    "ac": "",
+    "range": "Self",
+    "contestType": "Cool - Get Ready!",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "eqtqaxvD0K8G2FfU"
+}

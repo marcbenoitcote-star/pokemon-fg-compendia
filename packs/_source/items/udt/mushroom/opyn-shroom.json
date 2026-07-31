@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Opyn Shroom",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/campanulate-bell-shiny-bumpy-red.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A strong, acrid, slightly sulfuric scent reminiscent of scorched stone and acidic earth), (Releases orange-red spores that burst outward explosively when disturbed, forming a vivid, erratic cloud), (Features a jagged cap blending fiery reds and ochres, with a rigid dark stem streaked with reddish lines resembling volcanic cracks), (Fire, Fighting, and Dark Pokémon react strongly to this fungus, often becoming more aggressive when near it, while Water, Fairy, and Psychic Pokémon withdraw instantly, unsettled by its volatile aura), When the user is hit with an Adjacent Attack, the Attacker becomes Enraged.\n([Flora | Tier 3 | Mushroom])\n(Growth Condition: Low Lighting or Cave Terrain [Preferred])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "opyn-shroom",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 3"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "yTIcE8p54comWGts"
+}

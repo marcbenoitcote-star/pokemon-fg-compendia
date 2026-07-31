@@ -1,0 +1,125 @@
+{
+  "folder": "nzJRvqAvPByBxerm",
+  "name": "Effect: Luminous Veil",
+  "type": "effect",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "<span>@Embed[JournalEntry.PUnWnCrpBDnbnBZc.JournalEntryPage.ggLxcPYOft6HT8vm caption=false]</span>\n<blockquote>Due to the nature of global effects, setting expiration on them will not do anything, so please manually track expiration.</blockquote>",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "predicate": [],
+        "selectors": [
+          "fairy-damage-base",
+          "normal-damage-base"
+        ],
+        "hideIfDisabled": false,
+        "value": 2,
+        "label": "Luminous Veil"
+      },
+      {
+        "key": "FlatModifier",
+        "predicate": [],
+        "hideIfDisabled": false,
+        "selectors": "dragon-damage",
+        "value": -10,
+        "label": "Luminous Veil"
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [
+          "self:types:fairy"
+        ],
+        "mode": "add",
+        "path": "system.modifiers.acBonus.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [
+          "self:types:fairy"
+        ],
+        "mode": "add",
+        "path": "system.modifiers.effectRange.mod",
+        "phase": "applyAEs",
+        "value": 2,
+        "priority": null
+      },
+      {
+        "key": "FlatModifier",
+        "predicate": [],
+        "hideIfDisabled": false,
+        "selectors": "dark-damage-base",
+        "value": -2,
+        "label": "Luminous Veil"
+      },
+      {
+        "key": "FlatModifier",
+        "predicate": [
+          "self:types:normal"
+        ],
+        "hideIfDisabled": false,
+        "selectors": "save-check",
+        "value": 2,
+        "label": "Luminous Veil"
+      }
+    ],
+    "enabled": true,
+    "slug": "effect-luminous-veil",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR FanGame"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Weather",
+      "Playtest"
+    ],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": 5,
+      "unit": "rounds",
+      "expiry": "turn-end"
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Kf3ppOD8azbINWYI"
+}

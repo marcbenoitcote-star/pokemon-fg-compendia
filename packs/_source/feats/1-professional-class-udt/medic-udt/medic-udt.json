@@ -1,0 +1,91 @@
+{
+  "name": "Medic [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Class Effect:\nYou may be bound to both the First Aid Manual and Combat Medic’s Primer at the same time without it counting against your limit of Knowledge Books.\n\n[Novice Medicine Education]\n\nYou may apply a Restorative Item to an adjacent ally as a Rapid Action. Furthermore, the target can, in Free action, interrupt, perform the disengage action.\n\n◄If you possess both books: You create an Enhanced Rank 1 effect combining both manuals →\n\nYou may apply a Restorative Item to an ally within X meters instead of only adjacent. Furthermore, the target can, in Free action, interrupt, perform the disengage action. (X is The distance is equal to 2 + rank of Medicine Ed.) \n\n[Expert Medicine Education]\nYou gain the First Aid Expertise Feature. If you already possess it, you gain +3 additional daily uses of First Aid Expertise.\n\n\n◄If you possess both books: You create an Enhanced Rank 2 effect combining both manuals →\n\nWhenever you apply Restoration Item to a Pokémon, that Pokémon also gains the following combat bonuses for its next battle: +1 to Critical Hit Range, Effect Range, Accuracy, and Evasion.\n\nOnce per Scene, as a Standard Action, you may target an ally within 3 meters (instead of only adjacent).\n\nThat ally may immediately Take a Breather as a Full-Action Interrupt, without Shifting or becoming Tripped.\n\nIf the ally is Confused or Enraged, you must succeed on a Medicine Education Check (DC 10) for the effect to work.\nThe ally also benefits from the combat bonus (+1 Crit, Effect, Acc, Eva) for the entire scene.\n\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.sCluh0PnBWeGa17S]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "medic-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Medicine Education",
+      "Medic Training"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Medic [UDT]",
+    "name": "Medic",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Novice Medicine Education",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "QWccz9bxpgp14g9m",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "IDk6PnKSb4vI8iUV"
+}

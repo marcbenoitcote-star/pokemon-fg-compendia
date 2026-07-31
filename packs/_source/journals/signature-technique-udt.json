@@ -1,0 +1,52 @@
+{
+  "name": "Signature Technique [UDT]",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Signature Techniques",
+      "type": "text",
+      "_id": "llwT7T8Cau0yhAch",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Cone, Line, Burst, and Blast Attacks</h2><p><strong>Scattershot - Agility Training:</strong> Instead of the Attack’s normal range, it has a range of 4m, 2 Targets.</p><p></p><p><strong>Shock and Awe- Inspired Training:</strong> Enemies targeted by the Attack take a -2 penalty to Save Checks and a -2 Penalty to Accuracy until the end of the user’s next turn. This effect applies whether the Attack hits or misses.</p><p></p><p><strong>Vicious Storm – Brutal Training:</strong> The Attack gains the Smite keyword. Applicable to Damaging Attacks only.</p><h2><br /><br />Single Target Attacks</h2><p><strong>Guarding Strike – Inspired Training:</strong> If this Attack hits, the next Attack made by the Target that hits the user is resisted by one additional damage step. An opponent can only be affected by this Technique once per Scene.</p><p></p><p><strong>Unbalancing Blow – Brutal Training:</strong> Whether the Attack hits or misses, the target becomes Vulnerable until the next time they are hit by a Damaging Attack or one full round has passed, whichever comes first</p><p></p><p><strong>Reliable Attack – Focused Training:</strong> If the Attack misses its target, its Frequency is not spent and the user may immediately make a Struggle Attack.</p><p></p><h2>Damaging Attacks</h2><p><strong>Alternative Energy – Focused Training:</strong> Switch the Class of the Attack from Physical to Special or vice versa</p><p></p><p><strong>Bloodied Speed – Agility Training:</strong> This Attack may be used as Priority (Advanced) if the user has less than half of their maximum Hit Points.</p><p></p><p><strong>Double Down – Brutal Training:</strong> The Attack gains the Double Strike keyword. Effects and Effect Ranges may be triggered only once (but either roll may trigger the effect). This may only be applied to Attacks with a Damage Base of 4 or less, and may not be applied to Attacks whose Damage Base change upon certain conditions (such as Fury Cutter or Ice Ball) or Attacks with Special-Case Damage (such as Night Shade).</p><p></p><h2>Status Attacks</h2><p><strong>Burst of Motivation – Inspired Training:</strong> After this Attack is Resolved, the user may gain +1 CS in a stat that is currently at or below its default CS. If that stat is currently at negative CS they may gain an additional +1 CS.</p><p></p><p><strong>Supreme Concentration – Focused Training:</strong> Roll twice for the Accuracy check of this attack and take the higher result. This may only be used on Status Attacks with an Accuracy Check.</p><p></p><p><strong>Double Curse – Agility Training:</strong> The user may target an additional Enemy with this Attack. This may be applied only to 1-Target Attacks. Cannot be applied to Attacks with the Smite keyword. Double Curse may not be used on any Attack that could allow you to use a non-Status Attack (Such as Copycat, Sketch, or Transform).</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303241232,
+    "modifiedTime": 1785303241232,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "categories": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "KTPxQrRiKa5HC4hd"
+}

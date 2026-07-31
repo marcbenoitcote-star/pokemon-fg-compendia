@@ -1,0 +1,642 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Ancient Teachings [UDT] — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Ninja [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:ancient-teachings-udt:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.BHmRIX70tqHROfdN",
+            "label": "Double Team",
+            "predicate": [
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:double-team"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:double-team"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.NisjPhyvzfHCfgSx",
+            "label": "Poison Powder",
+            "predicate": [
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:poison-powder"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:poison-powder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.KbOJDmhqPMfCTmGr",
+            "label": "Poison Fang",
+            "predicate": [
+              "feat:sacred-arts-weaponry-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:poison-fang"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:poison-fang"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.LyEh7DPaMxvOwU3G",
+            "label": "Toxic Spikes",
+            "predicate": [
+              "feat:sacred-arts-weaponry-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:toxic-spikes"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:toxic-spikes"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Ma0Yb0fLx263208P",
+            "label": "Disable",
+            "predicate": [
+              "feat:sacred-arts-sealing-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:disable"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:disable"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3OlN4vy8m6QbHNYo",
+            "label": "Psycho Cut",
+            "predicate": [
+              "feat:sacred-arts-sealing-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:psycho-cut"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:psycho-cut"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.KYEayHPycyRec4OK",
+            "label": "Devious Strike",
+            "predicate": [
+              "feat:sacred-arts-shadow-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:devious-strike"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:devious-strike"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ShchrVmRnyokSkTh",
+            "label": "Shadow Sneak",
+            "predicate": [
+              "feat:sacred-arts-shadow-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:shadow-sneak"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:shadow-sneak"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.4zyVHZ1t6PJsYzGX",
+            "label": "Pursuit",
+            "predicate": [
+              "feat:sacred-arts-forbidden-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:pursuit"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:pursuit"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.rwXswCVSP0XtQtHh",
+            "label": "Lash Out",
+            "predicate": [
+              "feat:sacred-arts-forbidden-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:lash-out"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:lash-out"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IGk8nNBogMKp3seI",
+            "label": "Substitute",
+            "predicate": [
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:substitute"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:substitute"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eFxRUdqQgdnJybY4",
+            "label": "Toxic",
+            "predicate": [
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:toxic"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:toxic"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.md1c7GNgdwPlyKQL",
+            "label": "Cross Poison",
+            "predicate": [
+              "feat:sacred-arts-weaponry-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:cross-poison"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:cross-poison"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2nOs9MU0nlXWPaRF",
+            "label": "Assassinate",
+            "predicate": [
+              "feat:sacred-arts-weaponry-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:assassinate"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:assassinate"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.rmcnLyXMgD9aKb21",
+            "label": "Imprison",
+            "predicate": [
+              "feat:sacred-arts-sealing-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:imprison"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:imprison"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Yv0SnpmksNzU9ulA",
+            "label": "Haunting Visage",
+            "predicate": [
+              "feat:sacred-arts-shadow-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:haunting-visage"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:haunting-visage"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r18K6cc6JdsSMGhd",
+            "label": "Deception",
+            "predicate": [
+              "feat:sacred-arts-shadow-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:deception"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:deception"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.KD7g36rkCujh9RtJ",
+            "label": "Scornful Vortex",
+            "predicate": [
+              "feat:sacred-arts-forbidden-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:scornful-vortex"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:scornful-vortex"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.mX0YoybR67qpMmqo",
+            "label": "Darkest Lariat",
+            "predicate": [
+              "feat:sacred-arts-forbidden-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:darkest-lariat"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:darkest-lariat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:ancient-teachings-udt:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.BHmRIX70tqHROfdN",
+            "label": "Double Team",
+            "predicate": [
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:double-team"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:double-team"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:double-team"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.NisjPhyvzfHCfgSx",
+            "label": "Poison Powder",
+            "predicate": [
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:poison-powder"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:poison-powder"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:poison-powder"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.KbOJDmhqPMfCTmGr",
+            "label": "Poison Fang",
+            "predicate": [
+              "feat:sacred-arts-weaponry-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:poison-fang"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:poison-fang"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:poison-fang"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.LyEh7DPaMxvOwU3G",
+            "label": "Toxic Spikes",
+            "predicate": [
+              "feat:sacred-arts-weaponry-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:toxic-spikes"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:toxic-spikes"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:toxic-spikes"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Ma0Yb0fLx263208P",
+            "label": "Disable",
+            "predicate": [
+              "feat:sacred-arts-sealing-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:disable"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:disable"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:disable"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3OlN4vy8m6QbHNYo",
+            "label": "Psycho Cut",
+            "predicate": [
+              "feat:sacred-arts-sealing-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:psycho-cut"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:psycho-cut"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:psycho-cut"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.KYEayHPycyRec4OK",
+            "label": "Devious Strike",
+            "predicate": [
+              "feat:sacred-arts-shadow-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:devious-strike"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:devious-strike"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:devious-strike"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ShchrVmRnyokSkTh",
+            "label": "Shadow Sneak",
+            "predicate": [
+              "feat:sacred-arts-shadow-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:shadow-sneak"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:shadow-sneak"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:shadow-sneak"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.4zyVHZ1t6PJsYzGX",
+            "label": "Pursuit",
+            "predicate": [
+              "feat:sacred-arts-forbidden-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:pursuit"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:pursuit"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:pursuit"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.rwXswCVSP0XtQtHh",
+            "label": "Lash Out",
+            "predicate": [
+              "feat:sacred-arts-forbidden-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:lash-out"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:lash-out"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:lash-out"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IGk8nNBogMKp3seI",
+            "label": "Substitute",
+            "predicate": [
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:substitute"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:substitute"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:substitute"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eFxRUdqQgdnJybY4",
+            "label": "Toxic",
+            "predicate": [
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:toxic"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:toxic"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:toxic"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.md1c7GNgdwPlyKQL",
+            "label": "Cross Poison",
+            "predicate": [
+              "feat:sacred-arts-weaponry-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:cross-poison"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:cross-poison"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:cross-poison"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2nOs9MU0nlXWPaRF",
+            "label": "Assassinate",
+            "predicate": [
+              "feat:sacred-arts-weaponry-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:assassinate"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:assassinate"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:assassinate"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.rmcnLyXMgD9aKb21",
+            "label": "Imprison",
+            "predicate": [
+              "feat:sacred-arts-sealing-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:imprison"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:imprison"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:imprison"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Yv0SnpmksNzU9ulA",
+            "label": "Haunting Visage",
+            "predicate": [
+              "feat:sacred-arts-shadow-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:haunting-visage"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:haunting-visage"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:haunting-visage"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r18K6cc6JdsSMGhd",
+            "label": "Deception",
+            "predicate": [
+              "feat:sacred-arts-shadow-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:deception"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:deception"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:deception"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.KD7g36rkCujh9RtJ",
+            "label": "Scornful Vortex",
+            "predicate": [
+              "feat:sacred-arts-forbidden-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:scornful-vortex"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:scornful-vortex"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:scornful-vortex"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.mX0YoybR67qpMmqo",
+            "label": "Darkest Lariat",
+            "predicate": [
+              "feat:sacred-arts-forbidden-arts",
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-1:darkest-lariat"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier1-2:darkest-lariat"
+              },
+              {
+                "not": "udt:move-choice:ancient-teachings-udt:tier2-1:darkest-lariat"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "ancient-teachings-udt-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "7ft4X56vYq0HPizz"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2d25d3651e57f90d"
+}

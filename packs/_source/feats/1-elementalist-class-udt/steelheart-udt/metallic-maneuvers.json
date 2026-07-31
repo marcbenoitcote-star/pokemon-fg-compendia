@@ -1,0 +1,292 @@
+{
+  "folder": "K8RHDDuSqG7s4mpM",
+  "name": "Metallic Maneuvers",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Steelheart] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nShrapnel Shot\nFlash Cannon\nMagnetic Surge\nIron Defense\nSmart Strike(Arsenal)\nIron Blade(Arsenal)\nMagnet Rise(Magnetic)\nMagnetic Pulse(Magnetic, Technomancer)\nIron Coating(Mercurial)\nScrap Shield(Mercurial)\nGear Up(Technomancer)\n\nTier 2 Moves :\nMeteor Mash\nPlasma Beam\nMagnetic Storm\nMetal Burst\nDouble Iron Bash(Arsenal)\nKing's Shield (Arsenal, Mercurial)\nMagnetic Flux(Magnetic)\nMagnetic Grip(Magnetic)\nMetallurgy(Mercurial)\nOverclock(Technomancer)\nSteel Beam(Technomancer)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Steelheart [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:metallic-maneuvers:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:metallic-maneuvers:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.l590QNAFwRJ6Uslb",
+            "label": "Shrapnel Shot"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.926T6mncd7CobCCr",
+            "label": "Flash Cannon"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Dyg6rz3tH1gppxpf",
+            "label": "Magnetic Surge"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.K7oM1QaqyugwZzbF",
+            "label": "Iron Defense"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ImFfaRbYkW1fzPPL",
+            "label": "Smart Strike",
+            "predicate": [
+              "feat:path-of-the-arsenal"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.h0tPiWirGtPEQoXP",
+            "label": "Iron Blade",
+            "predicate": [
+              "feat:path-of-the-arsenal"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.N0EkteKIFV2WtAJ6",
+            "label": "Magnet Rise",
+            "predicate": [
+              "feat:path-of-the-magnetic"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.twgiYFUWhI9UN7m3",
+            "label": "Magnetic Pulse",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-magnetic",
+                  "feat:path-of-the-technomancer"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.cIQ1ZWnd5W049tei",
+            "label": "Iron Coating",
+            "predicate": [
+              "feat:path-of-the-mercurial"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.uvlF2Po7Jhr2maTI",
+            "label": "Scrap Shield",
+            "predicate": [
+              "feat:path-of-the-mercurial"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.P4TfjlkFU8D8MdEJ",
+            "label": "Gear Up",
+            "predicate": [
+              "feat:path-of-the-technomancer"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:metallic-maneuvers:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.l590QNAFwRJ6Uslb",
+            "label": "Shrapnel Shot",
+            "predicate": [
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:shrapnel-shot"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.926T6mncd7CobCCr",
+            "label": "Flash Cannon",
+            "predicate": [
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:flash-cannon"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Dyg6rz3tH1gppxpf",
+            "label": "Magnetic Surge",
+            "predicate": [
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:magnetic-surge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.K7oM1QaqyugwZzbF",
+            "label": "Iron Defense",
+            "predicate": [
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:iron-defense"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ImFfaRbYkW1fzPPL",
+            "label": "Smart Strike",
+            "predicate": [
+              "feat:path-of-the-arsenal",
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:smart-strike"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.h0tPiWirGtPEQoXP",
+            "label": "Iron Blade",
+            "predicate": [
+              "feat:path-of-the-arsenal",
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:iron-blade"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.N0EkteKIFV2WtAJ6",
+            "label": "Magnet Rise",
+            "predicate": [
+              "feat:path-of-the-magnetic",
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:magnet-rise"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.twgiYFUWhI9UN7m3",
+            "label": "Magnetic Pulse",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-magnetic",
+                  "feat:path-of-the-technomancer"
+                ]
+              },
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:magnetic-pulse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.cIQ1ZWnd5W049tei",
+            "label": "Iron Coating",
+            "predicate": [
+              "feat:path-of-the-mercurial",
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:iron-coating"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.uvlF2Po7Jhr2maTI",
+            "label": "Scrap Shield",
+            "predicate": [
+              "feat:path-of-the-mercurial",
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:scrap-shield"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.P4TfjlkFU8D8MdEJ",
+            "label": "Gear Up",
+            "predicate": [
+              "feat:path-of-the-technomancer",
+              {
+                "not": "udt:move-choice:metallic-maneuvers:tier1-1:gear-up"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.271f8b968bb74d06",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:metallic-maneuvers:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "metallic-maneuvers",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Steelheart [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0owxeYoQdKZHVvo6"
+}

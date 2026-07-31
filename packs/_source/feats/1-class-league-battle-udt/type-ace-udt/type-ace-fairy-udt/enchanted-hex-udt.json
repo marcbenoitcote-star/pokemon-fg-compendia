@@ -1,0 +1,97 @@
+{
+  "folder": "Y2Bd8pu0vxm4U7xo",
+  "name": "Enchanted Hex [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "@UUID[Compendium.pokemon-fg-compendia.effects.Item.72ZwpdFUn9vD6Em3] (Your Pokemon)\n\nDéclencheur : Vous passez au moins une demi-heure à entraîner vos Pokémon.\n\nCible : Tous les Pokémon de Type Fairy de votre équipe.\n\nEffet :\nTant que cette Feature est liée, vous gagnez un Gleam Token chaque fois qu’une cible :\n\n• Utilise une Move de Type Fairy ;\n• Utilise une Fairy Light ;\n• Commence ou termine son tour dans la météo Luminveil ;\n• Inflige avec succès Infatuation, Confusion ou Suppression ;\n• Voit un allié dans un rayon de 6 mètres recevoir des soins ou gagner des Combat Stages.\n\nLimite de génération de Tokens\nVous pouvez gagner un maximum de 2 Type Ace Tokens par tour grâce à cette Feature. Si une météo pertinente est active, comme Luminveil ou une autre météo synergique avec le Type approuvée par le MJ, vous gagnez plutôt 3 Type Ace Tokens par tour.\n\nVous pouvez posséder un nombre maximum de Tokens égal à :\n\n4 + la moitié de votre rang en Type-Linked Skill, arrondi à l’inférieur.\n\nDépenser les Gleam Tokens\nComme Standard Action pendant son tour du Dresseur, ou comme Reaction Interrupt en dépensant 1 AP, l’utilisateur peut dépenser n’importe quel nombre de ses Gleam Tokens pour appliquer des effets à un ennemi ou un allié situé à X mètres ou moins de la cible liée.\n\nX est égal à votre rang en Type-Linked Skill + 2.\n\n► 1 Token ◄\nLa cible subit -1 Combat Stage en Attack ou en Special Attack, ou gagne +1 Combat Stage en Special Defense, au choix.\n\n► 2 Token ◄\nLa cible gagne +1 Combat Stage dans n’importe quel Stat.\n\n► 3 Token ◄\nLa cible devient Confused.\n\n► 4 Token ◄\nTransférez un Persistent Status ou un Volatile Status d’un allié vers un ennemi à portée, ou soignez 3 Ticks de PV.\n\n► 5 Token ◄\nLa cible devient Infatuated et Slowed. Un Save Check à la fin de chacun de ses tours met fin à cet effet. L’état Infatuated ne disparaît pas même si la cible est attaquée par le Pokémon qui lui a infligé ce statut.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "enchanted-hex-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Playtest",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Bind 2 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type-Linked Skill at Adept Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Fairy) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6UXpRzBSdfD46pZ3"
+}

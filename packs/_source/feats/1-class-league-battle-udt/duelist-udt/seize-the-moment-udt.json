@@ -1,0 +1,89 @@
+{
+  "folder": "rcJEGtGJYvIvPFnv",
+  "name": "Seize The Moment [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur :\nVotre Pokémon devrait gagner du Momentum alors qu’il est déjà à 6 Momentum.\n\nEffet :\nVotre Pokémon perd 6 Momentum, puis gagne +1 Momentum. Votre Pokémon peut immédiatement effectuer une attaque comme Interrupt, mais cette attaque doit uniquement cibler un ennemi Tagged.\n\nSi l’attaque rate, elle inflige tout de même des dégâts comme si elle possédait le mot-clé Smite. Si l’attaque touche, elle est automatiquement un Critical Hit. Si elle aurait déjà été un Critical Hit, votre Pokémon gagne des PV égaux à la moitié de ses PV maximum.\n\nCet effet ne peut être utilisé qu’une seule fois par Scène par Pokémon.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Duelist",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Duelist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "seize-the-moment-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x2 – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Duelist [UDT]",
+      "Master Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Duelist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jhrRHas6uzAEUIf2"
+}

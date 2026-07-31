@@ -1,0 +1,124 @@
+{
+  "folder": "v5anw23Fe5up6OX9",
+  "name": "Guardian [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Pick an Oath Path from the following: Oath of Altruism, Oath of Resolution, and Oath of Vengeance.\n\nEffect: You gain an Ability based on your chosen path: Friend Guard (Altruism), Discipline (Resolution), or Justified (Vengeance).\n\nBonus: You can check to see if someone has malicious intent towards you or your allies by rolling Combat or Command instead of your Intuition.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "guardian-udt",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.guardian-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "Oath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.xwtspRAafXovWcO5",
+            "predicate": {
+              "not": "Oath of Altruism"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.MXsc2tuPvGqwWTCK",
+            "predicate": {
+              "not": "Oath of Resolution"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.pOLaPORJfWWo7XGw",
+            "predicate": {
+              "not": "Oath of Vengeance"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.Oath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "guardian-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "+HP or Attack"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Combat",
+      "Novice Command",
+      "Domain Link(Justice)"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Guardian [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "cgVZNeXR7XTqarpG"
+}

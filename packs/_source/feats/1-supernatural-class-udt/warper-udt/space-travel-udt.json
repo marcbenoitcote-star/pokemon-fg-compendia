@@ -1,0 +1,96 @@
+{
+  "folder": "9mVlRkk8sn5u0K8P",
+  "name": "Space Travel [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Your Teleporter Capability range is increased by +2 meters for this teleport.\n\n» Distortion - Drain 2 AP to double your Teleporter Capability range for this teleport. Drain 3 AP to triple your Teleporter Capability range for this teleport.\n\n» Overdrive - Drain 2 AP to teleport up to 2 adjacent willing allies along with you. Drain 3 AP to teleport up to 3 adjacent willing allies to double your Teleporter Capability range for this teleport along with you. \n\n» Anchor - Drain 2 AP to apply Slowed 2 enemies adjacent to your starting or ending space until the end of their next turn. Drain 3 AP to choose Two affected creature; it becomes Stuck instead of Slowed until the end of its next turn.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "spatk",
+            "label": "Sp.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "space-travel-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Special Attack or Special Defense or Speed"
+    ],
+    "frequency": "X AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Warper",
+      "Adept Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Warper [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "prereqBackup": "Nomad, Adept Focus"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "K5t3Nh3Qm0XoODkm"
+}

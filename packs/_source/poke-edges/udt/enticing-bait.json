@@ -1,0 +1,77 @@
+{
+  "name": "Enticing Bait [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "When activating the Alluring Capability, the user adds the higher of its Athletics or Focus Ranks to its d20 roll.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "enticing-bait",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Tutor Point 1"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Level 20",
+      "Alluring Capability"
+    ],
+    "cost": "1 TP",
+    "name": "Enticing Bait",
+    "useCount": 0
+  },
+  "type": "pokeedge",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/poke_edge_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Level 20, Alluring Capability"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302911036,
+    "modifiedTime": 1785302911036,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "nDFPVL6YDEF7uYWk",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "cVvXvRGlunfQ4KYp"
+}

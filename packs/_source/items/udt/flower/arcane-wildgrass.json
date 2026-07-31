@@ -1,0 +1,76 @@
+{
+  "folder": "0ocgYIojUG5ax0Wh",
+  "name": "Arcane Wildgrass",
+  "type": "item",
+  "img": "icons/commodities/flowers/strawberry-trio-white.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A light, unsettling scent blending fresh grass with faint ethereal undertones), (Symbol of deep thought and hidden insight), If this Item is expended through the “Seed Extraction’’ Action, you gain either a Psy or Umbral Seed.\n([Flora | Tier 2 | Flower])\n(Growth Condition: Space Terrain or 2 Psychic Types [Preferred])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "arcane-wildgrass",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Flower"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "250",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "t5sBYI815ndTuTRu"
+}

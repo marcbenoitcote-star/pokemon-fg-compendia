@@ -1,0 +1,78 @@
+{
+  "name": "Shell Shelter",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/SteelIC_Icon.png",
+  "folder": "oglUTyxB62zOgD3Z",
+  "system": {
+    "origin": "",
+    "effect": "Shell Shelter may be used as a Reaction when an adjacent ally is hit with a Damaging Attack. Resolve the Triggering Attack as if the Target had their Defense and Special Defense Value replaced with the user’s Defense Value. After the Triggering Attack resolves, both the Target and the User gain +1 CS in Defense.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "shell-shelter",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "1 Target",
+      "Reaction"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Steel",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "Melee",
+    "contestType": "Cool - Gamble",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "22hQbTPEoaojxRJI"
+}

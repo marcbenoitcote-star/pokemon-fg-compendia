@@ -1,0 +1,71 @@
+{
+  "name": "Brutal Training",
+  "system": {
+    "origin": "",
+    "effect": "The pokemon party have this effet: @UUID[Compendium.ptu.effects.Item.GeViS4FLUZheGYB2]{Effect: Brutal} until the end of the effect duration. Brutal Pokémon increase the Critical-Hit and Effect Range of all attacks by +1.\n\nYou can for swift action make order to pokemon ally @UUID[Compendium.ptu.effects.Item.eJVB4rtFCpUrukL2]",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "brutal-training",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Training",
+      "Orders"
+    ],
+    "frequency": "At-Will - Special",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Intimidate",
+      "Untrained Command"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "",
+    "name": "Brutal Training",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "prereqBackup": "Novice Intimidate, Untrained Command"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302320584,
+    "modifiedTime": 1785302320584,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "fWthVdSYMsGhkrYA",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "MolTHMn3UrNiIZ3h"
+}

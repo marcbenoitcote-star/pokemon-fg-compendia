@@ -1,0 +1,101 @@
+{
+  "folder": "k0YrkR5qsOjz8gLN",
+  "name": "Subconscious Mastery [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: When you bind Astral Mage, you create a zone of Astral Domain in a Burst 1 around you (including the space you’re on) which persists and follows the user until the end of the encounter or until Astral Mage becomes unbound. The zone treats all combatants within it who can be inflicted with \"Sleep\" as being \"Sleep\" for the purposes of Features, Moves, and Abilities. Combatants can still be affected by \"Sleep\" normally while within this zone.\n\nAt the end of each of your turns, as a 1 AP - Free Action, you may expand the range of the Astral Domain by 1 (Burst 1 to Burst 2, etc).\n\nBonus: Gain the Ability @UUID[Compendium.ptu.abilities.Item.p8Fw4crpH16CAZ5v] and the move @UUID[Compendium.ptu.moves.Item.uJn8utERPx8HehlL]\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "astral-mage",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.astral-mage}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.p8Fw4crpH16CAZ5v",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.moves.Item.uJn8utERPx8HehlL",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "subconscious-mastery",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Astral Mage",
+      "Adept Focus or Occult\nEducation"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Astral Mage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "sKzZs2p9ImPlNto7"
+}

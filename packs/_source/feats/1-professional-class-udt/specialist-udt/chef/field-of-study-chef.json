@@ -1,0 +1,103 @@
+{
+  "folder": "hVxf292k6In3p0z7",
+  "name": "Field of Study: Chef",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may use any Chef Recipe for which you qualify using your Cooking Kit.\n\n@UUID[Compendium.pokemon-fg-compendia.journals.JournalEntry.1kvfJueuwEyYK6Wd]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "ChefFeature",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.rg18oyitz8VbMNy5",
+            "predicate": {
+              "not": "Acquired Taste [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.zrzU2TDcQy2rZOdk",
+            "predicate": {
+              "not": "Culinary Appreciation [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.EIbwUrG4HwQTsSoc",
+            "predicate": {
+              "not": "Accentuated Taste [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.hHV86fKjZ30tO2G7",
+            "predicate": {
+              "not": "Specialty Diet [UDT]"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.ChefFeature}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "field-of-study-chef",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study"
+    ],
+    "frequency": "At-Will – Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Gen Edu or Intuition"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Chef) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "HQv7UCBtcYU9ttPj"
+}

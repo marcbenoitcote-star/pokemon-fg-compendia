@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Crushroom",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A sweet, fruity scent reminiscent of an overripe berry), (Releases soft pink spores that drift slowly and shimmer faintly, like lingering love dust), (Features a pastel-pink cap with a rounded heart-like shape and a soft white stem), (Fairy, Grass, and some Normal Pokémon are naturally drawn to its charming aroma, while Steel and Poison Pokémon show little to no interest), The user becomes Influated with the closest Combatant or When the user is hit with an Adjacent Attack, the Attacker becomes Influated.\n([Flora | Tier 1 | Mushroom])\n(Growth Condition: Low Lighting or Grassland Terrain [Preferred])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "crushroom",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 1"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "mVKcN8U4xI72M6E1"
+}

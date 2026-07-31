@@ -1,0 +1,79 @@
+{
+  "name": "Chakra Block",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/FightingIC_Icon.png",
+  "folder": "DiX8FelMb4Edwaca",
+  "system": {
+    "origin": "",
+    "effect": "If an Enemy within movement range were to gain Combat Stages, Chakra Block may be triggered. When triggered, the user may Shift, ending adjacent to the triggering Enemy. The user may then attack with Chakra Block. On a hit, instead of gaining the triggering CS, the Target loses Combat Stages equal to what they would have gained.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "chakra-block",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Full Action",
+      "Trigger",
+      "Interrupt"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene x2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Fighting",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "2",
+    "range": "Melee",
+    "contestType": "Tough - Sabotage",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "oN3zHNO9wUlTuZEV"
+}

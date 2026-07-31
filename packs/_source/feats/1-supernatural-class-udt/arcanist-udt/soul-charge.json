@@ -1,0 +1,125 @@
+{
+  "folder": "LmVnh0d1RaIXpudW",
+  "name": "Soul Charge [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use an Arcane Weapon Attack.\n\nEffect: You gain Soul Fragments depending on the original Frequency of the Triggering Attack. If the Attack was At-Will, you gain 2 Soul Fragments. If the Attack was EOT, you gain 1 Soul Fragment.\n\nBonus: You learn a Rank 1 Soul Manipulation.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Arcanist",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Arcanist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "SoulManipulation1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.YPFvF2NiF32CrpJ8",
+            "predicate": {
+              "not": "Directed Barrier"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.7IPiplGYh8IAfNg9",
+            "predicate": {
+              "not": "Lock of Fate"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.YVAonsZAOAQGLS2W",
+            "predicate": {
+              "not": "Power Overdrive"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.xgSafOt8yoChOmTR",
+            "predicate": {
+              "not": "Warp Energy"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.SoulManipulation1}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "soul-charge",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "At-Will - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Adept OccultEd"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Arcanist  [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "yJLGipLZjdlAnsIm"
+}

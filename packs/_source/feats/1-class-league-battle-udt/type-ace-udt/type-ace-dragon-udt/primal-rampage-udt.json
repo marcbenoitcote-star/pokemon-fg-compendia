@@ -1,0 +1,101 @@
+{
+  "name": "Primal Rampage [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Votre Pokémon de Type Dragon.\n\nEffet :\nLa cible devient Enraged.\n\nElle gagne un bonus aux dégâts de ses attaques de Type Dragon, ainsi qu’une Damage Reduction contre les attaques de Type Dragon, égaux au plus élevé de vos rangs en Type-Linked Skill.\n\nLa condition Enraged ne peut pas être soignée tant que Primal Rampage est lié.\n\nTant que Primal Rampage reste lié, la portée des attaques de mêlée de la cible devient Melee, All Adjacent Foes, et ses attaques à distance deviennent plutôt Ranged Blast 2.\n\nSi l’attaque est déjà une AoE, augmentez sa taille de 1.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "primal-rampage-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Bind 2 AP – Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Tyrant’s Roar",
+      "Type Linked Skill at\r\nExpert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Dragon) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "9wiLu9UjQK6hXPqv",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bdBI3aGtaWRXrvWM"
+}

@@ -1,0 +1,61 @@
+{
+  "folder": "ilz7gltHSaz3q1BJ",
+  "name": "Combat Technique Rank 2: Intense Focus",
+  "type": "feat",
+  "img": "icons/skills/melee/weapons-crossed-swords-purple.webp",
+  "system": {
+    "origin": "",
+    "effect": "Condition: Your Triggering Weapon Attack only targets One Combatant.\n\nEffect: The Attack cannot miss. Afterwards, the target is applied with a Focus Mark. For as long as they have it, they’re treated as Vulnerable to your Weapon Attacks and Critical Hits can trigger at 18+ against them, or increase Crit Range by +2 if the Weapon Attack already extends the Crit Range If you attack anyone else before they’d faint, the Focus Mark is removed.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "combat-technique-rank-2-intense-focus",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Trigger Feature (See \"Trained Technique\" or \" Ultimate Technique\")",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Weapon Master [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "RcxF64GwQQCYj9hQ"
+}

@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Glowcap",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/convex-green-brown.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A soft, slightly citrus scent, like fresh bark mixed with a faint electric tingle), (Releases pale yellow spores that twinkle gently, forming a luminous dust around the cap), (Features a rounded translucent electric-blue cap threaded with glowing veins, and a white stem emitting a steady soft light), (Electric and Fairy Pokémon are immediately drawn to its natural radiance, while Dark and Ground Pokémon avoid it, irritated by its persistent glow), The user gains the Glow Capability for the rest of the Scene as if they were a Small Source. This Item is also treated as having the Glow Capability. This Food Buff may be traded outside Combat.\n([Flora | Tier 2 | Mushroom])\n(Growth Condition: Cave Terrain or at least 2 Electric Types [Necessary])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "glowcap",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 2"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "hvjsDFxfxUPhxEZL"
+}

@@ -1,0 +1,76 @@
+{
+  "folder": "EhLgvBU57Ijb2y9o",
+  "name": "Lesser Glyphs : Glyph of Warding",
+  "type": "move",
+  "img": "systems/ptu/static/css/images/types2/UntypedIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cost: Up to 3 Unown\nTarget: An Ally or Yourself\n\nEffect: The Target gains X DR until the end of their next turn. X is equal to the higher of your Occult Edu or Intuition Rank multiplied by the number of Unown used as the cost. This Glyph may be used as an Interrupt with a target being hit by an attack as its trigger.\n\nEmpowered: The target instead takes no damage and is unaffected by the attack’s effects. If this effect is used, 2 Unown must be spent as a Cost.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "lesser-glyphs-glyph-of-warding",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Glyphs"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "See Glyph Transmutation Rank 1&2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Untyped",
+    "category": "",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "--",
+    "contestType": "",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "GJ3Y6bsgHWZaREAz"
+}

@@ -1,0 +1,363 @@
+{
+  "folder": "PzwGfPdEUatbOqAB",
+  "name": "Earthen Conduit Rank 2 [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Rank 2 Effect: Choose one of your Linked Terrains. You gain all Attacks listed under its Rank 1 List. Once you have 5 Geomancer Features you gain all Attacks listed under its Rank 2 List.\n\nRank 1 Attack option:\n- Grasslands or Forest: Magical Leaf, Grassy Terrain[Weather Playtest], Grass Whistle\n\n- Wetlands or Ocean: Water Pulse, Aqua Ring, Water Sport\n\n- Mountain or Cave: Crystal Rupture, Tar Shot, Stealth Rock\n\n- Tundra: Aurora Beam, Frozen Terrain, Haze\n\n- Desert: Dust Cloud, Quicksand, Sandy Terrain\n\n- Urban: Electric Terrain[Weather Playtest], Ion Deluge, Shock Wave\n\n- Space: Cosmic Power, Misty Terrain[Weather Playtest], Psychic Terrain[Weather Playtest]\n\n\nRank 2 Attack option:\n- Grasslands or Forest: Energy Ball, Floral Burst, Ingrain\n\n- Wetlands or Ocean: Aqua Infusion, Muddy Water, Whirlpool\n\n- Mountain or Cave: Crystalize, Gleaming Ore, Tar Blast\n\n- Tundra: Ice Beam, Aurora Veil, Cleasing Aurora\n\n- Desert: Shifting Soil, Shore Up, Sinkhole\n\n- Urban: Rising Voltage, Ion Capture, Magnic Flux\n\n- Space: Expanding Force, Misty Eruption, Moonlight",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Wayfarer [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:earthen-conduit-rank-2-udt:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtEarthenConduitTerrain",
+        "prompt": "Choose one of your Linked Terrains",
+        "rollOption": "udt:earthen-conduit:earthen-conduit-rank-2-udt",
+        "choices": [
+          {
+            "value": "grassland-forest",
+            "label": "Grassland or Forest",
+            "predicate": [
+              {
+                "or": [
+                  "capability:naturewalk-grassland",
+                  "capability:naturewalk-forest"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "wetlands-ocean",
+            "label": "Wetlands or Ocean",
+            "predicate": [
+              {
+                "or": [
+                  "capability:naturewalk-wetlands",
+                  "capability:naturewalk-ocean"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "mountain-cave",
+            "label": "Mountain or Cave",
+            "predicate": [
+              {
+                "or": [
+                  "capability:naturewalk-mountain",
+                  "capability:naturewalk-cave"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "tundra",
+            "label": "Tundra",
+            "predicate": [
+              {
+                "or": [
+                  "capability:naturewalk-tundra"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "desert",
+            "label": "Desert",
+            "predicate": [
+              {
+                "or": [
+                  "capability:naturewalk-desert"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "urban",
+            "label": "Urban",
+            "predicate": [
+              {
+                "or": [
+                  "capability:naturewalk-urban"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "space",
+            "label": "Space",
+            "predicate": [
+              {
+                "or": [
+                  "capability:naturewalk-space"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.qFkD5vP06XSTPXlE",
+        "flag": "udttier1grasslandforestMove1",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:grassland-forest"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.dXNYCLtPWarypUld",
+        "flag": "udttier1grasslandforestMove2",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:grassland-forest"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.UsV1dE6qhSVDd2oN",
+        "flag": "udttier1grasslandforestMove3",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:grassland-forest"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.9TnRLGZ6WIGqIeQ4",
+        "flag": "udttier1wetlandsoceanMove1",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:wetlands-ocean"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.ywYeIhxlrHb9gOP1",
+        "flag": "udttier1wetlandsoceanMove2",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:wetlands-ocean"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.aQC3OZK3LUV4UHj2",
+        "flag": "udttier1wetlandsoceanMove3",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:wetlands-ocean"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.Jte5xROWDm2VbYNQ",
+        "flag": "udttier1mountaincaveMove1",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:mountain-cave"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.Y2waMNTURZvKaaZA",
+        "flag": "udttier1mountaincaveMove2",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:mountain-cave"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.XklsarNBfkknbU8O",
+        "flag": "udttier1mountaincaveMove3",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:mountain-cave"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.UqFpnMAAoEOqvUDj",
+        "flag": "udttier1tundraMove1",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:tundra"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.HKWrwi68Bft3c5T9",
+        "flag": "udttier1tundraMove2",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:tundra"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.xOwF6QzLLB5POWAK",
+        "flag": "udttier1tundraMove3",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:tundra"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.I9CAK8ro204iWFOY",
+        "flag": "udttier1desertMove1",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:desert"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.3IHLXD1okjBzWByQ",
+        "flag": "udttier1desertMove2",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:desert"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.6a3bJdjL89IQ1spb",
+        "flag": "udttier1desertMove3",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:desert"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.j1LhD3Z6maB3Y9pi",
+        "flag": "udttier1urbanMove1",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:urban"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.wH58mC5l9DR8W3hF",
+        "flag": "udttier1urbanMove2",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:urban"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.i3pBrEvJz6tycWOT",
+        "flag": "udttier1urbanMove3",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:urban"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.wrMVLtxZcGmaJvNw",
+        "flag": "udttier1spaceMove1",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:space"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.N6Cj9FQBPkjc9wwt",
+        "flag": "udttier1spaceMove2",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:space"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.ptu.moves.Item.ZUrSRt9zs9UJZgJG",
+        "flag": "udttier1spaceMove3",
+        "predicate": [
+          "udt:earthen-conduit:earthen-conduit-rank-2-udt:space"
+        ],
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.802bda7659944017",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:earthen-conduit-rank-2-udt:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "earthen-conduit-rank-2-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Health or Special Attack",
+      "Rank"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Wayfarer",
+      "Expert Survival"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Wayfarer [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Ncjiamugv6i3uCni"
+}

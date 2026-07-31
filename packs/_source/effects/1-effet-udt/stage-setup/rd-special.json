@@ -1,0 +1,159 @@
+{
+  "folder": "hHHoTKxxHANafnXc",
+  "name": "RD Special",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "specialDamageReduction",
+        "prompt": "Choisir la Damage Reduction Spéciale",
+        "choices": [
+          {
+            "label": "Special Damage Reduction +1",
+            "value": 1
+          },
+          {
+            "label": "Special Damage Reduction +2",
+            "value": 2
+          },
+          {
+            "label": "Special Damage Reduction +3",
+            "value": 3
+          },
+          {
+            "label": "Special Damage Reduction +4",
+            "value": 4
+          },
+          {
+            "label": "Special Damage Reduction +5",
+            "value": 5
+          },
+          {
+            "label": "Special Damage Reduction +6",
+            "value": 6
+          },
+          {
+            "label": "Special Damage Reduction +7",
+            "value": 7
+          },
+          {
+            "label": "Special Damage Reduction +8",
+            "value": 8
+          },
+          {
+            "label": "Special Damage Reduction +9",
+            "value": 9
+          },
+          {
+            "label": "Special Damage Reduction +10",
+            "value": 10
+          },
+          {
+            "label": "Special Damage Reduction +11",
+            "value": 11
+          },
+          {
+            "label": "Special Damage Reduction +12",
+            "value": 12
+          },
+          {
+            "label": "Special Damage Reduction +13",
+            "value": 13
+          },
+          {
+            "label": "Special Damage Reduction +14",
+            "value": 14
+          },
+          {
+            "label": "Special Damage Reduction +15",
+            "value": 15
+          },
+          {
+            "label": "Special Damage Reduction +16",
+            "value": 16
+          },
+          {
+            "label": "Special Damage Reduction +17",
+            "value": 17
+          },
+          {
+            "label": "Special Damage Reduction +18",
+            "value": 18
+          },
+          {
+            "label": "Special Damage Reduction +19",
+            "value": 19
+          },
+          {
+            "label": "Special Damage Reduction +20",
+            "value": 20
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.damageReduction.special.mod",
+        "phase": "applyAEs",
+        "value": "floor(@item.flags.ptu.rulesSelections.specialDamageReduction)",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "rd-physical",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "fBHW2NbSJoLRCajo"
+}

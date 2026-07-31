@@ -1,0 +1,101 @@
+{
+  "name": "Iterative Evolution [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Votre Pokémon\n\nEffet : Tant que cette Feature est liée, si l’attaque de Type Bug de la cible devrait infliger des dégâts super efficaces, elle gagne +3 à son Accuracy Check. Si elle devrait infliger des dégâts neutres, elle gagne un bonus à son Damage Roll égal au double de votre rang en Type-Linked Skill.\n\nSi elle devrait être résistée, elle est résistée d’un palier de moins. Cet effet est calculé après l’application de tout autre effet qui modifierait l’efficacité avant l’Accuracy Roll, comme l’Ability Tinted Lens.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "iterative-evolution-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Orders",
+      "Stratagem"
+    ],
+    "frequency": "Bind 2 AP – Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Web Virtuoso",
+      "Type Linked Skill at\r\nAdept"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Bug) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "1bnPu8d38P2KFXUs",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "QA4DO0mZN8ddNtAw"
+}

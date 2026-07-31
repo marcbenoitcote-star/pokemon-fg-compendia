@@ -1,0 +1,167 @@
+{
+  "folder": "2AAwvt8PqFgQWpDt",
+  "name": "Trained Technique [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use a Weapon Attack\n\nEffect: You may apply one Rank 1 Combat Technique you know to the Triggering Attack.\n\nBonus: You learn two Rank 1 Combat Techniques.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "CombatTechnique1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.4MfP7vloMAVpMJSz",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Adaptive Measures"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.9uWB0gmXWJPzvDIH",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Brute Force"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.ngQj9hpT9sCl9OVX",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Fast Reaction"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Y21nVxqvAp0XhDcI",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Martial Concentration"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.CombatTechnique1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "CombatTechnique2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.4MfP7vloMAVpMJSz",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Adaptive Measures"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.9uWB0gmXWJPzvDIH",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Brute Force"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.ngQj9hpT9sCl9OVX",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Fast Reaction"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Y21nVxqvAp0XhDcI",
+            "predicate": {
+              "not": "Combat Technique Rank 1: Martial Concentration"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "reevaluateOnUpdate": true,
+        "uuid": "{item|flags.ptu.rulesSelections.CombatTechnique2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "trained-technique-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Attack or Special Attack or Speed",
+      "Weapon"
+    ],
+    "frequency": "At-Will - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Weapon Master [UDT]",
+      "Adept Combat"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Weapon Master [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "muCcVVBq43fI0GMI"
+}

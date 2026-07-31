@@ -1,0 +1,97 @@
+{
+  "folder": "UsQ1dU0hA0I08M6J",
+  "name": "Stand Behind Me [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: An Adjacent Ally\n\nEffect: While you are adjacent to the target, they cannot be targeted by 1 Target Ranged Attacks. If they were to be targeted, you are instead targeted, then you and the adjacent ally switch spaces. You may only have one ally affected by Stand Behind Me at a time.\n\nBonus: You gain Bodyguard Ability and Whenever the target of Stand Behind Me shifts, you may shift alongside them as a Shift Action Interrupt. This cannot cause you to shift more than your normal Movement.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "fortress",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.fortress}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.8O7o6xH3FIi4RXi9",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "stand-behind-me-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Defense or Special Defense"
+    ],
+    "frequency": "At-Will - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Shield Bearer",
+      "Expert Combat or Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Fortress [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "W7R6nOIstTdgg8qx"
+}

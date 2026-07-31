@@ -1,0 +1,58 @@
+{
+  "folder": "TYwmOXfby0cQGpiU",
+  "name": "Battle Bond: Symbiotic Partner",
+  "type": "ability",
+  "img": "/systems/ptu/static/css/images/icons/ability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Both the user and bestowing Empath must be within 5m of each other to use this Ability. As an Extended Action, the user or the bestowing Empath may channel a specific sense their Partner is sensing and experience it as if it were their own. While a Combatant is channeling a sense, if the Partner is using any of the following Capabilities, the Partner is treated as having this Capability as well: Aura Reader, Blindsense, Darkvision, Premonition, Soul Seer, True Sight, Tremorsense. Innate",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "battle-bond",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "tier": ""
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785301766102,
+    "modifiedTime": 1785301766102,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "AhavvG8bvwAYCrTu"
+}

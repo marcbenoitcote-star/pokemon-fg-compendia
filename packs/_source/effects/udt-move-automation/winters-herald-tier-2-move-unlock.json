@@ -1,0 +1,663 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Winter's Herald — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Frost Touched [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:winters-herald:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.I0Cy1NP2brM1jq1h",
+            "label": "Ice Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:ice-punch"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:ice-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ipZPqONhX7WsWJ5U",
+            "label": "Ice Beam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:ice-beam"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:ice-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RbtsTHwsvk20fHJD",
+            "label": "Snowstorm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:snowstorm"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:snowstorm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xOwF6QzLLB5POWAK",
+            "label": "Haze",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:haze"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:haze"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DkpT2ACVxH31hpo0",
+            "label": "Safeguard",
+            "predicate": [
+              "feat:path-of-the-aurora",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:safeguard"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:safeguard"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Dkph559rYigC08UK",
+            "label": "Cleansing Aurora",
+            "predicate": [
+              "feat:path-of-the-aurora",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:cleansing-aurora"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:cleansing-aurora"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FNlBo4O5VxSgZJTy",
+            "label": "Crystal Slash",
+            "predicate": [
+              "feat:path-of-the-frost-knight",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:crystal-slash"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:crystal-slash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IiLJ3J3xpWhhTqvw",
+            "label": "Icicle Crash",
+            "predicate": [
+              "feat:path-of-the-frost-knight",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:icicle-crash"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:icicle-crash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.GWFs4lbCwHY0XpA6",
+            "label": "Frost Blast",
+            "predicate": [
+              "feat:path-of-the-frozen-heart",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:frost-blast"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:frost-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.AZn05DqBo1RGVRLH",
+            "label": "Freeze-Dry",
+            "predicate": [
+              "feat:path-of-the-frozen-heart",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:freeze-dry"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:freeze-dry"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.UcNQuMWgO1s8OxcP",
+            "label": "Avalanche",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:avalanche"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:avalanche"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.OaCO337ux9X8zQ2s",
+            "label": "Blizzard",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:blizzard"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:blizzard"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.CBHIXKRi8bkOMfg8",
+            "label": "Hail",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:hail-wp"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:hail-wp"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.HKWrwi68Bft3c5T9",
+            "label": "Frozen Terrain",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:frozen-terrain"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:frozen-terrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.C70wtWRmVuXR7SGi",
+            "label": "Aurora Veil",
+            "predicate": [
+              "feat:path-of-the-aurora",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:aurora-veil"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:aurora-veil"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.DZLSZWXqi7dxpMQY",
+            "label": "Whiteout",
+            "predicate": [
+              "feat:path-of-the-aurora",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:whiteout"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:whiteout"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pRMFGgCQZDLJk9Yu",
+            "label": "Frozen Claw",
+            "predicate": [
+              "feat:path-of-the-frost-knight",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:frozen-claw"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:frozen-claw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.YG3hLFjHFF0WACZT",
+            "label": "Icicle Storm",
+            "predicate": [
+              "feat:path-of-the-frost-knight",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:icicle-storm"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:icicle-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eNX5pFoS6PYxoqwx",
+            "label": "Glaciate",
+            "predicate": [
+              "feat:path-of-the-frozen-heart",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:glaciate"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:glaciate"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.qumkEiY1TUauPM8Y",
+            "label": "Frost Typhoon",
+            "predicate": [
+              "feat:path-of-the-frozen-heart",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:frost-typhoon"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:frost-typhoon"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:winters-herald:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.I0Cy1NP2brM1jq1h",
+            "label": "Ice Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:ice-punch"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:ice-punch"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:ice-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ipZPqONhX7WsWJ5U",
+            "label": "Ice Beam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:ice-beam"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:ice-beam"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:ice-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RbtsTHwsvk20fHJD",
+            "label": "Snowstorm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:snowstorm"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:snowstorm"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:snowstorm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xOwF6QzLLB5POWAK",
+            "label": "Haze",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:haze"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:haze"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:haze"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DkpT2ACVxH31hpo0",
+            "label": "Safeguard",
+            "predicate": [
+              "feat:path-of-the-aurora",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:safeguard"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:safeguard"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:safeguard"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Dkph559rYigC08UK",
+            "label": "Cleansing Aurora",
+            "predicate": [
+              "feat:path-of-the-aurora",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:cleansing-aurora"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:cleansing-aurora"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:cleansing-aurora"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FNlBo4O5VxSgZJTy",
+            "label": "Crystal Slash",
+            "predicate": [
+              "feat:path-of-the-frost-knight",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:crystal-slash"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:crystal-slash"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:crystal-slash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IiLJ3J3xpWhhTqvw",
+            "label": "Icicle Crash",
+            "predicate": [
+              "feat:path-of-the-frost-knight",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:icicle-crash"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:icicle-crash"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:icicle-crash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.GWFs4lbCwHY0XpA6",
+            "label": "Frost Blast",
+            "predicate": [
+              "feat:path-of-the-frozen-heart",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:frost-blast"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:frost-blast"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:frost-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.AZn05DqBo1RGVRLH",
+            "label": "Freeze-Dry",
+            "predicate": [
+              "feat:path-of-the-frozen-heart",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:freeze-dry"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:freeze-dry"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:freeze-dry"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.UcNQuMWgO1s8OxcP",
+            "label": "Avalanche",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:avalanche"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:avalanche"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:avalanche"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.OaCO337ux9X8zQ2s",
+            "label": "Blizzard",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:blizzard"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:blizzard"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:blizzard"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.CBHIXKRi8bkOMfg8",
+            "label": "Hail",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:hail-wp"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:hail-wp"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:hail-wp"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.HKWrwi68Bft3c5T9",
+            "label": "Frozen Terrain",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:frozen-terrain"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:frozen-terrain"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:frozen-terrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.C70wtWRmVuXR7SGi",
+            "label": "Aurora Veil",
+            "predicate": [
+              "feat:path-of-the-aurora",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:aurora-veil"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:aurora-veil"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:aurora-veil"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.DZLSZWXqi7dxpMQY",
+            "label": "Whiteout",
+            "predicate": [
+              "feat:path-of-the-aurora",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:whiteout"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:whiteout"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:whiteout"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pRMFGgCQZDLJk9Yu",
+            "label": "Frozen Claw",
+            "predicate": [
+              "feat:path-of-the-frost-knight",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:frozen-claw"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:frozen-claw"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:frozen-claw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.YG3hLFjHFF0WACZT",
+            "label": "Icicle Storm",
+            "predicate": [
+              "feat:path-of-the-frost-knight",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:icicle-storm"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:icicle-storm"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:icicle-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.eNX5pFoS6PYxoqwx",
+            "label": "Glaciate",
+            "predicate": [
+              "feat:path-of-the-frozen-heart",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:glaciate"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:glaciate"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:glaciate"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.qumkEiY1TUauPM8Y",
+            "label": "Frost Typhoon",
+            "predicate": [
+              "feat:path-of-the-frozen-heart",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:frost-typhoon"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier1-2:frost-typhoon"
+              },
+              {
+                "not": "udt:move-choice:winters-herald:tier2-1:frost-typhoon"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "winters-herald-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "hEH26NTDcUNGjten"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "59e9ab5e96e663f2"
+}

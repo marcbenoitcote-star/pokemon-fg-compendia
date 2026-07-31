@@ -1,0 +1,71 @@
+{
+  "folder": "nDFPVL6YDEF7uYWk",
+  "name": "Alchemical Assailant [UDT]",
+  "type": "pokeedge",
+  "img": "/systems/ptu/static/css/images/icons/pokeedge_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: The user may hold and use Alchemist Items that don’t have the Restorative Keyword. If the user is Flanking the Target of an Alchemist Item they’re throwing, it cannot miss. \n\nAs a Swift Action when Adjacent to their Trainer, they may equip an Alchemist Item without the Restorative keyword from the trainer’s inventory to an Empty Held Item Slot.\n\nNote: This Poke Edge is not League Battle.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "-",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Tutor Point 2"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Skill Improvement:Technology Edu or Medecine Edu",
+      "Level 50"
+    ],
+    "cost": 0
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302911036,
+    "modifiedTime": 1785302911036,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "yCIGLDOzEtB6M0f5"
+}

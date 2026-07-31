@@ -1,0 +1,444 @@
+{
+  "folder": "FZuWhfqIcbZSSyeO",
+  "name": "(NH) Fossils",
+  "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/static/images/item_icons/helix%20fossil.webp",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/images/item_icons/jaw%20fossil.webp",
+      "_id": "Ffg0Ntu9rlMHKgLT",
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Jaw Fossil",
+      "documentUuid": "Compendium.ptu.items.4YDohaUo0HEM1FGy",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "Hfee45MpQoBlmjQK",
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Jaw Fossil Shard",
+      "documentUuid": "Compendium.ptu.items.4oZrbrAiaiE0MipO",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/images/item_icons/root%20fossil.webp",
+      "_id": "C7e6cOmN9OAe07e2",
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Root Fossil",
+      "documentUuid": "Compendium.ptu.items.9ILT3BonnTdiyACd",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "8AmSfb2jRSG1Zmkg",
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Skull Fossil Shard",
+      "documentUuid": "Compendium.ptu.items.APa6ZgPosQGqesTe",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "6HdV3P2kKlRqUI6A",
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Root Fossil Shard",
+      "documentUuid": "Compendium.ptu.items.FiSNov4STtuZvE9H",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "0M7LFjHzoNqWLr0z",
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Claw Fossil Shard",
+      "documentUuid": "Compendium.ptu.items.GbeXzseyHk7AkQxJ",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "uZV1SdEL8zJqU9zv",
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Sail Fossil Shard",
+      "documentUuid": "Compendium.ptu.items.HY8XvIHpfevi3qEf",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/images/item_icons/dome%20fossil.webp",
+      "_id": "enRJuVllBRmnaqY6",
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Dome Fossil",
+      "documentUuid": "Compendium.ptu.items.Pmexs0KmDS8RdxqM",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "ul3Q5zeJd3okALIe",
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Plume Fossil Shard",
+      "documentUuid": "Compendium.ptu.items.RFUxyPW4kI0uvgca",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/images/item_icons/claw%20fossil.webp",
+      "_id": "TPvGjIf4OZN5mTaC",
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Claw Fossil",
+      "documentUuid": "Compendium.ptu.items.RX11Jz5QiCoIUCXB",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "TNeUXgt2rrjLzfRk",
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Cover Fossil Shard",
+      "documentUuid": "Compendium.ptu.items.S2ELFp3cRp95iHPo",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/images/item_icons/armor%20fossil.webp",
+      "_id": "UBHrtDm8aVyXuzjn",
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Armor Fossil",
+      "documentUuid": "Compendium.ptu.items.SOAOuImnMNv6q1s8",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "9kH53lJdFCSKgX4d",
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Dome Fossil Shard",
+      "documentUuid": "Compendium.ptu.items.XE61zebZXRrDUfsM",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/images/item_icons/plume%20fossil.webp",
+      "_id": "kxWHXaxqUOrziMPc",
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Plume Fossil",
+      "documentUuid": "Compendium.ptu.items.XdSgKDOq6XTT5RMD",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/images/item_icons/sail%20fossil.webp",
+      "_id": "xVs9WnQQx2oZORO6",
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Sail Fossil",
+      "documentUuid": "Compendium.ptu.items.fOXPDzmqAcmjtMXf",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "PtylvCsKi5Nz4DeF",
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Helix Fossil Shard",
+      "documentUuid": "Compendium.ptu.items.fVYf1cUN2vtjv53U",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/images/item_icons/cover%20fossil.webp",
+      "_id": "MOaFDUmQAF555sFy",
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Cover Fossil",
+      "documentUuid": "Compendium.ptu.items.iByaD1bmmzvuccyR",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/images/item_icons/helix%20fossil.webp",
+      "_id": "SnKv25X3ocNDY4bS",
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Helix Fossil",
+      "documentUuid": "Compendium.ptu.items.udiOWpKw2hwD1WUF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/css/images/icons/item_icon.png",
+      "_id": "MC4nWBrvTj5ujj45",
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Armor Fossil Shard",
+      "documentUuid": "Compendium.ptu.items.uu15wkDvdfLQsuBj",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efadd6a11bc479c5dee8641/systems/ptu/images/item_icons/skull%20fossil.webp",
+      "_id": "Bk6Bm0zXryNE1Uld",
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Skull Fossil",
+      "documentUuid": "Compendium.ptu.items.zDuvYmpJTUN1VYnh",
+      "description": ""
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303520284,
+    "modifiedTime": 1785303526264,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d28",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "NFziMRCEh3yLRTEI"
+}

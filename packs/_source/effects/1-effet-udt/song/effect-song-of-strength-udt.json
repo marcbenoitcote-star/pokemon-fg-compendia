@@ -1,0 +1,100 @@
+{
+  "folder": "kvUp6FpTngmViEH2",
+  "name": "Effect: Song of Strength [UDT]",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: The Combatant will deal additional Damage equal to double your current Harmony + the higher of your Charm or Focus Rank.\n\nNote: This is not automatic for Flat Modifier; please change the bonus effect manually.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "harmonydamage",
+        "choices": [
+          {
+            "label": "Harmony 1",
+            "value": 1
+          },
+          {
+            "label": "Harmony 2",
+            "value": 2
+          },
+          {
+            "label": "Harmony 3",
+            "value": 3
+          },
+          {
+            "label": "Harmony 4",
+            "value": 4
+          },
+          {
+            "label": "Harmony 5",
+            "value": 5
+          },
+          {
+            "label": "Harmony 6",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "key": "FlatModifier",
+        "predicate": [],
+        "hideIfDisabled": false,
+        "selectors": "damage-roll",
+        "value": "5+0"
+      }
+    ],
+    "enabled": true,
+    "slug": "effect-song-of-strength-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-end"
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "LEDdTTV03mkYZoFt"
+}

@@ -1,0 +1,1314 @@
+{
+  "settings": {
+    "maximumDimension": 768,
+    "initialQuality": 85,
+    "minimumPsnr": 40,
+    "preserveOriginals": true,
+    "originalSpriteRoot": "G:\\Projet\\Pokemon PTU\\PTR - Pokemon FG Systeme\\static\\images\\sprites"
+  },
+  "sprites": 59,
+  "totalBefore": 29110996,
+  "totalAfter": 7803594,
+  "savedBytes": 21307402,
+  "reductionPercent": 73.19,
+  "results": [
+    {
+      "file": "1700.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1700.webp",
+      "original": {
+        "bytes": 186508,
+        "width": 1024,
+        "height": 640,
+        "sha256": "ff8bdca86e996c9ed3d6e431e6da7341ff5f2d7a8c08aa0ca9fb4f9b46a73db7"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 35666,
+        "width": 768,
+        "height": 480,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 40.93,
+        "alphaChangedPixels": 0,
+        "sha256": "c197223e8b57fc82c0c1fcd5e91bde3852ba961b580d0c4cdc62d51ed8b798cf"
+      },
+      "savedBytes": 150842
+    },
+    {
+      "file": "1701.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1701.webp",
+      "original": {
+        "bytes": 170630,
+        "width": 1024,
+        "height": 640,
+        "sha256": "e45bf9a4123be5b7719148b3bcb40cbe0e18576cc85b81963484c6112321cec8"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 32996,
+        "width": 768,
+        "height": 480,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 40.45,
+        "alphaChangedPixels": 0,
+        "sha256": "a3024ff3ba1a9884c450c96735d380a7e8f4e73517484e215f28a93fa3a05367"
+      },
+      "savedBytes": 137634
+    },
+    {
+      "file": "1702.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1702.webp",
+      "original": {
+        "bytes": 277886,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "1acb111dfa46c5ede946ddf420b773e721ef1b6e0c043af6eaf5c49abafa0776"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 54784,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 41.87,
+        "alphaChangedPixels": 0,
+        "sha256": "839ab62f052f376d3e147c4194889b797d4ebb6d600338e03eafc30db5873892"
+      },
+      "savedBytes": 223102
+    },
+    {
+      "file": "1703.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1703.webp",
+      "original": {
+        "bytes": 1302442,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "cb01cbc903b6ac12320f09a7a2a4f74fc5f7710d4fb4f1c51e0d74a27dfedf64"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 317416,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "95ae19a0c5816d20c0a80f042c0c5baf875a9e347bd38b10cd4d5993886e14d4"
+      },
+      "savedBytes": 985026
+    },
+    {
+      "file": "1704.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1704.webp",
+      "original": {
+        "bytes": 1403330,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "8f3da630d4cd4f65bc8b54c1ed54e5e74f97e1af596bd9409807fb85f7762c5f"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 403670,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "4658df7c8ca4fd04975c54156703ac6b5f13f65835d8acad538efee4dad6aac2"
+      },
+      "savedBytes": 999660
+    },
+    {
+      "file": "1705.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1705.webp",
+      "original": {
+        "bytes": 1435830,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "43f76345f2bd5ab0d915eeb248e7cb1a25527f3f97bf18df10cf1d242232cbc8"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 454980,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "734138b01ba8436527025fcd7addc1bbffca82479460e7e41786c4fbacf75a96"
+      },
+      "savedBytes": 980850
+    },
+    {
+      "file": "1706.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1706.webp",
+      "original": {
+        "bytes": 511522,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "8555b545c6031f83e52d5dce7d376a1b37c6d7666068c342de751afed3a560f4"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 303556,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "f33e36cca97141bba4a820e892b51bd07c5a67017ade26c9c409fa55a86757cc"
+      },
+      "savedBytes": 207966
+    },
+    {
+      "file": "1707.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1707.webp",
+      "original": {
+        "bytes": 357986,
+        "width": 1024,
+        "height": 848,
+        "sha256": "4df77b4dcd4d5526a0eee208ebb4e120e5af9614af3b3321718052a2413bd710"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 60086,
+        "width": 768,
+        "height": 636,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 40.76,
+        "alphaChangedPixels": 0,
+        "sha256": "d2d450dd27deafb076812a9ea380710a5a31720edea1b3806a525ac0ec901d8f"
+      },
+      "savedBytes": 297900
+    },
+    {
+      "file": "1709.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1709.webp",
+      "original": {
+        "bytes": 412096,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "3c7053abe24a0614380152e9aace6614bcf5f9db35516fb80c2e9be1234e710a"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 88546,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 42.21,
+        "alphaChangedPixels": 0,
+        "sha256": "7301690c5b6b87b9504d71a5e2e88ef771313bb9274b8ba0b9caa6a411541ca5"
+      },
+      "savedBytes": 323550
+    },
+    {
+      "file": "1710.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1710.webp",
+      "original": {
+        "bytes": 469668,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "70b9a8bac48657ec1a12ce766199077148eb904888930916f83495f424416a24"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 105724,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 41.68,
+        "alphaChangedPixels": 0,
+        "sha256": "f5f0a3bd59b88685fbdf1cd0b0a357a6caf02f2f6c330ed18f38571f2065c89b"
+      },
+      "savedBytes": 363944
+    },
+    {
+      "file": "1711.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1711.webp",
+      "original": {
+        "bytes": 351644,
+        "width": 835,
+        "height": 641,
+        "sha256": "e3b050440b3bbed3d8b7f2f3660295a5241ac6a17e8059d8dc584dcbbfc128d6"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 111712,
+        "width": 768,
+        "height": 590,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 41.79,
+        "alphaChangedPixels": 0,
+        "sha256": "5de50e727f0b88a54f0cda2eb67f783a99559f1fcf23f5c56c53036f3f4e0b9b"
+      },
+      "savedBytes": 239932
+    },
+    {
+      "file": "1712.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1712.webp",
+      "original": {
+        "bytes": 336416,
+        "width": 683,
+        "height": 1024,
+        "sha256": "cda91648104d2bcafcdddbfc64049eb68feb1b0942602969f6a51ee9a55093b6"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 50060,
+        "width": 512,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 41.96,
+        "alphaChangedPixels": 0,
+        "sha256": "10ed65d3e84ea21ffa83000ac27b06e10bf0aac1c4c18ddc3a9c803717ac3c90"
+      },
+      "savedBytes": 286356
+    },
+    {
+      "file": "1713.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1713.webp",
+      "original": {
+        "bytes": 324508,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "5209f672f1f01651d20940dd29f801d9d16e5c5cc551e3fc935e61fe26ff38af"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 69214,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 43.26,
+        "alphaChangedPixels": 0,
+        "sha256": "8fe967451200ce4c28b349dcebef56d89c0db7b76e8b119b0a14f6e6749cbe4a"
+      },
+      "savedBytes": 255294
+    },
+    {
+      "file": "1714.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1714.webp",
+      "original": {
+        "bytes": 1254622,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "0a0a8ecf865848ec211e185f965a883abf54305de39da37990113ca97f4b68a5"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 344242,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "ca7d1a4d43f3ad73e66c0acb918ba7e76c2f130dcb7ac62a4e6e66657a632672"
+      },
+      "savedBytes": 910380
+    },
+    {
+      "file": "1715.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1715.webp",
+      "original": {
+        "bytes": 1398514,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "2245f557e1db49dad02a5cfac2022b0a3e037a44446223adbef06314c6d0b487"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 367816,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "e76fe25e6ab454b646c5248d120bef2da66855099b71be1bac0f0852779aed38"
+      },
+      "savedBytes": 1030698
+    },
+    {
+      "file": "1716.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1716.webp",
+      "original": {
+        "bytes": 1434070,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "c54081353d9d285e74ccc7f5c67c6f4a592d431a6d69b2dda50e2c273387df61"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 380018,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "07568759c0751a93ae9d9e6bef586b3d507387b0fb3ae7dbf8d58be578c589bb"
+      },
+      "savedBytes": 1054052
+    },
+    {
+      "file": "1717.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1717.webp",
+      "original": {
+        "bytes": 1530496,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "1232efebd953ec4023745e132f120e781c0a86c609e92250e440719a5351d174"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 527956,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "3a3dd74df66ccfd17476b3962bddc863228c2949a2014319e2682b93a6a7499c"
+      },
+      "savedBytes": 1002540
+    },
+    {
+      "file": "1718.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1718.webp",
+      "original": {
+        "bytes": 295620,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "333932d73952d348b3a403698c14fb0b31e0623896da82ae2d84fc1f611b5807"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 28268,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 85,
+        "psnrDb": 40.42,
+        "alphaChangedPixels": 0,
+        "sha256": "0e99c72ae48b43efc5063c638cb262c562372b6a61f0392222ed601e3dcfe4da"
+      },
+      "savedBytes": 267352
+    },
+    {
+      "file": "1719.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1719.webp",
+      "original": {
+        "bytes": 239792,
+        "width": 683,
+        "height": 1024,
+        "sha256": "d6a95843beab41df1528a2320ace84240b2d3a584f30bbf09e66cd20ea009358"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 39250,
+        "width": 512,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 41.07,
+        "alphaChangedPixels": 0,
+        "sha256": "3c23da7373348e00157c62849b540f60ee8daf632cea0c17291cd2e361b900eb"
+      },
+      "savedBytes": 200542
+    },
+    {
+      "file": "1720.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1720.webp",
+      "original": {
+        "bytes": 1370912,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "33249ff3bbbd65e929398942b0f2f1f532aa6e764a0b82d1b89ec64c81bc5531"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 393286,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "11dd6ce71499375114a88ca0973672bed157e380a3da28e3cacca2615ecd9cd0"
+      },
+      "savedBytes": 977626
+    },
+    {
+      "file": "1721.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1721.webp",
+      "original": {
+        "bytes": 191736,
+        "width": 683,
+        "height": 1024,
+        "sha256": "7f24b40791f93b6b1fe2662b21b52f895eab5434ec17936eae5b8f4a5b761c6a"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 35936,
+        "width": 512,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 85,
+        "psnrDb": 40.24,
+        "alphaChangedPixels": 0,
+        "sha256": "ed023a0081d6e131df795f0196c42e18beaf190f8eaf3f48064cf0e810080dc2"
+      },
+      "savedBytes": 155800
+    },
+    {
+      "file": "1722.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1722.webp",
+      "original": {
+        "bytes": 1276588,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "fae806249bff7c71bf55a8bbf87ac06a01902a4aff5b702f1b77405644118f15"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 357592,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "147c1bcaf0753c617f27ff88d9b0f09871b23cde7ac5ca5c642f00f5c08a43d4"
+      },
+      "savedBytes": 918996
+    },
+    {
+      "file": "1723.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1723.webp",
+      "original": {
+        "bytes": 271822,
+        "width": 1024,
+        "height": 848,
+        "sha256": "bf116ac652fe25ba021f8fb43d5a7668ccda9c37ab936386a67cc188d5b380ec"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 46604,
+        "width": 768,
+        "height": 636,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 41.25,
+        "alphaChangedPixels": 0,
+        "sha256": "ccd8edf99691e36d90fda5662a255903388bc7d4fda904ea3a063dae03466ac1"
+      },
+      "savedBytes": 225218
+    },
+    {
+      "file": "1724.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1724.webp",
+      "original": {
+        "bytes": 236740,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "cc81ec124b8e4e6b5ba59d45324c375a389ff3f40bdc3e80fd849fa173564c55"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 37916,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 41.39,
+        "alphaChangedPixels": 0,
+        "sha256": "6df208408b3b8ebc779548c7b4e53267e6d4d1a47acdacfd0c7701182b05a785"
+      },
+      "savedBytes": 198824
+    },
+    {
+      "file": "1725.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1725.webp",
+      "original": {
+        "bytes": 253272,
+        "width": 683,
+        "height": 1024,
+        "sha256": "0e088464c4017169545ec3464b16251b50e9bb00cf79bfd7b0cd66e266e554c6"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 50738,
+        "width": 512,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 41.02,
+        "alphaChangedPixels": 0,
+        "sha256": "125d2fac16a1f7146d9a7b8e8387d47f8e9ed6925ec59e0b750deb09a7cfd6cc"
+      },
+      "savedBytes": 202534
+    },
+    {
+      "file": "1726.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1726.webp",
+      "original": {
+        "bytes": 270098,
+        "width": 1024,
+        "height": 796,
+        "sha256": "4a0b8c3a292f148971671e437a98d55346f3eda2ee0cd4cd23ae5e5e1093708b"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 50536,
+        "width": 768,
+        "height": 597,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 40.36,
+        "alphaChangedPixels": 0,
+        "sha256": "eb824236aea45ee3e876248d8b95708e7ef45f67bf62a25d20ce7a9fe22422b5"
+      },
+      "savedBytes": 219562
+    },
+    {
+      "file": "1727.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1727.webp",
+      "original": {
+        "bytes": 266916,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "cf44dc01515da8c23cb6b6187c9d4977b08291ed19a1d2ceebd83e5634134927"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 31876,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 85,
+        "psnrDb": 41.35,
+        "alphaChangedPixels": 0,
+        "sha256": "04bcd10eeec1b0cc9ee6d856a3bf9a0e55446106cef023e3e4ab2325c58b170e"
+      },
+      "savedBytes": 235040
+    },
+    {
+      "file": "1728.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1728.webp",
+      "original": {
+        "bytes": 292278,
+        "width": 1024,
+        "height": 904,
+        "sha256": "0ee051029a152bf6c0b8d3d8814ff84d3a3dc4ed752b7fbdee63acc05b41e94f"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 42080,
+        "width": 768,
+        "height": 678,
+        "encoding": "lossy",
+        "quality": 85,
+        "psnrDb": 40.32,
+        "alphaChangedPixels": 0,
+        "sha256": "46a93cee1dfdb09e5add3f5b95809fd0e7b01269842698a0ea296518d6eacb97"
+      },
+      "savedBytes": 250198
+    },
+    {
+      "file": "1729.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1729.webp",
+      "original": {
+        "bytes": 470592,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "556fc0dd59d41b88ddcfa99201aba0f502266d9f852831cdfa0884f0c6b24cda"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 69406,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 41.37,
+        "alphaChangedPixels": 0,
+        "sha256": "401b7031cf05d946c3009c1d207186a82d2e8c169b7c9d94bf6645550abddffd"
+      },
+      "savedBytes": 401186
+    },
+    {
+      "file": "1730.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1730.webp",
+      "original": {
+        "bytes": 274172,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "ba9a3e6389ba1cd9b27970e488648a8d3c3ccfe0525b15391b432b235dac21c2"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 62148,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 41.83,
+        "alphaChangedPixels": 0,
+        "sha256": "412b907507c8ffdd49899ee1160cdedbaaec6a26596d60a342fb96588ba72175"
+      },
+      "savedBytes": 212024
+    },
+    {
+      "file": "1731.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1731.webp",
+      "original": {
+        "bytes": 306862,
+        "width": 1024,
+        "height": 848,
+        "sha256": "a45d76e723bb07abf1c563beb703de35d059aa19847f278b7d8073189361ab97"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 53294,
+        "width": 768,
+        "height": 636,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 40.33,
+        "alphaChangedPixels": 0,
+        "sha256": "d040f6700acd289c0988d3186a12c42059fa9077d67f72f7e9c4dbd6aaee7f30"
+      },
+      "savedBytes": 253568
+    },
+    {
+      "file": "1732.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1732.webp",
+      "original": {
+        "bytes": 379876,
+        "width": 1024,
+        "height": 962,
+        "sha256": "bc6559dbb77495a6a016630335803e9d964bf2baf78232de6a43ffe1cc133c4f"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 70278,
+        "width": 768,
+        "height": 722,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 40.17,
+        "alphaChangedPixels": 0,
+        "sha256": "a283987996d0d66fa37796f92759d468131df78f4c66a6b4da5bff3fd1fed40e"
+      },
+      "savedBytes": 309598
+    },
+    {
+      "file": "1733.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1733.webp",
+      "original": {
+        "bytes": 311884,
+        "width": 1024,
+        "height": 848,
+        "sha256": "b1a0da0237f2e0bcb49eee4df7746fdd710b7fc3e26708e50b42ad7ce0aac27e"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 207566,
+        "width": 768,
+        "height": 636,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "31bf127375d1585a7990a7cc29b91d4d74ac341fce1fb48339475aec6e5245c7"
+      },
+      "savedBytes": 104318
+    },
+    {
+      "file": "1734.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1734.webp",
+      "original": {
+        "bytes": 424110,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "4d9f0dfc9213b817b9e50265283d871939b2b41da233198fdbdb19f0c41794f2"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 279354,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "e755c01ed5df0f5bbe359ed826cb345ad54d504d37129fe25d52beecbed9b541"
+      },
+      "savedBytes": 144756
+    },
+    {
+      "file": "1735.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1735.webp",
+      "original": {
+        "bytes": 202180,
+        "width": 772,
+        "height": 540,
+        "sha256": "2ac08328a5a6289e305d74042138379a0edcf51a21dc0a15ca6ed4363af0c422"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 83268,
+        "width": 768,
+        "height": 537,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 42.79,
+        "alphaChangedPixels": 0,
+        "sha256": "bd685064b4d835dbb53583e5dcc11d195535bec33ec3662eab78255222f3e062"
+      },
+      "savedBytes": 118912
+    },
+    {
+      "file": "1863.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1863.webp",
+      "original": {
+        "bytes": 145976,
+        "width": 894,
+        "height": 894,
+        "sha256": "3620c69ebcfeb1303b5d0d0d58b910f3643fd6dd3fdf5eed92c638a9a6518484"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 37186,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 85,
+        "psnrDb": 40.84,
+        "alphaChangedPixels": 0,
+        "sha256": "56f749553b268153fe91c0d0de2f6e4d7bf9dd93a6725ba93fc013d33a48e815"
+      },
+      "savedBytes": 108790
+    },
+    {
+      "file": "1864.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1864.webp",
+      "original": {
+        "bytes": 364044,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "593d6cb89ad3c80f74441e80c1b40e38a95fed228f46e0b1875ddc070869cb67"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 234510,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "517dc5ebc39d89371d71bf97d1c19fa266f474eb72b2ab7e4956e5fe994eb08e"
+      },
+      "savedBytes": 129534
+    },
+    {
+      "file": "1865.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1865.webp",
+      "original": {
+        "bytes": 293274,
+        "width": 894,
+        "height": 894,
+        "sha256": "62e908b3ba68bd7ed9aa54b32683c68baebaa47ac34ebac8c737fdc1ba530954"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 93428,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 40.82,
+        "alphaChangedPixels": 0,
+        "sha256": "3d2668be6906d0970e7eedc5ccee9b02f14fe9e3371e1eedf10740772c8db424"
+      },
+      "savedBytes": 199846
+    },
+    {
+      "file": "1866.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1866.webp",
+      "original": {
+        "bytes": 35084,
+        "width": 600,
+        "height": 580,
+        "sha256": "3bb6d4c056ed2f3417ea4b9d679b09d4253f535d7091931b70c9eb8f22e97809"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 34090,
+        "width": 600,
+        "height": 580,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 44.54,
+        "alphaChangedPixels": 0,
+        "sha256": "ca43a1e3eb8d9ea191e7a77c4f218902d378538afd2e3deccb1157603dab8a9a"
+      },
+      "savedBytes": 994
+    },
+    {
+      "file": "1867.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1867.webp",
+      "original": {
+        "bytes": 58048,
+        "width": 700,
+        "height": 1060,
+        "sha256": "a9dd5501182bea9ff21ce6f6cd3b5c976d73877c5e18e80c4d37ef18b4bd766c"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 42776,
+        "width": 507,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 41.3,
+        "alphaChangedPixels": 0,
+        "sha256": "07eef89436d51c5ba1cc0de54025d60285c815bfadd74b68a5f6112d57e92818"
+      },
+      "savedBytes": 15272
+    },
+    {
+      "file": "1868.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1868.webp",
+      "original": {
+        "bytes": 108570,
+        "width": 1200,
+        "height": 1620,
+        "sha256": "a00f2c30137ad8ddd7bc1fafedb852c849e66ad33a78014d86927920eb0872b8"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 48704,
+        "width": 569,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 40.65,
+        "alphaChangedPixels": 0,
+        "sha256": "22c17921a3a3329b1b4e5dca4266a596ce538710ff8dbd50f5cfc73dc343dd6b"
+      },
+      "savedBytes": 59866
+    },
+    {
+      "file": "1869.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1869.webp",
+      "original": {
+        "bytes": 345838,
+        "width": 947,
+        "height": 1075,
+        "sha256": "ceeab2a4114486e040e9220b40315ab6a540d6feade67df4d2f470f573785222"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 31428,
+        "width": 677,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 85,
+        "psnrDb": 40.31,
+        "alphaChangedPixels": 0,
+        "sha256": "65f66394e71c95b22d29430c6170d983caf64bc84bfb1c37a6090ed30202753b"
+      },
+      "savedBytes": 314410
+    },
+    {
+      "file": "1870.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1870.webp",
+      "original": {
+        "bytes": 514362,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "89fb3ce31154223bb98cc2820828af8f9f7537b19f8c16c6e45f8fffcfb6fd2a"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 113490,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 40.3,
+        "alphaChangedPixels": 0,
+        "sha256": "5731c2ae6986979167f749bea09e95fedcaa2043539007aa0af5c51d033b779a"
+      },
+      "savedBytes": 400872
+    },
+    {
+      "file": "1871.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1871.webp",
+      "original": {
+        "bytes": 545804,
+        "width": 1218,
+        "height": 1078,
+        "sha256": "d1054151d24f257f07992543e6638b3b7269a99168fb9198cf2f84e403cf3e82"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 69402,
+        "width": 768,
+        "height": 680,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 40.11,
+        "alphaChangedPixels": 0,
+        "sha256": "4eae9d92efa6c7c703ee806a64fcde92094dbb53f30ba787b78618a9b76b4b55"
+      },
+      "savedBytes": 476402
+    },
+    {
+      "file": "1872.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1872.webp",
+      "original": {
+        "bytes": 216740,
+        "width": 561,
+        "height": 719,
+        "sha256": "c1e7850686b5c92cf0c1d5d6128bf04672551ade28ac4c3046b4a8a5f36871d2"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 215892,
+        "width": 561,
+        "height": 719,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "738470680ced5580c970a70742624b136f4cd015f4c9659187b8bbef8d22ac5f"
+      },
+      "savedBytes": 848
+    },
+    {
+      "file": "1873.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1873.webp",
+      "original": {
+        "bytes": 403242,
+        "width": 836,
+        "height": 1080,
+        "sha256": "8b5711dfef494c022a77e2e74fd59247da205dcfc45a509eab2b497e272f07dc"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 45410,
+        "width": 594,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 40.47,
+        "alphaChangedPixels": 0,
+        "sha256": "1e1d2665894c9c9f46baf1f8c933134772d67922e379b593c9280b652dbc7d33"
+      },
+      "savedBytes": 357832
+    },
+    {
+      "file": "1874.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1874.webp",
+      "original": {
+        "bytes": 425202,
+        "width": 1013,
+        "height": 1076,
+        "sha256": "59ff74d71ea43d9bb8aa6fded4a55177863ff79df75e8be804b2a153e8c892a2"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 72234,
+        "width": 723,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 41.84,
+        "alphaChangedPixels": 0,
+        "sha256": "22e1dd9717946257c16555053f9d3c69a3a085497b04cfceabe6b63e031cbb77"
+      },
+      "savedBytes": 352968
+    },
+    {
+      "file": "1875.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1875.webp",
+      "original": {
+        "bytes": 325510,
+        "width": 917,
+        "height": 1079,
+        "sha256": "344f5d04d4348d692486211ee2beb1f31f46106deacc8ba4ea1b48821c561400"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 36204,
+        "width": 653,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 41.3,
+        "alphaChangedPixels": 0,
+        "sha256": "f7eeae56ced70bad48e68bc13f172c9022320913827c2e6ffbe88eb585295960"
+      },
+      "savedBytes": 289306
+    },
+    {
+      "file": "1876.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1876.webp",
+      "original": {
+        "bytes": 479482,
+        "width": 956,
+        "height": 1076,
+        "sha256": "cc2d470e0e2a42fcc557cf764d3c2e069cb3dc34f3cc8a2a41c371b6c2e13b94"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 74584,
+        "width": 682,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 41.85,
+        "alphaChangedPixels": 0,
+        "sha256": "86e47238c1a54d2e84838ee36d94744610c10dfb57f850f7177845fd558da31a"
+      },
+      "savedBytes": 404898
+    },
+    {
+      "file": "1877.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/1877.webp",
+      "original": {
+        "bytes": 405684,
+        "width": 718,
+        "height": 1077,
+        "sha256": "b6e3f8484824f6dec3c797b08fc014c6f53cd454a91fdc4f256ea46024f65167"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 78684,
+        "width": 512,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 42,
+        "alphaChangedPixels": 0,
+        "sha256": "ed21623ddb27193325707a2f8bf0a87ac36dd55a98b4854f4ed4e5a3b9179f8a"
+      },
+      "savedBytes": 327000
+    },
+    {
+      "file": "3996.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/3996.webp",
+      "original": {
+        "bytes": 1819570,
+        "width": 1024,
+        "height": 1536,
+        "sha256": "5ad2519f6ff286c5ac63165c931937c7de8bd7ab72fba330d4317d6f87904245"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 233596,
+        "width": 512,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "0c7f4380231b2377e6fce1ecf3c863995bea523c1684b47839b0eb410565b401"
+      },
+      "savedBytes": 1585974
+    },
+    {
+      "file": "3997.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/3997.webp",
+      "original": {
+        "bytes": 1270056,
+        "width": 1024,
+        "height": 1024,
+        "sha256": "9ef0ed7ccdc39797c76e693429ac3a4b0f3a2597da5ea91001db9d8e90ec7f34"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 323050,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "46ce7cff91df0f38496fdd5dd9a09f1c0c9a179a352c781f136ab073fca47a67"
+      },
+      "savedBytes": 947006
+    },
+    {
+      "file": "3998.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/3998.webp",
+      "original": {
+        "bytes": 96332,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "595130b6117c589eaf0c3b5c534e77f4ffbf38d9318df644b6019fe97ed8bf4c"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 57162,
+        "width": 768,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 90,
+        "psnrDb": 41.37,
+        "alphaChangedPixels": 0,
+        "sha256": "f738327f850fd2d89eed98b69bb3fb957c9277dee9f051c86acc5b5d9acba1d3"
+      },
+      "savedBytes": 39170
+    },
+    {
+      "file": "6000.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/6000.webp",
+      "original": {
+        "bytes": 72814,
+        "width": 548,
+        "height": 460,
+        "sha256": "c336ec819986c0242b8e84b05a037b9fffced1ceccc67d782dde5468b41be06a"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 71658,
+        "width": 548,
+        "height": 460,
+        "encoding": "lossless",
+        "quality": null,
+        "psnrDb": null,
+        "alphaChangedPixels": 0,
+        "sha256": "e0b705f77b4fb3e59f72ccfce8bb68d87b2f003642f564c97ad5630c15caf39a"
+      },
+      "savedBytes": 1156
+    },
+    {
+      "file": "6001.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/6001.webp",
+      "original": {
+        "bytes": 78916,
+        "width": 467,
+        "height": 500,
+        "sha256": "67ec073d477a6cfa5d2f1a701560e6ea82a71184441513012a72d190f1b75426"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 31668,
+        "width": 467,
+        "height": 500,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 40.38,
+        "alphaChangedPixels": 0,
+        "sha256": "b6d78b2d99d876ac1f93cac0e17732bc584f52e783d9df44380b9bb995015833"
+      },
+      "savedBytes": 47248
+    },
+    {
+      "file": "6002.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/6002.webp",
+      "original": {
+        "bytes": 73322,
+        "width": 455,
+        "height": 500,
+        "sha256": "90cb173bbf0e30438396029cb8528dd96daff8b780bdf22a315b7c1346d64be9"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 27304,
+        "width": 455,
+        "height": 500,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 41.95,
+        "alphaChangedPixels": 0,
+        "sha256": "058c4593601769063ef6c5421fa755aa548946819c1a144ff9df21366aa05020"
+      },
+      "savedBytes": 46018
+    },
+    {
+      "file": "6004.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/6004.webp",
+      "original": {
+        "bytes": 277030,
+        "width": 904,
+        "height": 1024,
+        "sha256": "eeab81b4d3f594408d12f2dcddba17a00596556038a34929ff260bdce0b983ba"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 66044,
+        "width": 678,
+        "height": 768,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 40.85,
+        "alphaChangedPixels": 0,
+        "sha256": "f99be95c57da13ae4a60911b56361b2d2a83cbfd7fa0b9b1117266ad672f8a15"
+      },
+      "savedBytes": 210986
+    },
+    {
+      "file": "6005.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/6005.webp",
+      "original": {
+        "bytes": 131782,
+        "width": 525,
+        "height": 444,
+        "sha256": "85661cf175b62dbb059e283e3e1e3a7f5ca7371dff6d165db90a46178453dcf8"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 59888,
+        "width": 525,
+        "height": 444,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 41.13,
+        "alphaChangedPixels": 0,
+        "sha256": "5cd3c5d37a410e987806abf5b3af9fd44e1cc936e4496bc85b90d9c5e1b5f286"
+      },
+      "savedBytes": 71894
+    },
+    {
+      "file": "6006.webp",
+      "source": "PTR - Pokemon FG Systeme/static/images/sprites/6006.webp",
+      "original": {
+        "bytes": 130696,
+        "width": 432,
+        "height": 485,
+        "sha256": "8043d06352410691f5df3199758b2c98086b06fe8d7a690874ad2c577bfd49d4"
+      },
+      "optimized": {
+        "applied": true,
+        "bytes": 57364,
+        "width": 432,
+        "height": 485,
+        "encoding": "lossy",
+        "quality": 95,
+        "psnrDb": 42.19,
+        "alphaChangedPixels": 0,
+        "sha256": "b1b578e645724dbc4a60f250d16f4acf88bd601637edc726daad88a4353f4ec8"
+      },
+      "savedBytes": 73332
+    }
+  ]
+}

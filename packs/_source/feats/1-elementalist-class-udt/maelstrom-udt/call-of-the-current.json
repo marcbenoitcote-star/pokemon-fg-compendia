@@ -1,0 +1,292 @@
+{
+  "folder": "K2d7anW5kkaNqPSS",
+  "name": "Call of the Current",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 [Maelstorm] Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. \nIf an Attack has a Prerequisite you must have taken that Path to learn that Attack.\n\nTier 1 Moves:\nAqua Tail\nSurf\nRain Dance(Weather Playtest)\nAqua Ring\nBrine(Depths)\nLiquidation(Depths, Waves)\nAqua Infusion(Tides)\nHydro Cleanse(Tides)\nScald(Vapor)\nSteam Blast(Vapor)\nWave Crash(Waves)\n\nTier 2 Moves :\nCrabhammer\nHydro Pump\nTorrential Typhoon\nSoak\nHydro Cannon(Depths)\nRiptide(Depths, Waves)\nSparkling Aria(Tides)\nTidal Surges(Tides)\nGeyser Surge(Vapor)\nWater Spout(Vapor)\nTorpedo Smash(Waves)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Maelstrom [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:call-of-the-current:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:call-of-the-current:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.O8DwOJXqhrynxm8B",
+            "label": "Aqua Tail"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.pRxBTVSGS7ScdK5s",
+            "label": "Surf"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.TQrk7QpDTMSD7Ycz",
+            "label": "Rain Dance"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ywYeIhxlrHb9gOP1",
+            "label": "Aqua Ring"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5ORKWU9EYYyzJOaH",
+            "label": "Brine",
+            "predicate": [
+              "feat:path-of-the-depths"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.iRpfWZ1PSCAeyUEX",
+            "label": "Liquidation",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-depths",
+                  "feat:path-of-the-waves"
+                ]
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.uynF69VcwXlz6pKN",
+            "label": "Aqua Infusion",
+            "predicate": [
+              "feat:path-of-the-tides"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r0p0BWOvtgMZRQSl",
+            "label": "Hydro Cleanse",
+            "predicate": [
+              "feat:path-of-the-tides"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Nu3QmPfiZVzOccNU",
+            "label": "Scald",
+            "predicate": [
+              "feat:path-of-the-vapor"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.W5zjZAT5KjkootFP",
+            "label": "Steam Blast",
+            "predicate": [
+              "feat:path-of-the-vapor"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XNmCCgclMJf0MP6C",
+            "label": "Wave Crash",
+            "predicate": [
+              "feat:path-of-the-waves"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:call-of-the-current:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.O8DwOJXqhrynxm8B",
+            "label": "Aqua Tail",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:aqua-tail"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.pRxBTVSGS7ScdK5s",
+            "label": "Surf",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:surf"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.TQrk7QpDTMSD7Ycz",
+            "label": "Rain Dance",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:rain-dance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ywYeIhxlrHb9gOP1",
+            "label": "Aqua Ring",
+            "predicate": [
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:aqua-ring"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5ORKWU9EYYyzJOaH",
+            "label": "Brine",
+            "predicate": [
+              "feat:path-of-the-depths",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:brine"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.iRpfWZ1PSCAeyUEX",
+            "label": "Liquidation",
+            "predicate": [
+              {
+                "or": [
+                  "feat:path-of-the-depths",
+                  "feat:path-of-the-waves"
+                ]
+              },
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:liquidation"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.uynF69VcwXlz6pKN",
+            "label": "Aqua Infusion",
+            "predicate": [
+              "feat:path-of-the-tides",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:aqua-infusion"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r0p0BWOvtgMZRQSl",
+            "label": "Hydro Cleanse",
+            "predicate": [
+              "feat:path-of-the-tides",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:hydro-cleanse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Nu3QmPfiZVzOccNU",
+            "label": "Scald",
+            "predicate": [
+              "feat:path-of-the-vapor",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:scald"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.W5zjZAT5KjkootFP",
+            "label": "Steam Blast",
+            "predicate": [
+              "feat:path-of-the-vapor",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:steam-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.XNmCCgclMJf0MP6C",
+            "label": "Wave Crash",
+            "predicate": [
+              "feat:path-of-the-waves",
+              {
+                "not": "udt:move-choice:call-of-the-current:tier1-1:wave-crash"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.d1361edf32acf24a",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:call-of-the-current:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "call-of-the-current",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path Skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Maelstrom [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2mhEGHGvaI8hxDsM"
+}

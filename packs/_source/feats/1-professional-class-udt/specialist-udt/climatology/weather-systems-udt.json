@@ -1,0 +1,96 @@
+{
+  "name": "Weather Systems [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Target: Your Pokemon with at least 2 Tutor Point\nEffect: Your Pokemon loses 2 Tutor Points, and learns your one Tier 2 Weather-related Ability, corresponding to one of its Types. A Pokémon may learn only one such Weather Ability through this Feature, If the Pokémon already has a Weather-related Ability in its natural Ability List, it may learn one additional Weather Ability through this Feature (maximum of two total).",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "weather-systems-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Climatology"
+    ],
+    "frequency": "At-Will - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Climate Change",
+      "Expert Survival or General Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Climatology) [UDT]",
+    "name": "Weather Systems",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Climatology, Expert Survival",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "UkBFZJI1pe85AZ6V",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "rHbvG5vNiH1MsPEj"
+}

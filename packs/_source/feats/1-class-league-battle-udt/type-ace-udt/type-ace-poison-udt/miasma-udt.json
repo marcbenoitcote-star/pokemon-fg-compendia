@@ -1,0 +1,99 @@
+{
+  "name": "Miasma [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Votre Pokémon utilise une attaque de Type Poison.\n\nEffet :\nDes Gas Hazards sont créés dans les cases à portée de cette attaque. Si l’attaque déclenchante n’avait qu’une seule cible, vous pouvez à la place créer des Gas Hazards dans une Ranged Blast 3 centrée sur cette cible. \n\nSi l’attaque déclenchante a raté, cette Feature ne nécessite pas qu’un usage de sa fréquence soit dépensé. Les ennemis qui déclenchent cet Hazard deviennent Poisoned.\n\nMechanic — Gas Hazards\nTout ennemi qui termine son tour sur un Gas Hazard ou qui le traverse perd 1 Tick de PV et subit d’éventuels effets supplémentaires dérivés de la source.\n\nCet effet est ignoré par les combattants ayant la Capability Breathless.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "miasma-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch"
+    ],
+    "frequency": "Scene x2 – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Potent Venom",
+      "Type Linked Skill at\r\nExpert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Poison) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "nfsGTeOof5mARBLh",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2srPYZ4bxYozyIob"
+}

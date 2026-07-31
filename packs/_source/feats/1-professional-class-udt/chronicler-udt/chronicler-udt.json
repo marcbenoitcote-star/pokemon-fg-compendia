@@ -1,0 +1,104 @@
+{
+  "folder": "L6SAhjtijlkU3xPU",
+  "name": "Chronicler [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: A Pokemon, Trainer, Attack that you’ve seen in this Scene or the current Location\n\nEffect: Roll an Intuition or Perception Check with a Difficulty Check dependent on the Target. If you pass the DC, the target becomes Studied. If you fail the DC, the next time you use this Feature against that Target, the DC is lowered by 5. A Target may only be chosen by this Feature once per Scene. If a Target is willing to be studied, you may target it multiple times until the DC is passed.\n\n» Pokemon Target DC 15\n» Trainer Target: DC 20\n» Move Target: DC 15\n» Location Target: DC 30\n\nMechanic – Studied As a Chronicler you are inclined to study aspects of the world around you to get a better understanding of life and possibly even use the information to gain an upper hand in battle. Whenever you successfully study a target, they are either imprinted into your memory or recorded in an archive of sorts. Whenever you interact with a Studied Target, you gain the following bonuses:\n\n» Studied Pokemon You and your Pokemon gain +2 Accuracy against Studied Pokemon\n\n» Studied Trainer: Studied allied Trainers gain +1 Accuracy and +2 to Skill Checks in an  Encounter with you.\n\n» Studied Move: You and your Pokemon gain +3 Evasion against Studied Attacks.\n\n» Studied Location: You may choose to ignore Unique Area Effects of Studied Locations if it’s a negative effect applied to you or your Pokemon. This cannot apply to Areas Underwater, in Ultra Space or Glitch Areas.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Chronicler",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Chronicler}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "chronicler-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "[Class Stat Tag is +HP or Speed]"
+    ],
+    "frequency": "Scene x3 - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Intuition",
+      "Novice Perception"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Chronicler [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "IvaHshX0AeUXDyPr"
+}

@@ -1,0 +1,171 @@
+{
+  "folder": "bsj5k8Qm4x2GmjQP",
+  "name": "Aura Mastery [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Choose two of Aura Burst, Aura Sphere, Focus Blast or Heal Pulse. You learn the chosen Attacks.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "auraguardian",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.auraguardian}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovepermanentChoice1",
+        "prompt": "Feature Move choice 1",
+        "rollOption": "udt:move-choice:aura-mastery-udt:permanent-1",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.28JQUv9bNDlhTGzL",
+            "label": "Aura Burst"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gYkmoTL90zOWT5lv",
+            "label": "Aura Sphere"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.HU7NSy5rYDet6DbI",
+            "label": "Focus Blast"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.nqcLxXATvTYyFTCs",
+            "label": "Heal Pulse"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovepermanentChoice1}",
+        "flag": "udtMovepermanentChoice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovepermanentChoice2",
+        "prompt": "Feature Move choice 2",
+        "rollOption": "udt:move-choice:aura-mastery-udt:permanent-2",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.28JQUv9bNDlhTGzL",
+            "label": "Aura Burst",
+            "predicate": [
+              {
+                "not": "udt:move-choice:aura-mastery-udt:permanent-1:aura-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gYkmoTL90zOWT5lv",
+            "label": "Aura Sphere",
+            "predicate": [
+              {
+                "not": "udt:move-choice:aura-mastery-udt:permanent-1:aura-sphere"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.HU7NSy5rYDet6DbI",
+            "label": "Focus Blast",
+            "predicate": [
+              {
+                "not": "udt:move-choice:aura-mastery-udt:permanent-1:focus-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.nqcLxXATvTYyFTCs",
+            "label": "Heal Pulse",
+            "predicate": [
+              {
+                "not": "udt:move-choice:aura-mastery-udt:permanent-1:heal-pulse"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovepermanentChoice2}",
+        "flag": "udtMovepermanentChoice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "aura-mastery-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Aura Guardian",
+      "Expert Focus or\r\nIntuition"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Aura Guardian [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "v1oY7LRa4WL2gxww"
+}

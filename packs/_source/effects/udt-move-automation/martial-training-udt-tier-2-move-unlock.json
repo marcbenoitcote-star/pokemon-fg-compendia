@@ -1,0 +1,423 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Martial Training [UDT] — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Martial Artist [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:martial-training-udt:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.MVQIN27r61bxzB7J",
+            "label": "Arm Thrust",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:arm-thrust"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:arm-thrust"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QD9iT4AII5PpKxab",
+            "label": "Brick Break",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:brick-break"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:brick-break"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fm4wwdVZiUeL6yFQ",
+            "label": "Counter",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:counter"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:counter"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zGKvNAhdvuPO5Bxo",
+            "label": "Circle Throw",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:circle-throw"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:circle-throw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.X5S085dhT6JG9Top",
+            "label": "Jump Kick",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:jump-kick"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:jump-kick"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PdslVg2qIvDMDHiA",
+            "label": "Low Sweep",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:low-sweep"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:low-sweep"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.7CkvaKCsI8Oyb3LO",
+            "label": "Close Combat",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:close-combat"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:close-combat"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FUT3S0b75wJUZQrh",
+            "label": "Cross Chop",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:cross-chop"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:cross-chop"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3UQ4JHBBipOJg72d",
+            "label": "High Jump Kick",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:high-jump-kick"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:high-jump-kick"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.hxl2mc7IwXPK406t",
+            "label": "Sky Uppercut",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:sky-uppercut"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:sky-uppercut"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5ArMjuhjw1Qb16M4",
+            "label": "Storm Throw",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:storm-throw"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:storm-throw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.87puwvWzfGqdOQVN",
+            "label": "Triple Kick",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:triple-kick"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:triple-kick"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:martial-training-udt:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.MVQIN27r61bxzB7J",
+            "label": "Arm Thrust",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:arm-thrust"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:arm-thrust"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:arm-thrust"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.QD9iT4AII5PpKxab",
+            "label": "Brick Break",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:brick-break"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:brick-break"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:brick-break"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.fm4wwdVZiUeL6yFQ",
+            "label": "Counter",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:counter"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:counter"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:counter"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zGKvNAhdvuPO5Bxo",
+            "label": "Circle Throw",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:circle-throw"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:circle-throw"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:circle-throw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.X5S085dhT6JG9Top",
+            "label": "Jump Kick",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:jump-kick"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:jump-kick"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:jump-kick"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PdslVg2qIvDMDHiA",
+            "label": "Low Sweep",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:low-sweep"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:low-sweep"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:low-sweep"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.7CkvaKCsI8Oyb3LO",
+            "label": "Close Combat",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:close-combat"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:close-combat"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:close-combat"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FUT3S0b75wJUZQrh",
+            "label": "Cross Chop",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:cross-chop"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:cross-chop"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:cross-chop"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3UQ4JHBBipOJg72d",
+            "label": "High Jump Kick",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:high-jump-kick"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:high-jump-kick"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:high-jump-kick"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.hxl2mc7IwXPK406t",
+            "label": "Sky Uppercut",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:sky-uppercut"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:sky-uppercut"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:sky-uppercut"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5ArMjuhjw1Qb16M4",
+            "label": "Storm Throw",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:storm-throw"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:storm-throw"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:storm-throw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.87puwvWzfGqdOQVN",
+            "label": "Triple Kick",
+            "predicate": [
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-1:triple-kick"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier1-2:triple-kick"
+              },
+              {
+                "not": "udt:move-choice:martial-training-udt:tier2-1:triple-kick"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "martial-training-udt-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "5pcGNsorkBDMyxNx"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "c855879d7f0273d9"
+}

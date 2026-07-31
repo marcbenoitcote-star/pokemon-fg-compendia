@@ -1,0 +1,89 @@
+{
+  "folder": "WPiBGPx1f7DjRBNb",
+  "name": "Gale Whirlwinds",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use a Flying Type Attack or the Round ends with Wind Weather on the Field\n\nEffect: Create a 3x3 zone of one of the following Hazards. Each of the following Hazards are treated as Slow Terrain. If the Trigger was a Flying Type Attack, it must either be centered on one Target of the Attack or within 3m of you if there was no Target. This Feature can only be Triggered once per Round.\n\n» Gale Hazard: Ranged Attacks that Target any Combatant in a Gale Hazard or derive from a Combatant in a Gale Hazard suffer a -3 Penalty to Accuracy.\n\n» Vortex Hazard: If an Enemy ends their Turn on a Vortex Hazard, they become Vortexed and cannot cure it while in a Hazard created by this Feature.\n\n» Whirlwind Hazard: If a Combatant ends their Turn in a Whirlwind Hazard, you may use a Trip Maneuver on them or Slide them up to 3m as a Free Action.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "gale-whirlwinds",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP - Free Action, Reaction",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Tempest",
+      "Expert\r\nAcrobatics or Survival"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Wind Runnder [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "AOMzrTAVgFltJIJz"
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Stay With Us! [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You apply a Restorative to a Fainted or Dead Ally\n\nEffect: If their HP goes above 0, they are no longer Fainted, and they may immediately take their turn this round if they lost it due to being Fainted. If the Ally is Dead, make a DC 30 Medicine Check. The Ally must have been deceased within one minute (10 Full Rounds) before applying this Feature. On a Success, they are revived, set to 7 Injuries and gain HP from the restorative as normal.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "stay-with-us-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Daily x2 – Full Action, Reaction or 2 AP to Exceed additional use  ",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Master Medicine Education",
+      "Front Line Healer [UD]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Medic [UDT]",
+    "name": "Stay With Us!",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Front Line Healer, Master Medicine Education",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "QWccz9bxpgp14g9m",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "yiUYGbm6cL4Ooeth"
+}

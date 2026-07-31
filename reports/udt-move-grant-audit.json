@@ -1,0 +1,541 @@
+{
+  "module": "pokemon-fg-compendia",
+  "officialSystemVersion": "4.4.3.37",
+  "applyRequested": true,
+  "udtFeatDocuments": 1081,
+  "moveDocuments": {
+    "module": 439,
+    "official": 1198
+  },
+  "tieredMasteries": 28,
+  "gatedFeatures": 31,
+  "automationEffects": 31,
+  "permanentMoveFeatures": [
+    {
+      "name": "Aura Mastery [UDT]",
+      "mode": "choice",
+      "moves": [
+        "Aura Burst",
+        "Aura Sphere",
+        "Focus Blast",
+        "Heal Pulse"
+      ],
+      "purpose": "Choose and learn two Aura Attacks.",
+      "source": "packs/_source/feats/1-supernatural-class-udt/aura-guardian-udt/aura-mastery-udt.json"
+    },
+    {
+      "name": "Provocateur [UDT]",
+      "mode": "choice",
+      "moves": [
+        "Captivate",
+        "Play Nice",
+        "Sweet Kiss",
+        "Tearful Look"
+      ],
+      "purpose": "Choose and learn two Provocateur Attacks.",
+      "source": "packs/_source/feats/1-fighter-class-udt/provocateur-udt/provocateur-udt.json"
+    },
+    {
+      "name": "Mental Block",
+      "mode": "fixed",
+      "moves": [
+        "Disable"
+      ],
+      "purpose": "Learn Disable; the immunity portion remains separate.",
+      "source": "packs/_source/feats/1-elementalist-class-udt/psionic-udt/mental-block.json"
+    },
+    {
+      "name": "Spider’s Nest",
+      "mode": "fixed",
+      "moves": [
+        "Sticky Web"
+      ],
+      "purpose": "Learn Sticky Web; the Wallclimber capability remains separate.",
+      "source": "packs/_source/feats/1-elementalist-class-udt/swarmlord-udt/spiders-nest.json"
+    },
+    {
+      "name": "Atmosphere Control [UDT]",
+      "mode": "fixed",
+      "moves": [
+        "Weather Ball"
+      ],
+      "purpose": "Apply the Trainer bonus that grants Weather Ball.",
+      "source": "packs/_source/feats/1-supernatural-class-udt/tempest-udt/atmosphere-control-udt.json"
+    },
+    {
+      "name": "Creative Liberties [UDT]",
+      "mode": "fixed",
+      "moves": [
+        "Sketch"
+      ],
+      "purpose": "Grant Sketch to the Trainer; granting it to individual Pokemon remains manual.",
+      "source": "packs/_source/feats/1-professional-class-udt/artist-udt/creative-liberties-udt.json"
+    }
+  ],
+  "manualMoveFeatures": [
+    {
+      "name": "Prey to the Shadows",
+      "reason": "Marked Prey is named, but no Move definition exists."
+    },
+    {
+      "name": "Tempest [UDT]",
+      "reason": "The text does not identify the Boosting and Damaging Field Move names for each Type."
+    },
+    {
+      "name": "Forbidden Studies [UDT]",
+      "reason": "The additional Move is not identified by name or list."
+    },
+    {
+      "name": "Creative Liberties [UDT]",
+      "reason": "Sketch is automated for the Trainer; each Pokemon target still requires a deliberate target workflow."
+    },
+    {
+      "name": "Atmosphere Control [UDT]",
+      "reason": "Weather Ball is automated for the Trainer; the tutored Pokemon Move remains target-specific."
+    },
+    {
+      "name": "Choreography [UDT]",
+      "reason": "The selected Pokemon learns a Move known by the Trainer."
+    },
+    {
+      "name": "Climate Change [UDT]",
+      "reason": "The selected Pokemon spends Tutor Points and must pass its learn-list condition."
+    },
+    {
+      "name": "Ancient Heritage [UDT]",
+      "reason": "The selected Fossil Pokemon spends Tutor Points and learns the chosen Move."
+    },
+    {
+      "name": "Sacred Arts: Sealing Arts",
+      "reason": "The copied Attack is temporary and removed at the end of the Scene."
+    },
+    {
+      "name": "Like We Practiced [UDT]",
+      "reason": "The Studied Attack is used temporarily rather than learned permanently."
+    },
+    {
+      "name": "Overclocked Arsenal [UDT]",
+      "reason": "Deception is used immediately and is not added permanently."
+    },
+    {
+      "name": "Art of Witchcraft",
+      "reason": "The Puppet may use eligible Attacks without learning them on the Trainer."
+    },
+    {
+      "name": "Sifu's Way [UDT]",
+      "reason": "Force Palm replaces one attack without joining the Move List."
+    },
+    {
+      "name": "Arctic Zeal [UDT]",
+      "reason": "Mist is used as part of a temporary reaction."
+    },
+    {
+      "name": "Move Sync (Bug) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Dark) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Dragon) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Electric) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Fairy) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Fighting) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Fire) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Flying) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Ghost) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Grass) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Ground) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Ice) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Normal) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Poison) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Psychic) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Rock) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Steel) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    },
+    {
+      "name": "Move Sync (Water) [UDT]",
+      "reason": "The Move is copied from the current target for one use and must not become a permanent GrantItem."
+    }
+  ],
+  "supportFeatures": [
+    {
+      "name": "Wayfarer [UDT]",
+      "purpose": "Publishes Linked Terrain roll options and prevents duplicate terrain choices.",
+      "source": "packs/_source/feats/1-supernatural-class-udt/wayfarer-udt/wayfarer-udt.json"
+    },
+    {
+      "name": "Swordman [UDT]",
+      "purpose": "Publishes the Swordman path roll option used by Move choices.",
+      "source": "packs/_source/feats/1-fighter-class-udt/swordman-udt/swordman-udt.json"
+    }
+  ],
+  "features": [
+    {
+      "name": "Spectre Strikes",
+      "className": "Apparition [UDT]",
+      "tier1Choices": 10,
+      "tier2Choices": 10,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "7d3b38272431910c",
+      "source": "packs/_source/feats/1-elementalist-class-udt/apparition-udt/spectre-strikes.json"
+    },
+    {
+      "name": "Disciplined Prowess",
+      "className": "Disciple [UDT]",
+      "tier1Choices": 12,
+      "tier2Choices": 12,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "09a70298ebbebd1c",
+      "source": "packs/_source/feats/1-elementalist-class-udt/disciple-udt/disciplined-prowess.json"
+    },
+    {
+      "name": "Nature’s Embrace",
+      "className": "Druid [UDT]",
+      "tier1Choices": 12,
+      "tier2Choices": 12,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "ebd86043c7b0b9dc",
+      "source": "packs/_source/feats/1-elementalist-class-udt/druid-udt/natures-embrace.json"
+    },
+    {
+      "name": "Terrain Mastery",
+      "className": "Earth Shaker [UDT]",
+      "tier1Choices": 11,
+      "tier2Choices": 10,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "8ca38d07e96031ca",
+      "source": "packs/_source/feats/1-elementalist-class-udt/earth-shaker-udt/terrain-mastery.json"
+    },
+    {
+      "name": "Fire Breather",
+      "className": "Firebringer [UDT]",
+      "tier1Choices": 10,
+      "tier2Choices": 10,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "b5b1f3312b0dc5f3",
+      "source": "packs/_source/feats/1-elementalist-class-udt/fire-bringer-udt/fire-breather.json"
+    },
+    {
+      "name": "Winter's Herald",
+      "className": "Frost Touched [UDT]",
+      "tier1Choices": 10,
+      "tier2Choices": 10,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "59e9ab5e96e663f2",
+      "source": "packs/_source/feats/1-elementalist-class-udt/frost-touched-udt/winters-herald.json"
+    },
+    {
+      "name": "Fey Blessings",
+      "className": "Glamour Weaver [UDT]",
+      "tier1Choices": 11,
+      "tier2Choices": 12,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "332730196400f24a",
+      "source": "packs/_source/feats/1-elementalist-class-udt/glamour-weaver-udt/fey-blessings.json"
+    },
+    {
+      "name": "Draconic Strength",
+      "className": "Herald of Pride [UDT]",
+      "tier1Choices": 9,
+      "tier2Choices": 8,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "28dddd239e5249b5",
+      "source": "packs/_source/feats/1-elementalist-class-udt/herald-of-pride-udt/draconic-strength.json"
+    },
+    {
+      "name": "Call of the Current",
+      "className": "Maelstrom [UDT]",
+      "tier1Choices": 11,
+      "tier2Choices": 11,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "d1361edf32acf24a",
+      "source": "packs/_source/feats/1-elementalist-class-udt/maelstrom-udt/call-of-the-current.json"
+    },
+    {
+      "name": "Toxic Expertise",
+      "className": "Miasmic [UDT]",
+      "tier1Choices": 12,
+      "tier2Choices": 12,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "159392bba36c3cf7",
+      "source": "packs/_source/feats/1-elementalist-class-udt/miasmic-udt/toxic-expertise.json"
+    },
+    {
+      "name": "Rainbow Surge",
+      "className": "Prism [UDT]",
+      "tier1Choices": 11,
+      "tier2Choices": 11,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "39da8924066d5767",
+      "source": "packs/_source/feats/1-elementalist-class-udt/prism-udt/rainbow-surge.json"
+    },
+    {
+      "name": "PK Combat",
+      "className": "Psionic [UDT]",
+      "tier1Choices": 11,
+      "tier2Choices": 11,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "6002f5e437fc3a4f",
+      "source": "packs/_source/feats/1-elementalist-class-udt/psionic-udt/pk-combat.json"
+    },
+    {
+      "name": "Void Soul",
+      "className": "Shade Caller [UDT]",
+      "tier1Choices": 8,
+      "tier2Choices": 11,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "c43496d5e791c8dd",
+      "source": "packs/_source/feats/1-elementalist-class-udt/shade-caller-udt/void-soul.json"
+    },
+    {
+      "name": "Amplifying Power",
+      "className": "Spark Master [UDT]",
+      "tier1Choices": 8,
+      "tier2Choices": 9,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "f052eb5c9680d3c4",
+      "source": "packs/_source/feats/1-elementalist-class-udt/spark-master-udt/amplifying-power.json"
+    },
+    {
+      "name": "Metallic Maneuvers",
+      "className": "Steelheart [UDT]",
+      "tier1Choices": 11,
+      "tier2Choices": 11,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "271f8b968bb74d06",
+      "source": "packs/_source/feats/1-elementalist-class-udt/steelheart-udt/metallic-maneuvers.json"
+    },
+    {
+      "name": "Mighty Minerals",
+      "className": "Stone Warrior [UDT]",
+      "tier1Choices": 12,
+      "tier2Choices": 12,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "0de8fc1f7c54f480",
+      "source": "packs/_source/feats/1-elementalist-class-udt/stone-warrior-udt/mighty-minerals.json"
+    },
+    {
+      "name": "Enhanced Embrace",
+      "className": "Swarmlord [UDT]",
+      "tier1Choices": 12,
+      "tier2Choices": 12,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "367ca8dcd623732e",
+      "source": "packs/_source/feats/1-elementalist-class-udt/swarmlord-udt/enhanced-embrace.json"
+    },
+    {
+      "name": "Raging Winds",
+      "className": "Wind Runnder [UDT]",
+      "tier1Choices": 10,
+      "tier2Choices": 10,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "9d3da1fffd8cf838",
+      "source": "packs/_source/feats/1-elementalist-class-udt/wind-runner-udt/raging-winds.json"
+    },
+    {
+      "name": "Athletic Attacks [UDT]",
+      "className": "Athlete [UDT]",
+      "tier1Choices": 6,
+      "tier2Choices": 6,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "6e6e8c5ca843d6c3",
+      "source": "packs/_source/feats/1-fighter-class-udt/athlete-udt/athletic-attacks-udt.json"
+    },
+    {
+      "name": "Martial Training [UDT]",
+      "className": "Martial Artist [UDT]",
+      "tier1Choices": 6,
+      "tier2Choices": 6,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "c855879d7f0273d9",
+      "source": "packs/_source/feats/1-fighter-class-udt/martial-artist-udt/martial-training-udt.json"
+    },
+    {
+      "name": "Lyrical Style [UDT]",
+      "className": "Musician [UDT]",
+      "tier1Choices": 6,
+      "tier2Choices": 6,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "0677b11c8fdc4a2a",
+      "source": "packs/_source/feats/1-fighter-class-udt/musician-udt/lyrical-style-udt.json"
+    },
+    {
+      "name": "Ancient Teachings [UDT]",
+      "className": "Ninja [UDT]",
+      "tier1Choices": 10,
+      "tier2Choices": 9,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "2d25d3651e57f90d",
+      "source": "packs/_source/feats/1-fighter-class-udt/ninja-udt/ancient-teachings-udt.json"
+    },
+    {
+      "name": "Mixed Messages [UDT]",
+      "className": "Provocateur [UDT]",
+      "tier1Choices": 5,
+      "tier2Choices": 5,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "551ba3703be6aef6",
+      "source": "packs/_source/feats/1-fighter-class-udt/provocateur-udt/mixed-messages-udt.json"
+    },
+    {
+      "name": "Street Fighter [UDT]",
+      "className": "Rogue [UDT]",
+      "tier1Choices": 5,
+      "tier2Choices": 5,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "f71432a9bff06ccc",
+      "source": "packs/_source/feats/1-fighter-class-udt/rogue-udt/street-fighter-udt.json"
+    },
+    {
+      "name": "Malice [UDT]",
+      "className": "Roughneck [UDT]",
+      "tier1Choices": 6,
+      "tier2Choices": 6,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "650c6cbeac19a130",
+      "source": "packs/_source/feats/1-fighter-class-udt/roughneck-udt/malice-udt.json"
+    },
+    {
+      "name": "Swordsmanship [UDT]",
+      "className": "Swordman [UDT]",
+      "tier1Choices": 8,
+      "tier2Choices": 8,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "28af06550ae1dea0",
+      "source": "packs/_source/feats/1-fighter-class-udt/swordman-udt/swordsmanship-udt.json"
+    },
+    {
+      "name": "Sacred Studies [UDT]",
+      "className": "Sage [UDT]",
+      "tier1Choices": 4,
+      "tier2Choices": 4,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 4,
+      "effectId": "aba94b61b7953c69",
+      "source": "packs/_source/feats/1-supernatural-class-udt/sage-udt/sacred-studies-udt.json"
+    },
+    {
+      "name": "Warping Trick [UDT]",
+      "className": "Warper [UDT]",
+      "tier1Choices": 5,
+      "tier2Choices": 5,
+      "initialMoveGrants": 2,
+      "advancedMoveGrants": 2,
+      "effectId": "33e569b79f166a33",
+      "source": "packs/_source/feats/1-supernatural-class-udt/warper-udt/warping-trick-udt.json"
+    },
+    {
+      "name": "Aerialist [UDT]",
+      "className": "Tumbler [UDT]",
+      "tier1Choices": 3,
+      "tier2Choices": 3,
+      "initialMoveGrants": 3,
+      "advancedMoveGrants": 3,
+      "effectId": "108880a1269d9532",
+      "source": "packs/_source/feats/1-fighter-class-udt/tumbler-udt/aerialist-udt.json"
+    },
+    {
+      "name": "Earthen Conduit Rank 1 [UDT]",
+      "className": "Wayfarer [UDT]",
+      "tier1Choices": 7,
+      "tier2Choices": 7,
+      "initialMoveGrants": 3,
+      "advancedMoveGrants": 3,
+      "effectId": "60afd8cfe4ba15ad",
+      "source": "packs/_source/feats/1-supernatural-class-udt/wayfarer-udt/earthen-conduit-rank-1-udt.json"
+    },
+    {
+      "name": "Earthen Conduit Rank 2 [UDT]",
+      "className": "Wayfarer [UDT]",
+      "tier1Choices": 7,
+      "tier2Choices": 7,
+      "initialMoveGrants": 3,
+      "advancedMoveGrants": 3,
+      "effectId": "802bda7659944017",
+      "source": "packs/_source/feats/1-supernatural-class-udt/wayfarer-udt/earthen-conduit-rank-2-udt.json"
+    }
+  ],
+  "warnings": [
+    "Move omitted because no definition exists: \"Tectonic Burst\" for class \"Earth Shaker [UDT]\"",
+    "Move omitted because no definition exists: \"Spellblind\" for class \"Glamour Weaver [UDT]\"",
+    "Move omitted because no definition exists: \"Primal Storm\" for class \"Herald of Pride [UDT]\"",
+    "Move omitted because no definition exists: \"Mind Flay\" for class \"Psionic [UDT]\"",
+    "Move omitted because no definition exists: \"Shadow Snare\" for class \"Shade Caller [UDT]\"",
+    "Move omitted because no definition exists: \"Shadow Veil\" for class \"Shade Caller [UDT]\"",
+    "Move omitted because no definition exists: \"Ambush\" for class \"Shade Caller [UDT]\"",
+    "Move omitted because no definition exists: \"Windstorm\" for class \"Wind Runnder [UDT]\"",
+    "Move omitted because no definition exists: \"Mind Flay\" for class \"Ninja [UDT]\""
+  ],
+  "errors": []
+}

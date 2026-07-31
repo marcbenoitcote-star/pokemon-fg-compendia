@@ -1,0 +1,65 @@
+{
+  "folder": "rZo4s8jCCUvKubBf",
+  "name": "Help them Out!",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Un Pokémon allié\n\nEffet :\nLa cible prend un tour supplémentaire après que l’utilisateur a terminé de donner cet ordre, ou après son propre tour si l’ordre a été utilisé pendant celui-ci.\n\nPendant ce tour, la cible ne peut effectuer des actions avec des cibles que si elles ciblent uniquement un seul allié, et elle ne peut pas utiliser l’attaque Instruct.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "help-them-out",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "Scene - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Guardian Advanced Tactics"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Tactician [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "PSF9wCVhgDjoDZTF"
+}

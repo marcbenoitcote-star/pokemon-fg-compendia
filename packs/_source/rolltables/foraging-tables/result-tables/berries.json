@@ -1,0 +1,2838 @@
+{
+  "folder": "ZqQnJF0bvYuzEBau",
+  "name": "Berries",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/oran%20berry.webp",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/kelpsy%20berry.webp",
+      "_id": "jVOEvRtG8asI9G15",
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Kelpsy Berry",
+      "documentUuid": "Compendium.ptu.items.Item.0IBizkBY2Kyq5KkH",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/rindo%20berry.webp",
+      "_id": "pegl7ZAx3mc247m8",
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Rindo Berry",
+      "documentUuid": "Compendium.ptu.items.Item.0UYLtvxxgnwAbDUF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/oran%20berry.webp",
+      "_id": "JCfCUG1rdjt5QoGW",
+      "range": [
+        3,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Oran Berry",
+      "documentUuid": "Compendium.ptu.items.Item.0txLVYw8LvBMSVdd",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/lansat%20berry.webp",
+      "_id": "K4PnOWbvXRlZbzx1",
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Lansat Berry",
+      "documentUuid": "Compendium.ptu.items.Item.1DRUhFxU6Y72ODAA",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/aspear%20berry.webp",
+      "_id": "OdaKlsJzyS9MK22h",
+      "range": [
+        8,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Aspear Berry",
+      "documentUuid": "Compendium.ptu.items.Item.1F4h8ATAl8MlaM7e",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/custap%20berry.webp",
+      "_id": "ewYgTnAlMlpBBmCO",
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Custap Berry",
+      "documentUuid": "Compendium.ptu.items.Item.1RcHGmJQHWKigx54",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/chople%20berry.webp",
+      "_id": "RMnt9eQoee2UXJup",
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Chople Berry",
+      "documentUuid": "Compendium.ptu.items.Item.2Hz3FvCYLKM6GxqI",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/belue%20berry.webp",
+      "_id": "VL3n3XJWS6ND01WX",
+      "range": [
+        13,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Belue Berry",
+      "documentUuid": "Compendium.ptu.items.Item.34nn2TkdQjNbXL0U",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/wepear%20berry.webp",
+      "_id": "qpB3Tc748vChIQXL",
+      "range": [
+        15,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Wepear Berry",
+      "documentUuid": "Compendium.ptu.items.Item.4PebEIFVWG5hNGrz",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/grepa%20berry.webp",
+      "_id": "0VsDWVeo2F4OF64u",
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Grepa Berry",
+      "documentUuid": "Compendium.ptu.items.Item.5c1Ra5oqykO2dMb9",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/watmel%20berry.webp",
+      "_id": "dKnu1nshJGqL1So3",
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Watmel Berry",
+      "documentUuid": "Compendium.ptu.items.Item.63QJ0JtoxTJQ5nc0",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/razz%20berry.webp",
+      "_id": "o4TUV4K9yrkMfSqG",
+      "range": [
+        21,
+        23
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Razz Berry",
+      "documentUuid": "Compendium.ptu.items.Item.6Ulf3uG4QRO9sEEK",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/occa%20berry.webp",
+      "_id": "3uYWkNLmreWWcX6p",
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Occa Berry",
+      "documentUuid": "Compendium.ptu.items.Item.6YJtA57wmDEOVtC7",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/tanga%20berry.webp",
+      "_id": "ezNigKt2GqvZgHEC",
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Tanga Berry",
+      "documentUuid": "Compendium.ptu.items.Item.ADMAWB03oV5wv0zd",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/pinap%20berry.webp",
+      "_id": "L7OUjZxy2xVjHw1E",
+      "range": [
+        26,
+        28
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Pinap Berry",
+      "documentUuid": "Compendium.ptu.items.Item.AnzVYlXddqWdCUCQ",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/shuca%20berry.webp",
+      "_id": "GZE3rMuQ56JuGsH2",
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Shuca Berry",
+      "documentUuid": "Compendium.ptu.items.Item.DcSCtsmyeHIdwbli",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/tamato%20berry.webp",
+      "_id": "D3HHMd7mQay4nhvQ",
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Tamato Berry",
+      "documentUuid": "Compendium.ptu.items.Item.EG9PIafCznbKmjbK",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/roseli%20berry.webp",
+      "_id": "rNWE3QiQGAC4V3aE",
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Roseli Berry",
+      "documentUuid": "Compendium.ptu.items.Item.FqoZCJvoWrxmqYCr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/lum%20berry.webp",
+      "_id": "DrdKUWIhQCP13CA9",
+      "range": [
+        32,
+        33
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Lum Berry",
+      "documentUuid": "Compendium.ptu.items.Item.HV1s0SlTRW15Czy4",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/liechi%20berry.webp",
+      "_id": "dcSEbocMgeBRZjBu",
+      "range": [
+        34,
+        35
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Liechi Berry",
+      "documentUuid": "Compendium.ptu.items.Item.JsdmMnIq4DciokB6",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/figy%20berry.webp",
+      "_id": "oWacwe1GtBO8Mg2p",
+      "range": [
+        36,
+        37
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Figy Berry",
+      "documentUuid": "Compendium.ptu.items.Item.KANaICzUllgcccn6",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/bluk%20berry.webp",
+      "_id": "Tu0l6seikyVriX2d",
+      "range": [
+        38,
+        40
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Bluk Berry",
+      "documentUuid": "Compendium.ptu.items.Item.LOHaoajMrgco1NjQ",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/qualot%20berry.webp",
+      "_id": "rUT9Fv2zBm419Tgo",
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Qualot Berry",
+      "documentUuid": "Compendium.ptu.items.Item.OB3PSgoyi6o3yr3G",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/chilan%20berry.webp",
+      "_id": "ZzFkjFMglXTkpdL3",
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Chilan Berry",
+      "documentUuid": "Compendium.ptu.items.Item.P1JwCLq7RN39KvIr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/pamtre%20berry.webp",
+      "_id": "9Pnux62gDx7l7acc",
+      "range": [
+        43,
+        44
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Pamtre Berry",
+      "documentUuid": "Compendium.ptu.items.Item.Pt8QZy6atB2PDZgK",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/mago%20berry.webp",
+      "_id": "plfn4na2PLJmjdL8",
+      "range": [
+        45,
+        46
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Mago Berry",
+      "documentUuid": "Compendium.ptu.items.Item.QVycESa0ERv6vnVx",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/persim%20berry.webp",
+      "_id": "jSD0xyVQgTE74TQs",
+      "range": [
+        47,
+        49
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Persim Berry",
+      "documentUuid": "Compendium.ptu.items.Item.UIukeOUhW7aQKDhe",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/ganlon%20berry.webp",
+      "_id": "SJXUvqB0H0Oq9dog",
+      "range": [
+        50,
+        51
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Ganlon Berry",
+      "documentUuid": "Compendium.ptu.items.Item.UQZg03UetHtq6tBK",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/rabuta%20berry.webp",
+      "_id": "gEBvjQA59R5OT90R",
+      "range": [
+        52,
+        53
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Rabuta Berry",
+      "documentUuid": "Compendium.ptu.items.Item.UX3xgG5stg8D8cy9",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/chesto%20berry.webp",
+      "_id": "vxbtI58J0exx2pGs",
+      "range": [
+        54,
+        56
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Chesto Berry",
+      "documentUuid": "Compendium.ptu.items.Item.Ui1HOOBmxt6iCjqM",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/coba%20berry.webp",
+      "_id": "zyTD6Om481ehiOrB",
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Coba Berry",
+      "documentUuid": "Compendium.ptu.items.Item.UkwrfJYxL3klZLA2",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/nomel%20berry.webp",
+      "_id": "fDxGbi3b7UAGvw9I",
+      "range": [
+        58,
+        59
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Nomel Berry",
+      "documentUuid": "Compendium.ptu.items.Item.WoqejsstCRWX2tdD",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/aguav%20berry.webp",
+      "_id": "CLdvuJ0qXsd4ZIlm",
+      "range": [
+        60,
+        61
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Aguav Berry",
+      "documentUuid": "Compendium.ptu.items.Item.XIUq1Al547PHDZXH",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/pomeg%20berry.webp",
+      "_id": "Y7lCgUipzMkZlpP0",
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Pomeg Berry",
+      "documentUuid": "Compendium.ptu.items.Item.XIe5IPZjyb1nxytx",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/colbur%20berry.webp",
+      "_id": "jSmA9dzsSbIrDnIx",
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Colbur Berry",
+      "documentUuid": "Compendium.ptu.items.Item.XpOAmnjq70PZgIKI",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/magost%20berry.webp",
+      "_id": "c5Q1fSBar6REknwX",
+      "range": [
+        64,
+        65
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Magost Berry",
+      "documentUuid": "Compendium.ptu.items.Item.YvfMvlPLXjg1ObaG",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/durin%20berry.webp",
+      "_id": "pOHPch2tZJJOBzwu",
+      "range": [
+        66,
+        67
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Durin Berry",
+      "documentUuid": "Compendium.ptu.items.Item.Z8CeZSs15ub588jA",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/kasib%20berry.webp",
+      "_id": "hOHfPkxj74CIkP1G",
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Kasib Berry",
+      "documentUuid": "Compendium.ptu.items.Item.Zq6Rh3Tw1NCDXEFS",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/sitrus%20berry.webp",
+      "_id": "S00Z1sgRCDX0XA3V",
+      "range": [
+        69,
+        70
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Sitrus Berry",
+      "documentUuid": "Compendium.ptu.items.Item.aUCBw6tTWR2Jj8EH",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/haban%20berry.webp",
+      "_id": "kljpFe0swmaycP99",
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Haban Berry",
+      "documentUuid": "Compendium.ptu.items.Item.b0fjkhUpGjD3pjfN",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/cheri%20berry.webp",
+      "_id": "O276M9u7LUJem4eQ",
+      "range": [
+        72,
+        74
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Cheri Berry",
+      "documentUuid": "Compendium.ptu.items.Item.cv5eqwzldHxaSdUx",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/yache%20berry.webp",
+      "_id": "NGfeFz3PlKQorLJ6",
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Yache Berry",
+      "documentUuid": "Compendium.ptu.items.Item.g6BHkwLi6oMYeTCS",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/apicot%20berry.webp",
+      "_id": "t1zllSXcMIHYIKFu",
+      "range": [
+        76,
+        77
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Apicot Berry",
+      "documentUuid": "Compendium.ptu.items.Item.g7OvsSZcfwkbMiVY",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/maranga%20berry.webp",
+      "_id": "qydPVmlcwd8E1PK7",
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Maranga Berry",
+      "documentUuid": "Compendium.ptu.items.Item.gE1PMK51swmhZMuc",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/cornn%20berry.webp",
+      "_id": "eSduyfvJOTeowjCz",
+      "range": [
+        79,
+        80
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Cornn Berry",
+      "documentUuid": "Compendium.ptu.items.Item.gdeshTlDpJXxuXOq",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/hondew%20berry.webp",
+      "_id": "z6JbljxE2LCCTGiX",
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Hondew Berry",
+      "documentUuid": "Compendium.ptu.items.Item.gsti929NeOTl8LUN",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/kee%20berry.webp",
+      "_id": "PFHbQZmlE5hU3ue1",
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Kee Berry",
+      "documentUuid": "Compendium.ptu.items.Item.kdAhVEVIFWW0LAJi",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/babiri%20berry.webp",
+      "_id": "KrslJtT4RHsuSn3F",
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Babiri Berry",
+      "documentUuid": "Compendium.ptu.items.Item.kdQKZJ0UWyT73mHR",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/pecha%20berry.webp",
+      "_id": "kDqANBUwHPxFjBSJ",
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Pecha Berry",
+      "documentUuid": "Compendium.ptu.items.Item.myUsKao9Dkcrkvky",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/rawst%20berry.webp",
+      "_id": "XLYs4jnT97x3MBxJ",
+      "range": [
+        85,
+        87
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Rawst Berry",
+      "documentUuid": "Compendium.ptu.items.Item.nyubmMDwJSkeLJiM",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/micle%20berry.webp",
+      "_id": "YgAIeRMYBbsYfoEa",
+      "range": [
+        88,
+        89
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Micle Berry",
+      "documentUuid": "Compendium.ptu.items.Item.ooVt5GkL00bj2IKd",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/spelon%20berry.webp",
+      "_id": "8PefG7RF5JGqHxuq",
+      "range": [
+        90,
+        91
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Spelon Berry",
+      "documentUuid": "Compendium.ptu.items.Item.pR81Bf8454iI2LPj",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/charti%20berry.webp",
+      "_id": "mbPX2sB8qucx0EwN",
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Charti Berry",
+      "documentUuid": "Compendium.ptu.items.Item.pU0mQdHTnUAYgVNw",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/iapapa%20berry.webp",
+      "_id": "fRQJTzJq76tNS7Id",
+      "range": [
+        93,
+        94
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Iapapa Berry",
+      "documentUuid": "Compendium.ptu.items.Item.qHAQPjlnHjtkJ28h",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/petaya%20berry.webp",
+      "_id": "U7XP4uCA8Gzyb2pw",
+      "range": [
+        95,
+        96
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Petaya Berry",
+      "documentUuid": "Compendium.ptu.items.Item.qYhgTWe598QR5KVp",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/wacan%20berry.webp",
+      "_id": "18f4lg4W8rizc4z9",
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Wacan Berry",
+      "documentUuid": "Compendium.ptu.items.Item.sSYi4rXcwYCUR9J0",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/kebia%20berry.webp",
+      "_id": "QjHiMn3r1f1489Xv",
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Kebia Berry",
+      "documentUuid": "Compendium.ptu.items.Item.seMAAnnI4h7ssAjv",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/starf%20berry.webp",
+      "_id": "CydI8I41O4A9qdVu",
+      "range": [
+        99,
+        100
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Starf Berry",
+      "documentUuid": "Compendium.ptu.items.Item.tLbd4c0hcoukiAT0",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/enigma%20berry.webp",
+      "_id": "okkOb3vPbF9WPgSE",
+      "range": [
+        101,
+        102
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Enigma Berry",
+      "documentUuid": "Compendium.ptu.items.Item.uahYsx6JSnsISmvH",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/passho%20berry.webp",
+      "_id": "3OrHVJqiF6MES3Ef",
+      "range": [
+        103,
+        103
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Passho Berry",
+      "documentUuid": "Compendium.ptu.items.Item.urfkI8QlslEsvqrV",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/jaboca%20berry.webp",
+      "_id": "CFeVIzvzwKAfz1Tc",
+      "range": [
+        104,
+        105
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Jaboca Berry",
+      "documentUuid": "Compendium.ptu.items.Item.v48SW5lvvEUEIvIt",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/nanab%20berry.webp",
+      "_id": "qkjlO7tmgJXEcxuu",
+      "range": [
+        106,
+        108
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Nanab Berry",
+      "documentUuid": "Compendium.ptu.items.Item.vlQ41G1No20eQlY9",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/leppa%20berry.webp",
+      "_id": "TMtwBLJ84hIdnU4a",
+      "range": [
+        109,
+        109
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Leppa Berry",
+      "documentUuid": "Compendium.ptu.items.Item.wKKRq8CKmvmmIxJv",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/payapa%20berry.webp",
+      "_id": "fyPj13uzhrSCzLNU",
+      "range": [
+        110,
+        110
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Payapa Berry",
+      "documentUuid": "Compendium.ptu.items.Item.wz0rz7B6Qrd1xkhD",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/salac%20berry.webp",
+      "_id": "yZGCB4mvjYHdubuK",
+      "range": [
+        111,
+        112
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Salac Berry",
+      "documentUuid": "Compendium.ptu.items.Item.xUZ48QKktiO0cifN",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/wiki%20berry.webp",
+      "_id": "SAlTS1SltAJVg9rp",
+      "range": [
+        113,
+        114
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Wiki Berry",
+      "documentUuid": "Compendium.ptu.items.Item.xvhemPoZ4h4wBjUs",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/rowap%20berry.webp",
+      "_id": "cQ6TtV4MqlpLencA",
+      "range": [
+        115,
+        116
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Rowap Berry",
+      "documentUuid": "Compendium.ptu.items.Item.zSmw6LaCvKSj4mNd",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/kelpsy%20berry.webp",
+      "_id": "jVOEvRtG8asI9G15",
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Kelpsy Berry",
+      "documentUuid": "Compendium.ptu.items.Item.0IBizkBY2Kyq5KkH",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/rindo%20berry.webp",
+      "_id": "pegl7ZAx3mc247m8",
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Rindo Berry",
+      "documentUuid": "Compendium.ptu.items.Item.0UYLtvxxgnwAbDUF",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/oran%20berry.webp",
+      "_id": "JCfCUG1rdjt5QoGW",
+      "range": [
+        3,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Oran Berry",
+      "documentUuid": "Compendium.ptu.items.Item.0txLVYw8LvBMSVdd",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/lansat%20berry.webp",
+      "_id": "K4PnOWbvXRlZbzx1",
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Lansat Berry",
+      "documentUuid": "Compendium.ptu.items.Item.1DRUhFxU6Y72ODAA",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/aspear%20berry.webp",
+      "_id": "OdaKlsJzyS9MK22h",
+      "range": [
+        8,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Aspear Berry",
+      "documentUuid": "Compendium.ptu.items.Item.1F4h8ATAl8MlaM7e",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/custap%20berry.webp",
+      "_id": "ewYgTnAlMlpBBmCO",
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Custap Berry",
+      "documentUuid": "Compendium.ptu.items.Item.1RcHGmJQHWKigx54",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/chople%20berry.webp",
+      "_id": "RMnt9eQoee2UXJup",
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Chople Berry",
+      "documentUuid": "Compendium.ptu.items.Item.2Hz3FvCYLKM6GxqI",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/belue%20berry.webp",
+      "_id": "VL3n3XJWS6ND01WX",
+      "range": [
+        13,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Belue Berry",
+      "documentUuid": "Compendium.ptu.items.Item.34nn2TkdQjNbXL0U",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/wepear%20berry.webp",
+      "_id": "qpB3Tc748vChIQXL",
+      "range": [
+        15,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Wepear Berry",
+      "documentUuid": "Compendium.ptu.items.Item.4PebEIFVWG5hNGrz",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/grepa%20berry.webp",
+      "_id": "0VsDWVeo2F4OF64u",
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Grepa Berry",
+      "documentUuid": "Compendium.ptu.items.Item.5c1Ra5oqykO2dMb9",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/watmel%20berry.webp",
+      "_id": "dKnu1nshJGqL1So3",
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Watmel Berry",
+      "documentUuid": "Compendium.ptu.items.Item.63QJ0JtoxTJQ5nc0",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/razz%20berry.webp",
+      "_id": "o4TUV4K9yrkMfSqG",
+      "range": [
+        21,
+        23
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Razz Berry",
+      "documentUuid": "Compendium.ptu.items.Item.6Ulf3uG4QRO9sEEK",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/occa%20berry.webp",
+      "_id": "3uYWkNLmreWWcX6p",
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Occa Berry",
+      "documentUuid": "Compendium.ptu.items.Item.6YJtA57wmDEOVtC7",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/tanga%20berry.webp",
+      "_id": "ezNigKt2GqvZgHEC",
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Tanga Berry",
+      "documentUuid": "Compendium.ptu.items.Item.ADMAWB03oV5wv0zd",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/pinap%20berry.webp",
+      "_id": "L7OUjZxy2xVjHw1E",
+      "range": [
+        26,
+        28
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Pinap Berry",
+      "documentUuid": "Compendium.ptu.items.Item.AnzVYlXddqWdCUCQ",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/shuca%20berry.webp",
+      "_id": "GZE3rMuQ56JuGsH2",
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Shuca Berry",
+      "documentUuid": "Compendium.ptu.items.Item.DcSCtsmyeHIdwbli",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/tamato%20berry.webp",
+      "_id": "D3HHMd7mQay4nhvQ",
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Tamato Berry",
+      "documentUuid": "Compendium.ptu.items.Item.EG9PIafCznbKmjbK",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/roseli%20berry.webp",
+      "_id": "rNWE3QiQGAC4V3aE",
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Roseli Berry",
+      "documentUuid": "Compendium.ptu.items.Item.FqoZCJvoWrxmqYCr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/lum%20berry.webp",
+      "_id": "DrdKUWIhQCP13CA9",
+      "range": [
+        32,
+        33
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Lum Berry",
+      "documentUuid": "Compendium.ptu.items.Item.HV1s0SlTRW15Czy4",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/liechi%20berry.webp",
+      "_id": "dcSEbocMgeBRZjBu",
+      "range": [
+        34,
+        35
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Liechi Berry",
+      "documentUuid": "Compendium.ptu.items.Item.JsdmMnIq4DciokB6",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/figy%20berry.webp",
+      "_id": "oWacwe1GtBO8Mg2p",
+      "range": [
+        36,
+        37
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Figy Berry",
+      "documentUuid": "Compendium.ptu.items.Item.KANaICzUllgcccn6",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/bluk%20berry.webp",
+      "_id": "Tu0l6seikyVriX2d",
+      "range": [
+        38,
+        40
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Bluk Berry",
+      "documentUuid": "Compendium.ptu.items.Item.LOHaoajMrgco1NjQ",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/qualot%20berry.webp",
+      "_id": "rUT9Fv2zBm419Tgo",
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Qualot Berry",
+      "documentUuid": "Compendium.ptu.items.Item.OB3PSgoyi6o3yr3G",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/chilan%20berry.webp",
+      "_id": "ZzFkjFMglXTkpdL3",
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Chilan Berry",
+      "documentUuid": "Compendium.ptu.items.Item.P1JwCLq7RN39KvIr",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/pamtre%20berry.webp",
+      "_id": "9Pnux62gDx7l7acc",
+      "range": [
+        43,
+        44
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Pamtre Berry",
+      "documentUuid": "Compendium.ptu.items.Item.Pt8QZy6atB2PDZgK",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/mago%20berry.webp",
+      "_id": "plfn4na2PLJmjdL8",
+      "range": [
+        45,
+        46
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Mago Berry",
+      "documentUuid": "Compendium.ptu.items.Item.QVycESa0ERv6vnVx",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/persim%20berry.webp",
+      "_id": "jSD0xyVQgTE74TQs",
+      "range": [
+        47,
+        49
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Persim Berry",
+      "documentUuid": "Compendium.ptu.items.Item.UIukeOUhW7aQKDhe",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/ganlon%20berry.webp",
+      "_id": "SJXUvqB0H0Oq9dog",
+      "range": [
+        50,
+        51
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Ganlon Berry",
+      "documentUuid": "Compendium.ptu.items.Item.UQZg03UetHtq6tBK",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/rabuta%20berry.webp",
+      "_id": "gEBvjQA59R5OT90R",
+      "range": [
+        52,
+        53
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Rabuta Berry",
+      "documentUuid": "Compendium.ptu.items.Item.UX3xgG5stg8D8cy9",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/chesto%20berry.webp",
+      "_id": "vxbtI58J0exx2pGs",
+      "range": [
+        54,
+        56
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Chesto Berry",
+      "documentUuid": "Compendium.ptu.items.Item.Ui1HOOBmxt6iCjqM",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/coba%20berry.webp",
+      "_id": "zyTD6Om481ehiOrB",
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Coba Berry",
+      "documentUuid": "Compendium.ptu.items.Item.UkwrfJYxL3klZLA2",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/nomel%20berry.webp",
+      "_id": "fDxGbi3b7UAGvw9I",
+      "range": [
+        58,
+        59
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Nomel Berry",
+      "documentUuid": "Compendium.ptu.items.Item.WoqejsstCRWX2tdD",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/aguav%20berry.webp",
+      "_id": "CLdvuJ0qXsd4ZIlm",
+      "range": [
+        60,
+        61
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Aguav Berry",
+      "documentUuid": "Compendium.ptu.items.Item.XIUq1Al547PHDZXH",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/pomeg%20berry.webp",
+      "_id": "Y7lCgUipzMkZlpP0",
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Pomeg Berry",
+      "documentUuid": "Compendium.ptu.items.Item.XIe5IPZjyb1nxytx",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/colbur%20berry.webp",
+      "_id": "jSmA9dzsSbIrDnIx",
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Colbur Berry",
+      "documentUuid": "Compendium.ptu.items.Item.XpOAmnjq70PZgIKI",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/magost%20berry.webp",
+      "_id": "c5Q1fSBar6REknwX",
+      "range": [
+        64,
+        65
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Magost Berry",
+      "documentUuid": "Compendium.ptu.items.Item.YvfMvlPLXjg1ObaG",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/durin%20berry.webp",
+      "_id": "pOHPch2tZJJOBzwu",
+      "range": [
+        66,
+        67
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Durin Berry",
+      "documentUuid": "Compendium.ptu.items.Item.Z8CeZSs15ub588jA",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/kasib%20berry.webp",
+      "_id": "hOHfPkxj74CIkP1G",
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Kasib Berry",
+      "documentUuid": "Compendium.ptu.items.Item.Zq6Rh3Tw1NCDXEFS",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/sitrus%20berry.webp",
+      "_id": "S00Z1sgRCDX0XA3V",
+      "range": [
+        69,
+        70
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Sitrus Berry",
+      "documentUuid": "Compendium.ptu.items.Item.aUCBw6tTWR2Jj8EH",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/haban%20berry.webp",
+      "_id": "kljpFe0swmaycP99",
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Haban Berry",
+      "documentUuid": "Compendium.ptu.items.Item.b0fjkhUpGjD3pjfN",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/cheri%20berry.webp",
+      "_id": "O276M9u7LUJem4eQ",
+      "range": [
+        72,
+        74
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Cheri Berry",
+      "documentUuid": "Compendium.ptu.items.Item.cv5eqwzldHxaSdUx",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/yache%20berry.webp",
+      "_id": "NGfeFz3PlKQorLJ6",
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Yache Berry",
+      "documentUuid": "Compendium.ptu.items.Item.g6BHkwLi6oMYeTCS",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/apicot%20berry.webp",
+      "_id": "t1zllSXcMIHYIKFu",
+      "range": [
+        76,
+        77
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Apicot Berry",
+      "documentUuid": "Compendium.ptu.items.Item.g7OvsSZcfwkbMiVY",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/maranga%20berry.webp",
+      "_id": "qydPVmlcwd8E1PK7",
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Maranga Berry",
+      "documentUuid": "Compendium.ptu.items.Item.gE1PMK51swmhZMuc",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/cornn%20berry.webp",
+      "_id": "eSduyfvJOTeowjCz",
+      "range": [
+        79,
+        80
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Cornn Berry",
+      "documentUuid": "Compendium.ptu.items.Item.gdeshTlDpJXxuXOq",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/hondew%20berry.webp",
+      "_id": "z6JbljxE2LCCTGiX",
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Hondew Berry",
+      "documentUuid": "Compendium.ptu.items.Item.gsti929NeOTl8LUN",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/kee%20berry.webp",
+      "_id": "PFHbQZmlE5hU3ue1",
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Kee Berry",
+      "documentUuid": "Compendium.ptu.items.Item.kdAhVEVIFWW0LAJi",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/babiri%20berry.webp",
+      "_id": "KrslJtT4RHsuSn3F",
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Babiri Berry",
+      "documentUuid": "Compendium.ptu.items.Item.kdQKZJ0UWyT73mHR",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/pecha%20berry.webp",
+      "_id": "kDqANBUwHPxFjBSJ",
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Pecha Berry",
+      "documentUuid": "Compendium.ptu.items.Item.myUsKao9Dkcrkvky",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/rawst%20berry.webp",
+      "_id": "XLYs4jnT97x3MBxJ",
+      "range": [
+        85,
+        87
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Rawst Berry",
+      "documentUuid": "Compendium.ptu.items.Item.nyubmMDwJSkeLJiM",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/micle%20berry.webp",
+      "_id": "YgAIeRMYBbsYfoEa",
+      "range": [
+        88,
+        89
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Micle Berry",
+      "documentUuid": "Compendium.ptu.items.Item.ooVt5GkL00bj2IKd",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/spelon%20berry.webp",
+      "_id": "8PefG7RF5JGqHxuq",
+      "range": [
+        90,
+        91
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Spelon Berry",
+      "documentUuid": "Compendium.ptu.items.Item.pR81Bf8454iI2LPj",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/charti%20berry.webp",
+      "_id": "mbPX2sB8qucx0EwN",
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Charti Berry",
+      "documentUuid": "Compendium.ptu.items.Item.pU0mQdHTnUAYgVNw",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/iapapa%20berry.webp",
+      "_id": "fRQJTzJq76tNS7Id",
+      "range": [
+        93,
+        94
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Iapapa Berry",
+      "documentUuid": "Compendium.ptu.items.Item.qHAQPjlnHjtkJ28h",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/petaya%20berry.webp",
+      "_id": "U7XP4uCA8Gzyb2pw",
+      "range": [
+        95,
+        96
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Petaya Berry",
+      "documentUuid": "Compendium.ptu.items.Item.qYhgTWe598QR5KVp",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/wacan%20berry.webp",
+      "_id": "18f4lg4W8rizc4z9",
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Wacan Berry",
+      "documentUuid": "Compendium.ptu.items.Item.sSYi4rXcwYCUR9J0",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/kebia%20berry.webp",
+      "_id": "QjHiMn3r1f1489Xv",
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Kebia Berry",
+      "documentUuid": "Compendium.ptu.items.Item.seMAAnnI4h7ssAjv",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/starf%20berry.webp",
+      "_id": "CydI8I41O4A9qdVu",
+      "range": [
+        99,
+        100
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Starf Berry",
+      "documentUuid": "Compendium.ptu.items.Item.tLbd4c0hcoukiAT0",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/enigma%20berry.webp",
+      "_id": "okkOb3vPbF9WPgSE",
+      "range": [
+        101,
+        102
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Enigma Berry",
+      "documentUuid": "Compendium.ptu.items.Item.uahYsx6JSnsISmvH",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/passho%20berry.webp",
+      "_id": "3OrHVJqiF6MES3Ef",
+      "range": [
+        103,
+        103
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Passho Berry",
+      "documentUuid": "Compendium.ptu.items.Item.urfkI8QlslEsvqrV",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/jaboca%20berry.webp",
+      "_id": "CFeVIzvzwKAfz1Tc",
+      "range": [
+        104,
+        105
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Jaboca Berry",
+      "documentUuid": "Compendium.ptu.items.Item.v48SW5lvvEUEIvIt",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/nanab%20berry.webp",
+      "_id": "qkjlO7tmgJXEcxuu",
+      "range": [
+        106,
+        108
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Nanab Berry",
+      "documentUuid": "Compendium.ptu.items.Item.vlQ41G1No20eQlY9",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/leppa%20berry.webp",
+      "_id": "TMtwBLJ84hIdnU4a",
+      "range": [
+        109,
+        109
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Leppa Berry",
+      "documentUuid": "Compendium.ptu.items.Item.wKKRq8CKmvmmIxJv",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/payapa%20berry.webp",
+      "_id": "fyPj13uzhrSCzLNU",
+      "range": [
+        110,
+        110
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Payapa Berry",
+      "documentUuid": "Compendium.ptu.items.Item.wz0rz7B6Qrd1xkhD",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/salac%20berry.webp",
+      "_id": "yZGCB4mvjYHdubuK",
+      "range": [
+        111,
+        112
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Salac Berry",
+      "documentUuid": "Compendium.ptu.items.Item.xUZ48QKktiO0cifN",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/wiki%20berry.webp",
+      "_id": "SAlTS1SltAJVg9rp",
+      "range": [
+        113,
+        114
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Wiki Berry",
+      "documentUuid": "Compendium.ptu.items.Item.xvhemPoZ4h4wBjUs",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/rowap%20berry.webp",
+      "_id": "cQ6TtV4MqlpLencA",
+      "range": [
+        115,
+        116
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Rowap Berry",
+      "documentUuid": "Compendium.ptu.items.Item.zSmw6LaCvKSj4mNd",
+      "description": ""
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303512637,
+    "modifiedTime": 1785303514898,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d116",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "mSc0iSm3spu1QQAT"
+}

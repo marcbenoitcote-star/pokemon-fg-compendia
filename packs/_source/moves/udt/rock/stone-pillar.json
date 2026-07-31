@@ -1,0 +1,80 @@
+{
+  "name": "Stone Pillar",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/RockIC_Icon.png",
+  "folder": "4z9uT653w4iwwyyX",
+  "system": {
+    "origin": "",
+    "effect": "\"The Target Slides up to 3m in any direction. As a Swift Action, the user may create a Stealth Rock Hazard in the spot the Target was originally standing in. *Grants Groundshaper\n\nStealth Rock Hazard - Spaces with Stealth Rock Hazards are treated as Rough Terrain. Any Enemy that would move through or move within 1m of this Hazard loses a Tick of Hit Points, then this Hazard is destroyed. If the Triggering Enemy would be Weak to Rock Type Attacks, they lose Two Ticks instead.\"",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "stone-pillar",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "1 Target",
+      "Slide",
+      "Smite",
+      "Groundsource"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene x2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Rock",
+    "category": "Physical",
+    "damageBase": "10",
+    "ac": "4",
+    "range": "Range 8",
+    "contestType": "Tough - Big Show",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "58p3LAUh9cgvyUv6"
+}

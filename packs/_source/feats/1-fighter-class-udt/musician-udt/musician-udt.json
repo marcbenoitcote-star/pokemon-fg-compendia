@@ -1,0 +1,110 @@
+{
+  "folder": "GGSWQPESsk2hBSPM",
+  "name": "Musician [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You start to play a song within a Burst 3 range. When you bind this Feature, select one song listed below. The chosen song will affect you and all allies when they start their turn in its range and only while they’re within its range. You must pay 1 AP at the end of each of your turns to keep this Feature bound. The effects of Songs do not stack, however if two of the same Song are playing, each Musician gains +1 Harmony at the end of each Turn.\n\nBonus: You may use Musician Attacks as if they were Weapon Attacks, but only through Musical Weapons.\n\nMechanic: @UUID[Compendium.pokemon-fg-compendia.effects.Item.uuw8hhR9pRHC29DW] The maximum amount of Harmony you can have is dependent on the higher of your Charm or Focus Rank.\n\n» You always start at 2 Harmony. Minimum Harmony is 0.\n» Whenever you or an Ally hit all targets with a Sonic Attack, gain +1 Harmony\n» As a Standard Action you may gain +2 Harmony\n» Whenever you miss all targets with a Sonic Attack, lose -1 Harmony\n» As a Swift Action while you’re playing a song, you may switch to a different Song\n\n@Embed[Compendium.pokemon-fg-compendia.moves.Item.ORzzSySCPQKWdznZ caption=false]\n\n@Embed[Compendium.pokemon-fg-compendia.moves.Item.BZQsfyJppn8ERKmk caption=false]\n\n@Embed[Compendium.pokemon-fg-compendia.moves.Item.tBdhjmjpmL09fEJH caption=false]\n\n@Embed[Compendium.pokemon-fg-compendia.moves.Item.9L6FkjHAwqxf8QSg caption=false]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.ORzzSySCPQKWdznZ",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.BZQsfyJppn8ERKmk",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.tBdhjmjpmL09fEJH",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.pokemon-fg-compendia.moves.Item.9L6FkjHAwqxf8QSg",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "musician-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Bind 1 AP - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Musician [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "xIskIg3Y6PVzEpUQ"
+}

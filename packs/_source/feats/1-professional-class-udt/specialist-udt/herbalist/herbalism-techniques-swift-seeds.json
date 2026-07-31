@@ -1,0 +1,65 @@
+{
+  "folder": "RF91b2VKuPYhLc3s",
+  "name": "Herbalism Techniques - Swift Seeds",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may use a Flora Item with the Herb Tag or a Seed as a Free Action. If an Attack derived from the Herb usage or the corresponding Throw Maneuver from the Seed Item would miss, this Frequency is not expended. You cannot use this Technique with an Herb that doesn’t use an Attack on consumption.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "herbalism-techniques-swift-seeds",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Herbalism Techniques"
+    ],
+    "frequency": "Scene 2x - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "A Herbalist Skill at Expert Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Herbalist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "vkXvQaXaHJQo9KkE"
+}

@@ -1,0 +1,77 @@
+{
+  "folder": "DDp4j5ElMyzxhM8t",
+  "name": "Soul Berry",
+  "type": "item",
+  "img": "icons/consumables/fruit/berry-leaf-pink.webp",
+  "system": {
+    "origin": "",
+    "effect": "Treat [Umami + Bitter] – A deep, soulful savoriness with a haunting bitter echo, lingering like an emotional chord felt rather than tasted. For the remainder of the Scene, the user may communicate their emotions with any other user within 10m that has eaten a Soul Berry as if they used the Channeled Mechanic from the Empath Class.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "soul-berry",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Berry",
+      "Tier 4"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "1600",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "FbGd9QzelqIPZKsR"
+}

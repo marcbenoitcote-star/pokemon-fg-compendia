@@ -1,0 +1,58 @@
+{
+  "folder": null,
+  "name": "Dynamo Conduction [Weather Playtest]",
+  "type": "ability",
+  "img": "/systems/ptu/static/css/images/icons/ability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Connection - Electric Terrain. \nThe user uses Electric Terrain, ignoring Frequency. The user can choose to consume an additional use of this Ability as a Free Action to have Electric Terrain instead set @UUID[Compendium.pokemon-fg-compendia.journals.JournalEntry.J4Ck0PpnMEnuX6Ri.JournalEntryPage.zRX1MO9OfGqJcw0F] for 5 rounds.\n\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.rpEJUZ4473WwmMFj]\n\n",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "dynamo-conduction-playtest",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x3 - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "tier": ""
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785301833383,
+    "modifiedTime": 1785301889001,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "VGqUJHbvzAqu8WZV"
+}

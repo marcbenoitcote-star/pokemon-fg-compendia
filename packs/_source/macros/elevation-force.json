@@ -1,0 +1,22 @@
+{
+  "name": "Elevation forcé",
+  "type": "script",
+  "command": "// Set selected token elevation ignoring floor collision\nconst elev = await new Promise((res)=>{\n  new Dialog({\n    title: \"Set Elevation (Teleport)\",\n    content: `<p>Nouvelle élévation ?</p><input type=\"number\" value=\"10\" id=\"elev\" style=\"width:100%\">`,\n    buttons: {\n      ok: { label: \"OK\", callback: html => res(parseFloat(html.find(\"#elev\").val())) },\n      cancel: { label: \"Annuler\", callback: ()=>res(null) }\n    }\n  }).render(true);\n});\n\nif (elev === null || isNaN(elev)) return;\n\nfor (const t of canvas.tokens.controlled) {\n  await t.document.update({ elevation: elev }, { teleport: true });\n}\nui.notifications.info(`Elevation set to ${elev} (teleport bypass).`);",
+  "img": "icons/svg/jump.svg",
+  "author": "EJY4QJrJZg5Q26uZ",
+  "scope": "global",
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3",
+    "createdTime": 1774897577040,
+    "modifiedTime": 1775018992343,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "RAn0cCcbIDub0BaN"
+}

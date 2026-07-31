@@ -1,0 +1,103 @@
+{
+  "folder": "2JDZjAL9UZS8KOHz",
+  "name": "Field of Study: Innovator",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: A Pokeball Item\nEffect: You may attach or detach a Basic and/or Specialty Module to the targeted Item. A Pokeball may only have one Basic Module and one Specialty Module at a time. Gains Edge \" Basic Balls \" and at level 6, the Edge \" Artisan Ball \". \n\nNote: Your Modules affect all Combatants (this means both Enemies and Allies) unless specified otherwise.\n\n@UUID[Compendium.pokemon-fg-compendia.journals.JournalEntry.1kvfJueuwEyYK6Wd]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "InnovatorFeature",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.5KTaLjLb8sRvboCv",
+            "predicate": {
+              "not": "Technical Improvements [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.hWGlVuoVLseIPMBb",
+            "predicate": {
+              "not": "Mechanical Recoil [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.xZO99Dik0nM4XCLw",
+            "predicate": {
+              "not": "Utility Belt [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.dol099lX03MG015Y",
+            "predicate": {
+              "not": "Specialty Deployment [UDT]"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.InnovatorFeature}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "field-of-study-innovator",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study"
+    ],
+    "frequency": "At Will - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Tech Edu"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Innovator) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "b5sHfeji8Con4RVk"
+}

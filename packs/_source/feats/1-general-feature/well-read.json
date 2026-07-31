@@ -1,0 +1,71 @@
+{
+  "name": "Well Read",
+  "system": {
+    "origin": "",
+    "effect": "You may use your General Education Rank to qualify for Books, instead of the Book’s usual Skill Prerequisites, provided you have the normal Prerequisite at at least Novice Rank.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "well-read",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "General Research Field",
+      "Branch"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Bookworm",
+      "Expert General Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Researcher (General)",
+    "name": "Well Read",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Bookworm, Expert General Education",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302320584,
+    "modifiedTime": 1785302340220,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "A5mjAhYTTXhAczxd",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "QgPKUir2cDdUAFB3"
+}

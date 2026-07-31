@@ -1,0 +1,77 @@
+{
+  "name": "Carrion Feast",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/DarkIC_Icon.png",
+  "folder": "gOUb38M0Q4cMip4g",
+  "system": {
+    "origin": "",
+    "effect": "The Target becomes Vulnerable and Slowed. Allies who hit the Target with a damaging Attack gain a Tick of Temporary Hit Points. If the Target is under 50% of their maximum HP, allies also regain a tick of HP per Injury on the Target. All of these effects last for One Full Round. An ally may only benefit from Carrion Feast once per Scene. ",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "carrion-feast",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Target 1"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Dark",
+    "category": "Status",
+    "damageBase": "--",
+    "ac": "2",
+    "range": "Melee",
+    "contestType": "Tough - Inversed Appeal",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "uTnkRHxfqneH1tNb"
+}

@@ -1,0 +1,97 @@
+{
+  "folder": "SXVZgRulNvUKPsHu",
+  "name": "Blazing Wrath [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "@UUID[Compendium.pokemon-fg-compendia.effects.Item.72ZwpdFUn9vD6Em3] (Your Pokemon)\nDéclencheur : Vous passez au moins une demi-heure à entraîner vos Pokémon.\n\nCible : Tous les Pokémon de Type Fire de votre équipe.\n\nEffet :\nTant que cette Feature est liée, vous gagnez un Flame Token chaque fois qu’une cible :\n\n• Utilise une Move de Type Fire ;\n• Commence ou termine son tour dans la météo Sun ;\n• Inflige des dégâts super efficaces ;\n• Inflige ou augmente Burn sur un ennemi ;\n• Subit des dégâts d’un ennemi alors qu’elle est sous 50 % de ses PV.\n\nLimite de génération de Tokens\n\nVous pouvez gagner un maximum de 2 Type Ace Tokens par tour grâce à cette Feature. Si une météo pertinente est active, comme Sun ou une autre météo synergique avec le Type approuvée par le MJ, vous gagnez plutôt 3 Type Ace Tokens par tour.\n\nVous pouvez posséder un nombre maximum de Tokens égal à :\n4 + la moitié de votre rang en Type-Linked Skill, arrondi à l’inférieur.\n\nDépenser les Flame Tokens\nDépenser les Swarm Tokens:\nComme Standard Action pendant son tour du Dresseur, ou comme Reaction Interrupt en dépensant 1 AP, l’utilisateur peut dépenser n’importe quel nombre de ses Flame Tokens pour appliquer des effets à un ennemi situé à X mètres ou moins de la cible liée.\n\nX est égal à votre rang en Type-Linked Skill + 2.\n\n► 1 Token ◄\nLa cible subit -1 Combat Stage en Special Defense.\n\n► 2 Token ◄\nLa cible devient Burned.\n\n► 3 Token ◄\nLa cible devient Vulnerable. Un Save Check à la fin de chacun de ses tours met fin à cet effet. Si la cible était déjà Burned, elle perd plutôt 3 Ticks de PV. (Vous ne pouvez pas utiliser 2 fois dans le même tours)\n\n► 4 Token ◄\nLa cible subit 1 Injury causée par des flammes brûlantes.\n\n► 5 Token ◄\nLa cible gagne une faiblesse au Type Fire. Les attaques de Type Fire sont résistées d’un palier de moins, et elles infligent des dégâts aux cibles immunisées comme si elles étaient doublement résistées. L’utilisateur peut infliger Burn aux Pokémon de Type Fire. Cet effet est actif jusqu’à la fin du combat.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "blazing-wrath-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch",
+      "Playtest",
+      "Order",
+      "Stratagem"
+    ],
+    "frequency": "Drain 2 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type-Linked Skill at Adept Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Fire) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ngGj633ArpiR4Rjr"
+}

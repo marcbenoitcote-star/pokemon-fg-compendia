@@ -1,0 +1,79 @@
+{
+  "folder": "sDRM8JWs32jP3I6G",
+  "name": "Superior Quality Rations",
+  "type": "item",
+  "img": "systems/pf2e/icons/equipment/adventuring-gear/rations.webp",
+  "system": {
+    "origin": "",
+    "effect": "Extended Action – Consume at the start of a travel day.\nFully nourishes 1 Trainer and All Pokemon in your Party for one full day . Grants +2 to Survival, Athletics and Intuition checks.\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.XOZqYitI47ZAQydv]\n\nFood Buff (Combat)\nSwift Action (once per day) – Restore 40 Hit Points and gain +1 Combat Stage to either Defense or Special Defense (chosen when used).",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "basic-survival-ration",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Refreshment",
+      "Food",
+      "Chef",
+      "Ration"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "600",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "JTEqvhWQxULbH0yQ"
+}

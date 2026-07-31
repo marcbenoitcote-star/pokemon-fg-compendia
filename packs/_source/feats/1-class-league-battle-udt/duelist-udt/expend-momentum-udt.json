@@ -1,0 +1,90 @@
+{
+  "folder": "rcJEGtGJYvIvPFnv",
+  "name": "Expend Momentum [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible :\nVotre Pokémon sous les effets de Focused Training.\n\nEffet :\nAppliquez l’un des effets suivants à la cible en dépensant la quantité indiquée de Momentum.\n\n► Dépenser 1 Momentum ◄ \nÀ n’importe quel moment pendant le prochain tour de la cible, elle peut ajouter sa valeur actuelle de Momentum comme modificateur à un jet de d20 qu’elle effectue.\n\n► Dépenser 2 Momentum ◄\nVotre Pokémon récupère l’utilisation d’une Move à fréquence EOT déjà utilisé au tour précédent\n\n► Dépenser 3 Momentum ◄\nVotre Pokémon obtient automatiquement un résultat de 11 sur un jet de d20 de votre choix pendant son prochain tour.\n\nCet effet ne peut être choisi qu’une seule fois par Pokémon par Scène.\n\n► Dépenser 4 Momentum ◄\nVotre Pokémon récupère l’utilisation d’une attaque à fréquence Scene.\n\nCet effet ne peut être choisi qu’une seule fois par Scène par Pokémon.\n\n► Dépenser 5 Momentum ◄\nVotre Pokémon récupère l’utilisation d’une Move à fréquence Daily et peut le réutiliser dans la scène\n\nCet effet ne peut être choisi qu’une seule fois par jour par Pokémon.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Duelist",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Duelist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "expend-momentum-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Order"
+    ],
+    "frequency": "At-Will - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Duelist [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Duelist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "0E5DfrNkYvaI1ck9"
+}

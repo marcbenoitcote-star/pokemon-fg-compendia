@@ -1,0 +1,94 @@
+{
+  "folder": "HpSzdjjtbjHQ3NSe",
+  "name": "Glacial Aura",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You create a Zone of Cold Energy in a Burst X Range (Including the Space you’re on), which persists and follows the user until the end of the encounter or until it becomes unbound. X is equal to 1 plus the number of Frost Counters you have. The following Effects apply to all Spaces within this Range depending on how many Frost Counters you have. Whenever you use an Ice Type Attack, End your Turn in Snow Weather (Not created from this Feature), or are hit with an Attack, you gain a Frost Counter. You may have a Maximum number of Frost Counters equal to the higher of your Occult Edu or Survival Rank.\n\n1+ Frost Counter - Combatants within this Space are treated as being in Snow Weather Tier 2. This does not Stack with Snow Weather Tier 2 on the Field.\n\n3+ Frost Counters - Any Enemy starting their Turn within this Space become Slowed unless they are Ice Type or have Naturewalk (Tundra). In addition all Enemies are treated as being in Snow Weather Tier 2. This does not Stack with Snow Weather Tier 2 on the Field.\n\n5+ Frost Counters - All Ice Type Attacks originating from this Space are resisted one less damage step.\n\nBonus: You have Type Aura(Ice) Ability",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "Compendium.ptu.abilities.Item.R14DzizvcZccdxTo",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "glacial-aura",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Bind 2 AP - Shift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Frozen Heart"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Frost Touched [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "IpHZeXMwlu8sMTMF"
+}

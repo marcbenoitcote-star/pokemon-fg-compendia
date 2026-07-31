@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Wild Stalk",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A woody, slightly acrid scent, like crushed dry leaves mixed with oxidized sap), (Releases orange-brown spores that scatter chaotically when disturbed, forming an unstable haze that seems to drift on its own), (Features a tall mushroom with an uneven cap blending oranges, browns, and yellows, and a twisted stem marked with natural streaks resembling animal scratches), (Grass and Bug Pokémon display strong curiosity toward this unpredictable fungus, while Psychic and Steel Pokémon avoid it, unsettled by its disorienting aura), The user gains the Confus Affliction which cannot be cured for the remainder of the Scene, then gains +2 CS in a random Stat.\n([Flora | Tier 2 | Mushroom])\n(Growth Condition: Low Lighting or Forest Terrain [Preferred])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "wild-stalk",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 2"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "JGI4slIn2sWJDTI3"
+}

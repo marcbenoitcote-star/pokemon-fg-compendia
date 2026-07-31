@@ -1,0 +1,215 @@
+{
+  "name": "Bag of Tricks Rank 2 [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "À chaque rang, vous apprenez deux Trickster Techniques depuis la liste des Techniques.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Juggler",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Juggler}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "TricksterTrick1Rank2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.K9OG3XWluR12vQck",
+            "predicate": {
+              "not": "Bolstered Ego"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.SoR3KM0POSFWKVSP",
+            "predicate": {
+              "not": "Cheap Shot"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.gp9zOIkBFJGcrb2i",
+            "predicate": {
+              "not": "Cunning Wit"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.3WzdvtoQompGQuC3",
+            "predicate": {
+              "not": "Devious Plot"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.2xYQDzjHhyNOPGjd",
+            "predicate": {
+              "not": "Explosive Trap"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.2BZUWUg4SfueOSpt",
+            "predicate": {
+              "not": "Persistent Bindings"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.UnaT8xjsB3FXwJoE",
+            "predicate": {
+              "not": "Sneaky Siphon"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.cAJgIAwI1qvFcZaN",
+            "predicate": {
+              "not": "Trained Deception"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.TricksterTrick1Rank2}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "TricksterTrick2Rank2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.K9OG3XWluR12vQck",
+            "predicate": {
+              "not": "Bolstered Ego"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.SoR3KM0POSFWKVSP",
+            "predicate": {
+              "not": "Cheap Shot"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.gp9zOIkBFJGcrb2i",
+            "predicate": {
+              "not": "Cunning Wit"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.3WzdvtoQompGQuC3",
+            "predicate": {
+              "not": "Devious Plot"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.2xYQDzjHhyNOPGjd",
+            "predicate": {
+              "not": "Explosive Trap"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.2BZUWUg4SfueOSpt",
+            "predicate": {
+              "not": "Persistent Bindings"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.UnaT8xjsB3FXwJoE",
+            "predicate": {
+              "not": "Sneaky Siphon"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.cAJgIAwI1qvFcZaN",
+            "predicate": {
+              "not": "Trained Deception"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.TricksterTrick2Rank2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "bag-of-tricks-rank-2-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Trickster [UDT]",
+      "Adept Guile"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Trickster [UDT]",
+    "name": "Perseverance [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "towJ3Geyo6WR7G6o",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "oTFzO4wXcpTr2YIw"
+}

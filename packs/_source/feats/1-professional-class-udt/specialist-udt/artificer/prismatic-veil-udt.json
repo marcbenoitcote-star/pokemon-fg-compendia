@@ -1,0 +1,93 @@
+{
+  "folder": "JHLN03zY2xqTNCV5",
+  "name": "Prismatic Veil [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: A Prismatic Blessing enters the field with 2 Activations. \n\nPrismatic Blessings can be activated by the user either on their turn or at the start of the Round, and its chosen bonuses expire after one Full Round. Upon Activation, the user decides what two effects will apply to themselves and all allies. The user may choose different effects to apply to different Target.\n\n» All Allies gain +2 Effect Range\n» All Allies gain +2 Critical Hit Range\n» All Allies gain +2 Accuracy\n» All Allies gain +3 Evasion\n\nBonus: As a 1 AP - Swift Action, while you are standing in your Transmutation Circle, you may add one additional Activation to the Prismatic Blessing. If a Prismatic Blessing has 0 Activations, unlike normal",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "prismatic-veil-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Artificer",
+      "Class Stat Tag is +HP or Special Attack"
+    ],
+    "frequency": "Scene - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Transmutation Circle",
+      "Adept Occult or\r\nTech Edu"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Artificer) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "wUJiAvYbhCWoCjmm"
+}

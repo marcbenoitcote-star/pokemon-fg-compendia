@@ -1,0 +1,93 @@
+{
+  "name": "Brutal Enforcement [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Déclencheur : Votre Pokémon Hardened inflige une Injury, obtient un Critical Hit, ou déclenche une Effect Range.\n\nEffet :\nChoisissez une attaque ou une Ability connue par le Pokémon déclencheur.\n\nSi l’attaque ou l’Ability choisie possède une fréquence Scene x2 ou Scene x3, cette Feature coûte 1 AP, et votre Pokémon récupère une utilisation de sa fréquence.\n\nSi l’attaque ou l’Ability choisie possède une fréquence Scene, Daily x1, Daily x2 ou Daily x3, cette Feature coûte 3 AP, et votre Pokémon récupère une utilisation de sa fréquence.\n\nCette fréquence récupérée peut être utilisée pendant cette Scène, malgré les limitations normales.\n\nSi l’attaque ou l’Ability choisie possède une fréquence EOT, cette Feature coûte 0 AP, et sa fréquence est restaurée.\n\nUn Pokémon ne peut pas récupérer plus d’une utilisation d’une même attaque ou Ability plus d’une fois par Scène.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Taskmaster",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Taskmaster}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "brutal-enforcement-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "X AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Taskmaster [UDT]",
+      "Expert Intimidate"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Taskmaster [UDT]",
+    "name": "Perseverance [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "8RnIFo7sA7rAfcD7",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "YMnGAFXVNanbRIZA"
+}

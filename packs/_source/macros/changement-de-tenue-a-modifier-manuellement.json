@@ -1,0 +1,22 @@
+{
+  "name": "Changement de Tenue(À modifier manuellement)",
+  "type": "chat",
+  "command": "const tenues = {\n\n\"Tenue Classique\": { token: \"-\", hover: \"-\" },\n\n\n};\n\nif (canvas.tokens.controlled.length === 0) {\n    return ui.notifications.error(\"Sélectionnez un token pour changer son image.\");\n}\n\nlet options = \"\";\nfor (let tenue in tenues) {\n    options += `<option value=\"${tenue}\">${tenue}</option>`;\n}\n\nnew Dialog({\n    title: \"Sélectionnez une tenue\",\n    content: `\n        <p>Choisissez la tenue à appliquer :</p>\n        <select id=\"tenueSelect\" style=\"width: 100%\">${options}</select>\n    `,\n    buttons: {\n        confirm: {\n            label: \"Changer\",\n            callback: async (html) => {\n                const selectedTenue = html.find(\"#tenueSelect\").val();\n                if (!selectedTenue) return ui.notifications.error(\"Aucune tenue sélectionnée.\");\n\n                const { token, hover } = tenues[selectedTenue];\n\n                for (let tokenObj of canvas.tokens.controlled) {\n                    let actor = tokenObj.actor;\n\n                    // Mise à jour du token uniquement\n                    await tokenObj.document.update({ \"texture.src\": token });\n\n                    // Mise à jour du hover ET de l'image de la fiche personnage\n                    await actor.update({\n                        img: hover,\n                        \"flags.image-hover.specificArt\": hover\n                    });\n\n                    ui.notifications.info(`Le personnage ${actor.name} porte maintenant la tenue : ${selectedTenue}.`);\n                }\n            }\n        },\n        cancel: {\n            label: \"Annuler\"\n        }\n    }\n}).render(true);",
+  "img": "icons/svg/ice-aura.svg",
+  "author": "EJY4QJrJZg5Q26uZ",
+  "scope": "global",
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3",
+    "createdTime": 1775018992261,
+    "modifiedTime": 1775018992343,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "kc5R0Ue950cVBfzZ"
+}

@@ -1,0 +1,63 @@
+{
+  "folder": "9mVlRkk8sn5u0K8P",
+  "name": "Path of the Overdrive",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Path of Overdrive — Overload space; force reality to obey through excess.\n\nWarpers of the Path of Overdrive do not gently manipulate space — they overwhelm it. Where others bend or redirect, these Warpers inject excessive spatial energy, forcing reality to keep up or break.\n\nThis Path is defined by extreme velocity, violent displacement, and explosive teleportation. Space shudders under constant strain, vibrating with barely contained power. Every movement tears at the fabric of reality; every jump is an act of force.\n\nThose drawn to Overdrive are often intense, driven, and unwilling to hesitate. To them, caution is weakness, and space, like any obstacle, exists to be conquered by willpower and raw output.\n\nThis Path is dangerous. Space pushed too far may snap back.\nWarpers of Overdrive accept this risk — believing that one decisive moment of excess is worth more than endless restraint.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "path-of-the-overdrive",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Path"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Warper [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "98IdkFR3mucOheYJ"
+}

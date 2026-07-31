@@ -1,0 +1,213 @@
+{
+  "folder": "yabIUm5EVDCj4OO2",
+  "name": "Infusion Techniques Rank 2 [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Each Rank, you learn two Infusion Techniques from the list on the next page. You must meet any prerequisites of the Technique",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "crimsonmage",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.crimsonmage}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "InfusionTechnique3",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Snc6sfWEXDvqzQN3",
+            "predicate": {
+              "not": "Blood Cleansing"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.T2xmYH4xrrLLEJ3I",
+            "predicate": {
+              "not": "Blood Donation"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.PTT4mT1KIYeO8bdz",
+            "predicate": {
+              "not": "Blood Rush"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Qfy6n3w20DpbICHK",
+            "predicate": {
+              "not": "Blood Shield"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.7OWMdwwoMNMPur3w",
+            "predicate": {
+              "not": "Crimson Armor"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.wcc6dE4sOEKdAZLD",
+            "predicate": {
+              "not": "Cursed Blood"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.UoV5FqxSSpBCymxR",
+            "predicate": {
+              "not": "Regeneration"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.72sUCz4BiMN2OFUk",
+            "predicate": {
+              "not": "Sacrifical Power"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.InfusionTechnique3}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "InfusionTechnique4",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Snc6sfWEXDvqzQN3",
+            "predicate": {
+              "not": "Blood Cleansing"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.T2xmYH4xrrLLEJ3I",
+            "predicate": {
+              "not": "Blood Donation"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.PTT4mT1KIYeO8bdz",
+            "predicate": {
+              "not": "Blood Rush"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Qfy6n3w20DpbICHK",
+            "predicate": {
+              "not": "Blood Shield"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.7OWMdwwoMNMPur3w",
+            "predicate": {
+              "not": "Crimson Armor"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.wcc6dE4sOEKdAZLD",
+            "predicate": {
+              "not": "Cursed Blood"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.UoV5FqxSSpBCymxR",
+            "predicate": {
+              "not": "Regeneration"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.72sUCz4BiMN2OFUk",
+            "predicate": {
+              "not": "Sacrifical Power"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.InfusionTechnique4}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "infusion-techniques-rank-2-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Ranked 2"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Crimson Mage [UDT]",
+      "Adept Intimidate or Occult Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Crimson Mage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "i8gzgymYmiy8UwYR"
+}

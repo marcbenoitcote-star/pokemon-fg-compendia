@@ -1,0 +1,91 @@
+{
+  "folder": "RF91b2VKuPYhLc3s",
+  "name": "Herbalism Techniques - Natural Specialty",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You gain +3 to Yield Rolls. When you gain this Technique, choose Berry, Mushroom, Flower or Herb. You instead gain +6 to Yield Rolls for the chosen category of Flora Items.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "berry",
+            "label": "Berry"
+          },
+          {
+            "value": "apricorn",
+            "label": "Apricorn"
+          },
+          {
+            "value": "herb",
+            "label": "Herb"
+          },
+          {
+            "value": "mushroom",
+            "label": "Mushroom"
+          },
+          {
+            "value": "flower",
+            "label": "Flower"
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "slug": "herbalism-techniques-natural-specialty",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Herbalism Techniques"
+    ],
+    "frequency": "At Will - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Herbalist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "T7qp9bEXenGfIKm3"
+}

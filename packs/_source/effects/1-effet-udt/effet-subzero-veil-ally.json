@@ -1,0 +1,81 @@
+{
+  "folder": "kqIhrjoafTvLJ81k",
+  "name": "Effet: Subzero Veil (Ally)",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "All allies within this Range are immune to Snow Weather, Resist Ice Type Damage one additional Step, and gain a Tick of Temporary Hit Points when starting their turn in this Range while the Field is affected by Snow Weather.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "Effectiveness",
+        "predicate": [],
+        "type": "ice",
+        "value": 0.5
+      },
+      {
+        "key": "TickHealth",
+        "mode": "add-temp-health",
+        "fraction": "1/10 (Tick)",
+        "value": 1,
+        "timing": "turn-start",
+        "label": "",
+        "priority": 100,
+        "predicate": [],
+        "clampToMax": true,
+        "chatMessage": true
+      }
+    ],
+    "enabled": true,
+    "slug": "effet-subzero-veil-ally",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "YQpWsKKQvkIO166i"
+}

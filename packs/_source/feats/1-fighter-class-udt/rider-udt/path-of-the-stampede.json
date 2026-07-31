@@ -1,0 +1,63 @@
+{
+  "folder": "zaUNqGdAKwuFvdm1",
+  "name": "Path of the Stampede",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "The Path of the Stampede is the way of Riders who reject hesitation and restraint.\nFor them, speed is not a means of escape, but a weapon of impact. Rider and Pokémon no longer act as separate entities; together, they become a devastating force in motion, capable of shattering enemy lines through sheer momentum.\n\nThose who follow this Path learn to synchronize their charge with their mount, turning every meter traveled into destructive power. The longer the run, the more crushing the collision becomes. Obstacles, defensive formations, and even fear itself give way before their unstoppable advance.\n\nOn the battlefield, a Stampede Rider is unmistakable:\nthey charge, collide, overpower, and keep moving forward. Retreat is not an option—to slow down is already to lose.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "path-of-the-stampede",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Path"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Stone Warrior [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "YoUjD2sPpcNqGSad"
+}

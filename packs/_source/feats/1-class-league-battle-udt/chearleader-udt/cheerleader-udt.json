@@ -1,0 +1,119 @@
+{
+  "folder": "p5WC4jA6NZ9jDnUS",
+  "name": "Cheerleader [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/67d602fa80db225313228bb7/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible :\nUn ou plusieurs Pokémon ou Dresseurs alliés.\nLe coût dépend du nombre de cibles affectées.\n\nEffet :\nLes cibles deviennent Cheered pendant 1 round complet.\nMechanic - @UUID[Compendium.ptu.effects.Item.pZO043r8mNBFfbCD]\n\nVous pouvez utiliser Cheerleader comme Free Action lorsque vous utilisez une Feature avec le mot-clé [Orders]. Si vous le faites, Cheerleader n’affecte que les cibles de l’Order.\n\nCette Feature coûte 0 AP si l’effet déclencheur n’affecte qu’un seul allié, et coûte 1 AP s’il affecte deux alliés ou plus.\n\nMécanique — Cheered\n\nLorsqu’un combattant devient Cheered, il gagne le Coat “Cheered”. Tant qu’il possède ce Coat, ses Combat Stages ne peuvent pas être diminués par un ennemi. Ce Coat disparaît après 1 round complet, mais il peut être dépensé si l’un des déclencheurs suivants se produit afin de gagner l’effet correspondant.\n\n[Déclencheur — L’utilisateur est touché par une attaque\n► L’utilisateur gagne une Damage Reduction contre l’attaque déclencheuse égale à votre rang en Charm.]\n\n[Déclencheur — L’utilisateur effectue un Save Check\n► L’utilisateur gagne un bonus de +4 à ce Save Check.]\n\n[Déclencheur — L’utilisateur subit des dégâts\n►Après l’attaque déclencheuse, l’utilisateur gagne des Temporary Hit Points égaux au double de votre rang en Charm.]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "cheerleader",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.cheerleader}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "cheerleader-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Speed",
+      "Class",
+      "UD"
+    ],
+    "frequency": "X AP - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Inspired Training",
+      "Novice Charm"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Cheerleader [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "itemGrants": {
+        "NUfEZkT8sYFNfbxo": {
+          "id": "NUfEZkT8sYFNfbxo",
+          "onDelete": "detach"
+        },
+        "VKEQO7jwndeqY2kw": {
+          "id": "VKEQO7jwndeqY2kw",
+          "onDelete": "detach"
+        },
+        "Rt9k2sBnbGdHXpk6": {
+          "id": "Rt9k2sBnbGdHXpk6",
+          "onDelete": "detach"
+        },
+        "NdiCZSghR8aomqgh": {
+          "id": "NdiCZSghR8aomqgh",
+          "onDelete": "detach"
+        },
+        "pntGrYJa8x0JHHIV": {
+          "id": "pntGrYJa8x0JHHIV",
+          "onDelete": "detach"
+        },
+        "EIq4AdQAA9APJIRi": {
+          "id": "EIq4AdQAA9APJIRi",
+          "onDelete": "detach"
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "8Q4XzvLw6bkW5aGN"
+}

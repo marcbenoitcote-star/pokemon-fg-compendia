@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Swamp Stalk",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A heavy, swampy, musky odor reminiscent of stagnant muck and decaying wet plants), (Releases greenish-brown spores that clump into uneven clouds, sticking to whatever they drift across), (Features a tall, dark cap streaked with mossy green and marsh-brown hues, with a stem coated in a natural slimy sheen), (Poison and Water Pokémon are drawn to this spongy marsh-grown fungus, while Fairy, Fire, and Normal Pokémon retreat immediately, repulsed by its toxic aura), The user gains the Poisoned Affliction which cannot be cured for the remainder of the Scene, then gains +2 CS in a random Stat.\n([Flora | Tier 2 | Mushroom])\n(Growth Condition: Wetland Terrain [Necessary])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "swamp-stalk",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 2"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6MnPNFfwJWQ4kl0N"
+}

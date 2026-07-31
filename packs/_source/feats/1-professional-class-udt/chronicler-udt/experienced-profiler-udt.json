@@ -1,0 +1,91 @@
+{
+  "name": "Experienced Profiler [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Target: A Studied Pokemon, Trainer, Attack or Location\n\nEffect: You may do any of the following depending\non the target:\n\n» Studied Pokemon or Trainer: If the target is an ally, as a Free Action you use Helping Hand. If the target is an enemy this instead inflicts a -2 Accuracy and -10 Damage penalty on their next Damaging Attack.\n\n» Studied Move: You or your Pokemon resist the attack by an additional step.\n\n» Studied Location: If you’re in a studied location you may immediately use the Chronicler Feature without expending frequency.\n\n\nBonus: You can use the Chronicler Feature as a 1 AP - Swift Action instead of an Extended Action.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Chronicler",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Chronicler}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "experienced-profiler-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class Stat Tag is +HP or Speed"
+    ],
+    "frequency": "Scene 2x - Free Action, Interrupt",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Master Intuition or\r\nPerception"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Chronicler [UDT]",
+    "name": "Top Percentage [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "L6SAhjtijlkU3xPU",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "kJWOLU9czvX9fifF"
+}

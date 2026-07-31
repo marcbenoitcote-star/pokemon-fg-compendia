@@ -1,0 +1,91 @@
+{
+  "folder": "QwpVszxpHz1gJOKK",
+  "name": "Mystic Fortune [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Burn one of the listed Items below, then apply the corresponding effect:\n\n» Fortune Tag - Choose an Ally. The Ally gains a “Fortune” Coat. This Coat is expended the next time they would gain an Statue or Lose Combat Stages, which is then prevented.\n\n» Luck Tag - Choose an Ally. That Ally either gains +3 Accuracy, Critical Hit Range or Effect Range. This bonus lasts until they either hit an attack, hit a crit or apply an effect from an Effect Range, respectively.\n\n» Malice Tag - Choose an Enemy and a Stat that they have Positive CS in. The Stat is instead lowered to a Negative Combat Stage of the same Value (Ex: +2 to -2)\n\n» Misfortune Tag - Choose an Enemy. The Target loses -2 Accuracy until they miss their next Attack. If the Target has a Statue Volatile this instead lasts until the Statue is removed.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "mystic-fortune-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Scribe",
+      "Class Stat Tag is +HP or Special Defense]"
+    ],
+    "frequency": "Scene x3 - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Scribe) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "cxCiu4lZDakBPBnA"
+}

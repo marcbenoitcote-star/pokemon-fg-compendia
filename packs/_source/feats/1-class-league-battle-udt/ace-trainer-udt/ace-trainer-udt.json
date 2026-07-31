@@ -1,0 +1,93 @@
+{
+  "name": "Ace Trainer [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Déclencheur : Vous entraînez votre Pokémon.\n\nEffet :\nPour chaque Pokémon entraîné pendant cette période, choisissez un Stat autre que les PV. Ce Stat devient Trained jusqu’à ce qu’un Extended Rest soit pris.\n\nL’état par défaut d’un Stat Trained est de +1 Combat Stage au lieu de 0.\n\nUn Pokémon ne peut avoir qu’un seul Stat Trained à la fois.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Ace-Trainer",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Ace-Trainer}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "ace-trainer-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "Compendium.ptu.effects.Item.B28ejoG9fROULnvd",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "At-Will – Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Command Or Novice Pokemon Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Ace Trainer [UDT]",
+    "name": "Ace Trainer [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "type": "feat",
+  "folder": "JaPDXpNCcjl2zf0b",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "iRiODwiJQ94QX9su"
+}

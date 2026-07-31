@@ -1,0 +1,76 @@
+{
+  "folder": "FY3j2volhquowFBQ",
+  "name": "Mining Kit",
+  "type": "item",
+  "img": "/systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "A Mining Kit consists of a Pickaxe, Hammer, Chisel and brush. You can use the Mining Kit a number of times per Week equal to your Trainer’s Survival Rank. (Paleontologists may instead use their Pokémon Education Rank) You may use a Mining Kit once per Non-Harvest Encounter in an area that has Cave, Mountain or Desert Terrain to try and find valuables by spending 1 PR. \n\nAlternatively youmay pay 3 PR to use the Kit outside of an Encounter. To do so, roll a Survival Check. On a 10-19 you find Four random Shards. On a 20+ you find a random Fossil or Six random Shards. To determine your Shard results, roll 1d6 per Shard Gained. 1-6 is Red-Violet respectively. To determine your Fossil results, roll 1d17 then refer to the Fossil Chart.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "mining-kit",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Tool Kit"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "4000",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "dFnYFhxr4rtH3Qis"
+}

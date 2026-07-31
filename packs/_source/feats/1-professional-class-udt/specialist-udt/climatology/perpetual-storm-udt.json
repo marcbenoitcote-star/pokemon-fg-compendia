@@ -1,0 +1,94 @@
+{
+  "name": "Perpetual Storm [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Trigger: A Weather Condition created by you or an ally would be dissipated by a means other than Tier 3 Weather. \n\nEffect: You may spend X AP, where X is equal to the Tier of the Weather that would be dissipated. The Weather Condition doesn't dissipate and gains up to 5 additional rounds of duration to a maximum of the starting value of the weather. If the triggering condition was another due to another Tier 1 or Tier 2 Weather Condition being created, the Weather Condition instead attempts to overwrite the triggering Weather Condition. The Weather Condition is dissipated if it fails to overwrite the triggering Weather Condition in this way.\n\nSpecial: When activating Perpetual Storm, if the triggering condition was caused by another Weather Condition being created, you may choose to have both Weather Conditions coexist instead of attempting to overwrite. If you do, both Weather Conditions become Linked Weather until one is dissipated.\n\nWhile Linked:\n\n•Both Weather effects apply simultaneously.\n• Any numerical bonuses or penalties granted by Weather Conditions are halved (rounded down).\n• At the end of each Round, roll 1d20. On a result of 1–5, one of the two Weather Conditions (GM’s choice) is immediately dissipated.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "perpetual-storm-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Interrupt",
+      "Field of Study: Climatology"
+    ],
+    "frequency": "X AP – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Climate Change",
+      "Expert Survival or General Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Climatology) [UDT]",
+    "name": "Climatology [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "UkBFZJI1pe85AZ6V",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "GvgD5N6Syf5n6xrL"
+}

@@ -1,0 +1,91 @@
+{
+  "name": "Fortress [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Effect: Until the end of your next turn, X targets within 6 meters are Provoked, where X is the higher of your Combat and Focus Skill Ranks. Provoked creatures may still make Attacks of Opportunity, but must target you with the attack instead of the triggering target when possible.\n\nThis Feature's frequency is equal to Scene xY, where Y equals the higher of your Combat and Focus Ranks minus 2.\n\nBonus: You gain Damage Resistance against Physical Attacks from creatures you provoked equal to your Combat Rank. Conversely, you gain Damage Resistance against Special Attacks from these creatures equal to your Focus Rank.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "fortress",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.fortress}.mod",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null,
+        "predicate": [],
+        "phase": "applyAEs"
+      }
+    ],
+    "enabled": true,
+    "slug": "fortress-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Defense or Special Defense"
+    ],
+    "frequency": "At-Will - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Combat or Novice Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Fortress [UDT]",
+    "name": "Fortress [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
+  "type": "feat",
+  "folder": "UsQ1dU0hA0I08M6J",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Jec9Yo9kP6nDAEZh"
+}

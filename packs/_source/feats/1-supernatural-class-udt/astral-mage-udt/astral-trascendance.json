@@ -1,0 +1,89 @@
+{
+  "folder": "k0YrkR5qsOjz8gLN",
+  "name": "Astral Trascendance [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: Yourself or an Ally.\n\nEffect: The Target enters a conscious daydream or nightmare, having their physical form altered and gaining effects based on one of your current forms. A Target may only be affected by Astral Transcendance once a Scene. Each time a Target uses an effect from this Feature, you must spend 1 AP. A Target can only activate one given effect from this Feature each Turn.\n\nDream Effect: As a Swift Action, while \"Sleep\", the user may gain three Ticks of Hit Points. As a Free Action, you may make a Save Check you would’ve made this round. If you’d pass, you may either cure up to two Status Afflictions except \"Sleep\", but then gain \"Sleep\" Affliction, or you may cure themselves of \"Sleep\" Affliction.\n\nNightmare Effect: As a Swift Action, whenever the user hits with an attack against one of the \"Sleep\" targets, they lose two Ticks of Hit Points. As a Free Action after hitting one of the Targets with an Attack, they’re unable to make a Save Check this round against any Status Affliction (except Sleep) for a Full Round.\n\nBonus: Whenever you bind the Astral Mage feature, you may instead bind 2 AP. If you do, while bound you may choose to apply either the Dream or Nightmare Effect of your Astral Mage Features, and your Astral Domain begins at Burst 2 instead of Burst 1.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "astral-mage",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.astral-mage}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "astral-trascendance",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Scene x2 - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Astral Visions",
+      "Master Focus or Occult Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Astral Mage [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "NSedcTZlsxGn0N5B"
+}

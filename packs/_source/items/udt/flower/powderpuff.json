@@ -1,0 +1,76 @@
+{
+  "folder": "0ocgYIojUG5ax0Wh",
+  "name": "Powderpuff",
+  "type": "item",
+  "img": "icons/commodities/flowers/dandelion-pod-white.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A powdery, slightly acrid scent, like dry pollen blended with damp earth), (Symbol of quiet transformation and subtle resilience), If this Item is expended through the “Seed Extraction’’ Action, you gain either an Insect or Toxic Seed.\n([Flora | Tier 2 | Flower])\n(Growth Condition: Wetland Terrain or 2 Poison Types [Necessary])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "powderpuff",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Flower"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "250",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Z3lteG8esUnIijVT"
+}

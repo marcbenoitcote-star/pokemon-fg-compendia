@@ -1,0 +1,89 @@
+{
+  "folder": "RF91b2VKuPYhLc3s",
+  "name": "Field of Study: Herbalist",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: When performing Farming Actions, you may perform the “Seed Extraction” Action. Gains Edge \" Green Thumb \" and at level 6, the Edge \" Expert Botanist \".\n\nNote: Herbalist Skills are General Edu, Medicine Edu, and Survival\n\n@UUID[Compendium.pokemon-fg-compendia.journals.JournalEntry.1kvfJueuwEyYK6Wd]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "HerbalistFeature",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.F2In4LX01Kl0kyam",
+            "predicate": {
+              "not": "Herbal Studies Rank 1 [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.gqEiqgLSzeoGKxKr",
+            "predicate": {
+              "not": "Floral Eruption [UDT]"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.HerbalistFeature}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "field-of-study-herbalist",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Herbalist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "mqrj9ZtE4gya3IRm"
+}

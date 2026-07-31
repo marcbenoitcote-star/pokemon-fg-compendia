@@ -1,0 +1,63 @@
+{
+  "folder": "UW1z9IqqpAKcOXj7",
+  "name": "Explosive Trap",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cible : Un Hazard placé par votre Pokémon dans un rayon de 5 mètres.\n\nEffet : Le Hazard explose et se détruit lui-même, créant une zone Burst 2 qui s’étend jusqu’à 3 mètres dans les airs.\n\nTous les combattants dans cette portée sont traités comme s’ils avaient déclenché ce Hazard.\n\nBonus : Chaque fois que vous ou votre Pokémon utilisez une attaque avec le mot-clé Hazard, vous pouvez placer 2 Hazards supplémentaires du même type, sauf si cela créerait des Wall Hazards.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "explosive-trap",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "At-Will - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Bag of Tricks Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Trickster [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2xYQDzjHhyNOPGjd"
+}

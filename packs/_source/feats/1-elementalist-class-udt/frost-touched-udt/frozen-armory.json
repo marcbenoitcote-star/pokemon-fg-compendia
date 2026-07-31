@@ -1,0 +1,88 @@
+{
+  "folder": "HpSzdjjtbjHQ3NSe",
+  "name": "Frozen Armory",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: A Weapon that you own Effect: \nAny Weapon Attack made through this weapon may be shifted to Ice Type if desired. When the user attacks with an Ice Type Weapon Attack, they gain an 18+ Effect Range to make the target frozen or have existing frozen Ranges extended by +1. You can bind this Feature multiple times.\n\nBonus: When wielding Melee Weapons, you may use Athletic and Survival instead of Combat to determine the Damage Base of your Struggle Attacks and to qualify for Weapon Attacks. Any Damaging Attacks you gain from this class can be used as if they were Melee, 1 Target Physical Category Weapon Attacks instead of their original range and category",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "frozen-armory",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Bind 1 AP - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Frost Knight"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Frost Touched [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1V5ynItxDxU2ENtb"
+}

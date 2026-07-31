@@ -1,0 +1,96 @@
+{
+  "folder": "p5WC4jA6NZ9jDnUS",
+  "name": "Go, Fight, Win! [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effet :\nChoisissez et effectuez l’un des encouragements ci-dessous. Chaque encouragement ne peut être utilisé qu’une seule fois par Scène.\n\n► Show Your Best! ◄\nTous les alliés sur le terrain gagnent l’un des bonus suivants :\n+1 CS en Defense et Special Defense\n+1 CS en Attack et Special Attack\n+2 CS en Speed\n\n► Don’t Stop Now! ◄\nTous les alliés sur le terrain sont guéris de deux Volatile Status ou d’un Persistent Status, puis récupèrent des PV égaux au triple de votre rang en Charm.\n\n► I Believe In You! ◄\nTous les alliés sur le terrain gagnent un bonus de +2 à leur Critical Hit Range, Effect Range, Accuracy et Evasion pendant 1 round complet.\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "cheerleader",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.cheerleader}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "go-fight-win-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "Item.jcOU9czZRK5QiZr5",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Speed",
+      "UD"
+    ],
+    "frequency": "2 AP – Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Expert Charm",
+      "Moment of Action [U]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Cheerleader [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "grantedBy": {
+        "id": "ovamfhfR6apCu7UR",
+        "onDelete": "detach"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2AcpnXIxSWkLmWvs"
+}

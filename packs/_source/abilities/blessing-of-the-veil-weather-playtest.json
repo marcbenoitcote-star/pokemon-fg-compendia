@@ -1,0 +1,62 @@
+{
+  "folder": null,
+  "name": "Blessing of the Veil [Weather Playtest]",
+  "type": "ability",
+  "img": "/systems/ptu/static/css/images/icons/ability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Connection - Misty Terrain. \nThe user uses Misty Terrain, ignoring Frequency. The user can choose to consume an additional use of this Ability as a Free Action to have Misty Terrain instead set @UUID[Compendium.pokemon-fg-compendia.journals.JournalEntry.J4Ck0PpnMEnuX6Ri.JournalEntryPage.ggLxcPYOft6HT8vm] for 5 rounds.\n\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.Kf3ppOD8azbINWYI]\n\n",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "blessing-of-the-veil-playtest",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Connection",
+      "Weather"
+    ],
+    "frequency": "Scene x3 - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "tier": ""
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785301814679,
+    "modifiedTime": 1785301873634,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "6oDcUsbnyc71dF8Z"
+}

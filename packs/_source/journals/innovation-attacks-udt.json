@@ -1,0 +1,52 @@
+{
+  "name": "Innovation Attacks [UDT]",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Innovation Attack",
+      "type": "text",
+      "_id": "O6a9LkR9aLNTwrLz",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/Pokemon%20FG/Innovation%20Move.png\" />"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303235214,
+    "modifiedTime": 1785303239567,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "categories": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "05VcjlPOZRWF9HiZ"
+}

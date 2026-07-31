@@ -1,0 +1,88 @@
+{
+  "folder": "nN9AznGxG2f2QVdk",
+  "name": "Calculated Anarchy [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Vous lancez une Pocket Bomb ou une Pester Ball.\n\nEffet :\nChoisissez l’un des effets suivants à appliquer à l’objet déclencheur :\n\n[Option 1]\nAu lieu d’être une attaque à 1 Target, la portée de l’objet déclencheur devient Ranged Blast 3 ou Burst 1.\n\n[Option 2]\nL’objet déclencheur n’explose pas immédiatement et atterrit plutôt dans la case où se trouve la cible.\n\nAprès un round complet, l’objet déclencheur est utilisé et touche toutes les cibles dans une portée de Burst 2. Cette attaque ne peut pas rater.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "calculated-anarchy-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Chemist",
+      "Class Stat Tag is +Speed"
+    ],
+    "frequency": "2 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]",
+      "Adept Stealth or Technology\r\nEducation"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Chemist) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "nYrUrDkoBfHTb2mr"
+}

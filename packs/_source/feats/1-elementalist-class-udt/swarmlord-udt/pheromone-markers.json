@@ -1,0 +1,104 @@
+{
+  "folder": "iPeAr4auUC36yJm0",
+  "name": "Pheromone Markers",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You or an Ally hit a Bug-Type attack\n\nEffect: All Targets hit by the Triggering Attack gain 1 Pheromone Stack.\n\nBonus: If a Combatant with Pheromone Stacks faints, half (Rounded Down) of their stacks are transferred to an Enemy within a 3m range of them of your choice. Enemies may only have Pheromone Markers up to your Swarmlord Skill Rank. If multiple Swarmlords have applied Pheromone Markers, the maximum number of markers is determined by the Swarmlord with the highest rank.\n\nMechanic - Pheromone Stack\nAll Bug Type Attacks used by Swarmlords gain a +1 bonus to Accuracy Rolls and +1 Critical Hit range against Enemies for each Pheromone Stack they have. Once per Scene per Enemy, when they gain their third or higher Pheromone Stack, a Swarmlord may choose to roll 1d6. On a result of\n1 or 2, the Enemy becomes Dazed; on a result of 3 or 4 the Enemy becomes Suppressed; on a result of 5 or 6 the Enemy becomes Enraged. All Pheromone stacks may be removed from a Combatant if they Take a Breather and choose to do so instead of taking a Benefit.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "pheromone-markers",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Swarmlord"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Swarmlord [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5zzL9sPEjKZIcv1O"
+}

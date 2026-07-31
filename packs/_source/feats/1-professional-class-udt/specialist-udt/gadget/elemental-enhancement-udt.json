@@ -1,0 +1,103 @@
+{
+  "folder": "vp3CwS7uunA7hfi8",
+  "name": "Elemental Enhancement [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: A Target that is benefiting from a Basic Gadget\n\nEffect: Choose a Tier 1 Attack matching the Basic Gadget the Target is holding. The target gains that Attack while they’re holding the corresponding Basic Gadget until the end of the Scene. If you have 5 or more Gadgeteer Features you may choose a Tier 2 Attack instead. This Feature costs 1 AP if you choose a Tier 1 Attack or 2 AP if you choose a Tier 2 Attack.\n\n> Firestarter - Tier 1: Flame Wheel, Incinerate | Tier 2: Flare Blitz, Fire Blast |\n\n> Fountain - Tier 1: Aqua Jet, Water Pulse | Tier 2: Riptide, Hydro Pump | \n\n> Freezer - Tier 1: Ice Shard, Icy Wind | Tier 2: Icicle Storm, Blizzard |\n \n> Guster - Tier 1: Wing Attack, Air Cutter | Tier 2: Brave Bird, Hurricane |\n \n> Materializer - Tier 1: Accelerock, Ancient Power | Tier 2: Stone Edge, Meteor Beam |\n \n> Zapper - Tier 1: Spark, Charge Beam | Tier 2: Gigavoltl, Zap Cannon | ",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Specialist",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Specialist}.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "elemental-enhancement-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study: Gadget",
+      "Class Stat Tag is +Any Stat"
+    ],
+    "frequency": "X AP - Swift Action, Priority(Limited)",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Specialist [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Gadget) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "tdR1VSe48NNJ7Zmz"
+}

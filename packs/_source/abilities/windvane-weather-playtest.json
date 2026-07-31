@@ -1,0 +1,63 @@
+{
+  "name": "Windvane [Weather Playtest]",
+  "type": "ability",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/ability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Connection - Wind Dance. The user uses Wind Dance, ignoring Frequency. The user can choose to consume an additional use of this Ability as a Free Action to have Wind Dance instead set @UUID[Compendium.pokemon-fg-compendia.journals.JournalEntry.J4Ck0PpnMEnuX6Ri.JournalEntryPage.HdTyaqw3uARLJjZf].",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "windvane-weather-playtest",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "Compendium.ptu.effects.Item.aTWbprrKwjb4xyiu",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Weather",
+      "Playtest",
+      "Connection"
+    ],
+    "frequency": "Scene x3 - Rapid Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "tier": "",
+    "automation": []
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785301860229,
+    "modifiedTime": 1785301908835,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "7f7hgLBTuV8lc3PJ"
+}

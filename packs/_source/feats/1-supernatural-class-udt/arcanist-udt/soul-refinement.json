@@ -1,0 +1,164 @@
+{
+  "folder": "LmVnh0d1RaIXpudW",
+  "name": "Soul Refinement [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You use a Damaging Attack with your Soul Bound Weapon.\n\nEffect: You apply a Rank 1 Soul Manipulation you know to your Attack. You can consume 1 Soul Fragment instead of spending AP for this effect, or you may pay 2 Soul Fragments to use this effect as a Free Action (you must still pay the AP cost).\n\nBonus: You learn two Rank 1 Soul Manipulations.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Arcanist",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Arcanist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "SoulManipulation2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.YPFvF2NiF32CrpJ8",
+            "predicate": {
+              "not": "Directed Barrier"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.7IPiplGYh8IAfNg9",
+            "predicate": {
+              "not": "Lock of Fate"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.YVAonsZAOAQGLS2W",
+            "predicate": {
+              "not": "Power Overdrive"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.xgSafOt8yoChOmTR",
+            "predicate": {
+              "not": "Warp Energy"
+            }
+          }
+        ]
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "SoulManipulation3",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.YPFvF2NiF32CrpJ8",
+            "predicate": {
+              "not": "Directed Barrier"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.7IPiplGYh8IAfNg9",
+            "predicate": {
+              "not": "Lock of Fate"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.YVAonsZAOAQGLS2W",
+            "predicate": {
+              "not": "Power Overdrive"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.xgSafOt8yoChOmTR",
+            "predicate": {
+              "not": "Warp Energy"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.SoulManipulation2}",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.SoulManipulation3}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "soul-refinement",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "SpeDef or SpeAtt"
+    ],
+    "frequency": "1 AP – Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Arcanist"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Arcanist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Zp0D28H6gTeqeQc1"
+}

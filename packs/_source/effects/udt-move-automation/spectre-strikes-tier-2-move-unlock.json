@@ -1,0 +1,663 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Spectre Strikes — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Apparition [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:spectre-strikes:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.TXPzXlSA5R7gCowi",
+            "label": "Shadow Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:shadow-punch"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:shadow-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.66w0oT6I80QzeAMr",
+            "label": "Shadow Ball",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:shadow-ball"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:shadow-ball"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.4PLjA5SQryYRAl9o",
+            "label": "Dark Fog",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:dark-fog"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:dark-fog"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5A0ZjnRjOwj1i7n8",
+            "label": "Curse",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:curse"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:curse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gjrrxDeAFMHxQZVd",
+            "label": "Eerie Spell",
+            "predicate": [
+              "feat:path-of-the-banshee",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:eerie-spell"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:eerie-spell"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.lJyNGfj9wtkSXVZj",
+            "label": "Cackle",
+            "predicate": [
+              "feat:path-of-the-banshee",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:cackle"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:cackle"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.O3aUeVYw8PDagFRT",
+            "label": "Haunting Aura",
+            "predicate": [
+              "feat:path-of-the-puppeteer",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:haunting-aura"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:haunting-aura"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jam3Tqd8arclLpHn",
+            "label": "Destiny Bond",
+            "predicate": [
+              "feat:path-of-the-puppeteer",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:destiny-bond"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:destiny-bond"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.KYEayHPycyRec4OK",
+            "label": "Devious Strike",
+            "predicate": [
+              "feat:path-of-the-revenant",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:devious-strike"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:devious-strike"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r17e5KuxhRyAsJNZ",
+            "label": "Vengeance",
+            "predicate": [
+              "feat:path-of-the-revenant",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:vengeance"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:vengeance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.ZY70p6GuFcx6VRux",
+            "label": "Phantom Fury",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:phantom-fury"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:phantom-fury"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nA59QoFo4upqEkBr",
+            "label": "Spectral Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:spectral-storm"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:spectral-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.eiePnGhCH8SAxjEn",
+            "label": "Shadow Realm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:shadow-realm"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:shadow-realm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oaad2J3TCzr2MNOa",
+            "label": "Grudge",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:grudge"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:grudge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.kVqbY3ciBTeqHLxU",
+            "label": "Perish Song",
+            "predicate": [
+              "feat:path-of-the-banshee",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:perish-song"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:perish-song"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.1Zrse7wrjRftpdXD",
+            "label": "Hyper Voice",
+            "predicate": [
+              "feat:path-of-the-banshee",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:hyper-voice"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:hyper-voice"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r18K6cc6JdsSMGhd",
+            "label": "Deception",
+            "predicate": [
+              "feat:path-of-the-puppeteer",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:deception"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:deception"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DO1UIDQKBBUxPcTj",
+            "label": "Pain Split",
+            "predicate": [
+              "feat:path-of-the-puppeteer",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:pain-split"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:pain-split"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.cxiFdK13efCgJZ1W",
+            "label": "Baneful Claw",
+            "predicate": [
+              "feat:path-of-the-revenant",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:baneful-claw"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:baneful-claw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8ZI9EwQIW6V60otM",
+            "label": "Wrathful Blitz",
+            "predicate": [
+              "feat:path-of-the-revenant",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:wrathful-blitz"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:wrathful-blitz"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:spectre-strikes:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.TXPzXlSA5R7gCowi",
+            "label": "Shadow Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:shadow-punch"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:shadow-punch"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:shadow-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.66w0oT6I80QzeAMr",
+            "label": "Shadow Ball",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:shadow-ball"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:shadow-ball"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:shadow-ball"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.4PLjA5SQryYRAl9o",
+            "label": "Dark Fog",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:dark-fog"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:dark-fog"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:dark-fog"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.5A0ZjnRjOwj1i7n8",
+            "label": "Curse",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:curse"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:curse"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:curse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.gjrrxDeAFMHxQZVd",
+            "label": "Eerie Spell",
+            "predicate": [
+              "feat:path-of-the-banshee",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:eerie-spell"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:eerie-spell"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:eerie-spell"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.lJyNGfj9wtkSXVZj",
+            "label": "Cackle",
+            "predicate": [
+              "feat:path-of-the-banshee",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:cackle"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:cackle"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:cackle"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.O3aUeVYw8PDagFRT",
+            "label": "Haunting Aura",
+            "predicate": [
+              "feat:path-of-the-puppeteer",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:haunting-aura"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:haunting-aura"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:haunting-aura"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jam3Tqd8arclLpHn",
+            "label": "Destiny Bond",
+            "predicate": [
+              "feat:path-of-the-puppeteer",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:destiny-bond"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:destiny-bond"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:destiny-bond"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.KYEayHPycyRec4OK",
+            "label": "Devious Strike",
+            "predicate": [
+              "feat:path-of-the-revenant",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:devious-strike"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:devious-strike"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:devious-strike"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r17e5KuxhRyAsJNZ",
+            "label": "Vengeance",
+            "predicate": [
+              "feat:path-of-the-revenant",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:vengeance"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:vengeance"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:vengeance"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.ZY70p6GuFcx6VRux",
+            "label": "Phantom Fury",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:phantom-fury"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:phantom-fury"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:phantom-fury"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.nA59QoFo4upqEkBr",
+            "label": "Spectral Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:spectral-storm"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:spectral-storm"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:spectral-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.eiePnGhCH8SAxjEn",
+            "label": "Shadow Realm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:shadow-realm"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:shadow-realm"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:shadow-realm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.oaad2J3TCzr2MNOa",
+            "label": "Grudge",
+            "predicate": [
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:grudge"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:grudge"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:grudge"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.kVqbY3ciBTeqHLxU",
+            "label": "Perish Song",
+            "predicate": [
+              "feat:path-of-the-banshee",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:perish-song"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:perish-song"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:perish-song"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.1Zrse7wrjRftpdXD",
+            "label": "Hyper Voice",
+            "predicate": [
+              "feat:path-of-the-banshee",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:hyper-voice"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:hyper-voice"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:hyper-voice"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.r18K6cc6JdsSMGhd",
+            "label": "Deception",
+            "predicate": [
+              "feat:path-of-the-puppeteer",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:deception"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:deception"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:deception"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DO1UIDQKBBUxPcTj",
+            "label": "Pain Split",
+            "predicate": [
+              "feat:path-of-the-puppeteer",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:pain-split"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:pain-split"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:pain-split"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.cxiFdK13efCgJZ1W",
+            "label": "Baneful Claw",
+            "predicate": [
+              "feat:path-of-the-revenant",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:baneful-claw"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:baneful-claw"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:baneful-claw"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8ZI9EwQIW6V60otM",
+            "label": "Wrathful Blitz",
+            "predicate": [
+              "feat:path-of-the-revenant",
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-1:wrathful-blitz"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier1-2:wrathful-blitz"
+              },
+              {
+                "not": "udt:move-choice:spectre-strikes:tier2-1:wrathful-blitz"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "spectre-strikes-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "29xVsYJMQ6sjfnMc"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "7d3b38272431910c"
+}

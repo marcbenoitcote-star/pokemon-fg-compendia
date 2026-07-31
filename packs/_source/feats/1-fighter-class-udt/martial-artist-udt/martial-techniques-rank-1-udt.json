@@ -1,0 +1,208 @@
+{
+  "folder": "PQI9ym00UqmaPpDX",
+  "name": "Martial Techniques Rank 1 [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Rank 1 Effect: Choose two Martial Techniques listed on the next page. You gain the Rank 1 Effect for both Techniques. All Rank 1 Effects are considered Combat Maneuvers for anything that would reference them.\n\nRank 2 Effect: You gain Another Martial Technique and all 3 Martial Technique you gain the Rank 2 Effects for the Techniques.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "hp",
+            "label": "Health"
+          },
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "MartialTechniques1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.vC6mPZezyGmN5JJA",
+            "predicate": {
+              "not": "Aikido Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.QqURBRbqM4UPcTJy",
+            "predicate": {
+              "not": "Boxing Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.H39s9gxCz0JP7k0M",
+            "predicate": {
+              "not": "Judo Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Bv10cjp1gF1TosYz",
+            "predicate": {
+              "not": "Jujistu Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.AgCPBsMY4R4bUD2Q",
+            "predicate": {
+              "not": "Karate Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.g13D6WhezW28vHih",
+            "predicate": {
+              "not": "Krav Maga Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.eT4txehBwOkFdErE",
+            "predicate": {
+              "not": "Kung-Fu Techniques"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.MartialTechniques1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "MartialTechniques2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.vC6mPZezyGmN5JJA",
+            "predicate": {
+              "not": "Aikido Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.QqURBRbqM4UPcTJy",
+            "predicate": {
+              "not": "Boxing Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.H39s9gxCz0JP7k0M",
+            "predicate": {
+              "not": "Judo Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.Bv10cjp1gF1TosYz",
+            "predicate": {
+              "not": "Jujistu Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.AgCPBsMY4R4bUD2Q",
+            "predicate": {
+              "not": "Karate Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.g13D6WhezW28vHih",
+            "predicate": {
+              "not": "Krav Maga Techniques"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.eT4txehBwOkFdErE",
+            "predicate": {
+              "not": "Kung-Fu Techniques"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.MartialTechniques2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "martial-techniques-rank-1-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+HP or Ability Tag"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Martial Artist [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Martial Artist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jFllOvudNm28UCzT"
+}

@@ -1,0 +1,76 @@
+{
+  "folder": "tNCcCZnKaaC1BoJz",
+  "name": "Vampiric Herb",
+  "type": "item",
+  "img": "icons/consumables/plants/thorned-curled-vine-green.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A rich, earthy scent mixed with a sweet metallic note, resembling dark sap drawn from a wounded root), (Grass and Bug Pokémon are drawn to its potent life energy, while Fairy and Normal Pokémon instinctively avoid it, disturbed by its parasitic and predatory aura), Upon consumption, the user may use the Attack “Leech Seed”.\n([Flora | Tier 4 | Herb])\n(Growth Condition: Default Soil)\n\nSpecialist Herborist or Pokemon Type Grass can use it.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "vampiric-herb",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Herbal"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "1500",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "U29KGQIA2HM33q6p"
+}

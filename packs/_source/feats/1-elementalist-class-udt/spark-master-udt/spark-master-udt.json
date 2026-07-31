@@ -1,0 +1,98 @@
+{
+  "folder": "UIdMKqSrnSXo4vsQ",
+  "name": "Spark Master [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Ionic: Excels at Trainer Combat (Debuff and Support) with Moderate Action Usage [Path Skills: Focus or Tech Edu] [Class Stat Tag: +HP or Special Defense]\n\n• Path of the Plasma Warrior: Excels at Trainer Combat (Offense) with Moderate Action Usage[Path Skills: Acrobatics or Focus] [Class Stat Tag: +Attack or Speed]\n\n• Path of the Thunder King: Excels at Trainer Combat (Offense and Utility) with Good Action Usage.[Path Skills: Command or Focus] [Class Stat Tag: +HP or Special Attack]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "ElectricPath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.fiwfxxwmaiyFFvMF",
+            "predicate": {
+              "not": "Path of the Ionic"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.SYeTV4bCA2Q0DiAl",
+            "predicate": {
+              "not": "Path of the Plasma Warrior"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.ugt1ilCr0F5brp0c",
+            "predicate": {
+              "not": "Path of the Thunder King"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.ElectricPath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "spark-master-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Elemental Connection (Electric)",
+      "Path Skill at Novice"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Spark Master [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "oFjibJUMwQ4dlFqc"
+}

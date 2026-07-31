@@ -1,0 +1,173 @@
+{
+  "folder": "G469AGHem4lchbZn",
+  "name": "Provocateur [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Choose two of the Attacks below to learn:\n» Captivate, Play Nice, Sweet Kiss, Tearful Look\n\nNote: The Provocateur Skills are Charm, Guile, and Intimidation.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovepermanentChoice1",
+        "prompt": "Feature Move choice 1",
+        "rollOption": "udt:move-choice:provocateur-udt:permanent-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.4Bf7QbKy0NepUHk0",
+            "label": "Captivate"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.1x4TfrhoZdHT7Sj2",
+            "label": "Play Nice"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0cpoDUWBYwTiDlnG",
+            "label": "Sweet Kiss"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Xjf37kHgF5hjdt5r",
+            "label": "Tearful Look"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovepermanentChoice1}",
+        "flag": "udtMovepermanentChoice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovepermanentChoice2",
+        "prompt": "Feature Move choice 2",
+        "rollOption": "udt:move-choice:provocateur-udt:permanent-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.4Bf7QbKy0NepUHk0",
+            "label": "Captivate",
+            "predicate": [
+              {
+                "not": "udt:move-choice:provocateur-udt:permanent-1:captivate"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.1x4TfrhoZdHT7Sj2",
+            "label": "Play Nice",
+            "predicate": [
+              {
+                "not": "udt:move-choice:provocateur-udt:permanent-1:play-nice"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0cpoDUWBYwTiDlnG",
+            "label": "Sweet Kiss",
+            "predicate": [
+              {
+                "not": "udt:move-choice:provocateur-udt:permanent-1:sweet-kiss"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.Xjf37kHgF5hjdt5r",
+            "label": "Tearful Look",
+            "predicate": [
+              {
+                "not": "udt:move-choice:provocateur-udt:permanent-1:tearful-look"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovepermanentChoice2}",
+        "flag": "udtMovepermanentChoice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "provocateur-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "+Special Defense or Speed"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "One of Confidence Artist or Intimidating Presence or Charmer"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Provocateur [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "U73Ts9KgWRm21bBL"
+}

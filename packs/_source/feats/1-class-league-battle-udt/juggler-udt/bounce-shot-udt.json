@@ -1,0 +1,92 @@
+{
+  "name": "Bounce Shot [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Déclencheur : Vous lancez un objet Poké Ball.\n\nEffet :\nAprès avoir atteint sa case initiale, l’objet déclencheur rebondit jusqu’à X mètres dans n’importe quelle direction, où X est égal au plus élevé entre votre rang en Acrobatics ou en Guile.\n\nSi l’objet déclencheur atterrit sur une case occupée par un combattant, vous pouvez effectuer une Throw Maneuver contre lui avec l’objet déclencheur. Après que l’objet ait atterri à l’emplacement choisi, vous pouvez choisir de libérer le Pokémon qu’il contient avec les actions appropriées. Si l’objet déclencheur atterrit dans une case occupée par vous ou un allié, celui-ci prend possession de l’objet déclencheur.\n\nBonus :\nVos objets Poké Ball gagnent le mot-clé Throwable et peuvent être utilisés pour cibler des ennemis. Si un ennemi est touché par une Throw Maneuver effectuée de cette manière, il subit des dégâts comme si vous l’aviez touché avec une Struggle Attack qui ne peut pas être une Weapon Attack.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Juggler",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Juggler}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "bounce-shot-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "Scene x2 - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Juggler [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Juggler [UDT]",
+    "name": "Perseverance [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "HroviERi4NFF2avn",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4z9ZZiwchNoABFEJ"
+}

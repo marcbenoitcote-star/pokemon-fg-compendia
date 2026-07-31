@@ -1,0 +1,67 @@
+{
+  "name": "Quick Switch",
+  "system": {
+    "origin": "",
+    "effect": "Trigger - Your Pokémon Faints; or an opponent sends out a Pokémon\nEffect: You may return and send out a Pokémon as a Free Action. You may perform this Feature on your turn without a Trigger. Pokémon sent out by Quick Switch cannot trigger another trainer’s Quick Switch. When you swap Pokémon using Quick Switch, you do not lose a Pokémon turn.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "quick-switch",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "2 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Acrobatics or Guile"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "",
+    "name": "Quick Switch",
+    "automation": [],
+    "useCount": 0
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Novice Acrobatics or Guile",
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302320584,
+    "modifiedTime": 1785302340220,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "A5mjAhYTTXhAczxd",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "r1OvX4IECRfZUkwJ"
+}

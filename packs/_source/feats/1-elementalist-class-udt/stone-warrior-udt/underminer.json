@@ -1,0 +1,89 @@
+{
+  "folder": "CYNjlBwHGaDHAi9d",
+  "name": "Underminer",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You hit a Rock Type Attack\n\nEffect: Choose any number of the following Effects to apply to the Triggering Attack. X is equal to the number of Effects chosen -1.\n\n» All Targets hit by the Triggering Attack become Tripped. If they were already affected by this Effect this Scene, you instead use a Trip Maneuver against them as a Free Action.\n\n» You may destroy up to six Stealth Rock or Spikes Hazards and add Y to the Damage Roll of the Triggering Attack. Y is equal to the higher of your Athletics or Survival Rank multiplied by the number of Hazards destroyed this way.\n\n» You may create up to Z Stealth Rock Hazards in spaces adjacent to Targets of the Triggering Attack. Z is equal to half the higher of your Athletics or Survival Rank (Rounded Up)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "underminer",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "X AP - Swift Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Dweller",
+      "Master Athletics\r\nor Survival"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Stone Warrior [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5shtuEzA274jSvbp"
+}

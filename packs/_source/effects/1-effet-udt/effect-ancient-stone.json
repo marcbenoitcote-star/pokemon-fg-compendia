@@ -1,0 +1,239 @@
+{
+  "folder": "kqIhrjoafTvLJ81k",
+  "name": "Effect: Ancient Stone",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "The user gains +2 Damage Base to all Damaging Moves to 2 Type.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "Ancient-Stone1",
+        "adjustName": true,
+        "choices": [
+          {
+            "label": "Bug",
+            "value": "bug-damage-base"
+          },
+          {
+            "label": "Dark",
+            "value": "dark-damage-base"
+          },
+          {
+            "label": "Dragon",
+            "value": "dragon-damage-base"
+          },
+          {
+            "label": "Electric",
+            "value": "electric-damage-base"
+          },
+          {
+            "label": "Fairy",
+            "value": "fairy-damage-base"
+          },
+          {
+            "label": "Fighting",
+            "value": "fighting-damage-base"
+          },
+          {
+            "label": "Fire",
+            "value": "fire-damage-base"
+          },
+          {
+            "label": "Flying",
+            "value": "flying-damage-base"
+          },
+          {
+            "label": "Ghost",
+            "value": "ghost-damage-base"
+          },
+          {
+            "label": "Grass",
+            "value": "grass-damage-base"
+          },
+          {
+            "label": "Ground",
+            "value": "ground-damage-base"
+          },
+          {
+            "label": "Ice",
+            "value": "ice-damage-base"
+          },
+          {
+            "label": "Normal",
+            "value": "normal-damage-base"
+          },
+          {
+            "label": "Poison",
+            "value": "poison-damage-base"
+          },
+          {
+            "label": "Psychic",
+            "value": "psychic-damage-base"
+          },
+          {
+            "label": "Rock",
+            "value": "rock-damage-base"
+          },
+          {
+            "label": "Steel",
+            "value": "steel-damage-base"
+          },
+          {
+            "label": "Water",
+            "value": "water-damage-base"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "{item|flags.ptu.rulesSelections.Ancient-Stone1}",
+        "phase": "applyAEs",
+        "value": 2,
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "Ancient-Stone2",
+        "adjustName": true,
+        "choices": [
+          {
+            "label": "Bug",
+            "value": "bug-damage-base"
+          },
+          {
+            "label": "Dark",
+            "value": "dark-damage-base"
+          },
+          {
+            "label": "Dragon",
+            "value": "dragon-damage-base"
+          },
+          {
+            "label": "Electric",
+            "value": "electric-damage-base"
+          },
+          {
+            "label": "Fairy",
+            "value": "fairy-damage-base"
+          },
+          {
+            "label": "Fighting",
+            "value": "fighting-damage-base"
+          },
+          {
+            "label": "Fire",
+            "value": "fire-damage-base"
+          },
+          {
+            "label": "Flying",
+            "value": "flying-damage-base"
+          },
+          {
+            "label": "Ghost",
+            "value": "ghost-damage-base"
+          },
+          {
+            "label": "Grass",
+            "value": "grass-damage-base"
+          },
+          {
+            "label": "Ground",
+            "value": "ground-damage-base"
+          },
+          {
+            "label": "Ice",
+            "value": "ice-damage-base"
+          },
+          {
+            "label": "Normal",
+            "value": "normal-damage-base"
+          },
+          {
+            "label": "Poison",
+            "value": "poison-damage-base"
+          },
+          {
+            "label": "Psychic",
+            "value": "psychic-damage-base"
+          },
+          {
+            "label": "Rock",
+            "value": "rock-damage-base"
+          },
+          {
+            "label": "Steel",
+            "value": "steel-damage-base"
+          },
+          {
+            "label": "Water",
+            "value": "water-damage-base"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "{item|flags.ptu.rulesSelections.Ancient-Stone2}",
+        "phase": "applyAEs",
+        "value": 2,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "effect-ancient-stone",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-end"
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "iyVXhm4rqJUY6MF3"
+}

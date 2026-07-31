@@ -1,0 +1,91 @@
+{
+  "folder": "mWTINBiio2akCBb8",
+  "name": "Runic Barrier [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: You or an Ally are hit with an Attack\nEffect: You may alter the Triggering Attack using any of the effects below:\n\n» The Triggering Attack is changed to become the Resisted Effectiveness. This expends 4 Unown if the Attack was Super Effective and 2 if it was Neutral Effectiveness.\n\n» If the Triggering Attack would have been a Critical Hit you can expend 3 Unown to make it a normal Hit.\n\n» If the Triggering Attack triggered an Effect Range you can expend 2 Unown to have the effects not apply.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "rune-master-udt",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "Special Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.rune-master-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "sacred-studies-udt-copy",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Special Attack or Special Defense"
+    ],
+    "frequency": "Scene x2 - Free Action, Interrupt",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Expert Intuition or Occult Edu",
+      "Specialist(Runemaster) [UDT]"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Runemaster) [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "m0qiUoFs8t959Kbd"
+}

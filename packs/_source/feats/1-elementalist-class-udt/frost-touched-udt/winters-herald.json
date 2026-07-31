@@ -1,0 +1,266 @@
+{
+  "folder": "HpSzdjjtbjHQ3NSe",
+  "name": "Winter's Herald",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "You may learn two Attacks from the list below\nunder the Tier 1 Attack List. \n\nOnce you have 5 Frost Touched Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List. If an Attack has a Prerequisite you must have taken that Path to learn that Attack\n\nTier 1 : \nIce punch, Ice Beam, Snowstorm, Haze, Safeguard (Aurora), Cleansing Aurora (Aurora), Crystal Slash (Frost Knight), Icicle crash (Frost Knight), Frost blast (Frozen Heart), Freeze-Dry (Frozen Heart)\n\nTier 2:\nAvalanche, Blizzard, Hail, Frozen Terrain, Aurora veil (Aurora), Whiteout (Aurora), Frozen Claw (Frost Knight), Icicle Storm (Frost Knight), Glaciate (Frozen Heart), Frost Typhoon (Frozen Heart)\n",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Frost Touched [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:winters-herald:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:winters-herald:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.I0Cy1NP2brM1jq1h",
+            "label": "Ice Punch"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ipZPqONhX7WsWJ5U",
+            "label": "Ice Beam"
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RbtsTHwsvk20fHJD",
+            "label": "Snowstorm"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xOwF6QzLLB5POWAK",
+            "label": "Haze"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DkpT2ACVxH31hpo0",
+            "label": "Safeguard",
+            "predicate": [
+              "feat:path-of-the-aurora"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Dkph559rYigC08UK",
+            "label": "Cleansing Aurora",
+            "predicate": [
+              "feat:path-of-the-aurora"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FNlBo4O5VxSgZJTy",
+            "label": "Crystal Slash",
+            "predicate": [
+              "feat:path-of-the-frost-knight"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IiLJ3J3xpWhhTqvw",
+            "label": "Icicle Crash",
+            "predicate": [
+              "feat:path-of-the-frost-knight"
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.GWFs4lbCwHY0XpA6",
+            "label": "Frost Blast",
+            "predicate": [
+              "feat:path-of-the-frozen-heart"
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.AZn05DqBo1RGVRLH",
+            "label": "Freeze-Dry",
+            "predicate": [
+              "feat:path-of-the-frozen-heart"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:winters-herald:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.I0Cy1NP2brM1jq1h",
+            "label": "Ice Punch",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:ice-punch"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.ipZPqONhX7WsWJ5U",
+            "label": "Ice Beam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:ice-beam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RbtsTHwsvk20fHJD",
+            "label": "Snowstorm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:snowstorm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.xOwF6QzLLB5POWAK",
+            "label": "Haze",
+            "predicate": [
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:haze"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.DkpT2ACVxH31hpo0",
+            "label": "Safeguard",
+            "predicate": [
+              "feat:path-of-the-aurora",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:safeguard"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Dkph559rYigC08UK",
+            "label": "Cleansing Aurora",
+            "predicate": [
+              "feat:path-of-the-aurora",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:cleansing-aurora"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FNlBo4O5VxSgZJTy",
+            "label": "Crystal Slash",
+            "predicate": [
+              "feat:path-of-the-frost-knight",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:crystal-slash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IiLJ3J3xpWhhTqvw",
+            "label": "Icicle Crash",
+            "predicate": [
+              "feat:path-of-the-frost-knight",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:icicle-crash"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.GWFs4lbCwHY0XpA6",
+            "label": "Frost Blast",
+            "predicate": [
+              "feat:path-of-the-frozen-heart",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:frost-blast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.AZn05DqBo1RGVRLH",
+            "label": "Freeze-Dry",
+            "predicate": [
+              "feat:path-of-the-frozen-heart",
+              {
+                "not": "udt:move-choice:winters-herald:tier1-1:freeze-dry"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.59e9ab5e96e663f2",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:winters-herald:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "winters-herald",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Frost Touched",
+      "Path skill at Expert"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Frost Touched [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "hEH26NTDcUNGjten"
+}

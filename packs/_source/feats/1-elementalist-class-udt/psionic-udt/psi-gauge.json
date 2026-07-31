@@ -1,0 +1,88 @@
+{
+  "folder": "5f1GChyZIKJXGnNh",
+  "name": "PSI Gauge",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: While this Feature is Bound, at the end of every Round or after you use a Psychic Type Attack, make either a Focus or Occult Education Skill Check, then gain that much PK. You can only roll for your PSI Gauge through using a Psychic Type Attack Once per Round.\n\nMechanic - PK Meter\nYou gain Passive Benefits based on how much PK is in your Meter and all the Benefits below it. While your PK Meter is at 100 or higher, any time you would add PK, you gain to Temporary Hit Points equal to half the Skill Check Result and at 200 PK, any time you would gain PK, you instead gain Temporary Hit Points equal to the Result.\n\n20 PK – Psychic Focus\nYou gain a Damage Bonus for Psychic-Type Damaging Attacks equal to the higher of your Focus or Occult Education Rank.\n\n40 PK – Psychic Pressure\nYour Psychic-Type Damaging Attacks gain +2 to their Effect Range.\n\n60 PK – Mental Guard\nYou gain +2 Evasion against Special Category Attacks.\n\n80 PK – Perfect Trajectory\nYour Psychic-Type Damaging Attacks gain +2 to their Critical Hit Range.\n\n100 PK – Esper Awakening\nYour PK Meter Bonus from 20, 40, 60, or 80. Its effect is doubled.\n\n120 PK – Psychic Overflow\nWhenever you hit a target with a Psychic-Type Damaging Attack, the target suffers a -2 Penalty to Save Checks against Volatile Afflictions and Psychic-Type Move effects until the end of your next turn.\n\n140 PK – Distorted Perception\nFoes hit by your Psychic-Type Damaging Attacks take a -1 Penalty to Accuracy Rolls against you until the end of their next turn.\n\n160 PK – Psychic Lock-On\nYour Psychic-Type Damaging Attacks ignore 1 points of Evasion from targets suffering from at least one Volatile Affliction or Persistent Affliction.\n\n180 PK – Mind Rend\nWhen you hit a foe with a Psychic-Type Damaging Attack, that foe loses Hit Points equal to the higher of your Focus or Occult Education Rank. This damage is not affected by Weakness, Resistance, or Stats.\n\n200 PK – Transcendent Esper\nAll previous PK Meter Bonuses from 120, 140, 160, and 180 are doubled. In addition, your Psychic-Type Damaging Attacks treat Psychic Resistance as one step less resistant. Immunity is not ignored.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "psi-gauge",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Bind 2 AP - Standard Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Path of the Esper"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Psionic [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "GduuKlrtgOdcwXUQ"
+}

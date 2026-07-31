@@ -1,0 +1,61 @@
+{
+  "folder": "ilz7gltHSaz3q1BJ",
+  "name": "Combat Technique Rank 1: Fast Reaction",
+  "type": "feat",
+  "img": "icons/skills/melee/weapons-crossed-swords-purple.webp",
+  "system": {
+    "origin": "",
+    "effect": "Effect: After the triggering Weapon Attack, all Targets hit by it suffer -3 Accuracy when targetting the Attacker for a Full Round.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "combat-technique-rank-1-fast-reaction",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "Trigger Feature (See \"Trained Technique\" or \" Ultimate Technique\")",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Weapon Master [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ngQj9hpT9sCl9OVX"
+}

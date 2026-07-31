@@ -1,0 +1,168 @@
+{
+  "name": "Dowsing Check",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/images/item_icons/dowsing%20rod.webp",
+  "description": "<p>Roll this table once per Occult Ed Rank, if the area being searched is a beach, cave, desert or any other sandy/rocky area, roll it once more. If you have Skill Stunt (Dowsing) roll it once more.</p>",
+  "results": [
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "_id": "OnC7GrZ2pPzKNOmg",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "You find nothing...",
+      "name": ""
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "B95l6X6nUhghUVol",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "You find some shards!",
+      "name": ""
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "_id": "0KjheiDtZQXSCYx6",
+      "flags": {},
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-black.svg",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "description": "Lots of shards!",
+      "name": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "range": [
+        4,
+        6
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "0B1KFloYPId94bYG",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Shards Table",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.ddYBtN5sIfEAku9l",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "7LBdCWe7V2SyJAQC",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Dowsing Check",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.HJLKR2GJX3S7eGAk",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 3,
+      "range": [
+        4,
+        6
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "0B1KFloYPId94bYG",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Shards Table",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.ddYBtN5sIfEAku9l",
+      "description": ""
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "https://assets.forge-vtt.com/bazaar/core/icons/svg/d20-grey.svg",
+      "_id": "7LBdCWe7V2SyJAQC",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      },
+      "name": "Dowsing Check",
+      "documentUuid": "Compendium.ptu.rolltables.RollTable.HJLKR2GJX3S7eGAk",
+      "description": ""
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "r5u4ceeOkEbk8c2q",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303472321,
+    "modifiedTime": 1785303472321,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d6",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "q5AH6uhsa2bHR2CN"
+}

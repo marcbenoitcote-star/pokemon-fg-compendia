@@ -1,0 +1,61 @@
+{
+  "folder": null,
+  "name": "Weather Nexus (Weather Playtest)",
+  "type": "ability",
+  "img": "/systems/ptu/static/css/images/icons/ability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger – Whenever the Weather changes, or when you use a Weather Move.\n\nStatic Effect – You naturally synchronize with the active Weather.\n\nConnected - Weather Ball. Whenever any Weather (of any Tier) becomes active while you are on the field:\nIf the Weather is Tier 1, it is immediately elevated to Tier 2.\nIf the Weather is already Tier 2, its beneficial effects are increased by +1 step (e.g. +1 Accuracy, +2 DB, or +5 Speed — depending on the Weather’s effect list).\nYou may also choose to shift the active Weather to any other Weather you know through Moves as a Rapid Action, usable once 3x Scene without Focus Constest.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "weather-nexus-weather-playtest",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Weather",
+      "Playtest"
+    ],
+    "frequency": "Scene x3 - Rapid Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "tier": ""
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785301856514,
+    "modifiedTime": 1785301906993,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "KgmxcqO3AXNIe4h7"
+}

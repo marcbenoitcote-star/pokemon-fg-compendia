@@ -1,0 +1,76 @@
+{
+  "folder": "EhLgvBU57Ijb2y9o",
+  "name": "Lesser Glyphs : Glyph of Insight",
+  "type": "move",
+  "img": "systems/ptu/static/css/images/types2/UntypedIC_Icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Cost: 2 Unown\nTarget: A Creature\n\nEffect: You gain knowledge of what Attacks and Ability the Target knows. If the target is a human, you gain knowledge of what Classes they have taken as well as which skills they are good or bad with. If used outside of Combat, you may Drain 1 AP to gain the Empowered Effect.\n\nEmpowered: You also gain knowledge of the Target’s relationship to all Legendaries. If used in Combat you gain +3 Evasion against the Target.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "lesser-glyphs-glyph-of-insight",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Glyphs"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "See Glyph Transmutation Rank 1&2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Untyped",
+    "category": "",
+    "damageBase": "--",
+    "ac": "--",
+    "range": "--",
+    "contestType": "",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "LfqC79yue9NaddQF"
+}

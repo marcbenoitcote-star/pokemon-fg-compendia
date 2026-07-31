@@ -1,0 +1,750 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Fey Blessings — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Glamour Weaver [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:fey-blessings:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.tqoJF3EAgEEv3l1l",
+            "label": "Dazzling Gleam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:dazzling-gleam"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:dazzling-gleam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.N6Cj9FQBPkjc9wwt",
+            "label": "Misty Terrain",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:misty-terrain"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:misty-terrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.MfP2XZFtZ7rBr6XI",
+            "label": "Glittering Mist",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:glittering-mist"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:glittering-mist"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IhG2cFq2x7jzUzg8",
+            "label": "Wish",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:wish"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:wish"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RDIjMdb7Z6IpQ5Qs",
+            "label": "Cosmic Curse",
+            "predicate": [
+              "feat:path-of-the-celestial",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:cosmic-curse"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:cosmic-curse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pYTW6BBv8RHbb2IE",
+            "label": "Stardust",
+            "predicate": [
+              "feat:path-of-the-celestial",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:stardust"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:stardust"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.3ONJQGr9uYlmd7Jb",
+            "label": "Enchanting Aria",
+            "predicate": [
+              "feat:path-of-the-ethereal",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:enchanting-aria"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:enchanting-aria"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UvfASYKcEbSLa6P4",
+            "label": "Moral Support",
+            "predicate": [
+              "feat:path-of-the-luminary",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:moral-support"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:moral-support"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.1K7xApGpvrIM25qd",
+            "label": "Crafty Shield",
+            "predicate": [
+              "feat:path-of-the-luminary",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:crafty-shield"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:crafty-shield"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2y0HkbWleYp7pYlH",
+            "label": "Love Bite",
+            "predicate": [
+              "feat:path-of-the-pixie",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:love-bite"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:love-bite"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zgeymOL0WIKgT6lq",
+            "label": "Torment",
+            "predicate": [
+              "feat:path-of-the-pixie",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:torment"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:torment"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.LkpfF5gcUddBm8CS",
+            "label": "Moonblast",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:moonblast"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:moonblast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.qp2CXZe3V4VWxa5h",
+            "label": "Misty Eruption",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:misty-eruption"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:misty-eruption"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.B9tSSp1wMTCicpxq",
+            "label": "Fey Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:fey-storm"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:fey-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zPCkyhq4uUs9FnXd",
+            "label": "Floral Healing",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:floral-healing"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:floral-healing"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.qFDz0KwVYiC2MUFC",
+            "label": "Moonlight",
+            "predicate": [
+              "feat:path-of-the-celestial",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:moonlight"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:moonlight"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.sqcpEn37WHWIYTKI",
+            "label": "Starfall",
+            "predicate": [
+              "feat:path-of-the-celestial",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:starfall"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:starfall"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.1euqw5qQW2WWRrzr",
+            "label": "Starlight Spark",
+            "predicate": [
+              "feat:path-of-the-ethereal",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:starlight-spark"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:starlight-spark"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.L0bIqzozC7ec4O3T",
+            "label": "Light of Ruin",
+            "predicate": [
+              "feat:path-of-the-ethereal",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:light-of-ruin"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:light-of-ruin"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.ZhoUpI8dwbuw7iLt",
+            "label": "Misty Guard",
+            "predicate": [
+              "feat:path-of-the-luminary",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:misty-guard"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:misty-guard"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.YQop7srTB4Y9HXby",
+            "label": "Mystic Circle",
+            "predicate": [
+              "feat:path-of-the-luminary",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:mystic-circle"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:mystic-circle"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.U4fgkfsUqlvob0ZG",
+            "label": "Glitter Bomb",
+            "predicate": [
+              "feat:path-of-the-pixie",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:glitter-bomb"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:glitter-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.twnvXxSiQYKSdFEw",
+            "label": "Pixie Dust",
+            "predicate": [
+              "feat:path-of-the-pixie",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:pixie-dust"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:pixie-dust"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:fey-blessings:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.tqoJF3EAgEEv3l1l",
+            "label": "Dazzling Gleam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:dazzling-gleam"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:dazzling-gleam"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:dazzling-gleam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.N6Cj9FQBPkjc9wwt",
+            "label": "Misty Terrain",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:misty-terrain"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:misty-terrain"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:misty-terrain"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.MfP2XZFtZ7rBr6XI",
+            "label": "Glittering Mist",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:glittering-mist"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:glittering-mist"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:glittering-mist"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IhG2cFq2x7jzUzg8",
+            "label": "Wish",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:wish"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:wish"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:wish"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RDIjMdb7Z6IpQ5Qs",
+            "label": "Cosmic Curse",
+            "predicate": [
+              "feat:path-of-the-celestial",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:cosmic-curse"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:cosmic-curse"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:cosmic-curse"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.pYTW6BBv8RHbb2IE",
+            "label": "Stardust",
+            "predicate": [
+              "feat:path-of-the-celestial",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:stardust"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:stardust"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:stardust"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.3ONJQGr9uYlmd7Jb",
+            "label": "Enchanting Aria",
+            "predicate": [
+              "feat:path-of-the-ethereal",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:enchanting-aria"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:enchanting-aria"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:enchanting-aria"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UvfASYKcEbSLa6P4",
+            "label": "Moral Support",
+            "predicate": [
+              "feat:path-of-the-luminary",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:moral-support"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:moral-support"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:moral-support"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.1K7xApGpvrIM25qd",
+            "label": "Crafty Shield",
+            "predicate": [
+              "feat:path-of-the-luminary",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:crafty-shield"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:crafty-shield"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:crafty-shield"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2y0HkbWleYp7pYlH",
+            "label": "Love Bite",
+            "predicate": [
+              "feat:path-of-the-pixie",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:love-bite"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:love-bite"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:love-bite"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zgeymOL0WIKgT6lq",
+            "label": "Torment",
+            "predicate": [
+              "feat:path-of-the-pixie",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:torment"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:torment"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:torment"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.LkpfF5gcUddBm8CS",
+            "label": "Moonblast",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:moonblast"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:moonblast"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:moonblast"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.qp2CXZe3V4VWxa5h",
+            "label": "Misty Eruption",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:misty-eruption"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:misty-eruption"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:misty-eruption"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.B9tSSp1wMTCicpxq",
+            "label": "Fey Storm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:fey-storm"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:fey-storm"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:fey-storm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zPCkyhq4uUs9FnXd",
+            "label": "Floral Healing",
+            "predicate": [
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:floral-healing"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:floral-healing"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:floral-healing"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.qFDz0KwVYiC2MUFC",
+            "label": "Moonlight",
+            "predicate": [
+              "feat:path-of-the-celestial",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:moonlight"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:moonlight"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:moonlight"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.sqcpEn37WHWIYTKI",
+            "label": "Starfall",
+            "predicate": [
+              "feat:path-of-the-celestial",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:starfall"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:starfall"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:starfall"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.1euqw5qQW2WWRrzr",
+            "label": "Starlight Spark",
+            "predicate": [
+              "feat:path-of-the-ethereal",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:starlight-spark"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:starlight-spark"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:starlight-spark"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.L0bIqzozC7ec4O3T",
+            "label": "Light of Ruin",
+            "predicate": [
+              "feat:path-of-the-ethereal",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:light-of-ruin"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:light-of-ruin"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:light-of-ruin"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.ZhoUpI8dwbuw7iLt",
+            "label": "Misty Guard",
+            "predicate": [
+              "feat:path-of-the-luminary",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:misty-guard"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:misty-guard"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:misty-guard"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.YQop7srTB4Y9HXby",
+            "label": "Mystic Circle",
+            "predicate": [
+              "feat:path-of-the-luminary",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:mystic-circle"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:mystic-circle"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:mystic-circle"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.U4fgkfsUqlvob0ZG",
+            "label": "Glitter Bomb",
+            "predicate": [
+              "feat:path-of-the-pixie",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:glitter-bomb"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:glitter-bomb"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:glitter-bomb"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.twnvXxSiQYKSdFEw",
+            "label": "Pixie Dust",
+            "predicate": [
+              "feat:path-of-the-pixie",
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-1:pixie-dust"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier1-2:pixie-dust"
+              },
+              {
+                "not": "udt:move-choice:fey-blessings:tier2-1:pixie-dust"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "fey-blessings-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "jXda6IQXF5g3bbrN"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "332730196400f24a"
+}

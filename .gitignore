@@ -1,0 +1,10 @@
+node_modules/
+dist/
+reports/*.tmp.json
+*.zip
+*.log
+
+# Les packs LevelDB sont reconstruits depuis packs/_source par npm run build.
+packs/*
+!packs/_source/
+!packs/_source/**

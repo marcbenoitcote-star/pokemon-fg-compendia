@@ -1,0 +1,136 @@
+{
+  "folder": "EEO3ZvKWXuUstQM0",
+  "name": "Take Aim \"Position\"",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "TakeAimPosition",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.effects.Item.Q4YkKnozE8bDXp3P",
+            "predicate": {
+              "not": "Take Aim DB5"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.effects.Item.8D41yvMKb9tlpXXe",
+            "predicate": {
+              "not": "Take Aim DB6"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.effects.Item.ZznyW04fJyRzritY",
+            "predicate": {
+              "not": "Take Aim DB7"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.effects.Item.8kZyBkou7ntSsziT",
+            "predicate": {
+              "not": "Take Aim DB8"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.effects.Item.Ez7kZoh1JOaEZI42",
+            "predicate": {
+              "not": "Take Aim DB9"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.effects.Item.V0LIvgb5lQQbRqNF",
+            "predicate": {
+              "not": "Take Aim DB10"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.effects.Item.lr4y0fJFgHC9nSC5",
+            "predicate": {
+              "not": "Take Aim DB11"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.effects.Item.6VsbJsbnfb4ltbwe",
+            "predicate": {
+              "not": "Take Aim DB12"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.effects.Item.u2KdY0vNxQHSMopm",
+            "predicate": {
+              "not": "Take Aim DB13"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.effects.Item.ywJAn0ZJpJdmwju6",
+            "predicate": {
+              "not": "Take Aim DB14"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.TakeAimPosition}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "take-aim-position",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302168041,
+    "modifiedTime": 1785302168041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "O6GbyWmv3Yb530Q2"
+}

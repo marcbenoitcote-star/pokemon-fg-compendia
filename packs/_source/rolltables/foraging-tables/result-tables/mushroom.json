@@ -1,0 +1,402 @@
+{
+  "folder": "ZqQnJF0bvYuzEBau",
+  "name": "Mushroom",
+  "img": "icons/consumables/mushrooms/mushroom-spotted-red.webp",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "name": "Tiny Mushroom",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/tiny%20mushroom.webp",
+      "documentUuid": "Compendium.ptu.items.Item.w5F8OjCc7rGRSlXz",
+      "_id": "JTXaVwrYiznyyPAe",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "name": "Balm Mushroom",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/balm%20mushroom.webp",
+      "documentUuid": "Compendium.ptu.items.Item.zwuNF6cJs843IqJj",
+      "_id": "UKDxi61nvRBsw2YD",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "name": "Big Mushroom",
+      "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/images/item_icons/big%20mushroom.webp",
+      "documentUuid": "Compendium.ptu.items.Item.qjXGxkVxalQcIpuD",
+      "_id": "tiMxoPTTL3feZkLJ",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "name": "Adyna Shroom",
+      "img": "icons/consumables/mushrooms/umbontae-pink.webp",
+      "documentUuid": "Item.3tZe0a5VyBFh5Aia",
+      "_id": "us5QekdblaLK2Aut",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "name": "Aquila Fungi",
+      "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
+      "documentUuid": "Item.Ku6n9V4kBfm0vj7S",
+      "_id": "NdSmFJkPKLG4BRMz",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "name": "Aura Stalk",
+      "img": "icons/consumables/mushrooms/conical-shiny-magenta-pink.webp",
+      "documentUuid": "Item.mYg8nvsCiGpsNMzF",
+      "_id": "GBGLf34VV8Or0A7a",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "name": "Bloodcap",
+      "img": "icons/consumables/mushrooms/campanulate-bell-shiny-red.webp",
+      "documentUuid": "Item.laNQC70WXIq1ycF7",
+      "_id": "FDygTdHGKDmvLIKY",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "name": "Crushroom",
+      "img": "icons/consumables/mushrooms/conical-bell-pink.webp",
+      "documentUuid": "Item.RqU9ryvSXb9fD2SN",
+      "_id": "Hj48CEUb1luQrxNk",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "name": "Frostbell",
+      "img": "icons/consumables/mushrooms/ovate-blue.webp",
+      "documentUuid": "Item.78sXkT1Y0FYJ4CU8",
+      "_id": "SCRstwlNRAy5UO6i",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "name": "Glowcap",
+      "img": "icons/consumables/mushrooms/convex-green-brown.webp",
+      "documentUuid": "Item.QJrhmL34ff4CJJdW",
+      "_id": "JOMwLUjgYm8SmzgX",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "name": "Illusibulb",
+      "img": "icons/consumables/mushrooms/umbontae-bumpy-purple.webp",
+      "documentUuid": "Item.GqpTWSmH9c0cCZIG",
+      "_id": "vPg6PBfGerSZLQQJ",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "name": "Kimai Shroom",
+      "img": "icons/consumables/mushrooms/conical-bell-green.webp",
+      "documentUuid": "Item.wvhuLJT8ipktqzmT",
+      "_id": "5sZcyoiyTUUFXc7R",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "name": "Opyn Shroom",
+      "img": "icons/consumables/mushrooms/campanulate-bell-shiny-bumpy-red.webp",
+      "documentUuid": "Item.UpBjSVD2xzgHly6R",
+      "_id": "3xFnxuGtXpZbOzye",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "name": "Swamp Stalk",
+      "img": "icons/consumables/mushrooms/campanulate-bell-red-white.webp",
+      "documentUuid": "Item.BtCdx8oy1OLHRAk8",
+      "_id": "BwVn8cda9GDzEabq",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "name": "Toxic Morel",
+      "img": "icons/consumables/mushrooms/campanulate-bell-bumpy-white-red.webp",
+      "documentUuid": "Item.IFT5LF6TqNMkDstk",
+      "_id": "iWY5L5wYRNICkZf3",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "name": "Vousen Shroom",
+      "img": "icons/consumables/mushrooms/helm-brown.webp",
+      "documentUuid": "Item.9XfiYbcxlQyFOr97",
+      "_id": "Q6xCIi6Jjrkhc809",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "name": "Wild Mushroom",
+      "img": "icons/consumables/mushrooms/umbonate-brown.webp",
+      "documentUuid": "Item.QBP0hGOoGCT4WbLL",
+      "_id": "T6EFJLWKIPYvvMcH",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "name": "Wild Stalk",
+      "img": "icons/consumables/mushrooms/conical-bell-yellow.webp",
+      "documentUuid": "Item.LlfpzgA1EmrwMVxe",
+      "_id": "cMV7xBt1XA1Tuc2N",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "ptu",
+        "systemVersion": "4.4.3.37",
+        "lastModifiedBy": null
+      }
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785303517084,
+    "modifiedTime": 1785303517084,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "formula": "1d18",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "h7TBY9NoCo583kbG"
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Focused Training",
+  "system": {
+    "origin": "",
+    "effect": "The pokemon party have this effet:  @UUID[Compendium.ptu.effects.Item.Zg1mu7XntZ0YInPU]{Effect: Focused} until the end of the effect duration. Focused Pokémon gain a +1 bonus to Accuracy Rolls and +2 to Skill Checks.\n\nYou can for swift action make order to pokemon ally @UUID[Compendium.ptu.effects.Item.SDyMmRMEWFaBmA1R]",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "focused-training",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Training",
+      "Orders"
+    ],
+    "frequency": "At-Will – Special",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Command"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "",
+    "name": "Focused Training",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "prereqBackup": "Novice Command"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302320584,
+    "modifiedTime": 1785302320584,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": "fWthVdSYMsGhkrYA",
+  "ownership": {
+    "default": 0
+  },
+  "_id": "FLSt79Zix8j69T07"
+}

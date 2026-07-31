@@ -1,0 +1,77 @@
+{
+  "folder": "vRFTS3qT98wOqCmb",
+  "name": "Aquila Fungi",
+  "type": "item",
+  "img": "icons/consumables/mushrooms/campanulate-bell-shiny-blue.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A salty, damp scent reminiscent of sun-warmed seaweed), (Releases turquoise spores that drift in graceful, wave-like patterns as though moved by invisible underwater currents), (Features a smooth deep-blue cap with pearlescent highlights, its underside lined with thin gill-like structures similar to fish fins; the stem is flexible and slightly translucent like a soft aquatic organism), (Water and Ice Pokémon are strongly drawn to this fungus, treating it almost as part of their natural environment, while Fire and Ground Pokémon avoid it instantly, bothered by its heavy humidity), The user gains the Gilled Capability for the rest of the Scene. If the user would need to be Rescued, this effect lasts for the session. This Food Buff may be traded outside Combat.\n([Flora | Tier 3 | Mushroom])\n(Growth Condition: Ocean or Wetlands Terrain [Necessary])",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "aquila-fungi",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Mushroom",
+      "Tier 3"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "0",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "VCD6FChLTfsDy7m3"
+}

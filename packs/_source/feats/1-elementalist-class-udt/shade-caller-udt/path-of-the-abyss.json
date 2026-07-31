@@ -1,0 +1,162 @@
+{
+  "folder": "af62SGBlPUCiDZso",
+  "name": "Path of the Abyss",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Path of the Abyss: [Path Skills: Intimidate or Stealth] [Class Stat Tag: +Special Attack or Special Defense]\n\nEffect: Choose a Path below for which you qualify. Then choose two Attacks listed below to learn:\n» Feint Attack, Dark Waves, Torment, Umbral Assault (Abyss)",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "move1",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.16Ij0HJODJxOy5j9",
+            "predicate": {
+              "not": "move:feint-attack"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.15Cd2aJeM8G4CKm7",
+            "predicate": {
+              "not": "move:dark-waves"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zgeymOL0WIKgT6lq",
+            "predicate": {
+              "not": "move:torment"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.WtAU0mlWMFmD2eth",
+            "predicate": {
+              "not": "move:umbral-assault"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move1}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "flag": "move2",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.16Ij0HJODJxOy5j9",
+            "predicate": {
+              "not": "move:feint-attack"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.15Cd2aJeM8G4CKm7",
+            "predicate": {
+              "not": "move:dark-waves"
+            }
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zgeymOL0WIKgT6lq",
+            "predicate": {
+              "not": "torment"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.WtAU0mlWMFmD2eth",
+            "predicate": {
+              "not": "umbral-assault"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.move2}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "path-of-the-abyss",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Path"
+    ],
+    "frequency": "",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Shade Caller [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "dKIPLAKkpd8Z6a4n"
+}

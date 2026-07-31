@@ -1,0 +1,94 @@
+{
+  "name": "Deadly Gambit [UDT]",
+  "system": {
+    "origin": "Class Rework",
+    "effect": "Déclencheur : Votre Pokémon est la cible d’une Damaging Attack provenant d’un ennemi adjacent, utilisée avec une Standard Action.\n\nEffet :\nL’attaque déclencheuse touche automatiquement comme si elle était un Critical Hit. Avant la résolution des dégâts, votre Pokémon peut utiliser une attaque infligeant des dégâts à 1 Target contre l’ennemi ayant effectué l’attaque déclencheuse, comme un Interrupt, si sa fréquence le permet. Cette attaque touche également automatiquement comme un Critical Hit.\n\nLes dégâts des deux attaques sont ensuite résolus en même temps.\n\nNote :\nCet effet contourne l’immunité aux Critical Hits et les autres effets empêchant les coups critiques sur votre propre Pokémon, mais pas sur la cible ennemie. Même si les deux attaques touchent automatiquement et sont des Critical Hits, vous pouvez quand même lancer les dés pour activer les effets.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Taskmaster",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Taskmaster}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "deadly-gambit-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Playtest",
+      "Class Rework"
+    ],
+    "frequency": "Scene 2x – Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Taskmaster [UDT]",
+      "5 Taskmaster Features",
+      "Master\r\nIntimidate"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Taskmaster [UDT]",
+    "name": "Perseverance [CR]"
+  },
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "type": "feat",
+  "folder": "8RnIFo7sA7rAfcD7",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "wdfvGjMEhJqp4nhV"
+}

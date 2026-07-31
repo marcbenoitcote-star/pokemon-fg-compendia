@@ -1,0 +1,92 @@
+{
+  "folder": "PzwGfPdEUatbOqAB",
+  "name": "Jack of all Terrains [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger: A Round Starts\nEffect: You may use a non-Damaging Attack with the Field Range as a Swift Action, Priority (Limited). This Attack cannot have the Weather Keyword.\n\nBonus: While you are in a Terrain listed below you gain 5 Damage Reduction against Attacks of the following Types and gain a +10 bonus to Damage Rolls of Attacks that match the following Type. If you’re in Linked Terrain these numbers become doubled.\n\nGrassland: Grass and Normal\nForest: Grass and Bug\nOcean: Water and Flying\nWetland: Water and Poison\nDesert: Ground and Fire\nTundra: Ice and Normal\nMountain: Rock and Dragon\nCave: Rock and Fire\nUrban: Electric and Steel\nSpace: Psychic and Dragon",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "wayfarer-udt",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "Special Attack"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.wayfarer-udt}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "jack-of-all-terrains-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Health or Special Attack"
+    ],
+    "frequency": "Scene 2x - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Wayfarer",
+      "Earthen Conduit Rank 1",
+      "Expert Survival"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Wayfarer [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "uI30jTmMWCxzVuCd"
+}

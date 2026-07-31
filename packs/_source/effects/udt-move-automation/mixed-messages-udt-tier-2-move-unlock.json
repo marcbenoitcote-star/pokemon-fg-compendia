@@ -1,0 +1,369 @@
+{
+  "folder": "d4ec63f5f6d6a2e0",
+  "name": "Mixed Messages [UDT] — Tier 2 Move Unlock",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Automatically granted after five Provocateur [UDT] Features. It manages the additional UDT Move choices.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice1",
+        "prompt": "Tier 2 Move choice 1",
+        "rollOption": "udt:move-choice:mixed-messages-udt:tier2-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.TgmOU36SFwwlN5di",
+            "label": "Charm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:charm"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:charm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jTbqMYhNzo1hgOHO",
+            "label": "Fake Tears",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:fake-tears"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:fake-tears"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3IoUOnJtp47ClxG4",
+            "label": "Flatter",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:flatter"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:flatter"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IRGZ3Cc7WrqjhF9u",
+            "label": "Scary Face",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:scary-face"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:scary-face"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PPcOINwAtEYByNNN",
+            "label": "Taunt",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:taunt"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:taunt"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0VI0E6oSQYULcSUU",
+            "label": "Attract",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:attract"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:attract"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.UhvLxdWq2D7gOvMr",
+            "label": "Encore",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:encore"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:encore"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FtteBhLvsPR6XCEk",
+            "label": "Lovely Kiss",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:lovely-kiss"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:lovely-kiss"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.arxy479cTjkB8mML",
+            "label": "Swagger",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:swagger"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:swagger"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zgeymOL0WIKgT6lq",
+            "label": "Torment",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:torment"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:torment"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice1}",
+        "flag": "udtMovetier2Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier2Choice2",
+        "prompt": "Tier 2 Move choice 2",
+        "rollOption": "udt:move-choice:mixed-messages-udt:tier2-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.TgmOU36SFwwlN5di",
+            "label": "Charm",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:charm"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:charm"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier2-1:charm"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.jTbqMYhNzo1hgOHO",
+            "label": "Fake Tears",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:fake-tears"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:fake-tears"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier2-1:fake-tears"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.3IoUOnJtp47ClxG4",
+            "label": "Flatter",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:flatter"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:flatter"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier2-1:flatter"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.IRGZ3Cc7WrqjhF9u",
+            "label": "Scary Face",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:scary-face"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:scary-face"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier2-1:scary-face"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PPcOINwAtEYByNNN",
+            "label": "Taunt",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:taunt"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:taunt"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier2-1:taunt"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.0VI0E6oSQYULcSUU",
+            "label": "Attract",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:attract"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:attract"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier2-1:attract"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.UhvLxdWq2D7gOvMr",
+            "label": "Encore",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:encore"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:encore"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier2-1:encore"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.FtteBhLvsPR6XCEk",
+            "label": "Lovely Kiss",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:lovely-kiss"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:lovely-kiss"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier2-1:lovely-kiss"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.arxy479cTjkB8mML",
+            "label": "Swagger",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:swagger"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:swagger"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier2-1:swagger"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.zgeymOL0WIKgT6lq",
+            "label": "Torment",
+            "predicate": [
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-1:torment"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier1-2:torment"
+              },
+              {
+                "not": "udt:move-choice:mixed-messages-udt:tier2-1:torment"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier2Choice2}",
+        "flag": "udtMovetier2Choice2Grant",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "mixed-messages-udt-tier-2-move-unlock",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Pokemon FG"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "UDT Automation"
+    ],
+    "duration": {
+      "value": 0,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "references": {
+      "children": [],
+      "overrides": [],
+      "overriddenBy": []
+    },
+    "overrides": [],
+    "persistent": null,
+    "name": "",
+    "tokenIcon": {
+      "show": false
+    },
+    "contentSet": "homebrew",
+    "replacesSlug": ""
+  },
+  "effects": [],
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true,
+      "sourceFeatureId": "sk7ef7qiBaWYrJkv"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "551ba3703be6aef6"
+}

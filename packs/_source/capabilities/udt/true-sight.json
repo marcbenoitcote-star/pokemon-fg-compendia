@@ -1,0 +1,64 @@
+{
+  "folder": "O4AiVyHCxN9LoVfU",
+  "name": "True Sight",
+  "type": "capability",
+  "img": "/systems/ptu/static/css/images/icons/capability_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Pokémon and Trainers with True Sight perceive the hidden essence of the world. They instinctively distinguish illusion from reality, perceive elemental and spiritual signatures, and sense whether a being’s existence is natural, corrupted, artificial, incomplete, or foreign to the current world. This Capability does not read thoughts, memories, or intentions, and grants no combat bonuses.\n\nAs a Swift Action, the user may focus their perception on a creature, object, location, or phenomenon within Line of Sight. For the remainder of the Scene, the user instinctively perceives whether the target is:\n\n•Concealed by an Illusion, disguise, or transformation.\n•Spiritually, temporally, or dimensionally altered.\n•Connected to another plane, timeline, reality, or cosmic force.\n•Artificial, corrupted, fractured, or incomplete in nature.\n•Bound by unusual spiritual links, curses, or supernatural influences.\n\nTrue Sight reveals essence rather than precise knowledge; the exact clarity and interpretation of what is perceived is determined by the GM. Particularly powerful supernatural beings, divine entities, paradoxical existences, or creatures possessing abilities such as Mindlock, Aura Blocker or Glitch Disturb may obscure, distort, or retaliate against this perception at the GM’s discretion.\n\nUsers of True Sight often describe the world as layered with invisible truths — seeing faint spiritual silhouettes, threads of vitality, distorted auras, or fractures in reality hidden from ordinary senses.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "true-sight",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302020966,
+    "modifiedTime": 1785302020966,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jJfZ0Oc7SyB1cqlL"
+}

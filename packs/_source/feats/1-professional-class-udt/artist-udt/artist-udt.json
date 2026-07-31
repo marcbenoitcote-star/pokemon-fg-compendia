@@ -1,0 +1,91 @@
+{
+  "folder": "O2buV45Bf1TaNLbQ",
+  "name": "Artist [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: Your Pokemon\nEffect: The Target gains the Color Theory Ability. Upon using this Feature you may choose which Color is granted instead of rolling randomly.\n\nNote: You cannot have Features from the Stat Ace Class if you have this Feature. When this Class refers to “Colors”, refer to the list below to see your options and their corresponding Stats or Types.\n\nRed - Attack | Fire, Fairy, Psychic\nOrange - Defense | Normal, Fighting, Dragon\nYellow - Special Attack | Electric, Rock, Steel\nGreen - Special Defense | Bug, Grass Ground\nBlue - Speed | Flying, Ice, Water\nViolet - Hit Points | Dark, Ghost, Poison",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Artist",
+        "choices": [
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "hp",
+            "label": "Health"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Artist}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "artist-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "Class Stat Tag is +HP or Special Defense"
+    ],
+    "frequency": "At-Will - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Focus or Intuition"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Artist [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "w5wzoY0HcEfxVTIG"
+}

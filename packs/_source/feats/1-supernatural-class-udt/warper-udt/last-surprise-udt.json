@@ -1,0 +1,96 @@
+{
+  "folder": "9mVlRkk8sn5u0K8P",
+  "name": "Last Surprise [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Trigger:\nYou or an ally within your Teleporter Capability range is hit by an Attack, and you have not yet used your Movement for this turn.\n\nEffect:\n» Distortion - Select one enemy within your Teleporter Capability range and one willing adjacent ally. You and the enemy each make a contested Focus Check. On a success, the enemy and the chosen ally swap places, similar to Ally Switch. If you are Undetected by the enemy, this instead becomes a DC 10 Focus Check, and on success, the enemy also becomes Vulnerable for 1 round.\n\n» Overdrive - Effect:\nSelect one enemy within your Teleporter Capability range. You and the target each make a contested Focus Check. On a success, you and the target swap places, similar to Ally Switch. If you are Undetected by the target, this instead becomes a DC 10 Focus Check, and on success, the target becomes Vulnerable for 1 round.\n\n» Anchor - Effect:\nWhen you are targeted by an Attack from a creature within your Teleporter Capability range, you may target that creature. You and the target make a contested Focus Check. On a success, the triggering attack automatically misses, and the target is teleported away to a space of your choice within half your Teleporter Capability range. If you are Undetected by the target, this instead becomes a DC 10 Focus Check, and on success, the target also becomes Slowed until the end of its next turn.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Swarmlord",
+        "choices": [
+          {
+            "value": "spd",
+            "label": "Speed"
+          },
+          {
+            "value": "spatk",
+            "label": "Sp.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "last-surprise-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "+Special Attack or Special Defense or Speed"
+    ],
+    "frequency": "3x Scene - Rapid Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Warper",
+      "Adept Focus"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Warper [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "prereqBackup": "Nomad, Adept Focus"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302326332,
+    "modifiedTime": 1785302326332,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "9PGsHlxZlyeBKj7H"
+}

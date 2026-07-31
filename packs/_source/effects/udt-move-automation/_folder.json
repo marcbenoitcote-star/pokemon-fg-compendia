@@ -1,0 +1,22 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "UDT Move Automation",
+  "color": "#6750A4",
+  "sorting": "a",
+  "description": "Auxiliary effects used to unlock conditional UDT Move grants.",
+  "flags": {
+    "pokemon-fg-compendia": {
+      "udtMoveAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785376800000,
+    "modifiedTime": 1785376800000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "_id": "d4ec63f5f6d6a2e0"
+}

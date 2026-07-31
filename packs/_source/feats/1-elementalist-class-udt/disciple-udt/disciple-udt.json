@@ -1,0 +1,101 @@
+{
+  "folder": "WwhjBoX49d5MnmP4",
+  "name": "Disciple [UDT]",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "• Path of the Monk: Excels at Trainer Combat (Defense and Utility) with Good Action Usage.[Path Skills: Combat or Focus] [Class Stat Tag: +HP or Defense]\n\n• Path of the Purifier: Excels at Trainer Combat (Defense and Support) with Good Action Usage[Path Skills: Combat or Occult Edu] [Class Stat Tag: +HP or Special Defense]\n\n• Path of the Striker: Excels at Trainer Combat (Offense) with Good Action Usage [Path Skills: Athletics or Combat] [Class Stat Tag: +Attack or Speed]\n\n• Path of the Suppressor: Excels at Trainer Combat (Defense and Debuff) with Moderate Action Usage.[Path Skills: Combat or Intuition] [Class Stat Tag: +SP.Attack or Special Defense]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "DisciplePath",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.vcbQnIuqdT32hlmw",
+            "predicate": {
+              "not": "Path of the Monk"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.OyfkZUjy3yq5ZYsz",
+            "predicate": {
+              "not": "Path of the Purifier"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.gJjUoo3HWLfPXzMa",
+            "predicate": {
+              "not": "Path of the Striker"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.tmkg6c6iSGC4WLBp",
+            "predicate": {
+              "not": "Path of the Suppressor"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.DisciplePath}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "disciple-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [],
+    "notes": "",
+    "free": false,
+    "class": "Disciple [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302316695,
+    "modifiedTime": 1785302316695,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "G3Y28GPs7mEyrVeF"
+}

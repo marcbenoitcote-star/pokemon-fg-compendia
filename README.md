@@ -1,0 +1,204 @@
+# Pokemon FG Compendia
+
+Module Foundry VTT v13 contenant les compendiums personnalisés de Pokemon FG.
+Il est conçu pour fonctionner avec le système officiel
+[`righthandofvecna/fvtt-ptr` 4.4.3.37](https://github.com/righthandofvecna/fvtt-ptr/releases/tag/4.4.3.37).
+Le contenu FG reste séparé du système `ptu`, afin de pouvoir le mettre à jour,
+le masquer ou le retirer sans maintenir un fork complet du système.
+
+## Contenu
+
+- Feats et Poke Edges conservés après le nettoyage Pokemon FG;
+- 411 Items personnels et 439 Moves UDT;
+- Journals et RollTables personnalisés;
+- Macros PTR;
+- Abilities, Capabilities, Edges, Effects et Species provenant de l'export
+  mixte;
+- 59 sprites d'espèces Prestige/Delta, dont les six sprites personnalisés
+  `6000`, `6001`, `6002`, `6004`, `6005` et `6006`;
+- une condition `Bleeding` autonome, reconnue et automatisée par
+  `ptr1e-status-afflictions` lorsque ce module est activé.
+
+Les packs sont invisibles aux rôles `PLAYER` et `TRUSTED` par défaut. Les MJ et
+assistants peuvent les consulter.
+
+Le module contient 2 472 documents répartis dans 12 packs. Le rapport
+reproductible [content-summary.json](./reports/content-summary.json) conserve
+les empreintes SHA-256 des six exports utilisés, les nombres de documents et
+les ressources copiées.
+
+## Installation dans Foundry ou Forge
+
+1. Installer le système officiel avec ce manifeste :
+   `https://github.com/righthandofvecna/fvtt-ptr/releases/latest/download/system.json`
+2. Vérifier que sa version est au minimum `4.4.3.37`.
+3. Installer ce module avec son manifeste :
+   `https://github.com/marcbenoitcote-star/pokemon-fg-compendia/releases/latest/download/module.json`
+4. Activer `Pokemon FG Compendia` dans une copie de test du monde.
+5. Installer et activer `ptr1e-status-afflictions` `0.3.14` ou plus récent.
+6. Installer et activer `ptr1e-tick-health` `0.3.2` ou plus récent.
+
+Le manifeste du module déclare explicitement le système officiel et sa version
+minimale. Le module ne remplace aucun fichier du système.
+
+## Compatibilité restaurée
+
+L'import répare les anciennes UUID devenues invalides :
+
+- liens vers le journal Weather et ses pages;
+- effets Weather, Mystic Circle, Aura Shield, Mystic Veil, Sentry Units,
+  Quick Temper, Combo Striker, Medic et Subzero Veil;
+- évolutions Delta Popplio, Brionne et Primarina;
+- sous-tables `Mushroom` et `Flower`;
+- 64 résultats de RollTable pointant vers d'anciens IDs d'Items.
+
+La validation contre l'archive officielle exacte `4.4.3.37` confirme
+`7 856` références officielles résolues, aucune UUID officielle manquante et
+aucune ressource système manquante.
+
+`Star Strike (Celestial)` demeure une option manuelle : son nom apparaît dans
+la Feature `Path of the Celestial`, mais sa définition mécanique est absente
+des six exports fournis. Les deux choix automatisés cassés ont été retirés
+sans inventer de statistiques.
+
+## Optimisation des sprites
+
+Les 59 copies de sprites incluses dans le module sont limitées à `768 px` sur
+leur plus grand côté. L'alpha est conservé exactement et les images avec perte
+doivent atteindre au moins `40 dB` de PSNR; sinon l'optimiseur conserve un WebP
+sans perte.
+
+- poids original : `29 110 996` octets;
+- poids optimisé : `7 803 594` octets;
+- économie : `21 307 402` octets, soit `73,19 %`;
+- 42 sprites avec compression visuelle contrôlée et 17 sans perte.
+
+Les images originales de
+`G:\Projet\Pokemon PTU\PTR - Pokemon FG Systeme\static\images\sprites`
+ne sont jamais modifiées. Seules les copies du module sont optimisées. Le
+rapport complet est dans
+[sprite-optimization.json](./reports/sprite-optimization.json).
+
+## Reconstruction sur le Crucial X9
+
+Les exports originaux sur `E:` sont lus sans être modifiés. Les sources
+normalisées, les packs et la release du module restent entièrement sur le
+Crucial X9 dans `G:\Projet\Pokemon PTU\pokemon-fg-compendia`.
+
+```powershell
+npm install
+npm run import:content
+npm run fix:udt-moves
+npm run release
+```
+
+`npm run release` optimise les sprites, reconstruit les 12 packs LevelDB,
+valide les documents, dossiers, UUID internes, images et références vers le
+système officiel, puis produit un ZIP minimal dans `dist`. Une validation
+réussie se termine avec `"errors": []`.
+
+Le script d'import accepte également des chemins explicites :
+
+```powershell
+node .\scripts\import-content.mjs `
+  --mixed="E:\chemin\compendium-a-mettre-en-place.json" `
+  --items="E:\chemin\compendium-ptr-items.json" `
+  --journals="E:\chemin\compendium-ptr-journals.json" `
+  --moves="E:\chemin\compendium-ptr-moves.json" `
+  --rolltables="E:\chemin\compendium-ptr-rolltables.json" `
+  --macros="E:\chemin\macros.json"
+```
+
+## Test d'isolation dans Forge
+
+1. Utiliser uniquement une copie sauvegardée du monde.
+2. Lancer le monde avec le système officiel et le module désactivé.
+3. Confirmer que le monde atteint l'écran de connexion.
+4. Activer uniquement `Pokemon FG Compendia`.
+5. Relancer le monde et comparer le journal serveur.
+6. Ouvrir les packs un à un avant d'activer leur utilisation dans le
+   Compendium Browser.
+
+Le test est concluant seulement lorsque le monde atteint l'écran de connexion
+ou l'interface de jeu. Une barre Forge à `100 %` qui reste sur
+`Migrating package data` n'est pas une confirmation de démarrage.
+
+## Automatisation des Moves UDT — version 0.2.0
+
+Le module automatise maintenant les Feats UDT qui apprennent réellement des
+Moves permanents :
+
+- 31 Feats utilisent `UDTClassFeatureGate` pour vérifier le seuil de cinq
+  Features de la même classe;
+- les deux premiers choix de rang 1 sont accordés immédiatement;
+- après cinq Features, un effet auxiliaire ouvre les choix supplémentaires et
+  accorde les Moves de rang 2;
+- `Sacred Studies [UDT]` respecte son cas particulier : les deux Moves de rang
+  1 restants et deux Moves de rang 2 sont accordés;
+- `Aerialist [UDT]` accorde ses trois techniques initiales, puis ses trois
+  techniques avancées;
+- les deux rangs de `Earthen Conduit` accordent les trois Moves du terrain lié,
+  puis les trois Moves avancés au seuil de cinq;
+- les prérequis de Path filtrent les choix proposés;
+- un Move déjà sélectionné n'est pas proposé une seconde fois;
+- retirer une Feature et repasser sous le seuil retire l'effet auxiliaire et
+  ses Moves avancés.
+
+Six autres Feats permanents sont corrigés : `Aura Mastery`, `Provocateur`,
+`Mental Block`, `Spider’s Nest`, `Atmosphere Control` et
+`Creative Liberties`.
+
+Les 32 cas ciblés ou temporaires restent volontairement manuels. Cela comprend
+notamment `Move Sync`, les Moves enseignés à un Pokémon ciblé, les attaques
+copiées pour une seule utilisation et les choix dont le texte ne donne aucun
+nom précis. La liste complète et reproductible se trouve dans
+[udt-move-grant-audit.json](./reports/udt-move-grant-audit.json).
+
+Neuf entrées de listes ne peuvent pas devenir des `GrantItem`, car leur Move
+n'existe dans aucun compendium fourni : `Tectonic Burst`, `Spellblind`,
+`Primal Storm`, `Mind Flay` (deux occurrences), `Shadow Snare`,
+`Shadow Veil`, `Ambush` et `Windstorm`.
+
+### Tests Foundry requis
+
+Les copies de Feats déjà présentes sur un Actor ne sont pas remplacées
+automatiquement par une mise à jour de compendium. Pour ce premier test, retirer
+la vieille copie du Feat testé et glisser sa version `0.2.0` depuis le
+compendium.
+
+1. Ajouter une maîtrise UDT à un Trainer possédant moins de cinq Features de
+   cette classe et vérifier les deux choix de rang 1.
+2. Ajouter la cinquième Feature et vérifier l'apparition des choix avancés.
+3. Retirer une Feature et vérifier le retrait des Moves avancés seulement.
+4. Tester un choix avec Path, puis confirmer que les Moves des autres Paths ne
+   sont pas proposés.
+5. Tester `Sacred Studies`, `Aerialist`, `Earthen Conduit`,
+   `Aura Mastery` et `Provocateur`.
+
+## Notes de correction des Rule Elements — 2026-07-30
+
+### Ajouté
+
+- validation sémantique des `3 216` Rule Elements avec
+  `npm run validate:rules`;
+- dépendances explicites envers `ptr1e-status-afflictions` et
+  `ptr1e-tick-health`;
+- deux choix de Naturewalk portables pour `Earthen Bond`.
+
+### Modifié
+
+- ajout du sélecteur correct à 87 `ApplyEffect` de Moves;
+- correction des deux sélecteurs météo pour les attaques Electric et Steel;
+- conversion de `Brawling Mastery` en deux `FlatModifier` valides;
+- correction de 60 références entre `ChoiceSet` et règles dépendantes;
+- remplacement de 14 choix de statistique invalides `SP` par `spdef`;
+- conversion de 25 UUID mondiales `Item.*` en UUID de compendium portables;
+- normalisation de 532 options `GrantItem` vers la clé réellement lue par
+  le système, `allowduplicate`.
+
+### Retiré
+
+- retrait du `GrantItem` vide de `Earthen Bond`;
+- retrait des chemins, valeurs et sélecteurs vides qui rendaient les règles
+  inactives;
+- retrait des valeurs dupliquées du choix `Herbalism`.

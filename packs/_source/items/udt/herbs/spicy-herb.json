@@ -1,0 +1,76 @@
+{
+  "folder": "tNCcCZnKaaC1BoJz",
+  "name": "Spicy Herb",
+  "type": "item",
+  "img": "icons/consumables/plants/fern-sword-green.webp",
+  "system": {
+    "origin": "",
+    "effect": "(A hot, pungent aroma reminiscent of chili and sun-warmed soil), (Fire Pokémon are naturally drawn to it and often try to nibble on it, while Water and Ice Pokémon instinctively shy away, irritated by its volatile heat), Upon consumption, the user may use the Attack “Burn Powder”.\n([Flora | Tier 1 | Herb])\n(Growth Condition: Default Soil)\n\nSpecialist Herborist or Pokemon Type Grass or Fire can use it.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "spicy-herb",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Herbal"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "300",
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302485280,
+    "modifiedTime": 1785302485280,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "yxIPjPoUdVgC2daa"
+}

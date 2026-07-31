@@ -1,0 +1,192 @@
+{
+  "folder": "eb5YVK8iaTzR4tZY",
+  "name": "Athletic Attacks [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may learn two Attacks from the list below under the Tier 1 Attack List. Once you have 5 Athlete Features you may learn two additional Attacks from either the Tier 1 or Tier 2 Attack List.\n\nTier 1 attacks\nBody Slam, Strength, Take Down, Block, Bind, Coaching\n\nTier 2 attack :\nExtreme Speed, Facade, Head Charge, Retaliate, Adrenaline Boost, Octolock",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "UDTClassFeatureGate",
+        "className": "Athlete [UDT]",
+        "threshold": 5,
+        "option": "udt:class-features:athletic-attacks-udt:five",
+        "priority": 1
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice1",
+        "prompt": "Tier 1 Move choice 1",
+        "rollOption": "udt:move-choice:athletic-attacks-udt:tier1-1",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.DzD1pun72sIQFQle",
+            "label": "Body Slam"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.v7BArKd17sdkD59s",
+            "label": "Strength"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.rmDcfFfrdq5PgwF9",
+            "label": "Take Down"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PvmLk3AU04nOjH4x",
+            "label": "Block"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.nzd3auiq1JwJFmCb",
+            "label": "Bind"
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.8SDgmqdzLLwIn1Jr",
+            "label": "Coaching"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice1}",
+        "flag": "udtMovetier1Choice1Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "udtMovetier1Choice2",
+        "prompt": "Tier 1 Move choice 2",
+        "rollOption": "udt:move-choice:athletic-attacks-udt:tier1-2",
+        "choices": [
+          {
+            "value": "Compendium.ptu.moves.Item.DzD1pun72sIQFQle",
+            "label": "Body Slam",
+            "predicate": [
+              {
+                "not": "udt:move-choice:athletic-attacks-udt:tier1-1:body-slam"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.v7BArKd17sdkD59s",
+            "label": "Strength",
+            "predicate": [
+              {
+                "not": "udt:move-choice:athletic-attacks-udt:tier1-1:strength"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.rmDcfFfrdq5PgwF9",
+            "label": "Take Down",
+            "predicate": [
+              {
+                "not": "udt:move-choice:athletic-attacks-udt:tier1-1:take-down"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.PvmLk3AU04nOjH4x",
+            "label": "Block",
+            "predicate": [
+              {
+                "not": "udt:move-choice:athletic-attacks-udt:tier1-1:block"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.nzd3auiq1JwJFmCb",
+            "label": "Bind",
+            "predicate": [
+              {
+                "not": "udt:move-choice:athletic-attacks-udt:tier1-1:bind"
+              }
+            ]
+          },
+          {
+            "value": "Compendium.ptu.moves.Item.8SDgmqdzLLwIn1Jr",
+            "label": "Coaching",
+            "predicate": [
+              {
+                "not": "udt:move-choice:athletic-attacks-udt:tier1-1:coaching"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "{item|flags.ptu.rulesSelections.udtMovetier1Choice2}",
+        "flag": "udtMovetier1Choice2Grant",
+        "allowduplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.6e6e8c5ca843d6c3",
+        "flag": "udtTier2MoveUnlock",
+        "predicate": [
+          "udt:class-features:athletic-attacks-udt:five"
+        ],
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "athletic-attacks-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Any stat"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Athlete [UDT]",
+      "Adept Athletic"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Athlete [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302318619,
+    "modifiedTime": 1785302318619,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "NgbaNMXyhejHMS7a"
+}

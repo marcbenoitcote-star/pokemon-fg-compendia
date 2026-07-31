@@ -1,0 +1,63 @@
+{
+  "folder": "UW1z9IqqpAKcOXj7",
+  "name": "Sneaky Siphon",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/granted_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Déclencheur : Une Status Category Attack utilisée par votre Pokémon fait perdre des Combat Stages à un ou plusieurs combattants dans un ou plusieurs Stats.\n\nEffet : Le Pokémon ayant utilisé l’attaque déclencheuse gagne +1 Combat Stage dans l’un des Stats affectés.\n\nLe montant gagné ne se cumule pas si plusieurs combattants ont été affectés.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "sneaky-siphon",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": "1 AP - Free Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Bag of Tricks Rank"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Trickster [UDT]"
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "UnaT8xjsB3FXwJoE"
+}

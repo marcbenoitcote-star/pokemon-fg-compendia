@@ -1,0 +1,77 @@
+{
+  "name": "Energy Bomb",
+  "type": "move",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/types2/ElectricIC_Icon.png",
+  "folder": "hlKRScK4T9QzRTND",
+  "system": {
+    "origin": "",
+    "effect": "When the user Declares they are using Energy Bomb, as a Swift Action they may cure any Paralyzed Affliction on any number of Combatants within a Burst 5 Range. For each Affliction cured this way, increase this Attack's Damage Base by +4 (max 20) until the end of the Scene.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "energy-bomb",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Smite"
+    ],
+    "sheerForce": false,
+    "toughClaws": false,
+    "technician": false,
+    "reckless": false,
+    "ironFist": false,
+    "megaLauncher": false,
+    "punkRock": false,
+    "strongJaw": false,
+    "frequency": "Scene x2",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "type": "Electric",
+    "category": "Special",
+    "damageBase": "8",
+    "ac": "2",
+    "range": "Burst 2",
+    "contestType": "Cool - Exhausting Act",
+    "stab": false,
+    "damageBonus": 0,
+    "isStruggle": false,
+    "automation": []
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302785509,
+    "modifiedTime": 1785302785509,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "lmM2VYI2442T1kDB"
+}

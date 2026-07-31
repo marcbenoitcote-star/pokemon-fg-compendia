@@ -1,0 +1,104 @@
+{
+  "folder": "5AdfU9lpH3SZerEC",
+  "name": "Field of Study: Alchimist",
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/feat_class_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Target: A Willing Pokemon or an Unconcious Pokemon\nEffect: You gain 3 Type Extracts, assigning a Type to each based on one of the Types of the Target Pokemon.\n\nNote: Alchemist Items may either be applied to willing allies and used as normal items, or they may be thrown. Additionally, obtaining Type Extracts from Pokemon is not a Pokemon Harvest\n\n@UUID[Compendium.pokemon-fg-compendia.journals.JournalEntry.1kvfJueuwEyYK6Wd]",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "AlchemistFeature",
+        "adjustName": false,
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.E6MkdpSi0KQCj7EV",
+            "predicate": {
+              "not": "Toxic Potency [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.1ryYVUCTd3hjT7MN",
+            "predicate": {
+              "not": "Chemical Warfare [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.pqnFhEbXNydMrZZT",
+            "predicate": {
+              "not": "Chemical Burn [UDT]"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.RYEQwZmvcTA0NPdQ",
+            "predicate": {
+              "not": "Chemical Explosion [UDT]"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.AlchemistFeature}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "field-of-study-alchimist",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Field of Study"
+    ],
+    "frequency": "Daily x5 - Extended Action",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Novice Medicine Education",
+      "Novice Pokemon Education"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Specialist(Alchimist) [UDT] "
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302324041,
+    "modifiedTime": 1785302324041,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "5pHb1q5YxPW67K0l"
+}

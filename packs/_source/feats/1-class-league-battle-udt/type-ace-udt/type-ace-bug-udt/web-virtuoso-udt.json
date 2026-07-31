@@ -1,0 +1,99 @@
+{
+  "name": "Web Virtuoso [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Effet : Vos Pokémon de Type Bug qui ne possèdent pas la Capability Threaded la gagnent. De plus, tous vos Pokémon gagnent une nouvelle manière d’utiliser la Capability Threaded : la Threaded Maneuver.\n\nMécanique — Threaded Maneuver\n\nLorsqu’il utilise une Threaded Maneuver, votre Pokémon peut effectuer les Combat Maneuvers suivantes :\n\n► Trip\n► Grapple\n► Push\n\nIl ignore les restrictions de poids et de taille lorsqu’il les effectue. Lorsqu’il effectue une Threaded Maneuver, votre Pokémon gagne +2 à l’Accuracy Roll de cette Combat Maneuver.\n\nUne Threaded Maneuver demande une Shift Action pour être effectuée. Un ennemi ne peut pas être la cible de plus d’une Threaded Maneuver par Scène.\n\nUne Threaded Maneuver peut être utilisée de l’une des façons suivantes :\n\n► Multi-Thread\nLa Maneuver possède une portée de Ranged 4, 2 Targets.\n\n► Focused Thread\nLa Maneuver cible plutôt 1 Pokémon, mais sa portée est doublée : Ranged 8, 1 Target.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "Type-Ace",
+        "choices": [
+          {
+            "value": "def",
+            "label": "Defense"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Type-Ace}.mod",
+        "phase": "applyAEs",
+        "value": "floor(@actor.system.level.current/20)+1",
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "web-virtuoso-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.11,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Branch"
+    ],
+    "frequency": "Static",
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Type Ace",
+      "Bug as Chosen Type"
+    ],
+    "notes": "",
+    "free": false,
+    "class": "Type Ace (Bug) [UDT]",
+    "name": "Type Refresh",
+    "useCount": 0,
+    "automation": []
+  },
+  "type": "feat",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/feat_icon.png",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "prereqBackup": "Type Ace",
+      "showInTokenPanel": true
+    }
+  },
+  "folder": "1bnPu8d38P2KFXUs",
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785302314741,
+    "modifiedTime": 1785302314741,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "YrvaOa4u2dEQIdJs"
+}
