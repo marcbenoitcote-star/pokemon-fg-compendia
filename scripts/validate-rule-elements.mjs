@@ -29,6 +29,7 @@ const BUILT_IN_KEYS = new Set([
     "TypeOverwrite",
 ]);
 const MODULE_CUSTOM_KEYS = new Set([
+    "PsiGauge",
     "UDTClassFeatureGate",
 ]);
 const CUSTOM_DEPENDENCIES = new Map([

@@ -1,0 +1,16 @@
+{
+  "PTR_PSI.Settings.Enabled.Name": "Activer PSI Gauge",
+  "PTR_PSI.Settings.Enabled.Hint": "Active le Rule Element PSI Gauge et ses demandes de confirmation.",
+  "PTR_PSI.Settings.EndTurn.Name": "Demande de PK en fin de tour",
+  "PTR_PSI.Settings.EndTurn.Hint": "Demande d'abord si un Move Psychic a été utilisé, puis propose Focus, Occult Education ou un résultat manuel.",
+  "PTR_PSI.Settings.TempHP.Name": "Appliquer les Temporary HP de PSI",
+  "PTR_PSI.Settings.TempHP.Hint": "À 100+ PK, applique les Temporary HP prévus par PSI Gauge lors d’un gain de PK.",
+  "PTR_PSI.Rule.Name": "Nom de la jauge",
+  "PTR_PSI.Rule.Range": "Plage de PK",
+  "PTR_PSI.Rule.Min": "Min",
+  "PTR_PSI.Rule.Max": "Max",
+  "PTR_PSI.Rule.Initial": "Initial",
+  "PTR_PSI.Rule.EndTurn": "Demander en fin de tour",
+  "PTU.RuleElement.PsiGauge": "PSI Gauge",
+  "RULES.Types.PsiGauge": "PSI Gauge"
+}

@@ -21,11 +21,13 @@ le masquer ou le retirer sans maintenir un fork complet du système.
   `6000`, `6001`, `6002`, `6004`, `6005` et `6006`;
 - une condition `Bleeding` autonome, reconnue et automatisée par
   `ptr1e-status-afflictions` lorsque ce module est activé.
+- la Feature `PSI Gauge (SP.Attack)` et son contrôleur d'Encounter intégrés,
+  sans dépendre du module autonome `ptr1e-complex-effects`.
 
 Les packs sont invisibles aux rôles `PLAYER` et `TRUSTED` par défaut. Les MJ et
 assistants peuvent les consulter.
 
-Le module contient 2 495 documents répartis dans 12 packs. Le rapport
+Le module contient 2 497 documents répartis dans 12 packs. Le rapport
 reproductible [content-summary.json](./reports/content-summary.json) conserve
 les empreintes SHA-256 des exports utilisés, les nombres de documents et
 les ressources copiées.
@@ -48,6 +50,22 @@ original :
 Le nom présent dans les données officielles est `Branded`, et non `Banded`.
 La validation `npm run validate:class-folders` confirme que les 67 Features
 concernées sont toutes dans le bon dossier.
+
+## PSI Gauge — version 0.3.0
+
+1. Ajouter `PSI Gauge (SP.Attack)` depuis le compendium de Feats à l'Actor.
+2. Ajouter cet Actor à une Encounter et commencer le combat.
+3. Pokemon FG Compendia crée automatiquement `Effect: PSI Gauge (0 PK)` pour
+   cette Encounter seulement.
+4. À la fin du tour, répondre à la question sur l'utilisation d'un Move
+   Psychic. Une réponse positive ouvre les choix Focus, Occult Education ou
+   résultat manuel.
+5. À la fin de l'Encounter, PTR retire le contrôleur et le prochain combat
+   repart à `0 PK`.
+
+L'ancien module `ptr1e-complex-effects` doit être désactivé avant d'utiliser
+cette version. L'alias `game.ptrComplexEffects.psiGauge` est conservé pour les
+macros existantes; la nouvelle API officielle est `game.pokemonFG.psiGauge`.
 
 ## Installation dans Foundry ou Forge
 
