@@ -1,5 +1,36 @@
 # Pokemon FG Compendia
 
+## 0.3.0
+
+### Ajouté
+
+- Fusion de l'automatisation PSI Gauge dans Pokemon FG Compendia.
+- Détection de la Feature par son slug stable `psi-gauge` avant toute action.
+- Question manuelle « Avez-vous utilisé un Move Psychic ? » à la fin du tour,
+  suivie du choix Focus, Occult Education ou résultat manuel.
+- Effect contrôleur limité à l'Encounter et supprimé automatiquement par PTR à
+  la fin de celle-ci, avec un PK Meter neuf au combat suivant.
+- API `game.pokemonFG.psiGauge` et alias de compatibilité
+  `game.ptrComplexEffects.psiGauge`.
+
+### Modifié
+
+- Le ZIP de release inclut désormais les scripts d'automatisation, styles,
+  traductions et templates déclarés par le module.
+- Compatibilité Foundry V14 conservée depuis la préparation de la version
+  `0.2.2`.
+
+## 0.2.2
+
+### Modifié
+
+- Compatibilité déclarée avec Foundry VTT 14 et le système officiel
+  `righthandofvecna/fvtt-ptr` `4.4.3.37`.
+- Mise à jour des dépendances recommandées vers
+  `ptr1e-status-afflictions` `0.3.15` et `ptr1e-tick-health` `0.3.3`.
+- Revalidation des 12 compendiums, de leurs références et des dossiers de
+  classes avec les validateurs reproductibles du module.
+
 ## 0.2.1
 
 ### Ajouté

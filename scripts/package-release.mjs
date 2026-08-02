@@ -75,6 +75,25 @@ for (const modulePath of manifest.esmodules ?? []) {
     await mkdir(path.dirname(destination), { recursive: true });
     await copyFile(source, destination);
 }
+for (const stylePath of manifest.styles ?? []) {
+    const source = path.join(moduleRoot, stylePath);
+    const destination = path.join(stagingRoot, stylePath);
+    assertInside(moduleRoot, source, "Runtime style source");
+    assertInside(stagingRoot, destination, "Runtime style destination");
+    await mkdir(path.dirname(destination), { recursive: true });
+    await copyFile(source, destination);
+}
+for (const language of manifest.languages ?? []) {
+    const source = path.join(moduleRoot, language.path);
+    const destination = path.join(stagingRoot, language.path);
+    assertInside(moduleRoot, source, "Language source");
+    assertInside(stagingRoot, destination, "Language destination");
+    await mkdir(path.dirname(destination), { recursive: true });
+    await copyFile(source, destination);
+}
+await cp(path.join(moduleRoot, "templates"), path.join(stagingRoot, "templates"), {
+    recursive: true,
+});
 await cp(path.join(moduleRoot, "assets"), path.join(stagingRoot, "assets"), {
     recursive: true,
 });

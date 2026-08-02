@@ -1,0 +1,16 @@
+<div class="form-group">
+  <label class="short">{{localize "PTR_PSI.Rule.Name"}}</label>
+  <input type="text" name="system.rules.{{index}}.name" value="{{rule.name}}" />
+</div>
+<div class="form-group">
+  <label class="short">{{localize "PTR_PSI.Rule.Range"}}</label>
+  <div class="d-flex flex-row spaced-fields">
+    <label>{{localize "PTR_PSI.Rule.Min"}} <input type="number" name="system.rules.{{index}}.min" value="{{rule.min}}" step="1" /></label>
+    <label>{{localize "PTR_PSI.Rule.Max"}} <input type="number" name="system.rules.{{index}}.max" value="{{rule.max}}" step="1" /></label>
+    <label>{{localize "PTR_PSI.Rule.Initial"}} <input type="number" name="system.rules.{{index}}.value" value="{{rule.value}}" step="1" /></label>
+  </div>
+</div>
+<div class="form-group">
+  <label class="short">{{localize "PTR_PSI.Rule.EndTurn"}}</label>
+  <input type="checkbox" name="system.rules.{{index}}.promptEndTurn" {{checked rule.promptEndTurn}} />
+</div>

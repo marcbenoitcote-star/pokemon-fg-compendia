@@ -1,0 +1,16 @@
+{
+  "PTR_PSI.Settings.Enabled.Name": "Enable PSI Gauge",
+  "PTR_PSI.Settings.Enabled.Hint": "Enables the PSI Gauge rule element and its prompts.",
+  "PTR_PSI.Settings.EndTurn.Name": "End-turn PK prompt",
+  "PTR_PSI.Settings.EndTurn.Hint": "First asks whether a Psychic Move was used, then offers Focus, Occult Education, or a manual result.",
+  "PTR_PSI.Settings.TempHP.Name": "Apply PSI Temporary HP",
+  "PTR_PSI.Settings.TempHP.Hint": "At 100+ PK, applies the Temporary HP specified by PSI Gauge when PK is gained.",
+  "PTR_PSI.Rule.Name": "Meter name",
+  "PTR_PSI.Rule.Range": "PK range",
+  "PTR_PSI.Rule.Min": "Min",
+  "PTR_PSI.Rule.Max": "Max",
+  "PTR_PSI.Rule.Initial": "Initial",
+  "PTR_PSI.Rule.EndTurn": "Prompt at end turn",
+  "PTU.RuleElement.PsiGauge": "PSI Gauge",
+  "RULES.Types.PsiGauge": "PSI Gauge"
+}

@@ -1,7 +1,7 @@
 {
   "name": "pokemon-fg-compendia",
   "private": true,
-  "version": "0.2.1",
+  "version": "0.3.0",
   "type": "module",
   "scripts": {
     "import:content": "node ./scripts/import-content.mjs",
@@ -14,7 +14,8 @@
     "validate:class-folders": "node ./scripts/validate-class-folders.mjs",
     "validate:rules": "node ./scripts/validate-rule-elements.mjs",
     "validate:udt-moves": "node ./scripts/validate-udt-move-automation.mjs",
-    "validate": "npm run validate:content && npm run validate:class-folders && npm run validate:rules && npm run validate:udt-moves",
+    "validate:psi-gauge": "node ./scripts/validate-psi-gauge.mjs",
+    "validate": "npm run validate:content && npm run validate:class-folders && npm run validate:rules && npm run validate:udt-moves && npm run validate:psi-gauge",
     "validate:official": "node ./scripts/validate-official-system.mjs",
     "build": "npm run build:packs && npm run validate",
     "package:release": "node ./scripts/package-release.mjs",

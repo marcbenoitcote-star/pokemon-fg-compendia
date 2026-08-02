@@ -1,14 +1,14 @@
 {
   "id": "pokemon-fg-compendia",
   "title": "Pokemon FG Compendia",
-  "description": "Compendiums personnalisés Pokemon FG, séparés du système PTR afin de pouvoir être activés, masqués ou retirés indépendamment.",
-  "version": "0.2.1",
+  "description": "Compendiums personnalisés Pokemon FG et automatisations intégrées pour les mécaniques complexes, séparés du système PTR.",
+  "version": "0.3.0",
   "url": "https://github.com/marcbenoitcote-star/pokemon-fg-compendia",
   "manifest": "https://github.com/marcbenoitcote-star/pokemon-fg-compendia/releases/latest/download/module.json",
   "download": "https://github.com/marcbenoitcote-star/pokemon-fg-compendia/releases/latest/download/module.zip",
   "compatibility": {
     "minimum": "13",
-    "verified": "13"
+    "verified": "14.363"
   },
   "authors": [
     {
@@ -16,7 +16,23 @@
     }
   ],
   "esmodules": [
-    "scripts/main.js"
+    "scripts/main.js",
+    "scripts/automations/psi-gauge.js"
+  ],
+  "styles": [
+    "styles/psi-gauge.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json"
+    }
   ],
   "relationships": {
     "systems": [
@@ -36,8 +52,8 @@
         "type": "module",
         "manifest": "https://github.com/marcbenoitcote-star/ptr1e-status-afflictions/releases/latest/download/module.json",
         "compatibility": {
-          "minimum": "0.3.14",
-          "verified": "0.3.14"
+          "minimum": "0.3.15",
+          "verified": "0.3.15"
         }
       },
       {
@@ -45,8 +61,8 @@
         "type": "module",
         "manifest": "https://github.com/marcbenoitcote-star/ptr1e-tick-health/releases/latest/download/module.json",
         "compatibility": {
-          "minimum": "0.3.2",
-          "verified": "0.3.2"
+          "minimum": "0.3.3",
+          "verified": "0.3.3"
         }
       }
     ]

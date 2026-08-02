@@ -1,0 +1,193 @@
+{
+  "name": "Effect: PSI Gauge",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "PSI Gauge controller managed by Pokemon FG Compendia. It exists only during an Encounter, starts at 0 PK, asks the owner whether a Move Psychic was used, then offers Focus, Occult Education, or a manual result. Reaching a threshold preserves every lower cumulative benefit.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "PsiGauge",
+        "name": "PK",
+        "min": 0,
+        "max": 200,
+        "value": 0,
+        "promptEndTurn": true
+      },
+      {
+        "key": "FlatModifier",
+        "label": "PSI Gauge — Psychic Focus",
+        "predicate": [
+          "self:psi-gauge:20"
+        ],
+        "selectors": [
+          "psychic-damage"
+        ],
+        "hideIfDisabled": false,
+        "value": "max(@actor.system.skills.focus.value.total, @actor.system.skills.occultEd.value.total)"
+      },
+      {
+        "key": "FlatModifier",
+        "label": "PSI Gauge — Psychic Pressure",
+        "predicate": [
+          "self:psi-gauge:40"
+        ],
+        "selectors": [
+          "psychic-effect-range"
+        ],
+        "hideIfDisabled": false,
+        "value": 2
+      },
+      {
+        "key": "ActiveEffectLike",
+        "label": "PSI Gauge — Mental Guard",
+        "predicate": [
+          "self:psi-gauge:60"
+        ],
+        "mode": "add",
+        "path": "system.modifiers.evasion.special.mod",
+        "phase": "applyAEs",
+        "value": 2,
+        "priority": 20
+      },
+      {
+        "key": "FlatModifier",
+        "label": "PSI Gauge — Perfect Trajectory",
+        "predicate": [
+          "self:psi-gauge:80"
+        ],
+        "selectors": [
+          "psychic-crit-range"
+        ],
+        "hideIfDisabled": false,
+        "value": 2
+      },
+      {
+        "key": "FlatModifier",
+        "label": "PSI Gauge — Esper Awakening: Psychic Focus",
+        "predicate": {
+          "and": [
+            "self:psi-gauge:100",
+            "self:psi-gauge:awakening:psychic-focus"
+          ]
+        },
+        "selectors": [
+          "psychic-damage"
+        ],
+        "hideIfDisabled": false,
+        "value": "max(@actor.system.skills.focus.value.total, @actor.system.skills.occultEd.value.total)"
+      },
+      {
+        "key": "FlatModifier",
+        "label": "PSI Gauge — Esper Awakening: Psychic Pressure",
+        "predicate": {
+          "and": [
+            "self:psi-gauge:100",
+            "self:psi-gauge:awakening:psychic-pressure"
+          ]
+        },
+        "selectors": [
+          "psychic-effect-range"
+        ],
+        "hideIfDisabled": false,
+        "value": 2
+      },
+      {
+        "key": "ActiveEffectLike",
+        "label": "PSI Gauge — Esper Awakening: Mental Guard",
+        "predicate": {
+          "and": [
+            "self:psi-gauge:100",
+            "self:psi-gauge:awakening:mental-guard"
+          ]
+        },
+        "mode": "add",
+        "path": "system.modifiers.evasion.special.mod",
+        "phase": "applyAEs",
+        "value": 2,
+        "priority": 21
+      },
+      {
+        "key": "FlatModifier",
+        "label": "PSI Gauge — Esper Awakening: Perfect Trajectory",
+        "predicate": {
+          "and": [
+            "self:psi-gauge:100",
+            "self:psi-gauge:awakening:perfect-trajectory"
+          ]
+        },
+        "selectors": [
+          "psychic-crit-range"
+        ],
+        "hideIfDisabled": false,
+        "value": 2
+      }
+    ],
+    "enabled": true,
+    "slug": "effect-psi-gauge",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "encounter",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "folder": "kqIhrjoafTvLJ81k",
+  "flags": {
+    "pokemon-fg-compendia": {
+      "identifier": "effect-psi-gauge"
+    },
+    "ptu": {
+      "automationStatus": "automated",
+      "devNote": "Created and removed with the Encounter by Pokemon FG Compendia. Context-heavy thresholds remain visible for player and GM adjudication.",
+      "showInTokenPanel": true
+    }
+  },
+  "_id": "nAMjzhstG7H8nmxi",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "pokemon-fgs1",
+      "uuid": "Item.nAMjzhstG7H8nmxi",
+      "coreVersion": "13.351",
+      "systemId": "ptu",
+      "systemVersion": "4.4.3.37"
+    },
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785607480746,
+    "modifiedTime": 1785607482360,
+    "lastModifiedBy": "EJY4QJrJZg5Q26uZ"
+  },
+  "ownership": {
+    "default": 0
+  }
+}
