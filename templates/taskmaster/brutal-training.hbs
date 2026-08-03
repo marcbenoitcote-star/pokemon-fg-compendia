@@ -1,0 +1,41 @@
+<form class="ptr-taskmaster-dialog">
+  <p>
+    <strong>{{localize "PTR_TASKMASTER.Dialog.Trainer"}} :</strong> {{trainerName}}<br>
+    <strong>{{localize "PTR_TASKMASTER.Dialog.Pokemon"}} :</strong> {{pokemonName}}
+  </p>
+
+  {{#unless integrationAvailable}}
+    <p class="notification warning">
+      {{localize "PTR_TASKMASTER.Dialog.IntegrationMissing"}}
+    </p>
+  {{/unless}}
+
+  <dl class="ptr-taskmaster-state">
+    <dt>Injury</dt><dd>{{permanentInjuries}}</dd>
+    <dt>Temporary Injury</dt><dd>{{temporaryInjuries}}</dd>
+    <dt>{{localize "PTR_TASKMASTER.Dialog.Effective"}}</dt><dd>{{effectiveInjuries}}</dd>
+    <dt>{{localize "PTR_TASKMASTER.Dialog.CurrentMaximum"}}</dt><dd>{{currentMaximumHealth}} / {{baseMaximumHealth}}</dd>
+  </dl>
+
+  <div class="form-group">
+    <label for="ptr-taskmaster-temporary-choice">
+      {{localize "PTR_TASKMASTER.Dialog.Choice"}}
+    </label>
+    <select id="ptr-taskmaster-temporary-choice" name="temporaryInjuriesToAdd">
+      {{#each choices as |choice|}}
+        <option value="{{choice.added}}" {{#if choice.selected}}selected{{/if}} {{#if choice.disabled}}disabled{{/if}}>
+          {{choice.added}} Temporary {{#if (is choice.added 1)}}Injury{{else}}Injuries{{/if}}
+        </option>
+      {{/each}}
+    </select>
+  </div>
+
+  <dl class="ptr-taskmaster-preview">
+    <dt>{{localize "PTR_TASKMASTER.Dialog.PlannedTemporary"}}</dt>
+    <dd data-taskmaster-planned-temporary>{{temporaryInjuries}}</dd>
+    <dt>{{localize "PTR_TASKMASTER.Dialog.PlannedEffective"}}</dt>
+    <dd data-taskmaster-planned-effective>{{effectiveInjuries}}</dd>
+    <dt>{{localize "PTR_TASKMASTER.Dialog.PlannedMaximum"}}</dt>
+    <dd><span data-taskmaster-planned-max>{{plannedMaximumHealth}}</span> / {{baseMaximumHealth}}</dd>
+  </dl>
+</form>

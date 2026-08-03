@@ -5,32 +5,14 @@
   "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
   "system": {
     "origin": "",
-    "effect": "Effect: While you have at least 1 Injury, add +X to your Damage Rolls. X is equal to the higher of your Combat or Intimidate Rank plus double the number of Injuries you have. You do not lose Hit Points from being Heavily Injured, and Injuries beyond the 5th do not lower your Maximum Hit Points. Injuries beyond your 2nd do not lower your Maximum Hit Points.\n\nNote: If this exceeds 5 injuries, please calculate these HP as Temporary HP (1 injury equals 1 tick of HP), as the program will not work.",
+    "effect": "Effect:\nWhile you have at least 1 Effective Injury, add +X to your Damage Rolls. X is equal to the higher of your Combat or Intimidate Rank, plus twice your number of Effective Injuries.\n\nYour Effective Injuries are equal to the higher of your normal Injuries or Temporary Injuries. These values are never added together.\n\nYou do not lose Hit Points from acting while Heavily Injured. Only your first 2 Effective Injuries reduce your Maximum Hit Points. Effective Injuries beyond the 2nd still count for all other benefits of this Feature.\n\nThe following benefits are cumulative:\n\n► 1 or more Effective Injuries:\nGain +1 Critical Hit Range and +1 Effect Range.\n\n► 2 or more Effective Injuries:\nGain +1 Evasion and +5 Initiative.\n\n► 3 or more Effective Injuries:\nGain +10 Damage Reduction.\n\n► 4 or more Effective Injuries:\nGain an additional +10 Damage Reduction, for a total of +20 Damage Reduction.\n\n► 5 or more Effective Injuries:\nYou are immune to Hit Point loss caused by effects that are not Damage Rolls. You also resist all damage by one additional step, to a maximum of Double Resisted.\n\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.Npz8EUcFcDoecKVn]{Effect: Lessons In Rage & Pain [UDT]}",
     "snippet": "",
     "rules": [
       {
-        "key": "ChoiceSet",
-        "adjustName": true,
-        "flag": "Swarmlord",
-        "choices": [
-          {
-            "value": "atk",
-            "label": "Attack"
-          },
-          {
-            "value": "hp",
-            "label": "Health"
-          }
-        ]
-      },
-      {
-        "key": "ActiveEffectLike",
+        "key": "GrantItem",
+        "uuid": "Compendium.pokemon-fg-compendia.effects.Item.Npz8EUcFcDoecKVn",
         "predicate": [],
-        "mode": "add",
-        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
-        "phase": "applyAEs",
-        "value": "floor(@actor.system.level.current/20)+1",
-        "priority": null
+        "allowduplicate": false
       }
     ],
     "enabled": true,
@@ -72,7 +54,12 @@
   "effects": [],
   "flags": {
     "ptu": {
+      "automationStatus": "automated",
+      "devNote": "Grants the stable Lessons In Rage & Pain controller Effect; Effective Injury uses max(normal, temporary).",
       "showInTokenPanel": true
+    },
+    "pokemon-fg-compendia": {
+      "identifier": "lessons-in-rage-pain-udt"
     }
   },
   "_stats": {

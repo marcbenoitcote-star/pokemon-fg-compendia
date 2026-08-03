@@ -1,0 +1,199 @@
+{
+  "name": "Effect: Lessons In Rage & Pain [UDT]",
+  "type": "effect",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effet :\n\nTant que vous possédez au moins 1 Injury effective, ajoutez +X à tous vos Damage Rolls.\n\nX est égal au plus haut rang entre Combat et Intimidate, plus deux fois votre nombre d’Injuries effectives.\n\nUne Injury effective correspond à la valeur la plus élevée entre vos Injuries normales et vos Temporary Injuries.\n\nInjury effective = max(Injury, Temporary Injury)\n\nLes Injuries et Temporary Injuries ne sont jamais additionnées.\n\nVous ne perdez pas de Points de Vie lorsque vous agissez en étant Heavily Injured.\n\nSeules vos 2 premières Injuries effectives réduisent votre Maximum Health. Les Injuries effectives au-delà de la deuxième continuent de compter pour le bonus aux Damage Rolls et pour tous les paliers de cet effet.\n\nLes bénéfices suivants sont cumulatifs :\n\n► 1 Injury effective ou plus :\nVous gagnez +1 Critical Hit Range et +1 Effect Range.\n\n► 2 Injuries effectives ou plus :\nVous gagnez +1 Evasion et +5 Initiative.\n\n► 3 Injuries effectives ou plus :\nVous gagnez +10 Damage Reduction.\n\n► 4 Injuries effectives ou plus :\nVous gagnez +10 Damage Reduction supplémentaire, pour un total de +20 Damage Reduction.\n\n► 5 Injuries effectives ou plus :\nVous êtes immunisé aux pertes de Points de Vie provoquées par des effets qui ne sont pas des Damage Rolls.\n\nVous résistez également à tous les dégâts d’un palier supplémentaire, jusqu’à un maximum de Double Resisted.",
+    "snippet": "Utilise max(Injury, Temporary Injury); seules les deux premières réduisent le Maximum Health.",
+    "rules": [
+      {
+        "key": "LessonsRagePain",
+        "predicate": [],
+        "priority": 1
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": [],
+        "mode": "override",
+        "path": "system.modifiers.hardened",
+        "phase": "applyAEs",
+        "value": true,
+        "priority": null
+      },
+      {
+        "key": "FlatModifier",
+        "slug": "lessons-rage-pain-damage",
+        "label": "Lessons In Rage & Pain",
+        "predicate": ["effect:lessons-rage-pain:tier:1"],
+        "selectors": ["damage"],
+        "hideIfDisabled": false,
+        "value": "max(@actor.system.skills.combat.value.total, @actor.system.skills.intimidate.value.total) + (@actor.system.health.effectiveInjuries * 2)"
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:1"],
+        "mode": "add",
+        "path": "system.modifiers.critRange.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:1"],
+        "mode": "add",
+        "path": "system.modifiers.effectRange.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:2"],
+        "mode": "add",
+        "path": "system.modifiers.initiative.mod",
+        "phase": "applyAEs",
+        "value": 5,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:2"],
+        "mode": "add",
+        "path": "system.modifiers.evasion.physical.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:2"],
+        "mode": "add",
+        "path": "system.modifiers.evasion.special.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:2"],
+        "mode": "add",
+        "path": "system.modifiers.evasion.speed.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:3"],
+        "mode": "add",
+        "path": "system.modifiers.damageReduction.physical.mod",
+        "phase": "applyAEs",
+        "value": 10,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:3"],
+        "mode": "add",
+        "path": "system.modifiers.damageReduction.special.mod",
+        "phase": "applyAEs",
+        "value": 10,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:4"],
+        "mode": "add",
+        "path": "system.modifiers.damageReduction.physical.mod",
+        "phase": "applyAEs",
+        "value": 10,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:4"],
+        "mode": "add",
+        "path": "system.modifiers.damageReduction.special.mod",
+        "phase": "applyAEs",
+        "value": 10,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:5"],
+        "mode": "override",
+        "path": "system.modifiers.immuneToEffectDamage",
+        "phase": "applyAEs",
+        "value": true,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:lessons-rage-pain:tier:5"],
+        "mode": "add",
+        "path": "system.modifiers.resistanceSteps.mod",
+        "phase": "applyAEs",
+        "value": 1,
+        "priority": null
+      }
+    ],
+    "enabled": true,
+    "slug": "effect-lessons-rage-pain-udt",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "folder": "kqIhrjoafTvLJ81k",
+  "flags": {
+    "ptu": {
+      "automationStatus": "automated",
+      "devNote": "Pokemon FG Compendia controls Effective Injuries and the two-Injury Maximum Health cap.",
+      "showInTokenPanel": true
+    },
+    "pokemon-fg-compendia": {
+      "identifier": "effect-lessons-rage-pain-udt"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785686400000,
+    "modifiedTime": 1785686400000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "Npz8EUcFcDoecKVn"
+}

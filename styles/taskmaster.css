@@ -1,0 +1,33 @@
+.ptr-taskmaster-chat-control {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.ptr-taskmaster-dialog .notification.warning {
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+}
+
+.ptr-taskmaster-state,
+.ptr-taskmaster-preview {
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) auto;
+  gap: 0.25rem 0.75rem;
+  margin: 0.75rem 0;
+}
+
+.ptr-taskmaster-state dt,
+.ptr-taskmaster-preview dt {
+  font-weight: 600;
+}
+
+.ptr-taskmaster-state dd,
+.ptr-taskmaster-preview dd {
+  margin: 0;
+  text-align: right;
+}
+
+.ptr-taskmaster-summary p {
+  margin: 0.2rem 0;
+}

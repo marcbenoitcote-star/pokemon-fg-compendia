@@ -192,7 +192,8 @@ function scheduleActorRefresh(actor, reason = "manual") {
 function exposeApi() {
     const module = game.modules.get(MODULE_ID);
     if (!module) return;
-    module.api = {
+    module.api ??= {};
+    Object.assign(module.api, {
         countClassFeatures,
         refreshUDTMoveGrants: async (actor) => {
             if (!actor?.isOwner) {
@@ -209,5 +210,5 @@ function exposeApi() {
             );
             return actor;
         },
-    };
+    });
 }

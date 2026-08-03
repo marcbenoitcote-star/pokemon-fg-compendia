@@ -1,38 +1,13 @@
 {
   "folder": "5f1GChyZIKJXGnNh",
-  "name": "PSI Gauge",
+  "name": "Psi Gauge [UDT]",
   "type": "feat",
   "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
   "system": {
     "origin": "",
-    "effect": "Effect: While this Feature is Bound, at the end of every Round or after you use a Psychic Type Attack, make either a Focus or Occult Education Skill Check, then gain that much PK. You can only roll for your PSI Gauge through using a Psychic Type Attack Once per Round.\n\nMechanic - PK Meter\nYou gain Passive Benefits based on how much PK is in your Meter and all the Benefits below it. While your PK Meter is at 100 or higher, any time you would add PK, you gain to Temporary Hit Points equal to half the Skill Check Result and at 200 PK, any time you would gain PK, you instead gain Temporary Hit Points equal to the Result.\n\n20 PK – Psychic Focus\nYou gain a Damage Bonus for Psychic-Type Damaging Attacks equal to the higher of your Focus or Occult Education Rank.\n\n40 PK – Psychic Pressure\nYour Psychic-Type Damaging Attacks gain +2 to their Effect Range.\n\n60 PK – Mental Guard\nYou gain +2 Evasion against Special Category Attacks.\n\n80 PK – Perfect Trajectory\nYour Psychic-Type Damaging Attacks gain +2 to their Critical Hit Range.\n\n100 PK – Esper Awakening\nYour PK Meter Bonus from 20, 40, 60, or 80. Its effect is doubled.\n\n120 PK – Psychic Overflow\nWhenever you hit a target with a Psychic-Type Damaging Attack, the target suffers a -2 Penalty to Save Checks against Volatile Afflictions and Psychic-Type Move effects until the end of your next turn.\n\n140 PK – Distorted Perception\nFoes hit by your Psychic-Type Damaging Attacks take a -1 Penalty to Accuracy Rolls against you until the end of their next turn.\n\n160 PK – Psychic Lock-On\nYour Psychic-Type Damaging Attacks ignore 1 points of Evasion from targets suffering from at least one Volatile Affliction or Persistent Affliction.\n\n180 PK – Mind Rend\nWhen you hit a foe with a Psychic-Type Damaging Attack, that foe loses Hit Points equal to the higher of your Focus or Occult Education Rank. This damage is not affected by Weakness, Resistance, or Stats.\n\n200 PK – Transcendent Esper\nAll previous PK Meter Bonuses from 120, 140, 160, and 180 are doubled. In addition, your Psychic-Type Damaging Attacks treat Psychic Resistance as one step less resistant. Immunity is not ignored.",
+    "effect": "Effect:\nWhile this Feature is Bound, at the end of every Round or after you use a Psychic-Type Attack, make either a Focus or Occult Education Skill Check, then gain that much PSI. You can only generate PSI through the use of a Psychic-Type Attack once per Round.\n\nYour PSI Gauge ranges from 0 to 200. Your PSI benefits are cumulative, and you receive every benefit whose threshold you have reached.\n\nWhile your PSI Gauge is already at 100 or higher, each PSI gain also grants Temporary Hit Points equal to half the Skill Check result. While it is already at 200 PSI, each PSI gain instead grants Temporary Hit Points equal to the full result.\n\n20 PSI — Psychic Focus\nAdd a bonus to your Psychic Damage Rolls equal to the higher of your Focus or Occult Education Rank.\n\n40 PSI — Psychic Pressure\nGain +2 Effect Range for your Psychic Moves and effects.\n\n60 PSI — Mental Guard\nGain +2 Special Evasion.\n\n80 PSI — Perfect Trajectory\nGain +2 Critical Hit Range with Psychic attacks.\n\n100 PSI — Esper Awakening\nDouble every benefit granted by the 20, 40, 60, and 80 PSI thresholds. All four benefits are doubled simultaneously.\n\n120 PSI — Psychic Overflow\nTargets affected by your Psychic Moves suffer -2 to Save Checks directly related to those Moves or effects.\n\n140 PSI — Distorted Perception\nAttacks directed against you suffer -1 Accuracy.\n\n160 PSI — Psychic Lock-On\nYour Psychic attacks ignore 1 Evasion against a target with at least one Status Affliction.\n\n180 PSI — Mind Rend\nAfter you inflict Psychic damage, the target loses additional Hit Points equal to the higher of your Focus or Occult Education Rank. This is not a Damage Roll and is not modified by Weakness, Resistance, or Damage Reduction. It can occur only once per attack.\n\n200 PSI — Transcendent Esper\nDouble every benefit granted by the 120, 140, 160, and 180 PSI thresholds. Reduce the target’s Psychic resistance by one step for your Psychic damage only. Psychic immunity is unchanged.\n\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.nAMjzhstG7H8nmxi]{Effect: Psi Gauge [UDT]}",
     "snippet": "",
-    "rules": [
-      {
-        "key": "ChoiceSet",
-        "adjustName": true,
-        "flag": "Swarmlord",
-        "choices": [
-          {
-            "value": "spatk",
-            "label": "SP.Attack"
-          },
-          {
-            "value": "hp",
-            "label": "Health"
-          }
-        ]
-      },
-      {
-        "key": "ActiveEffectLike",
-        "predicate": [],
-        "mode": "add",
-        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.Swarmlord}.mod",
-        "phase": "applyAEs",
-        "value": "floor(@actor.system.level.current/20)+1",
-        "priority": null
-      }
-    ],
+    "rules": [],
     "enabled": true,
     "slug": "psi-gauge",
     "contentSet": "homebrew",
@@ -47,17 +22,28 @@
     },
     "stackSlugs": false,
     "keywords": [],
-    "frequency": "Bind 2 AP - Standard Action",
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "Bind 2 AP - Standard Action",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
     "actionCost": {
-      "standard": false,
+      "standard": true,
       "rapid": false,
       "shift": false,
       "free": false,
       "extended": false
     },
     "ap": {
-      "cost": 0,
-      "bind": false
+      "cost": 2,
+      "bind": true
     },
     "leagueLegal": false,
     "prerequisites": [
@@ -70,7 +56,12 @@
   "effects": [],
   "flags": {
     "ptu": {
+      "automationStatus": "automated",
+      "devNote": "Pokemon FG Compendia creates one encounter-duration controller and resets it when the Encounter ends.",
       "showInTokenPanel": true
+    },
+    "pokemon-fg-compendia": {
+      "identifier": "psi-gauge-udt"
     }
   },
   "_stats": {
