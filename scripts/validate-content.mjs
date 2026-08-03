@@ -16,7 +16,7 @@ const EXPECTED = {
     abilities: { documents: 45, folders: 2 },
     capabilities: { documents: 30, folders: 3 },
     edges: { documents: 90, folders: 1 },
-    effects: { documents: 141, folders: 12 },
+    effects: { documents: 143, folders: 12 },
     feats: { documents: 1192, folders: 126 },
     items: { documents: 411, folders: 29 },
     journals: { documents: 4, folders: 0 },

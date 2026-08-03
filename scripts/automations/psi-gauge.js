@@ -16,10 +16,14 @@ const LEGACY_EFFECT_IDENTIFIER = "effect-psi-gauge";
 const FEATURE_UUID = "Compendium.pokemon-fg-compendia.feats.Item.GduuKlrtgOdcwXUQ";
 const LEGACY_FEATURE_UUID = "Compendium.pokemon-fg-compendia.feats.Item.t4KfvsAped2gFhzy";
 const EFFECT_UUID = "Compendium.pokemon-fg-compendia.effects.Item.nAMjzhstG7H8nmxi";
-const AUTOMATION_VERSION = 2;
+const OVERFLOW_EFFECT_UUID = "Compendium.pokemon-fg-compendia.effects.Item.PsiOvflwDbf00001";
+const RESISTANCE_BREAK_EFFECT_UUID = "Compendium.pokemon-fg-compendia.effects.Item.PsiResBreak00001";
+const OVERFLOW_EFFECT_IDENTIFIER = "effect-psychic-overflow-debuff";
+const RESISTANCE_BREAK_EFFECT_IDENTIFIER = "effect-transcendent-esper-resistance-break";
+const AUTOMATION_VERSION = 3;
 const PATCH_MARKER = Symbol.for(`${MODULE_ID}.psi-gauge.system-patch`);
+const CREATE_ITEMS_PATCH_MARKER = Symbol.for(`${MODULE_ID}.psi-gauge.create-items-patch`);
 const EVASION_RESTORE = Symbol.for(`${MODULE_ID}.psi-gauge.evasion-restore`);
-const PENDING_OVERFLOW = Symbol.for(`${MODULE_ID}.psi-gauge.pending-overflow`);
 
 const FLAGS = {
   gauge: "gauge",
@@ -107,14 +111,19 @@ Hooks.on("preCreateItem", (item) => {
 });
 
 Hooks.on("preCreateItem", (item) => {
-  const pending = item?.actor?.[PENDING_OVERFLOW];
-  if (!pending || !["condition", "effect"].includes(item.type)) return;
-  item.updateSource({
-    [`flags.${MODULE_ID}.psiOverflow`]: {
-      sourceActorUuid: pending.sourceActorUuid,
-      sourceItemUuid: pending.sourceItemUuid,
-    },
+  if (!isPsychicOverflowEffect(item)) return;
+  const incoming = getPsiOverflowFlag(item);
+  if (!incoming?.sourceActorUuid || !incoming?.sourceItemUuid) return;
+  const existing = getPsychicOverflowEffects(item.actor).find((effect) => {
+    const flag = getPsiOverflowFlag(effect);
+    return flag?.sourceActorUuid === incoming.sourceActorUuid
+      && flag?.sourceItemUuid === incoming.sourceItemUuid;
   });
+  if (!existing) return;
+  globalThis.setTimeout(() => {
+    refreshPsychicOverflowEffect(existing, item).catch((error) => warn("psychic-overflow-refresh", error));
+  }, 0);
+  return false;
 });
 
 Hooks.on("createItem", (item) => {
@@ -218,12 +227,13 @@ function registerRuleElement() {
       if (this.item?.type !== "effect" || !this.test()) return;
       const state = applyGaugeRuntime(this.item, this.data);
       publishGaugeRollOptions(this.actor, state);
+      registerPsychicOverflowApplyEffect(this.actor, this.item, state);
     }
 
     async beforeRollAsync(check) {
       if (
         !this.test()
-        || !isPsychicDamagingMove(check?.item)
+        || !isPsychicMove(check?.item)
         || !check?.selectors?.includes?.("attack-roll")
       ) return;
       const state = normalizeState(
@@ -805,6 +815,9 @@ async function updateGaugeState(effect, changes = {}) {
   const state = { ...getOrCreateState(effect), ...changes };
   state.value = clamp(integer(state.value, 0), state.min, state.max);
   await effect.setFlag(MODULE_ID, FLAGS.gauge, state);
+  if (Object.hasOwn(changes, "value")) {
+    await synchronizePsychicOverflowPenalties(effect.actor, state.value);
+  }
   return state;
 }
 
@@ -836,12 +849,76 @@ function getPsiTierState(actor, psi) {
   });
 }
 
+function registerPsychicOverflowApplyEffect(actor, gaugeEffect, state) {
+  if (!actor?.synthetics?.applyEffects || state.value < 120) return;
+
+  const construct = async (options = {}) => {
+    const move = options.resolvables?.move;
+    if (!isPsychicMove(move)) return null;
+
+    const liveGauge = getGaugeEffect(actor) ?? gaugeEffect;
+    const liveState = getPsiTierState(actor, getOrCreateState(liveGauge).value);
+    if (!liveState.tier120 || liveState.saveCheckPenalty <= 0) return null;
+
+    let template = null;
+    try {
+      template = await fromUuid(OVERFLOW_EFFECT_UUID);
+    } catch (error) {
+      warn("psychic-overflow-template", error);
+      return null;
+    }
+    if (!template || template.type !== "effect") {
+      warn("psychic-overflow-template", new Error(`Missing ${OVERFLOW_EFFECT_UUID}.`));
+      return null;
+    }
+
+    const penalty = liveState.saveCheckPenalty;
+    const source = template.toObject();
+    delete source._id;
+    source.folder = null;
+    source.name = `Effect: Psychic Overflow Debuff (-${penalty})`;
+    source.system.origin = gaugeEffect.uuid;
+    source.system.effect = `Psychic Overflow:\nSave Checks directly related to ${move.name} or one of its effects suffer a -${penalty} penalty. Applied by ${actor.name}.`;
+    source.system.duration = { value: -1, unit: "encounter", expiry: null };
+    source.system.badge = null;
+    source.flags ??= {};
+    source.flags.core ??= {};
+    source.flags.core.sourceId = OVERFLOW_EFFECT_UUID;
+    source.flags[MODULE_ID] ??= {};
+    source.flags[MODULE_ID].identifier = OVERFLOW_EFFECT_IDENTIFIER;
+    source.flags[MODULE_ID].automationVersion = AUTOMATION_VERSION;
+    source.flags[MODULE_ID].psiOverflow = {
+      sourceActorUuid: actor.uuid,
+      sourceItemUuid: move.uuid,
+      sourceItemSlug: move.slug ?? move.system?.slug ?? null,
+      sourceItemName: move.name,
+      penalty,
+      encounterId: game.combat?.uuid ?? game.combat?.id ?? null,
+    };
+    Object.defineProperty(source, "slug", {
+      value: source.system.slug,
+      enumerable: false,
+      configurable: true,
+    });
+    return source;
+  };
+
+  for (const selector of ["psychic-apply-effects", "psychic-damage-received"]) {
+    const synthetics = (actor.synthetics.applyEffects[selector] ??= { target: [], origin: [] });
+    synthetics.target.push(construct);
+  }
+}
+
 function targetHasAffliction(actor) {
   return Boolean(actor?.items?.some?.((item) => item.type === "condition" && item.active !== false));
 }
 
+function isPsychicMove(move) {
+  return Boolean(move?.type === "move" && String(move.system?.type).toLowerCase() === "psychic");
+}
+
 function isPsychicDamagingMove(move) {
-  if (!move || move.type !== "move" || String(move.system?.type).toLowerCase() !== "psychic") return false;
+  if (!isPsychicMove(move)) return false;
   if (typeof move.isDamaging === "boolean") return move.isDamaging;
   const db = String(move.system?.damageBase ?? "").trim();
   return Boolean(db && db !== "--");
@@ -858,7 +935,10 @@ async function installSystemPatches() {
     Object.values(CONFIG.PTU?.Actor?.documentClasses ?? {}).filter(Boolean)
   );
   if (!classes.size && CONFIG.PTU?.Actor?.documentClass) classes.add(CONFIG.PTU.Actor.documentClass);
-  for (const ActorClass of classes) patchApplyDamage(ActorClass);
+  for (const ActorClass of classes) {
+    patchCreateEmbeddedItems(ActorClass);
+    patchApplyDamage(ActorClass);
+  }
 }
 
 function patchSaveChecks(StatisticCheck, PTUModifier) {
@@ -872,18 +952,26 @@ function patchSaveChecks(StatisticCheck, PTUModifier) {
     const conditionSlug = slugOption?.replace("condition:save:", "") ?? null;
     if (!actor || !conditionSlug) return original.call(this, args);
 
-    const penalties = actor.items
+    const relatedSources = actor.items
       .filter((item) => (
         ["condition", "effect"].includes(item.type)
         && (item.slug === conditionSlug || item.system?.slug === conditionSlug)
       ))
-      .map((item) => foundry.utils.getProperty(item, `flags.${MODULE_ID}.psiOverflow`))
-      .filter(Boolean)
+      .flatMap((item) => foundry.utils.getProperty(item, `flags.${MODULE_ID}.psiOverflowRelated`) ?? []);
+    if (!relatedSources.length) return original.call(this, args);
+
+    const penalties = getPsychicOverflowEffects(actor)
+      .map((effect) => getPsiOverflowFlag(effect))
+      .filter((flag) => relatedSources.some((source) => (
+        source.sourceActorUuid === flag?.sourceActorUuid
+        && source.sourceItemUuid === flag?.sourceItemUuid
+      )))
       .map((flag) => {
-        const sourceActor = fromUuidSync(flag.sourceActorUuid);
-        const sourceEffect = getGaugeEffect(sourceActor);
-        if (!sourceEffect) return 0;
-        return getPsiTierState(sourceActor, getOrCreateState(sourceEffect).value).saveCheckPenalty;
+        const sourceActor = flag?.sourceActorUuid ? fromUuidSync(flag.sourceActorUuid) : null;
+        if (!sourceActor) return Number(flag?.penalty) || 0;
+        const sourceGauge = getGaugeEffect(sourceActor);
+        if (!sourceGauge) return 0;
+        return getPsiTierState(sourceActor, getOrCreateState(sourceGauge).value).saveCheckPenalty;
       });
     const penalty = Math.max(0, ...penalties);
     if (!penalty) return original.call(this, args);
@@ -902,6 +990,69 @@ function patchSaveChecks(StatisticCheck, PTUModifier) {
   StatisticCheck.prototype.roll = patched;
 }
 
+function patchCreateEmbeddedItems(ActorClass) {
+  const original = ActorClass?.prototype?.createEmbeddedDocuments;
+  if (!(original instanceof Function) || original[CREATE_ITEMS_PATCH_MARKER]) return;
+
+  const patched = async function psiGaugeCreateEmbeddedDocuments(embeddedName, documents = [], context = {}) {
+    if (embeddedName !== "Item" || !Array.isArray(documents) || documents.length === 0) {
+      return original.call(this, embeddedName, documents, context);
+    }
+
+    const sources = documents.map((source) => foundry.utils.deepClone(source));
+    const overflowSources = sources
+      .filter((source) => isPsychicOverflowSource(source))
+      .map((source) => getPsiOverflowFlag(source))
+      .filter((flag) => flag?.sourceActorUuid && flag?.sourceItemUuid);
+
+    if (overflowSources.length) {
+      for (const source of sources) {
+        if (!["condition", "effect"].includes(source?.type) || isPsychicOverflowSource(source)) continue;
+        const related = foundry.utils.getProperty(source, `flags.${MODULE_ID}.psiOverflowRelated`) ?? [];
+        for (const overflow of overflowSources) {
+          if (related.some((entry) => (
+            entry.sourceActorUuid === overflow.sourceActorUuid
+            && entry.sourceItemUuid === overflow.sourceItemUuid
+          ))) continue;
+          related.push({
+            sourceActorUuid: overflow.sourceActorUuid,
+            sourceItemUuid: overflow.sourceItemUuid,
+          });
+        }
+        foundry.utils.setProperty(source, `flags.${MODULE_ID}.psiOverflowRelated`, related);
+
+        if (source.type === "condition") {
+          const sourceSlug = source.system?.slug;
+          const existing = this.items?.find?.((item) => (
+            item.type === "condition"
+            && sourceSlug
+            && (item.slug === sourceSlug || item.system?.slug === sourceSlug)
+          ));
+          if (existing) {
+            const existingRelated = foundry.utils.deepClone(
+              foundry.utils.getProperty(existing, `flags.${MODULE_ID}.psiOverflowRelated`) ?? []
+            );
+            for (const relation of related) {
+              if (existingRelated.some((entry) => (
+                entry.sourceActorUuid === relation.sourceActorUuid
+                && entry.sourceItemUuid === relation.sourceItemUuid
+              ))) continue;
+              existingRelated.push(relation);
+            }
+            await existing.update({
+              [`flags.${MODULE_ID}.psiOverflowRelated`]: existingRelated,
+            }, { render: false, [MODULE_ID]: { reason: "psychic-overflow-related-condition" } });
+          }
+        }
+      }
+    }
+
+    return original.call(this, embeddedName, sources, context);
+  };
+  patched[CREATE_ITEMS_PATCH_MARKER] = true;
+  ActorClass.prototype.createEmbeddedDocuments = patched;
+}
+
 function patchApplyDamage(ActorClass) {
   const original = ActorClass?.prototype?.applyDamage;
   if (!(original instanceof Function) || original[PATCH_MARKER]) return;
@@ -918,20 +1069,31 @@ function patchApplyDamage(ActorClass) {
     if (!isPsychicRoll) return original.call(this, params);
 
     const tiers = getPsiTierState(sourceActor, getOrCreateState(sourceEffect).value);
+    let resistanceEffect = null;
     let resistanceProvider = null;
     const currentPsychicEffectiveness = Number(this.iwr?.getRealValue?.("psychic") ?? 1);
     if (
       tiers.reducePsychicResistance
       && reducePsychicResistance(currentPsychicEffectiveness) !== currentPsychicEffectiveness
-      && globalThis.IWR?.WeaknessData
-      && Array.isArray(this.synthetics?.effectiveness)
     ) {
-      resistanceProvider = () => new globalThis.IWR.WeaknessData({
-        type: "psychic",
-        value: 2,
-        source: sourceEffect.uuid,
-      });
-      this.synthetics.effectiveness.push(resistanceProvider);
+      try {
+        resistanceEffect = await createResistanceBreakEffect(this, sourceEffect, sourceActor, params.item);
+      } catch (error) {
+        warn("transcendent-esper-create", error);
+      }
+      const effectivenessWithEffect = Number(this.iwr?.getRealValue?.("psychic") ?? currentPsychicEffectiveness);
+      if (
+        effectivenessWithEffect === currentPsychicEffectiveness
+        && globalThis.IWR?.WeaknessData
+        && Array.isArray(this.synthetics?.effectiveness)
+      ) {
+        resistanceProvider = () => new globalThis.IWR.WeaknessData({
+          type: "psychic",
+          value: 2,
+          source: resistanceEffect?.uuid ?? sourceEffect.uuid,
+        });
+        this.synthetics.effectiveness.push(resistanceProvider);
+      }
     }
 
     let applied;
@@ -942,26 +1104,122 @@ function patchApplyDamage(ActorClass) {
         const index = this.synthetics.effectiveness.indexOf(resistanceProvider);
         if (index >= 0) this.synthetics.effectiveness.splice(index, 1);
       }
+      if (resistanceEffect?.parent) {
+        try {
+          await resistanceEffect.parent.deleteEmbeddedDocuments("Item", [resistanceEffect.id], {
+            render: false,
+            [MODULE_ID]: { reason: "transcendent-esper-resolved" },
+          });
+        } catch (error) {
+          warn("transcendent-esper-cleanup", error);
+        }
+      }
     }
 
     if (Number(applied) > 0 && tiers.mindRendHpLoss > 0) {
       await applyMindRendHpLoss(this, tiers.mindRendHpLoss, sourceActor, params.item);
     }
 
-    if (Number(applied) > 0 && tiers.tier120) {
-      const pending = {
-        sourceActorUuid: sourceActor.uuid,
-        sourceItemUuid: params.item.uuid,
-      };
-      this[PENDING_OVERFLOW] = pending;
-      globalThis.setTimeout(() => {
-        if (this[PENDING_OVERFLOW] === pending) delete this[PENDING_OVERFLOW];
-      }, 100);
-    }
     return applied;
   };
   patched[PATCH_MARKER] = true;
   ActorClass.prototype.applyDamage = patched;
+}
+
+function getPsiOverflowFlag(itemOrSource) {
+  return itemOrSource?.getFlag?.(MODULE_ID, "psiOverflow")
+    ?? foundry.utils.getProperty(itemOrSource, `flags.${MODULE_ID}.psiOverflow`)
+    ?? null;
+}
+
+function isPsychicOverflowSource(itemOrSource) {
+  const identifier = itemOrSource?.getFlag?.(MODULE_ID, FLAGS.identifier)
+    ?? foundry.utils.getProperty(itemOrSource, `flags.${MODULE_ID}.${FLAGS.identifier}`);
+  return identifier === OVERFLOW_EFFECT_IDENTIFIER
+    || itemOrSource?.system?.slug === OVERFLOW_EFFECT_IDENTIFIER
+    || getSourceId(itemOrSource) === OVERFLOW_EFFECT_UUID;
+}
+
+function isPsychicOverflowEffect(item) {
+  return item?.type === "effect" && isPsychicOverflowSource(item);
+}
+
+function getPsychicOverflowEffects(actor) {
+  return actor?.items?.filter?.((item) => isPsychicOverflowEffect(item)) ?? [];
+}
+
+async function refreshPsychicOverflowEffect(existing, incoming) {
+  const incomingFlag = getPsiOverflowFlag(incoming);
+  const currentFlag = getPsiOverflowFlag(existing);
+  if (!incomingFlag || Number(incomingFlag.penalty) < Number(currentFlag?.penalty ?? 0)) return existing;
+  await existing.update({
+    name: incoming.name,
+    "system.effect": incoming.system?.effect,
+    "system.duration": foundry.utils.deepClone(incoming.system?.duration),
+    [`flags.${MODULE_ID}.psiOverflow`]: foundry.utils.deepClone(incomingFlag),
+    [`flags.${MODULE_ID}.automationVersion`]: AUTOMATION_VERSION,
+  }, { render: false, [MODULE_ID]: { reason: "psychic-overflow-refresh" } });
+  return existing;
+}
+
+async function synchronizePsychicOverflowPenalties(sourceActor, psi) {
+  if (!sourceActor || !game.actors?.contents) return;
+  const penalty = getPsiTierState(sourceActor, psi).saveCheckPenalty;
+  for (const target of game.actors.contents) {
+    if (!canModify(target)) continue;
+    const matching = getPsychicOverflowEffects(target).filter((effect) => (
+      getPsiOverflowFlag(effect)?.sourceActorUuid === sourceActor.uuid
+    ));
+    if (!matching.length) continue;
+
+    if (!penalty) {
+      await target.deleteEmbeddedDocuments("Item", matching.map((effect) => effect.id), {
+        render: false,
+        [MODULE_ID]: { reason: "psychic-overflow-inactive" },
+      });
+      continue;
+    }
+
+    for (const effect of matching) {
+      const flag = foundry.utils.deepClone(getPsiOverflowFlag(effect));
+      if (!flag || Number(flag.penalty) === penalty) continue;
+      flag.penalty = penalty;
+      await effect.update({
+        name: `Effect: Psychic Overflow Debuff (-${penalty})`,
+        "system.effect": `Psychic Overflow:\nSave Checks directly related to ${flag.sourceItemName ?? "the source Psychic Move"} or one of its effects suffer a -${penalty} penalty. Applied by ${sourceActor.name}.`,
+        [`flags.${MODULE_ID}.psiOverflow`]: flag,
+        [`flags.${MODULE_ID}.automationVersion`]: AUTOMATION_VERSION,
+      }, { render: false, [MODULE_ID]: { reason: "psychic-overflow-tier-change" } });
+    }
+  }
+}
+
+async function createResistanceBreakEffect(target, gaugeEffect, sourceActor, move) {
+  const template = await fromUuid(RESISTANCE_BREAK_EFFECT_UUID);
+  if (!template || template.type !== "effect") {
+    throw new Error(`Transcendent Esper effect not found at ${RESISTANCE_BREAK_EFFECT_UUID}.`);
+  }
+
+  const source = template.toObject();
+  delete source._id;
+  source.folder = null;
+  source.system.origin = gaugeEffect.uuid;
+  source.flags ??= {};
+  source.flags.core ??= {};
+  source.flags.core.sourceId = RESISTANCE_BREAK_EFFECT_UUID;
+  source.flags[MODULE_ID] ??= {};
+  source.flags[MODULE_ID].identifier = RESISTANCE_BREAK_EFFECT_IDENTIFIER;
+  source.flags[MODULE_ID].automationVersion = AUTOMATION_VERSION;
+  source.flags[MODULE_ID].transcendentEsper = {
+    sourceActorUuid: sourceActor?.uuid ?? null,
+    sourceItemUuid: move?.uuid ?? null,
+  };
+
+  const [effect] = await target.createEmbeddedDocuments("Item", [source], {
+    render: false,
+    [MODULE_ID]: { reason: "transcendent-esper-damage-resolution" },
+  });
+  return effect ?? null;
 }
 
 async function applyMindRendHpLoss(target, amount, sourceActor, move) {
