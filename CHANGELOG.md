@@ -1,5 +1,21 @@
 # Pokemon FG Compendia
 
+## 0.4.2
+
+### Corrigé
+
+- `Psychic Overflow` applique maintenant un vrai Effect à chaque cible touchée
+  par un Move Psychic. Le malus de Save Check est lié au Move et à ses effets,
+  vaut `-2` à `120 PSI`, puis `-4` à `200 PSI`.
+- `Psychic Lock-On` réduit l'Evasion de la cible avant le calcul d'Accuracy si
+  elle possède une Status Affliction : `1` point à `160 PSI`, `2` à `200 PSI`.
+- `Mind Rend` applique sa perte de HP après les dégâts Psychic, une fois par
+  résolution et par cible, avec le meilleur Rank entre Focus et Occult
+  Education (`×2` à `200 PSI`).
+- `Transcendent Esper` crée un Effect temporaire qui réduit d'un palier la
+  résistance Psychic pendant cette seule résolution de dégâts, puis le retire.
+  L'immunité Psychic reste inchangée.
+
 ## 0.4.1
 
 ### Corrigé

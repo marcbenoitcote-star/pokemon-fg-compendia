@@ -1,0 +1,77 @@
+{
+  "name": "Effect: Psychic Overflow Debuff",
+  "type": "effect",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Psychic Overflow:\nThis target suffers a penalty to Save Checks directly related to the Psychic Move or one of its effects. The penalty is -2 at 120 PSI and -4 at 200 PSI. Source and related effects are recorded automatically when this Effect is applied.",
+    "snippet": "Source-linked -2/-4 penalty to Save Checks caused by a Psychic Move.",
+    "rules": [],
+    "enabled": true,
+    "slug": "effect-psychic-overflow-debuff",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "encounter",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "folder": "kqIhrjoafTvLJ81k",
+  "flags": {
+    "pokemon-fg-compendia": {
+      "identifier": "effect-psychic-overflow-debuff",
+      "automationVersion": 3
+    },
+    "ptu": {
+      "automationStatus": "automated",
+      "devNote": "Created by PSI Gauge through PTR1e ApplyEffect resolution. The module links related target effects to their Psychic Move source.",
+      "showInTokenPanel": true
+    }
+  },
+  "_id": "PsiOvflwDbf00001",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "pokemon-fgs1",
+      "uuid": "Item.PsiOvflwDbf00001",
+      "coreVersion": "13.351",
+      "systemId": "ptu",
+      "systemVersion": "4.4.3.37"
+    },
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785772800000,
+    "modifiedTime": 1785772800000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

@@ -21,13 +21,19 @@ const feature = await readJson(
 const effect = await readJson(
   "packs/_source/effects/1-effet-udt/effect-psi-gauge.json"
 );
+const overflowEffect = await readJson(
+  "packs/_source/effects/1-effet-udt/effect-psychic-overflow-debuff.json"
+);
+const resistanceBreakEffect = await readJson(
+  "packs/_source/effects/1-effet-udt/effect-transcendent-esper-resistance-break.json"
+);
 const source = await readFile(
   path.join(root, "scripts", "automations", "psi-gauge.js"),
   "utf8"
 );
 
 assert.equal(manifest.id, "pokemon-fg-compendia");
-assert.equal(manifest.version, "0.4.1");
+assert.equal(manifest.version, "0.4.2");
 assert(manifest.esmodules.includes("scripts/automations/psi-gauge-core.mjs"));
 assert(manifest.esmodules.includes("scripts/automations/psi-gauge.js"));
 assert(manifest.styles.includes("styles/psi-gauge.css"));
@@ -52,7 +58,7 @@ assert.equal(effect.name, "Effect: Psi Gauge [UDT]");
 assert.equal(effect.system.slug, "effect-psi-gauge-udt");
 assert.equal(effect.system.duration.unit, "encounter");
 assert.equal(effect.flags[manifest.id].identifier, "effect-psi-gauge-udt");
-assert.equal(effect.flags[manifest.id].automationVersion, 2);
+assert.equal(effect.flags[manifest.id].automationVersion, 3);
 assert.equal(effect.system.rules[0].key, "PsiGauge");
 assert.equal(effect.system.rules[0].promptEndTurn, true);
 assert.equal(effect.system.rules[1].key, "ActionPoint");
@@ -67,6 +73,21 @@ assert.equal(flatRules.filter((rule) => rule.selectors?.includes("psychic-crit-r
 assert.equal(flatRules.filter((rule) => rule.selectors?.includes("evasion")).length, 2);
 assert(effect.system.rules.some((rule) => rule.predicate?.includes("target:psi-gauge:140")));
 assert(effect.system.rules.some((rule) => rule.predicate?.includes("target:psi-gauge:200")));
+
+assert.equal(overflowEffect._id, "PsiOvflwDbf00001");
+assert.equal(overflowEffect.type, "effect");
+assert.equal(overflowEffect.system.slug, "effect-psychic-overflow-debuff");
+assert.equal(overflowEffect.system.duration.unit, "encounter");
+assert.equal(overflowEffect.flags[manifest.id].identifier, "effect-psychic-overflow-debuff");
+
+assert.equal(resistanceBreakEffect._id, "PsiResBreak00001");
+assert.equal(resistanceBreakEffect.type, "effect");
+assert.equal(resistanceBreakEffect.system.slug, "effect-transcendent-esper-psychic-resistance-break");
+assert.equal(resistanceBreakEffect.system.duration.unit, "rounds");
+assert.equal(resistanceBreakEffect.flags[manifest.id].identifier, "effect-transcendent-esper-resistance-break");
+assert(resistanceBreakEffect.system.rules.some((rule) => (
+  rule.key === "Effectiveness" && rule.type === "Psychic" && rule.value === 2
+)));
 
 const state20 = computePsiTierState({ psi: 20, focusRank: 4, occultEducationRank: 5 });
 assert.equal(state20.psychicDamageBonus, 5);
@@ -130,12 +151,22 @@ for (const requiredSource of [
   "ensureGaugeEffect(actor, encounter)",
   "installSystemPatches",
   "patchSaveChecks",
+  "patchCreateEmbeddedItems",
   "patchApplyDamage",
+  "registerPsychicOverflowApplyEffect",
+  "synchronizePsychicOverflowPenalties",
+  '"psychic-apply-effects"',
+  '"psychic-damage-received"',
+  "psiOverflowRelated",
   "targetHasAffliction",
   "applyMindRendHpLoss",
+  "createResistanceBreakEffect",
+  "transcendent-esper-resolved",
   "reducePsychicResistance",
   "psiOverflow",
   "Compendium.pokemon-fg-compendia.effects.Item.nAMjzhstG7H8nmxi",
+  "Compendium.pokemon-fg-compendia.effects.Item.PsiOvflwDbf00001",
+  "Compendium.pokemon-fg-compendia.effects.Item.PsiResBreak00001",
 ]) {
   assert(source.includes(requiredSource), `Missing PSI Gauge behavior: ${requiredSource}`);
 }
@@ -145,4 +176,4 @@ assert(!source.includes("chooseAwakening"));
 assert(!source.includes('Hooks.on("createChatMessage"'));
 assert(!source.includes("SETTINGS.attackPrompt"));
 
-console.log("Pokemon FG Compendia PSI Gauge validation passed (10 required scenarios covered).");
+console.log("Pokemon FG Compendia PSI Gauge validation passed (14 required scenarios covered).");

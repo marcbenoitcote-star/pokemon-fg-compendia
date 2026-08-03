@@ -15,7 +15,7 @@ const [manifest, packageJson, packageLock] = await Promise.all([
   readJson("package-lock.json"),
 ]);
 
-assert.equal(manifest.version, "0.4.1");
+assert.equal(manifest.version, "0.4.2");
 assert.equal(packageJson.version, manifest.version);
 assert.equal(packageLock.version, manifest.version);
 assert.equal(packageLock.packages[""].version, manifest.version);

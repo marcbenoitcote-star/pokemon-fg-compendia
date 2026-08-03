@@ -1,0 +1,84 @@
+{
+  "name": "Effect: Transcendent Esper — Psychic Resistance Break",
+  "type": "effect",
+  "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Transcendent Esper:\nTemporarily reduces Psychic resistance by one step for the source actor's current Psychic damage resolution only. Psychic immunity is unchanged. This Effect is removed automatically immediately after the damage resolves.",
+    "snippet": "Temporary one-step Psychic resistance reduction for one damage resolution.",
+    "rules": [
+      {
+        "key": "Effectiveness",
+        "type": "Psychic",
+        "value": 2,
+        "predicate": []
+      }
+    ],
+    "enabled": true,
+    "slug": "effect-transcendent-esper-psychic-resistance-break",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": 1,
+      "unit": "rounds",
+      "expiry": "turn-start"
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": false
+    },
+    "badge": null,
+    "context": null
+  },
+  "effects": [],
+  "folder": "kqIhrjoafTvLJ81k",
+  "flags": {
+    "pokemon-fg-compendia": {
+      "identifier": "effect-transcendent-esper-resistance-break",
+      "automationVersion": 3
+    },
+    "ptu": {
+      "automationStatus": "automated",
+      "devNote": "Created immediately before PSI Gauge Psychic damage resolution and deleted in a finally block immediately afterward.",
+      "showInTokenPanel": false
+    }
+  },
+  "_id": "PsiResBreak00001",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "pokemon-fgs1",
+      "uuid": "Item.PsiResBreak00001",
+      "coreVersion": "13.351",
+      "systemId": "ptu",
+      "systemVersion": "4.4.3.37"
+    },
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785772800000,
+    "modifiedTime": 1785772800000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  }
+}

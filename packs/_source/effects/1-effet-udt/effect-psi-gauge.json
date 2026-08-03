@@ -152,7 +152,7 @@
   "flags": {
     "pokemon-fg-compendia": {
       "identifier": "effect-psi-gauge-udt",
-      "automationVersion": 2
+      "automationVersion": 3
     },
     "ptu": {
       "automationStatus": "automated",
