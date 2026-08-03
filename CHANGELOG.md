@@ -1,5 +1,18 @@
 # Pokemon FG Compendia
 
+## 0.4.1
+
+### Corrigé
+
+- `ptr1e-tick-health` devient une intégration recommandée plutôt qu’une
+  dépendance obligatoire; Pokemon FG Compendia peut maintenant être activé
+  lorsqu’il est absent ou désactivé.
+- Les 12 compendiums appliquent automatiquement `PLAYER: OBSERVER`,
+  `TRUSTED: INHERIT` et `ASSISTANT: OWNER`, conformément aux permissions des
+  compendiums PTR.
+- Un validateur de manifeste empêche le retour d’une dépendance obligatoire ou
+  de permissions de packs trop restrictives.
+
 ## 0.4.0
 
 ### Ajouté

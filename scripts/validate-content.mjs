@@ -97,9 +97,13 @@ for (const pack of manifest.packs ?? []) {
     if (pack.system !== "ptu") {
         errors.push(`${pack.name} does not declare system ptu`);
     }
-    for (const role of ["PLAYER", "TRUSTED"]) {
-        if (pack.ownership?.[role] !== "NONE") {
-            errors.push(`${pack.name} ownership ${role} must be NONE`);
+    for (const [role, level] of Object.entries({
+        PLAYER: "OBSERVER",
+        TRUSTED: "INHERIT",
+        ASSISTANT: "OWNER",
+    })) {
+        if (pack.ownership?.[role] !== level) {
+            errors.push(`${pack.name} ownership ${role} must be ${level}`);
         }
     }
     if (!TYPE_TO_COLLECTION[pack.type]) {

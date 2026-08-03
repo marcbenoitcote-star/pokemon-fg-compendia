@@ -36,7 +36,7 @@ const runtime = await readFile(
   "utf8"
 );
 
-assert.equal(manifest.version, "0.4.0");
+assert.equal(manifest.version, "0.4.1");
 assert(manifest.esmodules.includes("scripts/automations/taskmaster-core.mjs"));
 assert(manifest.esmodules.includes("scripts/automations/taskmaster.js"));
 assert(manifest.styles.includes("styles/taskmaster.css"));
@@ -44,7 +44,7 @@ assert.equal(
   manifest.relationships.recommends.find((entry) => entry.id === "ptr1e-status-afflictions")?.compatibility?.minimum,
   "0.3.15"
 );
-assert(!manifest.relationships.requires.some((entry) => entry.id === "ptr1e-status-afflictions"));
+assert(!(manifest.relationships.requires ?? []).some((entry) => entry.id === "ptr1e-status-afflictions"));
 
 assert.equal(taskmaster._id, "2AT0HKxhRpv4aRZJ");
 assert.equal(taskmaster.system.slug, "taskmaster-udt");
