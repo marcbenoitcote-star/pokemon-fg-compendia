@@ -27,7 +27,7 @@ const source = await readFile(
 );
 
 assert.equal(manifest.id, "pokemon-fg-compendia");
-assert.equal(manifest.version, "0.4.0");
+assert.equal(manifest.version, "0.4.1");
 assert(manifest.esmodules.includes("scripts/automations/psi-gauge-core.mjs"));
 assert(manifest.esmodules.includes("scripts/automations/psi-gauge.js"));
 assert(manifest.styles.includes("styles/psi-gauge.css"));

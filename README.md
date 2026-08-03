@@ -28,8 +28,9 @@ le masquer ou le retirer sans maintenir un fork complet du système.
 - la Feature `Lessons In Rage & Pain [UDT]`, son Effect accordé sans doublon
   et ses cinq paliers calculés avec l’Injury effective.
 
-Les packs sont invisibles aux rôles `PLAYER` et `TRUSTED` par défaut. Les MJ et
-assistants peuvent les consulter.
+Les 12 packs appliquent automatiquement les permissions suivantes : `PLAYER`
+est `OBSERVER`, `TRUSTED` hérite de `PLAYER`, et `ASSISTANT` est `OWNER`.
+Les joueurs peuvent donc consulter les compendiums sans pouvoir les modifier.
 
 Le module contient 2 497 documents répartis dans 12 packs. Le rapport
 reproductible [content-summary.json](./reports/content-summary.json) conserve
@@ -140,7 +141,11 @@ les Injuries et Temporary Injuries restent enregistrées séparément.
 4. Activer `Pokemon FG Compendia` dans une copie de test du monde.
 5. Installer et activer de préférence `ptr1e-status-afflictions` `0.3.15` ou
    plus récent pour l’intégration Temporary Injury.
-6. Installer et activer `ptr1e-tick-health` `0.3.3` ou plus récent.
+6. Installer et activer de préférence `ptr1e-tick-health` `0.3.3` ou plus
+   récent pour les Effects utilisant `TickHealth`.
+
+Ces deux modules sont recommandés mais ne bloquent plus l’activation de Pokemon
+FG Compendia lorsqu’ils sont absents ou désactivés.
 
 Le manifeste du module déclare explicitement le système officiel et sa version
 minimale. Le module ne remplace aucun fichier du système.
