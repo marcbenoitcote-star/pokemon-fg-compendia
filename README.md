@@ -21,8 +21,12 @@ le masquer ou le retirer sans maintenir un fork complet du système.
   `6000`, `6001`, `6002`, `6004`, `6005` et `6006`;
 - une condition `Bleeding` autonome, reconnue et automatisée par
   `ptr1e-status-afflictions` lorsque ce module est activé.
-- la Feature `PSI Gauge (SP.Attack)` et son contrôleur d'Encounter intégrés,
+- la Feature `Psi Gauge [UDT]` et son contrôleur d'Encounter intégrés,
   sans dépendre du module autonome `ptr1e-complex-effects`.
+- la Feature `Taskmaster [UDT]`, son assistant manuel `Order: Brutal` et les
+  cinq paliers de `Effect: Hardened [UDT]`.
+- la Feature `Lessons In Rage & Pain [UDT]`, son Effect accordé sans doublon
+  et ses cinq paliers calculés avec l’Injury effective.
 
 Les packs sont invisibles aux rôles `PLAYER` et `TRUSTED` par défaut. Les MJ et
 assistants peuvent les consulter.
@@ -51,21 +55,80 @@ Le nom présent dans les données officielles est `Branded`, et non `Banded`.
 La validation `npm run validate:class-folders` confirme que les 67 Features
 concernées sont toutes dans le bon dossier.
 
-## PSI Gauge — version 0.3.0
+## Psi Gauge [UDT] — version 0.4.0
 
-1. Ajouter `PSI Gauge (SP.Attack)` depuis le compendium de Feats à l'Actor.
+1. Ajouter `Psi Gauge [UDT]` depuis le compendium de Feats à l'Actor et la
+   Bind pour `2 AP`.
 2. Ajouter cet Actor à une Encounter et commencer le combat.
-3. Pokemon FG Compendia crée automatiquement `Effect: PSI Gauge (0 PK)` pour
+3. Pokemon FG Compendia crée automatiquement `Effect: Psi Gauge [UDT] (0 PSI)` pour
    cette Encounter seulement.
 4. À la fin du tour, répondre à la question sur l'utilisation d'un Move
    Psychic. Une réponse positive ouvre les choix Focus, Occult Education ou
    résultat manuel.
 5. À la fin de l'Encounter, PTR retire le contrôleur et le prochain combat
-   repart à `0 PK`.
+   repart à `0 PSI`.
+
+La jauge va de `0` à `200 PSI`. Tous les paliers atteints sont cumulatifs. À
+`100 PSI`, les quatre bénéfices de `20`, `40`, `60` et `80` sont tous doublés
+en même temps. À `200 PSI`, les quatre bénéfices de `120`, `140`, `160` et
+`180` sont tous doublés en même temps.
+
+Les Temporary HP dépendent de la valeur avant le gain : si la jauge est déjà
+à `100+ PSI`, le gain accorde la moitié du résultat du jet, arrondie à
+l’inférieur; si elle est déjà à `200 PSI`, il accorde le résultat total. Ainsi,
+un jet qui fait passer la jauge de `99` à `100+` n’accorde pas encore de
+Temporary HP.
 
 L'ancien module `ptr1e-complex-effects` doit être désactivé avant d'utiliser
 cette version. L'alias `game.ptrComplexEffects.psiGauge` est conservé pour les
 macros existantes; la nouvelle API officielle est `game.pokemonFG.psiGauge`.
+
+## Taskmaster [UDT] — version 0.4.0
+
+1. Le Dresseur doit posséder la nouvelle copie de `Taskmaster [UDT]` provenant
+   du compendium.
+2. Le Pokémon doit être dans sa party active selon
+   `flags.ptu.party.trainer`; un Pokémon boxed est refusé.
+3. Utiliser `Order: Brutal` depuis la fiche du Dresseur, puis sélectionner
+   exactement un Pokémon comme Target, ou déposer l’Order sur le Pokémon.
+4. Cliquer sur `Taskmaster — Temporary Injuries` et choisir explicitement
+   `0`, `1` ou `2`. Le choix par défaut reste `0`.
+5. Le module ajoute la valeur choisie avec l’API de
+   `ptr1e-status-afflictions`, applique ou rafraîchit Hardened sans doublon,
+   puis affiche un résultat privé au joueur et au MJ.
+
+Le calcul central est toujours :
+
+```text
+Injury effective = max(Injury, Temporary Injury)
+```
+
+Dans la description de la Feature, la notation `Injury/Temporary Injury`
+désigne cette valeur effective. Les deux compteurs restent séparés et ne sont
+jamais additionnés.
+
+Hardened limite uniquement la pénalité de Maximum Health à cinq Ticks; il ne
+soigne jamais le Pokémon. Si le maximum diminue sous les HP actuels, les HP sont
+limités au nouveau maximum. Si le maximum augmente, les HP actuels ne changent
+pas.
+
+Si `ptr1e-status-afflictions` est désactivé, les choix `1` et `2` sont bloqués
+avec un avertissement. Les Injuries normales et un Hardened déjà présent restent
+calculables.
+
+## Lessons In Rage & Pain [UDT] — version 0.4.0
+
+La Feature accorde automatiquement `Effect: Lessons In Rage & Pain [UDT]` à
+son Actor sans créer de doublon. Le calcul utilise toujours :
+
+```text
+Injury effective = max(Injury, Temporary Injury)
+```
+
+Le bonus aux Damage Rolls est le meilleur Rank entre Combat et Intimidate,
+plus deux fois l’Injury effective. Les paliers `1` à `5` ajoutent ensuite les
+bénéfices prévus. La réduction de Maximum Health est plafonnée à deux Ticks;
+les Injuries et Temporary Injuries restent enregistrées séparément.
 
 ## Installation dans Foundry ou Forge
 
@@ -75,7 +138,8 @@ macros existantes; la nouvelle API officielle est `game.pokemonFG.psiGauge`.
 3. Installer ce module avec son manifeste :
    `https://github.com/marcbenoitcote-star/pokemon-fg-compendia/releases/latest/download/module.json`
 4. Activer `Pokemon FG Compendia` dans une copie de test du monde.
-5. Installer et activer `ptr1e-status-afflictions` `0.3.15` ou plus récent.
+5. Installer et activer de préférence `ptr1e-status-afflictions` `0.3.15` ou
+   plus récent pour l’intégration Temporary Injury.
 6. Installer et activer `ptr1e-tick-health` `0.3.3` ou plus récent.
 
 Le manifeste du module déclare explicitement le système officiel et sa version

@@ -29,7 +29,9 @@ const BUILT_IN_KEYS = new Set([
     "TypeOverwrite",
 ]);
 const MODULE_CUSTOM_KEYS = new Set([
+    "LessonsRagePain",
     "PsiGauge",
+    "TaskmasterHardened",
     "UDTClassFeatureGate",
 ]);
 const CUSTOM_DEPENDENCIES = new Map([
@@ -169,8 +171,11 @@ const counts = {
     rules: 0,
     byKey: {},
 };
-const requiredModules = new Set(
-    (manifest.relationships?.requires ?? []).map((relationship) => relationship.id)
+const declaredIntegrationModules = new Set(
+    [
+        ...(manifest.relationships?.requires ?? []),
+        ...(manifest.relationships?.recommends ?? []),
+    ].map((relationship) => relationship.id)
 );
 
 for (const pack of manifest.packs ?? []) {
@@ -201,13 +206,13 @@ for (const pack of manifest.packs ?? []) {
             ) {
                 errors.push(reference(filePath, document, index, `unknown key "${rule.key}"`));
             }
-            if (dependency && !requiredModules.has(dependency)) {
+            if (dependency && !declaredIntegrationModules.has(dependency)) {
                 errors.push(
                     reference(
                         filePath,
                         document,
                         index,
-                        `custom key "${rule.key}" requires module "${dependency}"`
+                        `custom key "${rule.key}" must declare module "${dependency}"`
                     )
                 );
             }
@@ -413,7 +418,7 @@ const report = {
         ([key, moduleId]) => ({
             key,
             moduleId,
-            declared: requiredModules.has(moduleId),
+            declared: declaredIntegrationModules.has(moduleId),
         })
     ),
     moduleCustomKeys: [...MODULE_CUSTOM_KEYS],

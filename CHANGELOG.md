@@ -1,5 +1,41 @@
 # Pokemon FG Compendia
 
+## 0.4.0
+
+### Ajouté
+
+- Assistant manuel `Taskmaster [UDT]` pour `Order: Brutal`, utilisable depuis
+  son message d’utilisation, un Target unique ou le dépôt de l’Order sur le
+  Pokémon.
+- API `game.pokemonFG.taskmaster` pour lire l’Injury effective, ouvrir
+  l’assistant, appliquer Brutal Training et recalculer un Actor.
+- Message Chat privé au joueur et au MJ après chaque application confirmée.
+- Validation automatisée des 14 scénarios obligatoires de Taskmaster.
+- Automatisation de `Lessons In Rage & Pain [UDT]`, avec Effect accordé sans
+  doublon, bonus de dégâts dynamique et cinq paliers d’Injury effective.
+- Migration de la vraie Feature `Psi Gauge [UDT]` et de son Effect existant
+  vers les dix paliers cumulatifs de `20` à `200 PSI`.
+- Validation automatisée de 10 scénarios PSI et de 6 scénarios Lessons.
+
+### Modifié
+
+- L’Injury effective est maintenant toujours
+  `max(Injury, Temporary Injury)`; les deux valeurs ne sont jamais additionnées.
+- La description de `Taskmaster [UDT]` emploie maintenant les Temporary
+  Injuries, lie Hardened à `Effect: Brutal` et définit explicitement la notation
+  `Injury/Temporary Injury` comme l’Injury effective.
+- `Effect: Hardened [UDT]` utilise cinq paliers corrigés et limite sa réduction
+  de Maximum Health à cinq Ticks.
+- `ptr1e-status-afflictions` devient une intégration recommandée : si elle est
+  absente, l’ajout de Temporary Injury est bloqué proprement, tandis que les
+  Injuries normales et Hardened continuent de fonctionner.
+- À `100 PSI`, les quatre premiers bénéfices sont doublés simultanément; à
+  `200 PSI`, les quatre bénéfices avancés le sont également.
+- Les gains de PSI accordent la moitié du résultat en Temporary HP si la jauge
+  était déjà à `100+`, ou le résultat total si elle était déjà à `200`.
+- `Lessons In Rage & Pain [UDT]` plafonne à deux Ticks la réduction de Maximum
+  Health sans additionner Injury et Temporary Injury.
+
 ## 0.3.0
 
 ### Ajouté
@@ -9,7 +45,7 @@
 - Question manuelle « Avez-vous utilisé un Move Psychic ? » à la fin du tour,
   suivie du choix Focus, Occult Education ou résultat manuel.
 - Effect contrôleur limité à l'Encounter et supprimé automatiquement par PTR à
-  la fin de celle-ci, avec un PK Meter neuf au combat suivant.
+  la fin de celle-ci, avec une jauge de PSI neuve au combat suivant.
 - API `game.pokemonFG.psiGauge` et alias de compatibilité
   `game.ptrComplexEffects.psiGauge`.
 

@@ -5,7 +5,7 @@
   "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/css/images/icons/class_feat_icon.png",
   "system": {
     "origin": "",
-    "effect": "Déclencheur :\nVous appliquez Brutal Training comme Training Action.\n\nEffet :\nVous pouvez donner jusqu’à deux Injuries à votre Pokémon.\n\nSi votre Pokémon possède au moins une Injury, il devient Hardened pendant la durée du Brutal Training déclencheur.\n\nMécanique — Hardened [UDT]\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.6fXoGXyCZD1oEp5P]\nLes Pokémon Hardened reçoivent les bénéfices suivants.\n\nLes Pokémon Hardened possèdent une autre série de bénéfices. Ils ne perdent pas de Points de Vie lorsqu’ils agissent en étant Heavily Injured. Les Injuries au-delà de la 5e ne réduisent pas leurs Points de Vie maximum. De plus, Il ne peuvent pas tomber de façon permanente Inconscient si son injury est supérieur à 7 et il peut seulement perdre un membre à partir de 9 Injury.\n\nNote : ce n’est pas automatisé ; il faut mettre 1 Tick de Temporary Health Point pour représenter les PV au-delà du seuil.\n\n► S’ils ont 1 Injury ou plus, ils gagnent +1 à leur Critical Hit Range et +1 à leur Effect Range.\n► S’ils ont 2 Injuries ou plus, ils gagnent +1 Evasion et +5 Initiative.\n► S’ils ont 3 Injuries ou plus, ils gagnent +5 Damage Reduction.\n► S’ils ont 4 Injuries ou plus, ils gagnent +10 Damage Reduction supplémentaire.\n► S’ils ont 5 Injuries ou plus, ils sont immunisés aux pertes de Points de Vie venant de tous les effets, mais pas aux dégâts, et ils résistent à tous les dégâts d’un palier supplémentaire. Maximum : Double Resisted.",
+    "effect": "Déclencheur :\nVous appliquez Brutal Training comme Training Action.\n\nEffet :\nVous pouvez donner une ou deux Temporary Injuries à votre Pokémon.\n\nSi l’Injury effective de votre Pokémon est d’au moins 1, il devient Hardened tant qu’il possède Effect: Brutal.\n\nMécanique — Hardened [UDT]\n@UUID[Compendium.pokemon-fg-compendia.effects.Item.6fXoGXyCZD1oEp5P]{Effect: Hardened [UDT]}\nLes Pokémon Hardened reçoivent les bénéfices suivants.\n\nIls ne perdent pas de Points de Vie lorsqu’ils agissent en étant Heavily Injured. Les Injuries au-delà de la 5e ne réduisent pas leurs Points de Vie maximum. De plus, ils ne peuvent pas tomber de façon permanente Inconscients si leur Injury est supérieure à 7 et ils peuvent seulement perdre un membre à partir de 9 Injuries.\n\nDans les paliers ci-dessous, « Injury/Temporary Injury » désigne l’Injury effective : la valeur la plus élevée entre Injury et Temporary Injury. Ces deux valeurs ne sont jamais additionnées.\n\n► S’ils ont 1 Injury/Temporary Injury ou plus, ils gagnent +1 à leur Critical Hit Range et +1 à leur Effect Range.\n► S’ils ont 2 Injuries/Temporary Injuries ou plus, ils gagnent +1 Evasion et +5 Initiative.\n► S’ils ont 3 Injuries/Temporary Injuries ou plus, ils gagnent +5 Damage Reduction.\n► S’ils ont 4 Injuries/Temporary Injuries ou plus, ils gagnent +10 Damage Reduction supplémentaire.\n► S’ils ont 5 Injuries/Temporary Injuries ou plus, ils sont immunisés aux pertes de Points de Vie venant de tous les effets, mais pas aux dégâts, et ils résistent à tous les dégâts d’un palier supplémentaire. Maximum : Double Resisted.",
     "snippet": "",
     "rules": [
       {
@@ -74,6 +74,9 @@
   "flags": {
     "ptu": {
       "showInTokenPanel": true
+    },
+    "pokemon-fg-compendia": {
+      "identifier": "taskmaster-udt"
     }
   },
   "_stats": {

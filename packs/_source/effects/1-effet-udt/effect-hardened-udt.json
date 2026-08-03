@@ -4,26 +4,26 @@
   "img": "https://assets.forge-vtt.com/5efcb2fc9eb6b16a04866090/systems/ptu/static/css/images/icons/effect_icon.png",
   "system": {
     "origin": "",
-    "effect": "",
-    "snippet": "",
+    "effect": "Utilise l’Injury effective, soit la valeur la plus élevée entre Injury et Temporary Injury. Les Injuries au-delà de la 5e ne réduisent pas davantage le Maximum Health.\n\n1+ : +1 Critical Hit Range et +1 Effect Range.\n2+ : +1 Evasion et +5 Initiative.\n3+ : +5 Damage Reduction.\n4+ : +10 Damage Reduction supplémentaire.\n5+ : immunité aux pertes de HP venant des effets qui ne sont pas des dégâts et résistance à tous les dégâts d’un palier supplémentaire, maximum Double Resisted.",
+    "snippet": "Hardened utilise max(Injury, Temporary Injury) pour ses paliers.",
     "rules": [
+      {
+        "key": "TaskmasterHardened",
+        "predicate": [],
+        "priority": 1
+      },
       {
         "key": "ActiveEffectLike",
         "predicate": [],
         "mode": "override",
         "path": "system.modifiers.hardened",
         "phase": "applyAEs",
-        "value": "true",
+        "value": true,
         "priority": null
       },
       {
         "key": "ActiveEffectLike",
-        "predicate": {
-          "gte": [
-            "{actor|system.health.injuries}",
-            1
-          ]
-        },
+        "predicate": ["effect:hardened:tier:1"],
         "mode": "add",
         "path": "system.modifiers.critRange.mod",
         "phase": "applyAEs",
@@ -32,12 +32,7 @@
       },
       {
         "key": "ActiveEffectLike",
-        "predicate": {
-          "gte": [
-            "{actor|system.health.injuries}",
-            1
-          ]
-        },
+        "predicate": ["effect:hardened:tier:1"],
         "mode": "add",
         "path": "system.modifiers.effectRange.mod",
         "phase": "applyAEs",
@@ -46,12 +41,7 @@
       },
       {
         "key": "ActiveEffectLike",
-        "predicate": {
-          "gte": [
-            "{actor|system.health.injuries}",
-            3
-          ]
-        },
+        "predicate": ["effect:hardened:tier:2"],
         "mode": "add",
         "path": "system.modifiers.initiative.mod",
         "phase": "applyAEs",
@@ -60,12 +50,7 @@
       },
       {
         "key": "ActiveEffectLike",
-        "predicate": {
-          "gte": [
-            "{actor|system.health.injuries}",
-            3
-          ]
-        },
+        "predicate": ["effect:hardened:tier:2"],
         "mode": "add",
         "path": "system.modifiers.evasion.physical.mod",
         "phase": "applyAEs",
@@ -74,12 +59,7 @@
       },
       {
         "key": "ActiveEffectLike",
-        "predicate": {
-          "gte": [
-            "{actor|system.health.injuries}",
-            3
-          ]
-        },
+        "predicate": ["effect:hardened:tier:2"],
         "mode": "add",
         "path": "system.modifiers.evasion.special.mod",
         "phase": "applyAEs",
@@ -88,12 +68,7 @@
       },
       {
         "key": "ActiveEffectLike",
-        "predicate": {
-          "gte": [
-            "{actor|system.health.injuries}",
-            3
-          ]
-        },
+        "predicate": ["effect:hardened:tier:2"],
         "mode": "add",
         "path": "system.modifiers.evasion.speed.mod",
         "phase": "applyAEs",
@@ -102,12 +77,7 @@
       },
       {
         "key": "ActiveEffectLike",
-        "predicate": {
-          "gte": [
-            "{actor|system.health.injuries}",
-            5
-          ]
-        },
+        "predicate": ["effect:hardened:tier:3"],
         "mode": "add",
         "path": "system.modifiers.damageReduction.physical.mod",
         "phase": "applyAEs",
@@ -116,12 +86,7 @@
       },
       {
         "key": "ActiveEffectLike",
-        "predicate": {
-          "gte": [
-            "{actor|system.health.injuries}",
-            5
-          ]
-        },
+        "predicate": ["effect:hardened:tier:3"],
         "mode": "add",
         "path": "system.modifiers.damageReduction.special.mod",
         "phase": "applyAEs",
@@ -130,12 +95,34 @@
       },
       {
         "key": "ActiveEffectLike",
-        "predicate": {
-          "gte": [
-            "{actor|system.health.injuries}",
-            5
-          ]
-        },
+        "predicate": ["effect:hardened:tier:4"],
+        "mode": "add",
+        "path": "system.modifiers.damageReduction.physical.mod",
+        "phase": "applyAEs",
+        "value": 10,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:hardened:tier:4"],
+        "mode": "add",
+        "path": "system.modifiers.damageReduction.special.mod",
+        "phase": "applyAEs",
+        "value": 10,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:hardened:tier:5"],
+        "mode": "override",
+        "path": "system.modifiers.immuneToEffectDamage",
+        "phase": "applyAEs",
+        "value": true,
+        "priority": null
+      },
+      {
+        "key": "ActiveEffectLike",
+        "predicate": ["effect:hardened:tier:5"],
         "mode": "add",
         "path": "system.modifiers.resistanceSteps.mod",
         "phase": "applyAEs",
@@ -181,6 +168,9 @@
   "flags": {
     "ptu": {
       "showInTokenPanel": true
+    },
+    "pokemon-fg-compendia": {
+      "identifier": "effect-hardened-udt"
     }
   },
   "_stats": {

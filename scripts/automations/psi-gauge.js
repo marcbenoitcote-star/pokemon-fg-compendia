@@ -1,11 +1,25 @@
+import {
+  computePsiGain,
+  computePsiTierState,
+  reducePsychicResistance,
+} from "./psi-gauge-core.mjs";
+
 const MODULE_ID = "pokemon-fg-compendia";
 const MODULE_API = "pokemonFG";
 const LEGACY_MODULE_ID = "ptr1e-complex-effects";
 const RULE_KEY = "PsiGauge";
 const FEATURE_SLUG = "psi-gauge";
-const EFFECT_IDENTIFIER = "effect-psi-gauge";
+const FEATURE_IDENTIFIER = "psi-gauge-udt";
+const LEGACY_FEATURE_IDENTIFIER = "psi-gauge";
+const EFFECT_IDENTIFIER = "effect-psi-gauge-udt";
+const LEGACY_EFFECT_IDENTIFIER = "effect-psi-gauge";
+const FEATURE_UUID = "Compendium.pokemon-fg-compendia.feats.Item.GduuKlrtgOdcwXUQ";
+const LEGACY_FEATURE_UUID = "Compendium.pokemon-fg-compendia.feats.Item.t4KfvsAped2gFhzy";
 const EFFECT_UUID = "Compendium.pokemon-fg-compendia.effects.Item.nAMjzhstG7H8nmxi";
-const DialogV1 = foundry.appv1?.api?.Dialog ?? globalThis.Dialog;
+const AUTOMATION_VERSION = 2;
+const PATCH_MARKER = Symbol.for(`${MODULE_ID}.psi-gauge.system-patch`);
+const EVASION_RESTORE = Symbol.for(`${MODULE_ID}.psi-gauge.evasion-restore`);
+const PENDING_OVERFLOW = Symbol.for(`${MODULE_ID}.psi-gauge.pending-overflow`);
 
 const FLAGS = {
   gauge: "gauge",
@@ -36,13 +50,6 @@ const THRESHOLDS = [
   { value: 200, slug: "transcendent-esper", label: "Transcendent Esper" }
 ];
 
-const AWAKENING_CHOICES = [
-  { value: "psychic-focus", label: "20 PK — Psychic Focus" },
-  { value: "psychic-pressure", label: "40 PK — Psychic Pressure" },
-  { value: "mental-guard", label: "60 PK — Mental Guard" },
-  { value: "perfect-trajectory", label: "80 PK — Perfect Trajectory" }
-];
-
 const pendingActions = new Set();
 const closingEncounters = new Set();
 
@@ -64,6 +71,7 @@ Hooks.once("ready", () => {
   registerSheetHooks();
   registerSheetListeners();
   exposeApi();
+  installSystemPatches().catch((error) => warn("system-patches", error));
   initializeActiveEncounters().catch((error) => warn("active-encounters", error));
   console.log(`${MODULE_ID} | PSI Gauge automation ready.`);
 });
@@ -86,11 +94,50 @@ Hooks.on("createCombatant", (combatant) => {
   initializeCombatant(combatant, encounter).catch((error) => warn("create-combatant", error));
 });
 
+Hooks.on("preCreateItem", (item) => {
+  const actor = item?.actor;
+  if (!actor || !isPsiGaugeEffect(item)) return;
+  const existing = getGaugeEffects(actor).find((entry) => entry.id !== item.id);
+  if (!existing) return;
+  globalThis.setTimeout(() => {
+    synchronizeGaugeEffect(existing).catch((error) => warn("duplicate-effect", error));
+  }, 0);
+  ui.notifications.warn(`PSI Gauge | ${actor.name} possède déjà le contrôleur; la copie existante est conservée.`);
+  return false;
+});
+
+Hooks.on("preCreateItem", (item) => {
+  const pending = item?.actor?.[PENDING_OVERFLOW];
+  if (!pending || !["condition", "effect"].includes(item.type)) return;
+  item.updateSource({
+    [`flags.${MODULE_ID}.psiOverflow`]: {
+      sourceActorUuid: pending.sourceActorUuid,
+      sourceItemUuid: pending.sourceItemUuid,
+    },
+  });
+});
+
 Hooks.on("createItem", (item) => {
   if (!isPsiGaugeFeature(item) || !game.combat?.started) return;
   const combatant = game.combat.combatants?.find((entry) => entry.actor?.uuid === item.actor?.uuid);
   if (!combatant) return;
   initializeCombatant(combatant, game.combat).catch((error) => warn("create-feature", error));
+});
+
+Hooks.on("updateItem", (item) => {
+  if (!isPsiGaugeFeatureDocument(item)) return;
+  if (!game.combat?.started || !item.actor) return;
+  if (item.system?.enabled === false) {
+    removeGaugeEffects(item.actor).catch((error) => warn("unbind-feature", error));
+    return;
+  }
+  const combatant = game.combat.combatants?.find((entry) => entry.actor?.uuid === item.actor.uuid);
+  if (combatant) initializeCombatant(combatant, game.combat).catch((error) => warn("update-feature", error));
+});
+
+Hooks.on("deleteItem", (item) => {
+  if (!isPsiGaugeFeatureDocument(item) || !item.actor) return;
+  removeGaugeEffects(item.actor).catch((error) => warn("delete-feature", error));
 });
 
 Hooks.on("preDeleteCombat", (encounter) => {
@@ -146,7 +193,7 @@ function registerRuleElement() {
       const { fields } = foundry.data;
       return {
         ...super.defineSchema(),
-        name: new fields.StringField({ required: false, nullable: false, blank: false, initial: "PK" }),
+        name: new fields.StringField({ required: false, nullable: false, blank: false, initial: "PSI" }),
         min: new fields.NumberField({ required: false, nullable: false, integer: true, initial: 0 }),
         max: new fields.NumberField({ required: false, nullable: false, integer: true, initial: 200 }),
         value: new fields.NumberField({ required: false, nullable: false, integer: true, initial: 0 }),
@@ -174,19 +221,44 @@ function registerRuleElement() {
     }
 
     async beforeRollAsync(check) {
-      if (!this.test() || !isPsychicDamagingMove(check?.item)) return;
-      const state = getGaugeState(this.item) ?? normalizeState({}, normalizeRule(this.data), this.item.name);
-      if (state.value < 160 || !Array.isArray(check?.contexts)) return;
+      if (
+        !this.test()
+        || !isPsychicDamagingMove(check?.item)
+        || !check?.selectors?.includes?.("attack-roll")
+      ) return;
+      const state = normalizeState(
+        getGaugeState(this.item) ?? {},
+        normalizeRule(this.data),
+        this.item.name
+      );
+      const tiers = getPsiTierState(this.actor, state.value);
+      if (!tiers.tier160 || !Array.isArray(check?.contexts) || check[EVASION_RESTORE]) return;
 
-      const ignoredEvasion = state.value >= 200 ? 2 : 1;
+      const restore = new Map();
       for (const context of check.contexts) {
         const target = context?.actor;
         if (!targetHasAffliction(target)) continue;
+        const original = {};
         for (const key of ["physical", "special", "speed"]) {
           const current = Number(target.system?.evasion?.[key]);
-          if (Number.isFinite(current)) target.system.evasion[key] = Math.max(0, current - ignoredEvasion);
+          if (!Number.isFinite(current)) continue;
+          original[key] = current;
+          target.system.evasion[key] = Math.max(0, current - tiers.ignoredEvasion);
+        }
+        if (Object.keys(original).length) restore.set(target, original);
+      }
+      if (restore.size) check[EVASION_RESTORE] = restore;
+    }
+
+    async afterRollAsync(check) {
+      const restore = check?.[EVASION_RESTORE];
+      if (!(restore instanceof Map)) return;
+      for (const [target, values] of restore) {
+        for (const [key, value] of Object.entries(values)) {
+          if (target.system?.evasion) target.system.evasion[key] = value;
         }
       }
+      delete check[EVASION_RESTORE];
     }
   }
 
@@ -285,7 +357,7 @@ async function createGaugePrompt(actor, effect, options) {
 function buildGaugeQuestionCard(actor, state, options = {}) {
   return `<section class="ptr-psi-gauge-card">
     <h3>${escapeHtml(options.title ?? `PSI Gauge — ${actor.name}`)}</h3>
-    <p><strong>PK Meter :</strong> ${state.value}/${state.max}</p>
+    <p><strong>PSI Gauge :</strong> ${state.value}/${state.max}</p>
     <p>Avez-vous utilisé un Move Psychic pendant ce tour&nbsp;?</p>
     <div class="ptr-psi-actions">
       <button type="button" data-psi-card-action="psychic-yes">Oui</button>
@@ -299,9 +371,9 @@ function buildGaugeCard(actor, state, options = {}) {
   const active = THRESHOLDS.filter((threshold) => threshold.value <= state.value);
   const canGain = options.canGain !== false;
   const activeHtml = active.length
-    ? `<ul class="ptr-psi-thresholds">${active.map((threshold) => `<li>${threshold.value} PK — ${escapeHtml(threshold.label)}</li>`).join("")}</ul>`
+    ? `<ul class="ptr-psi-thresholds">${active.map((threshold) => `<li>${threshold.value} PSI — ${escapeHtml(threshold.label)}</li>`).join("")}</ul>`
     : "<p>Aucun palier actif.</p>";
-  const nextHtml = next ? `${next.value} PK — ${next.label}` : "Maximum atteint";
+  const nextHtml = next ? `${next.value} PSI — ${next.label}` : "Maximum atteint";
   const targetHtml = options.hitTargets?.length
     ? `<p><strong>Cibles touchées :</strong> ${options.hitTargets.map(escapeHtml).join(", ")}</p>`
     : "";
@@ -312,14 +384,14 @@ function buildGaugeCard(actor, state, options = {}) {
     ? `<div class="ptr-psi-actions">
         <button type="button" data-psi-card-action="roll" data-skill="focus">Roll Focus</button>
         <button type="button" data-psi-card-action="roll" data-skill="occultEd">Roll Occult Education</button>
-        <input type="number" min="0" step="1" value="0" data-psi-card-gain aria-label="PK gain">
+        <input type="number" min="0" step="1" value="0" data-psi-card-gain aria-label="Gain de PSI">
         <button type="button" data-psi-card-action="manual">Ajouter ce gain</button>
       </div>`
     : "<p><em>Le gain après Psychic Attack a déjà été utilisé pendant ce round.</em></p>";
 
   return `<section class="ptr-psi-gauge-card">
     <h3>${escapeHtml(options.title ?? `PSI Gauge — ${actor.name}`)}</h3>
-    <p><strong>PK Meter :</strong> ${state.value}/${state.max} — <strong>prochain palier :</strong> ${escapeHtml(nextHtml)}</p>
+    <p><strong>PSI Gauge :</strong> ${state.value}/${state.max} — <strong>prochain palier :</strong> ${escapeHtml(nextHtml)}</p>
     ${targetHtml}
     ${activeHtml}
     ${reminderHtml}
@@ -351,7 +423,7 @@ function activateGaugeCard(message, html) {
 
         if (action === "psychic-no") {
           await message.update({
-            content: `<section class="ptr-psi-gauge-card"><h3>PSI Gauge — ${escapeHtml(actor.name)}</h3><p>Aucun Move Psychic déclaré : aucun PK gagné.</p></section>`,
+            content: `<section class="ptr-psi-gauge-card"><h3>PSI Gauge — ${escapeHtml(actor.name)}</h3><p>Aucun Move Psychic déclaré : aucun PSI gagné.</p></section>`,
             [`flags.${MODULE_ID}.${FLAGS.resolved}`]: true
           });
           return;
@@ -384,7 +456,6 @@ function activateGaugeCard(message, html) {
 
         const result = await addGauge(effect, gain, { source, promptKey });
         await resolveGaugeCard(message, actor, result);
-        if (result.current >= 100 && !result.awakening) await chooseAwakening(effect);
       } catch (error) {
         warn("card-action", error);
         ui.notifications.error(`PSI Gauge | ${error.message}`);
@@ -408,12 +479,12 @@ async function rollGaugeSkill(actor, skill) {
 
 async function addGauge(effect, rawGain, context = {}) {
   const gain = positiveInteger(rawGain);
-  if (!gain) throw new Error("PK gain must be a positive integer.");
+  if (!gain) throw new Error("PSI gain must be a positive integer.");
 
   const state = getOrCreateState(effect);
-  const previous = state.value;
-  const current = previous >= state.max ? state.max : Math.min(state.max, previous + gain);
-  const tempHpGain = previous >= 200 ? gain : previous >= 100 ? Math.floor(gain / 2) : 0;
+  const calculation = computePsiGain({ previous: state.value, gain, maximum: state.max });
+  const { previous, current } = calculation;
+  const tempHpGain = calculation.temporaryHpGain;
   const crossed = THRESHOLDS.filter((threshold) => threshold.value > previous && threshold.value <= current);
   const updates = { value: current };
   await updateGaugeState(effect, updates);
@@ -427,11 +498,12 @@ async function addGauge(effect, rawGain, context = {}) {
     previous,
     current,
     gain,
-    addedPk: current - previous,
+    addedPsi: calculation.addedPsi,
+    // Conservé pour les macros créées avant la migration PK -> PSI.
+    addedPk: calculation.addedPsi,
     tempHpGain,
     tempHpApplied,
-    crossed,
-    awakening: getOrCreateState(effect).awakening
+    crossed
   };
 }
 
@@ -457,46 +529,10 @@ async function resolveGaugeCard(message, actor, result) {
   const content = `<section class="ptr-psi-gauge-card">
     <h3>PSI Gauge — ${escapeHtml(actor.name)}</h3>
     <p><strong>Gain confirmé :</strong> ${result.gain}</p>
-    <p><strong>PK Meter :</strong> ${result.previous} → ${result.current}/${getOrCreateState(getGaugeEffect(actor)).max}</p>
+    <p><strong>PSI Gauge :</strong> ${result.previous} → ${result.current}/${getOrCreateState(getGaugeEffect(actor)).max}</p>
     ${crossed}${temp}
   </section>`;
   await message.update({ content, [`flags.${MODULE_ID}.${FLAGS.resolved}`]: true });
-}
-
-async function chooseAwakening(effect) {
-  const state = getOrCreateState(effect);
-  if (state.value < 100) return null;
-  const content = `<form><div class="form-group"><label>Esper Awakening</label><select name="awakening">${AWAKENING_CHOICES.map((choice) => `<option value="${choice.value}">${escapeHtml(choice.label)}</option>`).join("")}</select></div><p>Le palier choisi sera doublé tant que la jauge reste à 100 PK ou plus.</p></form>`;
-
-  return new Promise((resolve) => {
-    let settled = false;
-    const finish = (value) => {
-      if (settled) return;
-      settled = true;
-      resolve(value);
-    };
-    new DialogV1({
-      title: "PSI Gauge — Esper Awakening",
-      content,
-      buttons: {
-        apply: {
-          label: "Appliquer",
-          callback: async (html) => {
-            const value = html.find("[name=awakening]").val();
-            if (!AWAKENING_CHOICES.some((choice) => choice.value === value)) return finish(null);
-            await updateGaugeState(effect, { awakening: value });
-            finish(value);
-          }
-        },
-        cancel: {
-          label: "Plus tard",
-          callback: () => finish(null)
-        }
-      },
-      default: "apply",
-      close: () => finish(null)
-    }).render(true);
-  });
 }
 
 function registerSheetHooks() {
@@ -533,17 +569,13 @@ function injectGaugeControl(app, html) {
 }
 
 function buildGaugeControl(state, effectId) {
-  const awakening = state.value >= 100 && !state.awakening
-    ? `<button type="button" data-psi-sheet-action="awakening" title="Choisir Esper Awakening">100!</button>`
-    : "";
   return `<div class="ptr-psi-gauge-control" data-effect-id="${escapeHtml(effectId)}">
-    <button type="button" data-psi-sheet-action="adjust" data-delta="-10" title="-10 PK">−</button>
-    <input type="number" min="${state.min}" max="${state.max}" step="1" value="${state.value}" data-psi-current title="PK actuels">
-    <span>/ ${state.max} PK</span>
-    <button type="button" data-psi-sheet-action="adjust" data-delta="10" title="+10 PK">+</button>
+    <button type="button" data-psi-sheet-action="adjust" data-delta="-10" title="-10 PSI">−</button>
+    <input type="number" min="${state.min}" max="${state.max}" step="1" value="${state.value}" data-psi-current title="PSI actuels">
+    <span>/ ${state.max} PSI</span>
+    <button type="button" data-psi-sheet-action="adjust" data-delta="10" title="+10 PSI">+</button>
     <input type="number" min="0" step="1" value="0" data-psi-gain title="Gain à ajouter">
     <button type="button" data-psi-sheet-action="gain">Ajouter</button>
-    ${awakening}
   </div>`;
 }
 
@@ -564,10 +596,7 @@ function registerSheetListeners() {
       } else if (action === "gain") {
         const gain = positiveInteger(control?.querySelector("[data-psi-gain]")?.value);
         if (!gain) return ui.notifications.warn("PSI Gauge | Le gain doit être supérieur à 0.");
-        const result = await addGauge(effect, gain, { source: "sheet" });
-        if (result.current >= 100 && !result.awakening) await chooseAwakening(effect);
-      } else if (action === "awakening") {
-        await chooseAwakening(effect);
+        await addGauge(effect, gain, { source: "sheet" });
       }
       effect.actor?.sheet?.render(false);
     } catch (error) {
@@ -604,7 +633,7 @@ function normalizeRule(source = {}) {
   const min = integer(source.min, 0);
   const max = Math.max(min, integer(source.max, 200));
   return {
-    name: String(source.name ?? "PK").trim() || "PK",
+    name: String(source.name ?? "PSI").trim() || "PSI",
     min,
     max,
     value: clamp(integer(source.value, min), min, max),
@@ -612,7 +641,7 @@ function normalizeRule(source = {}) {
   };
 }
 
-function normalizeState(source = {}, rule = {}, itemName = "Effect: PSI Gauge") {
+function normalizeState(source = {}, rule = {}, itemName = "Effect: Psi Gauge [UDT]") {
   const config = normalizeRule(rule);
   return {
     baseName: stripMeterSuffix(source.baseName ?? itemName),
@@ -620,7 +649,6 @@ function normalizeState(source = {}, rule = {}, itemName = "Effect: PSI Gauge") 
     min: config.min,
     max: config.max,
     value: clamp(integer(source.value, config.value), config.min, config.max),
-    awakening: AWAKENING_CHOICES.some((choice) => choice.value === source.awakening) ? source.awakening : null,
     encounterId: source.encounterId ?? null,
     lastEndTurnPromptKey: source.lastEndTurnPromptKey ?? null
   };
@@ -631,14 +659,35 @@ function getGaugeRule(effect) {
 }
 
 function getGaugeEffect(actor) {
-  return actor?.items?.find?.((item) => item.type === "effect" && getGaugeRule(item)) ?? null;
+  return getGaugeEffects(actor)[0] ?? null;
+}
+
+function getGaugeEffects(actor) {
+  return actor?.items?.filter?.((item) => isPsiGaugeEffect(item)) ?? [];
+}
+
+function isPsiGaugeFeatureDocument(item) {
+  if (item?.type !== "feat") return false;
+  const identifier = item.getFlag?.(MODULE_ID, FLAGS.identifier)
+    ?? foundry.utils.getProperty(item, `flags.${MODULE_ID}.${FLAGS.identifier}`);
+  return [FEATURE_IDENTIFIER, LEGACY_FEATURE_IDENTIFIER].includes(identifier)
+    || item.slug === FEATURE_SLUG
+    || item.system?.slug === FEATURE_SLUG
+    || [FEATURE_UUID, LEGACY_FEATURE_UUID].includes(getSourceId(item));
 }
 
 function isPsiGaugeFeature(item) {
-  if (item?.type !== "feat" || item.system?.enabled === false) return false;
+  return isPsiGaugeFeatureDocument(item) && item.system?.enabled !== false;
+}
+
+function isPsiGaugeEffect(item) {
+  if (item?.type !== "effect") return false;
   const identifier = item.getFlag?.(MODULE_ID, FLAGS.identifier)
     ?? foundry.utils.getProperty(item, `flags.${MODULE_ID}.${FLAGS.identifier}`);
-  return identifier === FEATURE_SLUG || item.slug === FEATURE_SLUG || item.system?.slug === FEATURE_SLUG;
+  return [EFFECT_IDENTIFIER, LEGACY_EFFECT_IDENTIFIER].includes(identifier)
+    || [EFFECT_IDENTIFIER, LEGACY_EFFECT_IDENTIFIER].includes(item.system?.slug)
+    || getSourceId(item) === EFFECT_UUID
+    || Boolean(getGaugeRule(item));
 }
 
 function hasPsiGaugeFeature(actor) {
@@ -648,9 +697,16 @@ function hasPsiGaugeFeature(actor) {
 async function ensureGaugeEffect(actor, encounter) {
   if (!actor || !encounter?.started || closingEncounters.has(encounter.id)) return null;
   const encounterId = encounter.uuid ?? encounter.id;
-  let effect = getGaugeEffect(actor);
+  const effects = getGaugeEffects(actor);
+  let effect = effects[0] ?? null;
+  if (effects.length > 1 && canModify(actor)) {
+    await actor.deleteEmbeddedDocuments("Item", effects.slice(1).map((item) => item.id), {
+      [MODULE_ID]: { reason: "deduplicate-controller" }
+    });
+  }
 
   if (effect) {
+    effect = await synchronizeGaugeEffect(effect);
     const state = getOrCreateState(effect);
     if (state.encounterId !== encounterId) {
       const resetState = normalizeState({ encounterId }, getGaugeRule(effect), effect._source?.name ?? effect.name);
@@ -659,6 +715,7 @@ async function ensureGaugeEffect(actor, encounter) {
         "system.duration.unit": "encounter",
         "system.duration.expiry": null,
         [`flags.${MODULE_ID}.${FLAGS.identifier}`]: EFFECT_IDENTIFIER,
+        [`flags.${MODULE_ID}.automationVersion`]: AUTOMATION_VERSION,
         [`flags.${MODULE_ID}.${FLAGS.gauge}`]: resetState
       }, { render: false, [MODULE_ID]: { reason: "encounter-start" } });
     }
@@ -678,8 +735,11 @@ async function ensureGaugeEffect(actor, encounter) {
   source.system.duration = { value: -1, unit: "encounter", expiry: null };
   source.system.origin = feature.uuid;
   source.flags ??= {};
+  source.flags.core ??= {};
+  source.flags.core.sourceId = EFFECT_UUID;
   source.flags[MODULE_ID] ??= {};
   source.flags[MODULE_ID][FLAGS.identifier] = EFFECT_IDENTIFIER;
+  source.flags[MODULE_ID].automationVersion = AUTOMATION_VERSION;
   source.flags[MODULE_ID][FLAGS.gauge] = normalizeState(
     { encounterId },
     getGaugeRule(source),
@@ -690,6 +750,34 @@ async function ensureGaugeEffect(actor, encounter) {
     [MODULE_ID]: { reason: "encounter-start" }
   });
   return effect ?? null;
+}
+
+async function synchronizeGaugeEffect(effect) {
+  if (!effect?.actor || !canModify(effect.actor)) return effect ?? null;
+  const version = Number(effect.getFlag?.(MODULE_ID, "automationVersion") ?? 0);
+  const identifier = effect.getFlag?.(MODULE_ID, FLAGS.identifier)
+    ?? foundry.utils.getProperty(effect, `flags.${MODULE_ID}.${FLAGS.identifier}`);
+  if (version === AUTOMATION_VERSION && identifier === EFFECT_IDENTIFIER) return effect;
+  const template = await fromUuid(EFFECT_UUID);
+  if (!template || template.type !== "effect") return effect;
+  await effect.update({
+    name: template.name,
+    "system.effect": template.system.effect,
+    "system.snippet": template.system.snippet,
+    "system.rules": foundry.utils.deepClone(template.system.rules),
+    "system.slug": template.system.slug,
+    [`flags.${MODULE_ID}.${FLAGS.identifier}`]: EFFECT_IDENTIFIER,
+    [`flags.${MODULE_ID}.automationVersion`]: AUTOMATION_VERSION,
+  }, { render: false, [MODULE_ID]: { reason: "controller-migration" } });
+  return effect;
+}
+
+async function removeGaugeEffects(actor) {
+  if (!actor || !canModify(actor)) return;
+  const ids = getGaugeEffects(actor).map((item) => item.id);
+  if (ids.length) await actor.deleteEmbeddedDocuments("Item", ids, {
+    [MODULE_ID]: { reason: "psi-gauge-unbound" }
+  });
 }
 
 function getGaugeState(effect) {
@@ -724,18 +812,28 @@ async function setGauge(effect, value) {
   const state = getOrCreateState(effect);
   const next = clamp(integer(value, state.value), state.min, state.max);
   await updateGaugeState(effect, { value: next });
-  if (next >= 100 && !state.awakening) await chooseAwakening(effect);
   return next;
 }
 
 function publishGaugeRollOptions(actor, state) {
   if (!actor?.rollOptions?.all) return;
   actor.rollOptions.all["self:psi-gauge"] = true;
+  actor.rollOptions.all[`self:psi-gauge:psi:${state.value}`] = state.value || true;
+  // Alias historique pour les prédicats de la première version.
   actor.rollOptions.all[`self:psi-gauge:pk:${state.value}`] = state.value || true;
   for (const threshold of THRESHOLDS) {
-    if (state.value >= threshold.value) actor.rollOptions.all[`self:psi-gauge:${threshold.value}`] = true;
+    const option = `self:psi-gauge:${threshold.value}`;
+    if (state.value >= threshold.value) actor.rollOptions.all[option] = true;
+    else delete actor.rollOptions.all[option];
   }
-  if (state.awakening) actor.rollOptions.all[`self:psi-gauge:awakening:${state.awakening}`] = true;
+}
+
+function getPsiTierState(actor, psi) {
+  return computePsiTierState({
+    psi,
+    focusRank: actor?.system?.skills?.focus?.value?.total ?? 0,
+    occultEducationRank: actor?.system?.skills?.occultEd?.value?.total ?? 0,
+  });
 }
 
 function targetHasAffliction(actor) {
@@ -747,6 +845,144 @@ function isPsychicDamagingMove(move) {
   if (typeof move.isDamaging === "boolean") return move.isDamaging;
   const db = String(move.system?.damageBase ?? "").trim();
   return Boolean(db && db !== "--");
+}
+
+async function installSystemPatches() {
+  const [{ StatisticCheck }, { PTUModifier }] = await Promise.all([
+    import("/systems/ptu/src/module/system/statistic/index.js"),
+    import("/systems/ptu/src/module/actor/modifiers.js"),
+  ]);
+  patchSaveChecks(StatisticCheck, PTUModifier);
+
+  const classes = new Set(
+    Object.values(CONFIG.PTU?.Actor?.documentClasses ?? {}).filter(Boolean)
+  );
+  if (!classes.size && CONFIG.PTU?.Actor?.documentClass) classes.add(CONFIG.PTU.Actor.documentClass);
+  for (const ActorClass of classes) patchApplyDamage(ActorClass);
+}
+
+function patchSaveChecks(StatisticCheck, PTUModifier) {
+  const original = StatisticCheck?.prototype?.roll;
+  if (!(original instanceof Function) || original[PATCH_MARKER]) return;
+
+  const patched = async function psiOverflowSaveCheck(args = {}) {
+    if (this.type !== "save-check") return original.call(this, args);
+    const actor = this.parent?.actor;
+    const slugOption = this.extraRollOptions?.find?.((option) => option.startsWith("condition:save:"));
+    const conditionSlug = slugOption?.replace("condition:save:", "") ?? null;
+    if (!actor || !conditionSlug) return original.call(this, args);
+
+    const penalties = actor.items
+      .filter((item) => (
+        ["condition", "effect"].includes(item.type)
+        && (item.slug === conditionSlug || item.system?.slug === conditionSlug)
+      ))
+      .map((item) => foundry.utils.getProperty(item, `flags.${MODULE_ID}.psiOverflow`))
+      .filter(Boolean)
+      .map((flag) => {
+        const sourceActor = fromUuidSync(flag.sourceActorUuid);
+        const sourceEffect = getGaugeEffect(sourceActor);
+        if (!sourceEffect) return 0;
+        return getPsiTierState(sourceActor, getOrCreateState(sourceEffect).value).saveCheckPenalty;
+      });
+    const penalty = Math.max(0, ...penalties);
+    if (!penalty) return original.call(this, args);
+
+    const modifier = new PTUModifier({
+      slug: "psi-gauge-psychic-overflow",
+      label: "PSI Gauge — Psychic Overflow",
+      modifier: -penalty,
+    });
+    return original.call(this, {
+      ...args,
+      modifiers: [...(args.modifiers ?? []), modifier],
+    });
+  };
+  patched[PATCH_MARKER] = true;
+  StatisticCheck.prototype.roll = patched;
+}
+
+function patchApplyDamage(ActorClass) {
+  const original = ActorClass?.prototype?.applyDamage;
+  if (!(original instanceof Function) || original[PATCH_MARKER]) return;
+
+  const patched = async function psiGaugeApplyDamage(params = {}) {
+    const sourceActor = params.item?.actor;
+    const sourceEffect = getGaugeEffect(sourceActor);
+    const isPsychicRoll = (
+      isPsychicDamagingMove(params.item)
+      && params.damage
+      && typeof params.damage === "object"
+      && sourceEffect
+    );
+    if (!isPsychicRoll) return original.call(this, params);
+
+    const tiers = getPsiTierState(sourceActor, getOrCreateState(sourceEffect).value);
+    let resistanceProvider = null;
+    const currentPsychicEffectiveness = Number(this.iwr?.getRealValue?.("psychic") ?? 1);
+    if (
+      tiers.reducePsychicResistance
+      && reducePsychicResistance(currentPsychicEffectiveness) !== currentPsychicEffectiveness
+      && globalThis.IWR?.WeaknessData
+      && Array.isArray(this.synthetics?.effectiveness)
+    ) {
+      resistanceProvider = () => new globalThis.IWR.WeaknessData({
+        type: "psychic",
+        value: 2,
+        source: sourceEffect.uuid,
+      });
+      this.synthetics.effectiveness.push(resistanceProvider);
+    }
+
+    let applied;
+    try {
+      applied = await original.call(this, params);
+    } finally {
+      if (resistanceProvider) {
+        const index = this.synthetics.effectiveness.indexOf(resistanceProvider);
+        if (index >= 0) this.synthetics.effectiveness.splice(index, 1);
+      }
+    }
+
+    if (Number(applied) > 0 && tiers.mindRendHpLoss > 0) {
+      await applyMindRendHpLoss(this, tiers.mindRendHpLoss, sourceActor, params.item);
+    }
+
+    if (Number(applied) > 0 && tiers.tier120) {
+      const pending = {
+        sourceActorUuid: sourceActor.uuid,
+        sourceItemUuid: params.item.uuid,
+      };
+      this[PENDING_OVERFLOW] = pending;
+      globalThis.setTimeout(() => {
+        if (this[PENDING_OVERFLOW] === pending) delete this[PENDING_OVERFLOW];
+      }, 100);
+    }
+    return applied;
+  };
+  patched[PATCH_MARKER] = true;
+  ActorClass.prototype.applyDamage = patched;
+}
+
+async function applyMindRendHpLoss(target, amount, sourceActor, move) {
+  if (!target || amount <= 0 || isImmuneToEffectHpLoss(target)) return 0;
+  const delta = target.calculateHealthDelta?.(amount);
+  if (!delta?.updates || !Object.keys(delta.updates).length) return 0;
+  await target.update(delta.updates, {
+    [MODULE_ID]: {
+      skipUdtEffectRecalculation: true,
+      source: "psi-gauge-mind-rend",
+      sourceActorUuid: sourceActor?.uuid ?? null,
+      sourceItemUuid: move?.uuid ?? null,
+    },
+  });
+  return Number(delta.totalApplied ?? 0);
+}
+
+function isImmuneToEffectHpLoss(actor) {
+  if (actor.system?.modifiers?.immuneToEffectDamage === true) return true;
+  const options = ["damage", "damage:component:effect"];
+  return actor.iwr?.immunities?.some?.((immunity) => immunity.test(options)) ?? false;
 }
 
 function endTurnKey(combatant, encounter) {
@@ -782,16 +1018,20 @@ function isEnabled() {
 }
 
 function formatEffectName(state) {
-  return `${state.baseName} (${state.value} PK)`;
+  return `${state.baseName} (${state.value} PSI)`;
 }
 
 function stripMeterSuffix(name) {
-  return String(name ?? "Effect: PSI Gauge").replace(/\s*\(\d+\s+(?:PK|PSI)\)$/i, "");
+  return String(name ?? "Effect: Psi Gauge [UDT]").replace(/\s*\(\d+\s+(?:PK|PSI)\)$/i, "");
 }
 
 function gaugeEffectFromActor(actorOrEffect) {
   if (actorOrEffect?.documentName === "Item") return actorOrEffect;
   return getGaugeEffect(actorOrEffect);
+}
+
+function getSourceId(item) {
+  return item?.sourceId ?? item?.flags?.core?.sourceId ?? null;
 }
 
 function exposeApi() {
@@ -813,12 +1053,7 @@ function exposeApi() {
     reset: async (actor) => {
       const effect = gaugeEffectFromActor(actor);
       if (!effect) throw new Error("PSI Gauge Effect not found.");
-      return updateGaugeState(effect, { value: 0, awakening: null, lastEndTurnPromptKey: null });
-    },
-    chooseAwakening: async (actor) => {
-      const effect = gaugeEffectFromActor(actor);
-      if (!effect) throw new Error("PSI Gauge Effect not found.");
-      return chooseAwakening(effect);
+      return updateGaugeState(effect, { value: 0, lastEndTurnPromptKey: null });
     },
     prompt: async (actor) => {
       const effect = gaugeEffectFromActor(actor);
