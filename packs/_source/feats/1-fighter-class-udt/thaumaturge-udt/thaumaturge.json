@@ -5,7 +5,7 @@
   "img": "/systems/ptu/static/css/images/icons/class_feat_icon.png",
   "system": {
     "origin": "Phemenon Campaign Guide",
-    "effect": "[Class] Class Stat Tag : +Special Attack ou +Special Defense. Vous gagnez L’Art des Tatouages Runiques, considéré étudié, et Tisseur de Runes. Vous pouvez appliquer plusieurs Runes par Tattoo. Une Rune fabriquée puis immédiatement enchantée sur votre propre Tattoo coûte la moitié, uniquement via un moteur de crafting transactionnel compatible. Les attaques accordées par ces Runes sont des Thaumaturge Attacks.",
+    "effect": "[Class] Class Stat Tag : +SP.Attack ou +SP.Defense. Vous pouvez mémoriser et utiliser toutes les Standard Runes. Pour chaque tranche de 2 Features de Thaumaturge possédées, sans compter cette Feature de classe, choisissez définitivement 1 Treasure Rune supplémentaire à mémoriser et à utiliser par la suite. Vous pouvez appliquer plusieurs Runes par Tattoo. Les attaques accordées par ces Runes sont des Thaumaturge Attacks.",
     "snippet": "",
     "rules": [
       {
@@ -15,11 +15,11 @@
         "choices": [
           {
             "value": "spatk",
-            "label": "Special Attack"
+            "label": "SP.Attack"
           },
           {
             "value": "spdef",
-            "label": "Special Defense"
+            "label": "SP.Defense"
           }
         ]
       },
@@ -31,18 +31,6 @@
         "priority": 20,
         "predicate": [],
         "phase": "applyAEs"
-      },
-      {
-        "key": "GrantItem",
-        "predicate": [],
-        "uuid": "Compendium.pokemon-fg-compendia.books.Item.704d67bf65a3853b",
-        "allowduplicate": false
-      },
-      {
-        "key": "GrantItem",
-        "predicate": [],
-        "uuid": "Compendium.pokemon-fg-compendia.edges.Item.f49d8714cd5459b4",
-        "allowduplicate": false
       },
       {
         "key": "RunicTattooController"
@@ -68,7 +56,7 @@
     "stackSlugs": false,
     "keywords": [
       "Class",
-      "+Special Attack ou Special Defense"
+      "+SP.Attack ou SP.Defense"
     ],
     "frequency": {
       "type": "static",

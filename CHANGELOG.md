@@ -6,20 +6,20 @@
 
 - Classes complètes `Bretteur [UDT]` et `Thaumaturge [UDT]` en français,
   avec 22 Feats/Techniques et 9 Effects/contrôleurs.
-- `Tisseur de Runes [UDT]` et `L’Art des Tatouages Runiques [UDT]`, absents
-  des sources locales précédentes, avec IDs stables et attribution sans doublon.
+- Accès à toutes les Standard Runes dès la classe et mémoire permanente d’une
+  Treasure Rune par tranche de 2 Features de Thaumaturge hors classe.
 - Services Panache/Swagger, Class Stat, Runic Tattoos, provenance Rune→Attack,
   seuils RE, Restauration d’Urgence et Start Anew.
 - Migration idempotente en simulation par défaut, macros d’audit/validation et
-  suite dédiée de 21 + 33 scénarios d’acceptation.
+  suite dédiée de 21 + 41 scénarios d’acceptation.
 
 ### Sécurité et validation
 
 - Aucun Move source n’est modifié : les changements d’attaque restent dans
   des contextes temporaires et des assistants.
-- Le craft à demi-coût reste désactivé faute de transaction atomique; aucune
-  simple soustraction d’argent n’est effectuée.
-- Build complet, 2 780 documents, 8 177 UUIDs officiels et 3 826 assets PTR
+- `Rune Weaver` et `The Art of Runic Tattoos` ne sont ni créés ni accordés;
+  les anciennes copies sur Actor sont seulement signalées par l’audit.
+- Build complet, 2 778 documents, 8 177 UUIDs officiels et 3 825 assets PTR
   vérifiés localement contre le système officiel 4.4.3.37.
 
 ## 0.5.0

@@ -47,6 +47,7 @@ function publishTattooOptions(actor) {
   for (const tattoo of getTattoos(actor, { live: true })) {
     if (!tattoo.active) continue;
     for (const assignment of tattoo.assignments ?? []) {
+      if (!assignment.active) continue;
       domain[`runic:equipped:${assignment.runeItemId}`] = true;
       domain[`thaumaturge:rune:${assignment.runeItemId}`] = true;
       domain[`thaumaturge:tattoo:${tattoo.slot}`] = true;
@@ -92,10 +93,18 @@ function equipmentForTattoo(actor, slot) {
 function getTattoos(actor, { live = false } = {}) {
   return getRawTattoos(actor).filter((tattoo) => tattoo.configured).map((tattoo) => {
     const equipmentItemId = live ? equipmentForTattoo(actor, tattoo.slot) : null;
-    const assignments = tattoo.assignments.map((assignment) => ({
-      ...assignment,
-      active: !tattoo.disabledUntilSceneEnd && !tattoo.disabledRuneIds.includes(assignment.runeItemId) && !equipmentItemId,
-    }));
+    const assignments = tattoo.assignments.map((assignment) => {
+      const rune = actor.items.get(assignment.runeItemId);
+      const sourceRuneUuid = game[MODULE_API]?.thaumaturgeRuneMemory?.canonicalSourceUuid?.(rune) || assignment.sourceRuneUuid;
+      const access = game[MODULE_API]?.thaumaturgeRuneMemory?.canUseRune?.(actor, rune)
+        ?? { allowed: assignment.runeTier === "standard", reason: "memory-api-unavailable" };
+      return {
+        ...assignment,
+        sourceRuneUuid,
+        access,
+        active: access.allowed && !tattoo.disabledUntilSceneEnd && !tattoo.disabledRuneIds.includes(assignment.runeItemId) && !equipmentItemId,
+      };
+    });
     return {
       ...tattoo,
       equipmentItemId,
@@ -118,17 +127,22 @@ function normalizeEffectCategory(metadata, provided) {
   return "other";
 }
 
-function normalizeAssignment(actor, input) {
-  const runeItemId = typeof input === "string" ? input : input?.runeItemId;
-  const rune = actor.items.get(runeItemId);
+async function normalizeAssignment(actor, input) {
+  const requested = typeof input === "string" ? input : input?.sourceRuneUuid ?? input?.runeItemId;
+  const rune = String(requested ?? "").startsWith("Compendium.")
+    ? await game[MODULE_API]?.thaumaturgeRuneMemory?.ensureRuneItem?.(actor, requested)
+    : actor.items.get(requested);
+  const runeItemId = rune?.id;
   if (!rune || !game.ptrRunic?.isRuneItem?.(rune)) throw new Error(`Rune invalide : ${runeItemId}`);
+  const access = game[MODULE_API]?.thaumaturgeRuneMemory?.canUseRune?.(actor, rune);
+  if (!access?.allowed) throw new Error(access?.reason === "treasure-rune-not-memorized" ? "Cette Treasure Rune n’a pas été mémorisée." : "Cette Rune n’est pas accessible au Thaumaturge.");
   const metadata = game.ptrRunic.getRuneMetadata(rune);
   const keywords = normalizeKeywords(rune);
   const effectCategory = normalizeEffectCategory(metadata, input?.effectCategory);
   return {
     id: input?.id ?? foundry.utils.randomID(),
     runeItemId,
-    sourceRuneUuid: rune.uuid,
+    sourceRuneUuid: game[MODULE_API].thaumaturgeRuneMemory.canonicalSourceUuid(rune),
     reCost: Number(metadata.slotRune) || 1,
     runeTier: keywords.includes("Standard Rune") ? "standard" : (keywords.includes("Treasure Rune") ? "treasure" : "unknown"),
     isBasicRune: String(metadata.runeCategory).toLowerCase() === "basic",
@@ -161,7 +175,7 @@ async function ensureController(actor, slot, existingId = null) {
 async function configureTattoo(actor, slot, assignments = []) {
   if (!actor?.isOwner || !hasFeature(actor, "thaumaturge")) throw new Error("Thaumaturge et la permission Owner sont requis.");
   if (!TATTOO_SLOTS.includes(slot)) throw new Error(`Slot de Tattoo invalide : ${slot}`);
-  const normalized = assignments.map((input) => normalizeAssignment(actor, input));
+  const normalized = await Promise.all(assignments.map((input) => normalizeAssignment(actor, input)));
   const pools = restrictedPools({
     slot,
     featureCount: countFeatures(actor),
@@ -291,4 +305,3 @@ function exposeApi() {
   const module = game.modules.get(MODULE_ID);
   if (module) { module.api ??= {}; module.api.runicTattoos = api; }
 }
-

@@ -7,7 +7,6 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MODULE_ID = "pokemon-fg-compendia";
 const CONTENT_VERSION = "0.6.0";
 const FIGHTER_FOLDER = "c4Wx4ZQs3sTG1UWk";
-const EDGE_FOLDER = "QAcAf1nqSRf08iI0";
 const EFFECT_FOLDER = "kqIhrjoafTvLJ81k";
 const CLASS_ICON = "/systems/ptu/static/css/images/icons/class_feat_icon.png";
 const FEAT_ICON = "/systems/ptu/static/css/images/icons/feat_icon.png";
@@ -195,46 +194,6 @@ function effectItem({ slug, name, referenceName, effect, valued = false, rules =
   };
 }
 
-function item({ slug, name, referenceName, effect, kind = "book", rules = [], folder = null, type = "item", keywords = [], cost = "0", img = "icons/sundries/books/book-backed-blue-gold.webp" }) {
-  return {
-    folder,
-    name,
-    type,
-    img,
-    system: {
-      origin: "Phemenon Campaign Guide",
-      effect,
-      snippet: "",
-      rules,
-      enabled: true,
-      slug,
-      contentSet: "homebrew",
-      replacesSlug: "",
-      schema: { version: null, lastMigration: null },
-      referenceEffect: "",
-      source: { value: "Phemenon Campaign Guide" },
-      stackSlugs: false,
-      keywords,
-      frequency: { type: "at-will", max: 0, custom: "", modifiers: { priorityLimited: false, priorityAdvanced: false, priority: false, reaction: false, interrupt: false } },
-      actionCost: { standard: false, rapid: false, shift: false, free: false, extended: false },
-      ap: { cost: 0, bind: false },
-      leagueLegal: false,
-      prerequisites: [],
-      notes: `Nom anglais : ${referenceName}`,
-      free: false,
-      ...(type === "item" ? { quantity: "1", category: "", cost, consumable: "0", subtype: "", container: false, automation: [], name, useCount: 0 } : {}),
-    },
-    effects: [],
-    flags: {
-      ptu: { showInTokenPanel: false },
-      [MODULE_ID]: metadata({ slug, kind, referenceName, automation: "assisted" }),
-    },
-    _stats: stats(),
-    ownership: { default: 0 },
-    _id: id(slug),
-  };
-}
-
 const swashFolder = folder({ slug: "swashbuckler", name: "Bretteur [UDT]", parent: FIGHTER_FOLDER });
 const thaumFolder = folder({ slug: "thaumaturge", name: "Thaumaturge [UDT]", parent: FIGHTER_FOLDER });
 const swashClass = "Bretteur [UDT]";
@@ -293,31 +252,6 @@ function techniqueRank(rank, prerequisite) {
     statDefault: "atk",
   });
 }
-
-const runeWeaver = item({
-  slug: "rune-weaver",
-  name: "Tisseur de Runes [UDT]",
-  referenceName: "Rune Weaver",
-  type: "edge",
-  folder: EDGE_FOLDER,
-  kind: "trait",
-  keywords: ["UDT", "Crafting"],
-  img: "/systems/ptu/static/css/images/icons/edge_icon.png",
-  effect: "Prérequis source : Occult Education Expert ou Technology Education Expert. Vous pouvez fabriquer toute Rune pour 1 000 ₽ plus ses matériaux listés. En dépensant 1 Stamina, vous pouvez enchanter ou désenchanter des Runes sur un objet et activer ou désactiver leurs effets si sa capacité RE le permet. Un Alchemy Kit est requis. Le revenu augmente de +50 ₽.",
-});
-runeWeaver.system.prerequisites = ["Occult Education Expert ou Technology Education Expert"];
-
-const runicBook = item({
-  slug: "the-art-of-runic-tattoos",
-  name: "L’Art des Tatouages Runiques [UDT]",
-  referenceName: "The Art of Runic Tattoos",
-  kind: "book",
-  keywords: ["Book", "Tome", "Rune Weaver", "Runic Tattoo"],
-  cost: "0",
-  effect: "[Tome] [Expertise — Rune Weaver] [Simple Encryption] [Topic — Focus/Occult Education]. En dépensant 3 Stamina, enchantez une Rune directement sur votre corps; elle occupe un slot d’équipement. Limites RE : Main Hand 5, Off-Hand 5, Body 6, Head 2, Foot 2. Si un objet occupe le même slot, les effets du Tattoo sont désactivés sans détruire ses Runes. Normalement une seule Rune peut occuper un Tattoo. Les effets de Weapon Attack s’appliquent plutôt à toutes les Damaging Attacks.",
-});
-runicBook.flags[MODULE_ID].studied = true;
-runicBook.flags[MODULE_ID].studyMode = "automatic-by-thaumaturge";
 
 const panache = effectItem({
   slug: "swashbuckler-panache-coat",
@@ -385,12 +319,10 @@ const swashFeats = [
 const thaumFeats = [
   feat({
     slug: "thaumaturge", name: "Thaumaturge [UDT]", referenceName: "Thaumaturge", classSlug: "thaumaturge", className: thaumClass, folderId: thaumFolder._id, root: true, statDefault: "spatk",
-    effect: "[Class] Class Stat Tag : +Special Attack ou +Special Defense. Vous gagnez L’Art des Tatouages Runiques, considéré étudié, et Tisseur de Runes. Vous pouvez appliquer plusieurs Runes par Tattoo. Une Rune fabriquée puis immédiatement enchantée sur votre propre Tattoo coûte la moitié, uniquement via un moteur de crafting transactionnel compatible. Les attaques accordées par ces Runes sont des Thaumaturge Attacks.",
-    prerequisites: ["Focus Novice", "Occult Education Novice"], keywords: ["Class", "+Special Attack ou Special Defense"],
+    effect: "[Class] Class Stat Tag : +SP.Attack ou +SP.Defense. Vous pouvez mémoriser et utiliser toutes les Standard Runes. Pour chaque tranche de 2 Features de Thaumaturge possédées, sans compter cette Feature de classe, choisissez définitivement 1 Treasure Rune supplémentaire à mémoriser et à utiliser par la suite. Vous pouvez appliquer plusieurs Runes par Tattoo. Les attaques accordées par ces Runes sont des Thaumaturge Attacks.",
+    prerequisites: ["Focus Novice", "Occult Education Novice"], keywords: ["Class", "+SP.Attack ou SP.Defense"],
     rules: [
-      ...classStatRules("thaumaturge", [{ value: "spatk", label: "Special Attack" }, { value: "spdef", label: "Special Defense" }], { root: true }),
-      { key: "GrantItem", predicate: [], uuid: `Compendium.${MODULE_ID}.books.Item.${runicBook._id}`, allowduplicate: false },
-      { key: "GrantItem", predicate: [], uuid: `Compendium.${MODULE_ID}.edges.Item.${runeWeaver._id}`, allowduplicate: false },
+      ...classStatRules("thaumaturge", [{ value: "spatk", label: "SP.Attack" }, { value: "spdef", label: "SP.Defense" }], { root: true }),
       { key: "RunicTattooController" },
       { key: "RollOption", domain: "all", option: "class:thaumaturge" },
     ], automation: "full",
@@ -430,8 +362,6 @@ const outputs = [
   ["packs/_source/feats/1-fighter-class-udt/thaumaturge-udt/_folder.json", thaumFolder],
   ...swashFeats.map((entry) => [`packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/${entry.system.slug}.json`, entry]),
   ...thaumFeats.map((entry) => [`packs/_source/feats/1-fighter-class-udt/thaumaturge-udt/${entry.system.slug}.json`, entry]),
-  ["packs/_source/edges/udt/rune-weaver.json", runeWeaver],
-  ["packs/_source/books/the-art-of-runic-tattoos.json", runicBook],
   ["packs/_source/effects/1-effet-udt/effect-swashbuckler-panache-coat.json", panache],
   ["packs/_source/effects/1-effet-udt/effect-swashbuckler-defiant-swagger.json", swagger],
   ["packs/_source/effects/1-effet-udt/effect-thaumaturge-runic-tattoo-controller.json", tattooController],

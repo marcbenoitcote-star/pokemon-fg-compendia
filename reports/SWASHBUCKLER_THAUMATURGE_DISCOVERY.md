@@ -21,7 +21,7 @@ La version réellement chargée de Foundry et la liste actuelle des modules acti
 - La page originale de Phemenon décrit le palier 2+ du Finisher comme « flanked », tandis que la capture et la spécification demandent `Off Guard` et `Vulnerable`. L’intégration conserve ces deux états.
 - La page originale de Phemenon indique « Twice per round » au seuil défensif 20 RE, tandis que la capture et la spécification demandent une fois par Round. L’intégration retient une fois par Round.
 - Les trois lignes de Techniques répètent « Rank 1 Prerequisites ». Elles sont normalisées en rangs 1/2/3 avec prérequis Bretteur / Adept / Expert.
-- L’index Phemenon mentionne `Dueling Proficiency` et `Rune Weaver` comme prérequis de première Feature, alors que les pages de classe fournies utilisent les Skills Novice. Les pages de classe sont conservées.
+- La correction du demandeur du 2026-08-21 remplace les mentions `Rune Weaver` et `The Art of Runic Tattoos` : ces éléments n’existent plus. Le Thaumaturge accède aux Standard Runes dès la classe et mémorise une Treasure Rune par paire de Features hors classe.
 
 ## Conventions existantes trouvées
 
@@ -40,7 +40,6 @@ La version réellement chargée de Foundry et la liste actuelle des modules acti
 | Critical Hit | `flags.ptu.context.targets[].outcome = "crit-hit"` | donnée structurée de message, sans lecture du texte du chat |
 | Status | Item `condition` créé sur l’Actor | annulation assistée après création; aucun hook public pré-finalisation confirmé |
 | Réaction/Interrupt | aucun bus de réactions générique local | bouton structuré sur la carte d’attaque pour Parade |
-| Crafting | aucun moteur transactionnel trouvé | réduction de coût non automatisée; aucune mutation directe d’argent |
 | Runes/Tattoo | API `game.ptrRunic` et flags Actor | extension contrôlée par Pokémon FG, sans modifier Runic Tab |
 
 ## Rule Elements réellement installés
@@ -67,7 +66,7 @@ Signatures importantes confirmées :
 - activation : Roll Option `runic:equipped:<runeItemId>`.
 - les Items accordés par `GrantItem` ne conservent nativement que `sourceId` et `grantedBy`; la provenance Tattoo complète doit donc être ajoutée par Pokémon FG.
 
-`Rune Weaver` et `The Art of Runic Tattoos` n’existaient ni dans le module, ni dans les exports fournis, ni dans la source officielle installée. Ils sont créés une seule fois depuis le texte Phemenon avec les identifiants locaux stables `f49d8714cd5459b4` et `704d67bf65a3853b`.
+`Rune Weaver` et `The Art of Runic Tattoos` sont explicitement obsolètes. Aucun document de compendium et aucun `GrantItem` ne doivent les recréer. Les anciennes copies déjà présentes sur un Actor sont signalées, jamais supprimées automatiquement.
 
 ## UUIDs officiels réutilisés
 
@@ -81,7 +80,5 @@ Signatures importantes confirmées :
 
 ## Blocages techniques explicites
 
-1. Aucun moteur de crafting transactionnel n’expose paiement, matériaux, rollback et création atomique. La réduction de moitié du Thaumaturge est documentée et retournée comme indisponible par l’API; le module ne modifie jamais seulement `system.money`.
-2. L’état actuel des modules facultatifs doit être capturé dans le monde de test. Aucun adapter visuel n’est activé par supposition.
-3. Le système n’expose pas de hook public générique avant finalisation pour toutes les applications de Status ni pour tous les changements de DB. Ces effets utilisent des cartes/contextes assistés et une validation MJ, sans mutation permanente de l’Item source.
-
+1. L’état actuel des modules facultatifs doit être capturé dans le monde de test. Aucun adapter visuel n’est activé par supposition.
+2. Le système n’expose pas de hook public générique avant finalisation pour toutes les applications de Status ni pour tous les changements de DB. Ces effets utilisent des cartes/contextes assistés et une validation MJ, sans mutation permanente de l’Item source.

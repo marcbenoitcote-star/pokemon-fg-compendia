@@ -9,7 +9,7 @@ le masquer ou le retirer sans maintenir un fork complet du système.
 ## Contenu
 
 - Feats et Poke Edges conservés après le nettoyage Pokemon FG;
-- 25 Books UDT dans un compendium dédié;
+- 24 Books UDT dans un compendium dédié;
 - 224 Runes dans un compendium dédié, dont 129 automatisées avec 169 Rule
   Elements;
 - dossiers séparés pour `Glitch Bender`, `Heartless`, `Mentor`, `Messiah`,
@@ -37,7 +37,7 @@ Les 14 packs appliquent automatiquement les permissions suivantes : `PLAYER`
 est `OBSERVER`, `TRUSTED` hérite de `PLAYER`, et `ASSISTANT` est `OWNER`.
 Les joueurs peuvent donc consulter les compendiums sans pouvoir les modifier.
 
-Le module contient 2 780 documents répartis dans 14 packs. Le rapport
+Le module contient 2 778 documents répartis dans 14 packs. Le rapport
 [content-summary.json](./reports/content-summary.json) conserve la provenance
 des exports de base; [additional-pack-import.json](./reports/additional-pack-import.json)
 conserve les empreintes SHA-256 et les comptes exacts des Books et des Runes.
@@ -70,9 +70,17 @@ Tattoo, pools RE restreints, provenance Rune→Attack/Ability, désactivation de
 Start Anew et seuils dynamiques de Renforcer la Chair. Les effets propres à une
 attaque sont des contextes temporaires; le Move source n’est jamais changé.
 
+Son Class Stat Tag est `SP.Attack` ou `SP.Defense` (`spatk`/`spdef` dans les
+données PTR). Toutes les Standard Runes sont accessibles dès la Feature de
+classe. Chaque paire de Features de Thaumaturge possédées, hors Feature de
+classe, ouvre un choix permanent de Treasure Rune : 2/4/6 Features donnent
+respectivement 1/2/3 Runes mémorisées. La macro
+`manage-thaumaturge-rune-memory.js` présente le choix disponible; une Treasure
+Rune non mémorisée reste inactive sans être supprimée.
+
 Avant une migration réelle, sauvegarder le monde et exécuter la macro avec
-`DRY_RUN = true`. La réduction de craft à demi-coût reste manuelle tant qu’un
-moteur transactionnel compatible n’est pas disponible.
+`DRY_RUN = true`. La migration ne choisit et ne supprime jamais une Treasure
+Rune à la place du joueur ou du MJ.
 
 ## Organisation des classes — version 0.2.1
 

@@ -28,6 +28,7 @@
     "scripts/automations/swashbuckler-core.mjs",
     "scripts/automations/swashbuckler.js",
     "scripts/automations/thaumaturge-core.mjs",
+    "scripts/automations/thaumaturge-rune-memory.js",
     "scripts/automations/runic-tattoo-service.js",
     "scripts/automations/runic-threshold-service.js",
     "scripts/automations/thaumaturge.js"

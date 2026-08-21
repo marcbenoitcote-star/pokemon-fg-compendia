@@ -27,9 +27,12 @@ import {
   defensiveDamageReduction,
   drawPowerEffectiveness,
   nextEffectivenessStep,
+  normalizeMemorizedTreasureRunes,
   restrictedPools,
+  runeAccessDecision,
   startAnewDamageBase,
   thresholdState,
+  treasureMemoryCapacity,
   twoTicks,
 } from "./automations/thaumaturge-core.mjs";
 import {
@@ -62,16 +65,15 @@ async function documents(relative) {
   return results;
 }
 
-const [manifest, contentMap, swashDocs, thaumDocs, runeWeaver, runicBook, effects, swashSource, tattooSource, thresholdSource, thaumSource, migrationSource, activeModules] = await Promise.all([
+const [manifest, contentMap, swashDocs, thaumDocs, effects, swashSource, tattooSource, runeMemorySource, thresholdSource, thaumSource, migrationSource, activeModules] = await Promise.all([
   json("module.json"),
   json("foundry/patches/swashbuckler-thaumaturge/content-map.json"),
   documents("packs/_source/feats/1-fighter-class-udt/swashbuckler-udt"),
   documents("packs/_source/feats/1-fighter-class-udt/thaumaturge-udt"),
-  json("packs/_source/edges/udt/rune-weaver.json"),
-  json("packs/_source/books/the-art-of-runic-tattoos.json"),
   documents("packs/_source/effects/1-effet-udt"),
   source("scripts/automations/swashbuckler.js"),
   source("scripts/automations/runic-tattoo-service.js"),
+  source("scripts/automations/thaumaturge-rune-memory.js"),
   source("scripts/automations/runic-threshold-service.js"),
   source("scripts/automations/thaumaturge.js"),
   source("foundry/patches/swashbuckler-thaumaturge/migrate-actors.js"),
@@ -84,20 +86,23 @@ for (const modulePath of [
   "scripts/automations/swashbuckler-core.mjs",
   "scripts/automations/swashbuckler.js",
   "scripts/automations/thaumaturge-core.mjs",
+  "scripts/automations/thaumaturge-rune-memory.js",
   "scripts/automations/runic-tattoo-service.js",
   "scripts/automations/runic-threshold-service.js",
   "scripts/automations/thaumaturge.js",
 ]) assert(manifest.esmodules.includes(modulePath), `Missing esmodule ${modulePath}`);
 assert.equal(swashDocs.length, 15);
 assert.equal(thaumDocs.length, 7);
-assert.equal(new Set([...swashDocs, ...thaumDocs, runeWeaver, runicBook].map((entry) => entry._id)).size, 24);
-assert([...swashDocs, ...thaumDocs, runeWeaver, runicBook].every((entry) => /^[A-Za-z0-9]{16}$/.test(entry._id)));
+assert.equal(new Set([...swashDocs, ...thaumDocs].map((entry) => entry._id)).size, 22);
+assert([...swashDocs, ...thaumDocs].every((entry) => /^[A-Za-z0-9]{16}$/.test(entry._id)));
 
 const swashClass = swashDocs.find((entry) => entry.system.slug === "swashbuckler");
 const thaumClass = thaumDocs.find((entry) => entry.system.slug === "thaumaturge");
 assert(swashClass && thaumClass);
 assert.deepEqual(swashClass.system.rules[0].choices.map((entry) => entry.value), ["atk", "spd"]);
 assert.deepEqual(thaumClass.system.rules[0].choices.map((entry) => entry.value), ["spatk", "spdef"]);
+assert.deepEqual(swashClass.system.rules[0].choices.map((entry) => entry.label), ["Attack", "Speed"]);
+assert.deepEqual(thaumClass.system.rules[0].choices.map((entry) => entry.label), ["SP.Attack", "SP.Defense"]);
 for (const item of [...swashDocs, ...thaumDocs].filter((entry) => entry.flags[MODULE_ID].countsAsClassFeature)) {
   const classSlug = item.flags[MODULE_ID].classSlug;
   const flag = `${classSlug}ClassStat`;
@@ -127,14 +132,15 @@ const buckle = swashDocs.find((entry) => entry.system.slug === "swashbuckler-buc
 assert.deepEqual([buckle.system.frequency.type, buckle.system.frequency.max, buckle.system.actionCost.standard, buckle.system.frequency.modifiers.interrupt], ["scene", 2, true, true]);
 const parry = techniques.find((entry) => entry.system.slug.endsWith("duelists-parry"));
 assert.deepEqual([parry.system.ap.cost, parry.system.actionCost.rapid, parry.system.frequency.modifiers.interrupt], [2, true, true]);
-assert(thaumClass.system.rules.some((rule) => rule.uuid === `Compendium.${MODULE_ID}.books.Item.${runicBook._id}` && rule.allowduplicate === false));
-assert(thaumClass.system.rules.some((rule) => rule.uuid === `Compendium.${MODULE_ID}.edges.Item.${runeWeaver._id}` && rule.allowduplicate === false));
+assert.equal(thaumClass.system.rules.filter((rule) => rule.key === "GrantItem").length, 0);
+assert(thaumClass.system.effect.includes("Standard Runes"));
+assert(thaumClass.system.effect.includes("2 Features de Thaumaturge"));
 assert.deepEqual(thaumDocs.find((entry) => entry.system.slug === "thaumaturge-start-anew").system.frequency, {
   type: "scene", max: 2, custom: "", modifiers: { priorityLimited: false, priorityAdvanced: false, priority: false, reaction: false, interrupt: false },
 });
-assert.equal(runeWeaver.system.slug, "rune-weaver");
-assert.equal(runicBook.system.slug, "the-art-of-runic-tattoos");
 assert.equal(activeModules.captured, false);
+await assert.rejects(readFile(path.join(root, "packs/_source/edges/udt/rune-weaver.json"), "utf8"));
+await assert.rejects(readFile(path.join(root, "packs/_source/books/the-art-of-runic-tattoos.json"), "utf8"));
 
 // 21 Swashbuckler acceptance scenarios.
 const turn1 = combatTurnKey({ id: "combat", round: 1, turn: 0 });
@@ -164,12 +170,12 @@ assert.equal(FINISHER_COUNTS_POST_SPEND_SWAGGER, true);
 assert.equal(finisherSwagger({ swaggerBeforeSpend: 1 }), 2);
 assert.equal(validateTechniqueSelections(["a", "a"]).valid, false);
 
-// 33 Thaumaturge acceptance scenarios.
-assert.equal(thaumClass.system.rules.filter((rule) => rule.key === "GrantItem").length, 2); // 1
+// 41 Thaumaturge acceptance scenarios.
+assert.equal(thaumClass.system.rules.filter((rule) => rule.key === "GrantItem").length, 0); // 1
 assert(tattooSource.includes("assignments.map")); // 2
 assert(tattooSource.includes("blockedByEquipment")); // 3
-assert(thaumSource.includes("available: false") && thaumSource.includes("transactionnel")); // 4
-assert(thaumSource.includes("ne modifie jamais directement l’argent")); // 5
+assert(runeMemorySource.includes("standardRunesAvailable")); // 4
+assert(runeMemorySource.includes("memorizeTreasureRune")); // 5
 assert.deepEqual(restrictedPools({ slot: "main-hand", featureCount: 1, offensiveInscription: true, defensiveInscription: true }), { baseRE: 5, offensiveInscriptionRE: 2, defensiveInscriptionRE: 0 }); // 6
 assert.equal(allocateRestrictedRE({ assignments: [{ id: "s", reCost: 7, runeTier: "standard", effectCategory: "damaging-attack" }], pools: { baseRE: 5, offensiveInscriptionRE: 2, defensiveInscriptionRE: 0 } }).valid, true); // 7
 assert.equal(allocateRestrictedRE({ assignments: [{ id: "x", reCost: 7, runeTier: "treasure", effectCategory: "damaging-attack" }], pools: { baseRE: 5, offensiveInscriptionRE: 2, defensiveInscriptionRE: 0 } }).valid, false); // 7 invalid
@@ -200,6 +206,14 @@ assert(thresholdSource.includes("threshold-lost") && thresholdSource.includes("e
 assert.equal(countTattooRE([{ active: true, assignments: [{ reCost: 8, effectCategory: "damaging-attack", active: false }] }]).offensive, 0); // 32
 assert.equal(twoTicks(40, 100, 10), 60);
 assert.equal(THAUMATURGE_OFFENSE_8_AC_DELTA, 1);
+assert.deepEqual([0, 1, 2, 3, 4, 5, 6].map(treasureMemoryCapacity), [0, 0, 1, 1, 2, 2, 3]); // 34
+assert.deepEqual(normalizeMemorizedTreasureRunes(["a", "a", "", null, "b"]), ["a", "b"]); // 35
+assert.deepEqual(runeAccessDecision({ hasThaumaturge: true, runeTier: "standard" }), { allowed: true, reason: "standard-rune" }); // 36
+assert.deepEqual(runeAccessDecision({ hasThaumaturge: false, runeTier: "standard" }), { allowed: false, reason: "thaumaturge-required" }); // 37
+assert.deepEqual(runeAccessDecision({ hasThaumaturge: true, runeTier: "treasure", sourceRuneUuid: "T1", memorizedTreasureRunes: [] }), { allowed: false, reason: "treasure-rune-not-memorized" }); // 38
+assert.deepEqual(runeAccessDecision({ hasThaumaturge: true, runeTier: "treasure", sourceRuneUuid: "T1", memorizedTreasureRunes: ["T1"] }), { allowed: true, reason: "memorized-treasure-rune" }); // 39
+assert(runeMemorySource.includes("isNonClassThaumaturgeFeature") && runeMemorySource.includes('metadata?.kind !== "class"')); // 40
+assert(runeMemorySource.includes("Ce choix est permanent") && !runeMemorySource.includes("forgetTreasureRune")); // 41
 
 const thresholdEffects = effects.filter((entry) => entry.flags?.[MODULE_ID]?.kind === "threshold");
 assert.equal(thresholdEffects.length, 6);
@@ -209,7 +223,9 @@ assert(migrationSource.includes("ambiguous"));
 assert(!migrationSource.includes("deleteEmbeddedDocuments"));
 assert.equal(contentMap.version, "0.6.0");
 
-const allText = JSON.stringify([...swashDocs, ...thaumDocs, runeWeaver, runicBook, ...thresholdEffects]);
+const allText = JSON.stringify([...swashDocs, ...thaumDocs, ...thresholdEffects]);
 assert(!allText.includes("undefined"));
+assert(!allText.includes("Rune Weaver"));
+assert(!allText.includes("The Art of Runic Tattoos"));
 
-console.log("Pokemon FG Swashbuckler/Thaumaturge validation passed (21 + 33 acceptance scenarios, data and migration checks)." );
+console.log("Pokemon FG Swashbuckler/Thaumaturge validation passed (21 + 41 acceptance scenarios, data and migration checks)." );

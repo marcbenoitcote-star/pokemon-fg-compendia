@@ -8,21 +8,21 @@ Commande dédiée :
 npm run validate:swash-thaum
 ```
 
-Résultat final du 2026-08-21 : **PASS** — 21 scénarios Bretteur, 33 scénarios Thaumaturge, données, UUIDs, Rule Elements, migration et absence de chemin `undefined`.
+Résultat final du 2026-08-21 : **PASS** — 21 scénarios Bretteur, 41 scénarios Thaumaturge, données, UUIDs, Rule Elements, migration et absence de chemin `undefined`.
 
 | Validation locale | Résultat |
 |---|---|
-| Génération déterministe des 35 sources | PASS |
+| Génération déterministe des 33 sources | PASS |
 | Build des 14 packs LevelDB | PASS |
-| Manifest, contenu et dossiers | PASS, 2 780 documents |
-| Rule Elements | PASS, 3 801 règles, 0 warning, 0 erreur |
+| Manifest, contenu et dossiers | PASS, 2 778 documents |
+| Rule Elements | PASS, 3 799 règles, 0 warning, 0 erreur |
 | 224 Runes / 169 règles Rune | PASS |
 | Régressions PSI Gauge, Taskmaster, Lessons | PASS |
-| Bretteur 21 + Thaumaturge 33 | PASS |
-| PTR officiel 4.4.3.37 | PASS, 8 177 UUIDs et 3 826 assets résolus |
-| Paquet local 0.6.0 | PASS, 190 fichiers |
+| Bretteur 21 + Thaumaturge 41 | PASS |
+| PTR officiel 4.4.3.37 | PASS, 8 177 UUIDs et 3 825 assets résolus |
+| Paquet local 0.6.0 | PASS, 192 fichiers |
 
-Archive : `dist/pokemon-fg-compendia-v0.6.0.zip`, 9 410 247 octets, SHA-256 `82e1e074181a7ad207efb9c8afa3030bd3b5908ca5402fe40effcbda1c2c1595`.
+Archive : `dist/pokemon-fg-compendia-v0.6.0.zip`, 9 412 978 octets, SHA-256 `97c7dc3679cb60bb1d05328a369d47c939a6aa452281f24f470f64a469dfa19a`.
 
 ## Validation en monde de test
 
@@ -33,7 +33,9 @@ Archive : `dist/pokemon-fg-compendia-v0.6.0.zip`, 9 410 247 octets, SHA-256 `82e
 5. Exécuter la migration avec `DRY_RUN = true`; lire Ambigus et Erreurs.
 6. Seulement après validation du rapport, passer explicitement `DRY_RUN = false` et réexécuter.
 7. Lancer `validate-sw-ready.js` et `validate-thaumaturge-ready.js` sur des Actors dédiés.
-8. Reproduire les 21 et 33 scénarios décrits dans la spécification, à deux clients pour les consommations concurrentes.
+8. Avec 0/2/4/6 Features de Thaumaturge hors classe, confirmer une capacité Treasure de 0/1/2/3; utiliser `manage-thaumaturge-rune-memory.js` pour un choix permanent.
+9. Vérifier qu’une Standard Rune fonctionne sans mémoire et qu’une Treasure Rune non mémorisée reste inactive sans être supprimée.
+10. Reproduire les 21 et 41 scénarios décrits dans la spécification, à deux clients pour les consommations concurrentes.
 
 ## État de validation live
 

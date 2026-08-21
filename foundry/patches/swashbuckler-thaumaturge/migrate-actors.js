@@ -59,7 +59,47 @@ async function migrateActor(actor, report, dryRun) {
     }
   }
 
+  const thaumaturgeItems = actor.items.filter((item) => item.flags?.[MODULE_ID]?.classSlug === "thaumaturge" || matchesLegacyClass(item, "thaumaturge"));
+  const hasThaumaturgeClass = thaumaturgeItems.some((item) => item.flags?.[MODULE_ID]?.kind === "class" || item.system?.slug === "thaumaturge");
+  if (hasThaumaturgeClass) {
+    const nonClassFeatureCount = thaumaturgeItems.filter((item) => item.flags?.[MODULE_ID]?.kind !== "class"
+      && item.flags?.[MODULE_ID]?.countsAsClassFeature === true).length;
+    const capacity = Math.floor(nonClassFeatureCount / 2);
+    const rawMemory = actor.flags?.[MODULE_ID]?.thaumaturgeRuneMemory ?? {};
+    const memorizedTreasureRunes = [...new Set((Array.isArray(rawMemory.memorizedTreasureRunes) ? rawMemory.memorizedTreasureRunes : [])
+      .map((entry) => String(entry ?? "").trim()).filter(Boolean))];
+    if (rawMemory.version !== 1 || !Array.isArray(rawMemory.memorizedTreasureRunes)) {
+      actorUpdates[`flags.${MODULE_ID}.thaumaturgeRuneMemory`] = {
+        version: 1,
+        memorizedTreasureRunes,
+        updatedAt: Date.now(),
+      };
+      touched = true;
+    }
+    if (memorizedTreasureRunes.length > capacity) {
+      report.ambiguous.push({ actor: actor.uuid, reason: `Mémoire de Treasure Runes au-dessus de la capacité (${memorizedTreasureRunes.length}/${capacity}); choix conservés` });
+    }
+    for (const item of actor.items.filter((entry) => ["rune-weaver", "the-art-of-runic-tattoos"].includes(entry.system?.slug))) {
+      report.ambiguous.push({ actor: actor.uuid, item: item.uuid, reason: "Objet Thaumaturge obsolète détecté; aucun retrait automatique" });
+    }
+  }
+
   const tattoos = game.pokemonFG?.runicTattoos?.getTattoos?.(actor, { live: true }) ?? [];
+  const memorizedTreasureRunes = new Set(actorUpdates[`flags.${MODULE_ID}.thaumaturgeRuneMemory`]?.memorizedTreasureRunes
+    ?? actor.flags?.[MODULE_ID]?.thaumaturgeRuneMemory?.memorizedTreasureRunes
+    ?? []);
+  for (const tattoo of tattoos) {
+    for (const assignment of tattoo.assignments ?? []) {
+      if (assignment.runeTier === "treasure" && !memorizedTreasureRunes.has(assignment.sourceRuneUuid)) {
+        report.ambiguous.push({
+          actor: actor.uuid,
+          tattoo: tattoo.id,
+          rune: assignment.sourceRuneUuid,
+          reason: "Treasure Rune héritée non mémorisée; assignation conservée mais inactive jusqu’à décision manuelle",
+        });
+      }
+    }
+  }
   for (const item of actor.items) {
     if (item.flags?.[MODULE_ID]?.runes?.sourceRuneUuid || !item.flags?.ptu?.grantedBy?.id) continue;
     const matches = tattoos.flatMap((tattoo) => tattoo.assignments.filter((assignment) => assignment.runeItemId === item.flags.ptu.grantedBy.id).map((assignment) => ({ tattoo, assignment })));
@@ -108,4 +148,3 @@ function dedupeUpdates(updates) {
   for (const update of updates) byId.set(update._id, foundry.utils.mergeObject(byId.get(update._id) ?? { _id: update._id }, update, { inplace: false }));
   return [...byId.values()];
 }
-

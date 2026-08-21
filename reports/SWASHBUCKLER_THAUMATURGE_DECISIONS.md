@@ -13,6 +13,10 @@ Les constantes sont centralisées dans `scripts/config/class-homebrew-decisions.
 
 ## Class Stat Tag
 
+Les libellés affichés sont `Attack` ou `Speed` pour Bretteur et `SP.Attack` ou
+`SP.Defense` pour Thaumaturge. Les chemins techniques PTR restent
+`atk`/`spd` et `spatk`/`spdef`.
+
 Chaque classe porte un `ChoiceSet`. La sélection est copiée dans :
 
 - `flags.pokemon-fg-compendia.classStats.swashbuckler`;
@@ -22,7 +26,10 @@ Chaque Feature classée possède aussi son propre flag `flags.ptu.rulesSelection
 
 ## Runes et Tattoos
 
-- Les Tattoos sont des contrôleurs Actor séparés du schéma d’équipement Runic Tab afin de respecter les capacités RE du livre : Hands 5, Body 6, Head/Foot 2.
+- La Feature de classe donne accès à toutes les Standard Runes sans Trait ni Book intermédiaire.
+- La capacité de mémoire Treasure vaut `floor(featuresThaumaturgeHorsClasse / 2)`. La classe elle-même est explicitement exclue.
+- Une mémoire Treasure est un choix permanent et unique. La migration ne choisit pas à la place du joueur ou du MJ.
+- Les Tattoos sont des contrôleurs Actor séparés du schéma d’équipement Runic Tab afin de respecter les capacités RE existantes : Hands 5, Body 6, Head/Foot 2.
 - Un équipement Runic Tab occupant le même slot désactive les effets du Tattoo sans supprimer les Runes.
 - Plusieurs Runes sont autorisées sur un Tattoo seulement pour un Actor possédant Thaumaturge.
 - Les pools `baseRE`, `offensiveInscriptionRE` et `defensiveInscriptionRE` sont alloués séparément.
@@ -33,5 +40,4 @@ Chaque Feature classée possède aussi son propre flag `flags.ptu.rulesSelection
 
 Les changements statiques et les ressources utilisent les Rule Elements natifs. Les réactions utilisent les résultats structurés du message PTR. Les changements propres à une attaque (`Finisher`, `Draw Power`, `Start Anew`, Physical→Special, seuils offensifs) sont produits comme objets de contexte temporaires; le Move source n’est jamais modifié.
 
-La fabrication à demi-coût est volontairement désactivée jusqu’à ce qu’un moteur transactionnel expose une opération atomique. Aucun simple retrait d’argent ne remplace cette garantie.
-
+Une Standard Rune ou une Treasure Rune mémorisée peut être projetée depuis le compendium vers l’Actor au moment d’une configuration explicite. Cette copie technique conserve son UUID source. Une Treasure Rune non mémorisée reste stockée mais inactive; elle n’est jamais supprimée automatiquement.

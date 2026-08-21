@@ -170,15 +170,6 @@ async function startAnew(actor, attack) {
   return context;
 }
 
-function craftingCapability(actor) {
-  return {
-    available: false,
-    reason: "Aucun moteur de crafting transactionnel compatible n’est exposé par PTR 4.4.3.37 ou Pokémon FG. La réduction de moitié ne modifie jamais directement l’argent.",
-    actorUuid: actor?.uuid ?? null,
-    requirements: ["Thaumaturge", "Rune fabriquée", "Tattoo personnel valide", "transaction atomique"],
-  };
-}
-
 function escapeHtml(value) {
   const span = document.createElement("span");
   span.textContent = String(value ?? "");
@@ -193,11 +184,9 @@ function exposeApi() {
     physicalToSpecialContext,
     drawPowerContext,
     startAnew,
-    craftingCapability,
   };
   game[MODULE_API] ??= {};
   game[MODULE_API].thaumaturge = api;
   const module = game.modules.get(MODULE_ID);
   if (module) { module.api ??= {}; module.api.thaumaturge = api; }
 }
-

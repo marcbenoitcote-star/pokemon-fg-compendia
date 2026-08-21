@@ -11,6 +11,26 @@ export const TATTOO_BASE_RE = Object.freeze({
 export const THRESHOLDS = Object.freeze([8, 14, 20]);
 export const SKILL_RANKS = Object.freeze({ untrained: 1, pathetic: 1, amateur: 2, novice: 3, adept: 4, expert: 5, master: 6 });
 
+export function treasureMemoryCapacity(nonClassFeatureCount) {
+  return Math.max(0, Math.floor((Number(nonClassFeatureCount) || 0) / 2));
+}
+
+export function normalizeMemorizedTreasureRunes(value = []) {
+  if (!Array.isArray(value)) return [];
+  return [...new Set(value.map((entry) => String(entry ?? "").trim()).filter(Boolean))];
+}
+
+export function runeAccessDecision({ hasThaumaturge = false, runeTier = "unknown", sourceRuneUuid = null, memorizedTreasureRunes = [] } = {}) {
+  if (!hasThaumaturge) return { allowed: false, reason: "thaumaturge-required" };
+  if (runeTier === "standard") return { allowed: true, reason: "standard-rune" };
+  if (runeTier !== "treasure") return { allowed: false, reason: "unsupported-rune-tier" };
+  const source = String(sourceRuneUuid ?? "").trim();
+  const memorized = normalizeMemorizedTreasureRunes(memorizedTreasureRunes);
+  return memorized.includes(source)
+    ? { allowed: true, reason: "memorized-treasure-rune" }
+    : { allowed: false, reason: "treasure-rune-not-memorized" };
+}
+
 export function nextEffectivenessStep(value) {
   const current = Number(value);
   if (!Number.isFinite(current) || current <= 0) return 0;

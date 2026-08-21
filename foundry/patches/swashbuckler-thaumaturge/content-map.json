@@ -96,14 +96,6 @@
       "id": "b1711875b74b5cc2",
       "relative": "packs/_source/feats/1-fighter-class-udt/thaumaturge-udt/thaumaturge-enhance-the-flesh.json"
     },
-    "rune-weaver": {
-      "id": "f49d8714cd5459b4",
-      "relative": "packs/_source/edges/udt/rune-weaver.json"
-    },
-    "the-art-of-runic-tattoos": {
-      "id": "704d67bf65a3853b",
-      "relative": "packs/_source/books/the-art-of-runic-tattoos.json"
-    },
     "swashbuckler-panache-coat": {
       "id": "279f15fb1cf728f1",
       "relative": "packs/_source/effects/1-effet-udt/effect-swashbuckler-panache-coat.json"
