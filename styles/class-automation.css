@@ -5,7 +5,6 @@
   gap: 0.35rem;
   margin-top: 0.4rem;
 }
-
 .pokemon-fg-class-actions button,
 .pokemon-fg-emergency-card button {
   flex: 1 1 auto;
@@ -16,4 +15,3 @@
   border-left: 3px solid #24345f;
   padding-left: 0.6rem;
 }
-

@@ -13,4 +13,3 @@ const results = {
 console.table(results);
 console.log(results);
 ui.notifications.info("Validation Bretteur terminée; voir la console.");
-

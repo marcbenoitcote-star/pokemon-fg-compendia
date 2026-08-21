@@ -15,4 +15,3 @@ console.table(active);
 console.log(audit);
 copy(JSON.stringify(audit, null, 2));
 ui.notifications.info("Audit copié. Enregistrez-le dans foundry/exports/active-modules.json.");
-

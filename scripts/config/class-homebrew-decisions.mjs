@@ -8,4 +8,3 @@ export const SWASHBUCKLER_TECHNIQUE_PREREQUISITES = Object.freeze({
   2: ["Bretteur", "Acrobatics ou Charm Adept"],
   3: ["Bretteur", "Acrobatics ou Charm Expert"],
 });
-

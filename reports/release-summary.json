@@ -4,10 +4,10 @@
   "archive": "dist/pokemon-fg-compendia-v0.6.0.zip",
   "installArchive": "dist/module.zip",
   "installManifest": "dist/module.json",
-  "archiveBytes": 9412976,
-  "archiveSha256": "cec63dd8948e0b43ae7fce7dcc9ca37744ab71f26d7a70667db2b6d38c499d66",
+  "archiveBytes": 9412974,
+  "archiveSha256": "428310e99f194b2e9f4a670eec1c6960e59bac6560da542606f6131deda78553",
   "stagedFiles": 192,
-  "stagedBytes": 10858922,
+  "stagedBytes": 10858915,
   "excludedDevelopmentDirectories": [
     "node_modules",
     "packs/_source",

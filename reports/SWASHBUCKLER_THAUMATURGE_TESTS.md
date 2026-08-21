@@ -22,7 +22,7 @@ Résultat final du 2026-08-21 : **PASS** — 21 scénarios Bretteur, 41 scénari
 | PTR officiel 4.4.3.37 | PASS, 8 177 UUIDs et 3 825 assets résolus |
 | Paquet local 0.6.0 | PASS, 192 fichiers |
 
-Archive : `dist/pokemon-fg-compendia-v0.6.0.zip`, 9 412 976 octets, SHA-256 `cec63dd8948e0b43ae7fce7dcc9ca37744ab71f26d7a70667db2b6d38c499d66`.
+Archive : `dist/pokemon-fg-compendia-v0.6.0.zip`, 9 412 974 octets, SHA-256 `428310e99f194b2e9f4a670eec1c6960e59bac6560da542606f6131deda78553`.
 
 ## Validation en monde de test
 

@@ -4,4 +4,3 @@ const migration = await import("/modules/pokemon-fg-compendia/foundry/patches/sw
 const report = await migration.runSwashThaumMigration({ dryRun: DRY_RUN });
 console.log(report);
 ui.notifications.info(`Migration Bretteur/Thaumaturge : ${DRY_RUN ? "simulation" : "appliquée"}. Voir la console.`);
-
