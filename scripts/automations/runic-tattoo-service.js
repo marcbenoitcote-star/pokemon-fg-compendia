@@ -128,7 +128,7 @@ function normalizeEffectCategory(metadata, provided) {
 }
 
 async function normalizeAssignment(actor, input) {
-  const requested = typeof input === "string" ? input : input?.sourceRuneUuid ?? input?.runeItemId;
+  const requested = typeof input === "string" ? input : input?.runeItemId ?? input?.sourceRuneUuid;
   const rune = String(requested ?? "").startsWith("Compendium.")
     ? await game[MODULE_API]?.thaumaturgeRuneMemory?.ensureRuneItem?.(actor, requested)
     : actor.items.get(requested);

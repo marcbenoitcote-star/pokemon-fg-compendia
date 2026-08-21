@@ -214,6 +214,7 @@ assert.deepEqual(runeAccessDecision({ hasThaumaturge: true, runeTier: "treasure"
 assert.deepEqual(runeAccessDecision({ hasThaumaturge: true, runeTier: "treasure", sourceRuneUuid: "T1", memorizedTreasureRunes: ["T1"] }), { allowed: true, reason: "memorized-treasure-rune" }); // 39
 assert(runeMemorySource.includes("isNonClassThaumaturgeFeature") && runeMemorySource.includes('metadata?.kind !== "class"')); // 40
 assert(runeMemorySource.includes("Ce choix est permanent") && !runeMemorySource.includes("forgetTreasureRune")); // 41
+assert(tattooSource.includes("input?.runeItemId ?? input?.sourceRuneUuid"));
 
 const thresholdEffects = effects.filter((entry) => entry.flags?.[MODULE_ID]?.kind === "threshold");
 assert.equal(thresholdEffects.length, 6);
