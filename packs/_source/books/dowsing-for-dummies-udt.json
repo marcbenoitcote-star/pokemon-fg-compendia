@@ -1,0 +1,88 @@
+{
+  "name": "Dowsing for Dummies [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Adept Occult Education\n\nEffect: Whenever you search for Shards using Dowsing Rods, roll an additional +1d6.\n\nAdditionally, once per Day, before rolling for Dowsing, you may choose one Shard Color. All Shards found during that search are of the chosen Color instead of being randomly determined. This does not expend an additional activation of Dowsing.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "dowsing-for-dummies-5-15-playtest",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:40.997Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "Dowsing for Dummies [5-15 Playtest]",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100505648,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "mu3b0QTRM1zeB9qi"
+}

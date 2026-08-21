@@ -1,5 +1,31 @@
 # Pokemon FG Compendia
 
+## 0.5.0
+
+### Ajouté
+
+- Compendium `Pokemon FG Books` contenant les 24 Items de l'export Book.
+- Compendium `Pokemon FG Runes` contenant les 224 Runes, dont 129 automatisées
+  avec 169 Rule Elements.
+- Import reproductible et validation dédiée des deux nouveaux packs.
+
+### Modifié
+
+- `PTR1e Runic Tab` `0.3.0` devient obligatoire pour fournir l'état équipé et
+  le Rule Element `RunicTypeDR` utilisés par les Runes.
+- Les URL d'images Forge des Runes sont normalisées vers le chemin du système
+  PTR afin que le compendium reste portable.
+- Les 14 compendiums conservent les permissions `PLAYER: OBSERVER`,
+  `TRUSTED: INHERIT` et `ASSISTANT: OWNER`.
+
+### Validation
+
+- 224 Runes uniques et 169 Rule Elements contrôlés.
+- Chaque Rule Element qui accorde ou modifie un effet exige
+  `runic:equipped:{item|id}`.
+- Les cinq Moves personnalisés sans définition disponible restent manuels;
+  aucun UUID n'a été inventé.
+
 ## 0.4.2
 
 ### Corrigé

@@ -1,0 +1,88 @@
+{
+  "name": "Traditional Medicine Reference [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Expert Medicine Education or Survival\n\nEffect: Up to three times per Day, when you or an adjacent Pokémon or Trainer uses an Item with the Herbal Keyword that allows its user to perform a Move, you may ignore any requirement stating that the user must be a Grass-Type Pokémon or possess the Field of Study:Herbalist.\n\nThe Herb is consumed normally. The creature using the Herb is considered the user of the associated Move and resolves it using its own Stats, Skills, and capabilities. All other restrictions and effects of the Herb remain unchanged.\n\nUsing this Book does not permanently teach the Move and does not allow the user to ignore any other requirement listed by the Item.\n\nAdditionally, whenever you administer an Herb Item to yourself or an adjacent Ally, the recipient gains a +2 Bonus to their next Save Check made before the end of their next turn.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "traditional-medicine-reference",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.118Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "4000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "Traditional Medicine Reference",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100535600,
+    "modifiedTime": 1786100535600,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "iTeUvoAwvUuuWYd1"
+}

@@ -1,0 +1,91 @@
+{
+  "folder": null,
+  "name": "Misty — Misty Veil",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: If there is Fairy Typed Weather or Misty Terrain on the Field you gain +2 to Save Checks. In addition at the start of your Turn when there is Fairy Typed Weather or Misty Terrain you gain a Tick of Temporary HP or restore a Tick of HP.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:36.102Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Defensive Rune",
+      "Treasure Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 24000,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Misty Veil",
+      "primaryKeyword": "Defensive Rune",
+      "runeCategory": "Misty"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "OYVOOZxOmJ3TkHOM"
+}

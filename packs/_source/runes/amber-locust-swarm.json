@@ -1,0 +1,91 @@
+{
+  "folder": null,
+  "name": "Amber — Locust Swarm",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Once per Round, as a 2 AP - Free Action you may summon a Locust Hazard within 3m. All Locust Hazards are controlled on your Turn. Once per turn, you can move a Locust Hazard you summoned 6 squares as a Free Action. Any Combatant adjacent to a Locust Hazard takes a -2 Penalty to Accuracy Checks",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "amber-locust-swarm",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:35.426Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 3,
+      "runeSubname": "Locust Swarm",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Amber"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "rtx0tEjJ3emVApuU"
+}

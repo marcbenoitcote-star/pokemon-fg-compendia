@@ -1,0 +1,198 @@
+{
+  "folder": null,
+  "name": "Strength — Martial Prowess",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Fighting Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the Status Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Fighting Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Arm Thrust",
+            "value": "Compendium.ptu.moves.Item.MVQIN27r61bxzB7J"
+          },
+          {
+            "label": "Circle Throw",
+            "value": "Compendium.ptu.moves.Item.zGKvNAhdvuPO5Bxo"
+          },
+          {
+            "label": "Double Kick",
+            "value": "Compendium.ptu.moves.Item.24gRKtjHojSS9Vb0"
+          },
+          {
+            "label": "Force Palm",
+            "value": "Compendium.ptu.moves.Item.WRDNnocUmynpRpWb"
+          },
+          {
+            "label": "Karate Chop",
+            "value": "Compendium.ptu.moves.Item.AJTIueQXgC9l1plL"
+          },
+          {
+            "label": "Lotus Palm",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.XE2cLJiqgTpdDvpl"
+          },
+          {
+            "label": "Low Kick",
+            "value": "Compendium.ptu.moves.Item.dOMKjZx7flfPZTtV"
+          },
+          {
+            "label": "Low Sweep",
+            "value": "Compendium.ptu.moves.Item.PdslVg2qIvDMDHiA"
+          },
+          {
+            "label": "Mach Punch",
+            "value": "Compendium.ptu.moves.Item.tfZD8XbANRwj7C1a"
+          },
+          {
+            "label": "Power-Up Punch",
+            "value": "Compendium.ptu.moves.Item.fCWLpvekbsjaPVHA"
+          },
+          {
+            "label": "Reversal",
+            "value": "Compendium.ptu.moves.Item.ekstCWqmGpJSMLj1"
+          },
+          {
+            "label": "Rock Smash",
+            "value": "Compendium.ptu.moves.Item.jZzomtDAHtgzeeSV"
+          },
+          {
+            "label": "Rolling Kick",
+            "value": "Compendium.ptu.moves.Item.SLG74AL41rgCYYrw"
+          },
+          {
+            "label": "Storm Throw",
+            "value": "Compendium.ptu.moves.Item.5ArMjuhjw1Qb16M4"
+          },
+          {
+            "label": "Vital Throw",
+            "value": "Compendium.ptu.moves.Item.NNIBGqOXtXQDkeky"
+          },
+          {
+            "label": "Wake-Up Slap",
+            "value": "Compendium.ptu.moves.Item.i8Tk10Ud6ybLXxzE"
+          },
+          {
+            "label": "Aura Blast",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.aY3bbEhuQKipbfBc"
+          },
+          {
+            "label": "Force Bullet",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.cBIyMP3mRSITgTJV"
+          },
+          {
+            "label": "Vacuum Wave",
+            "value": "Compendium.ptu.moves.Item.f6wiL5OLPxVtLVWi"
+          },
+          {
+            "label": "Bulk Up",
+            "value": "Compendium.ptu.moves.Item.du6VccHCQ2VjQ0D8"
+          },
+          {
+            "label": "Concentration",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.FCQC42cpBXRjM9Gv"
+          },
+          {
+            "label": "Coaching",
+            "value": "Compendium.ptu.moves.Item.8SDgmqdzLLwIn1Jr"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-strength-martial-prowess-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:36.526Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Martial Prowess",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Strength"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "NaxoPvpuFFyYyIp2"
+}

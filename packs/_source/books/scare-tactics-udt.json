@@ -1,0 +1,88 @@
+{
+  "name": "Scare Tactics [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Adept Command or Intimidate\n\nEffect: Your Terrorize Maneuvers cannot miss. You do not make the Maneuver’s Accuracy Check, but you must still resolve its Opposed Intimidate Check normally against each target.\n\nWhenever you use a Terrorize Maneuver, you may change its Range from 6, 1 Target to Close Cone 3, Friendly. Make a separate Opposed Check against each Legal Target within the area.\n\nAdditionally, after resolving a Terrorize Maneuver, you may spend 1 AP as a Free Action. Every target that lost the Opposed Check suffers a penalty to all rolls equal to half the higher of your Command or Intimidate Rank, rounded down, for 1 full round. This penalty is a minimum of −1.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "study-manuel",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.916Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "The Anarchist Cookbook",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100512483,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ptI2w897er0UTYES"
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Study Manuel [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Adept General Education\n\nSpecial: Each Study Manual is assigned to one Skill and one specific narrow field. To benefit from this Book, you must possess a Skill Stunt for the associated Skill that covers the Manual’s chosen field.\n\nEffect: Whenever you use the matching Skill Stunt under the circumstances covered by this Manual:\n\nYou do not roll one fewer Skill Die.\nYou still add the Skill Stunt’s normal +6 Bonus.\nYou gain an additional +2 Bonus to the Skill Check.\n\nAdditionally, once per Scene, when making a Skill Check covered by this Manual and its matching Skill Stunt, you may reroll every Skill Die that resulted in a 1. You must keep the new results, even if they are also 1s.\n\nA Study Manual never grants a Skill Stunt by itself. Its +2 Bonus does not stack with bonuses granted by other Books or Equipment to the same Skill Check.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "study-manuel",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.916Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "The Anarchist Cookbook",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100525158,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ynUXOgcUhFkkBaVW"
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Tinfoil Gospel: Your Primer on Thwarting the Conspiracies of the New World Order",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Expert Occult Education\n\nEffect: Whenever a Pokémon or Trainer attempts to read your surface thoughts using Telepathy, they must make an Opposed Focus Check against your choice of Occult Education or Focus. You gain a +6 Bonus to this Opposed Check.\n\nThis resistance applies even if another effect, such as Mind Reader, would normally cause the mind-reading attempt to automatically succeed.\n\nIf the reader fails:\n\nThe mind-reading attempt fails.\nThey cannot attempt to read your mind again for the remainder of the Scene.\nThey suffer all normal consequences of a failed Telepathy attempt, including its cumulative penalty.\n\nThis effect only protects against reading your thoughts. It does not prevent telepathic communication, Suggestion, or any non-mind-reading effects of Mind Reader.\n\nAdditionally, your Aura becomes muddled and difficult to interpret. A Pokémon or Trainer with the Aura Reader Capability cannot automatically discern your Aura’s hue or brightness.\n\nTo read your Aura, they must succeed on an Opposed Intuition or Focus Check against your choice of Occult Education or Focus.\n\nOn a success, they may discern either your Aura’s hue or its brightness, but not both.\nOn a failure, they cannot attempt to read your Aura again for the remainder of the Scene.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "tinfoil-gospel-your-primer-on-thwarting-the-conspiracies-of-the-new-world-order",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:42.043Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "4000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "Tinfoil Gospel: Your Primer on Thwarting the Conspiracies of the New World Order",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100534327,
+    "modifiedTime": 1786100534327,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "SISubGfV4dbonPhX"
+}

@@ -1,0 +1,88 @@
+{
+  "name": "The Anarchist Cookbook [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Adept Technology Education\n\nEffect: Repels you use may target Trainers as well as Pokémon. Spraying a target directly with a Repel remains an AC 6 Status Attack.\n\nWhenever you hit a Trainer or Pokémon with a Repel:\n\nThe target loses Hit Points equal to your Technology Education Rank.\nThe target becomes Blinded until the end of their next turn.\n\nA target may only become Blinded by this effect once per Scene, though it may still lose Hit Points from subsequent Repels.\n\nAdditionally, when determining whether one of your Repels can affect a Wild Pokémon, increase the Repel’s maximum affected Level by an amount equal to twice your Trainer Level.\n\nIf the Wild Pokémon is within this adjusted Level limit, the Repel applies its normal effects: the Pokémon immediately Shifts as far away from you as possible as an Interrupt and forfeits its next Shift Action.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "the-anarchist-cookbook",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.916Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "The Anarchist Cookbook",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100527479,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "IHCG1JSn7dIFZ0hS"
+}

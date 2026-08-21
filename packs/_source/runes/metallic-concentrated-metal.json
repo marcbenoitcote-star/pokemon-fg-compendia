@@ -1,0 +1,170 @@
+{
+  "folder": null,
+  "name": "Metallic — Concentrated Metal",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Steel Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the Status Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Steel Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Bullet Punch",
+            "value": "Compendium.ptu.moves.Item.vIUPVX3M1r2jsyKN"
+          },
+          {
+            "label": "Gear Grind",
+            "value": "Compendium.ptu.moves.Item.LkCwkULZcx0mlqUU"
+          },
+          {
+            "label": "Metal Claw",
+            "value": "Compendium.ptu.moves.Item.XkiKEwN1gZtlAkUi"
+          },
+          {
+            "label": "Metal Swipe",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.hedNZ0uIxSDnWE7c"
+          },
+          {
+            "label": "Shrapnel Shot",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.l590QNAFwRJ6Uslb"
+          },
+          {
+            "label": "Slice",
+            "value": "Compendium.ptu.moves.Item.8CzBLFkR7UhxIyQL"
+          },
+          {
+            "label": "Smart Strike",
+            "value": "Compendium.ptu.moves.Item.ImFfaRbYkW1fzPPL"
+          },
+          {
+            "label": "Alloy Beam",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.MF4zDIU9pHYf4tVk"
+          },
+          {
+            "label": "Inertial Throw",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.EyHKtr8J7e6HitIn"
+          },
+          {
+            "label": "Magnetic Pulse",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.twgiYFUWhI9UN7m3"
+          },
+          {
+            "label": "Mirror Shot",
+            "value": "Compendium.ptu.moves.Item.hhrt3v2JFeROi3w8"
+          },
+          {
+            "label": "Autotomize",
+            "value": "Compendium.ptu.moves.Item.ZJvARZqHBE6REWnp"
+          },
+          {
+            "label": "Iron Defense",
+            "value": "Compendium.ptu.moves.Item.K7oM1QaqyugwZzbF"
+          },
+          {
+            "label": "Iron Spikes",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.5btmUoLqC5su5guH"
+          },
+          {
+            "label": "Metal Sound",
+            "value": "Compendium.ptu.moves.Item.FrDQDljR3YE3roFi"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-metallic-concentrated-metal-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:36.102Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Concentrated Metal",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Metallic"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "cUZ07L05g6u9pVAn"
+}

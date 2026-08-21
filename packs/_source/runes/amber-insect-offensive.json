@@ -1,0 +1,186 @@
+{
+  "folder": null,
+  "name": "Amber — Insect Offensive",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Bug Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the Status Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Bug Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Bug Bite",
+            "value": "Compendium.ptu.moves.Item.NOJaY2kH3aQcaexD"
+          },
+          {
+            "label": "Fell Stinger",
+            "value": "Compendium.ptu.moves.Item.RjTMjxxZSdIu2xZL"
+          },
+          {
+            "label": "Fury Cutter",
+            "value": "Compendium.ptu.moves.Item.4W8tzNRKdmn0WRYd"
+          },
+          {
+            "label": "Insect Cleave",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8LRp6Y4EfKvP03V5"
+          },
+          {
+            "label": "Skitter Smack",
+            "value": "Compendium.ptu.moves.Item.xSWKEGt7GbGNhXw8"
+          },
+          {
+            "label": "Steamroller",
+            "value": "Compendium.ptu.moves.Item.z3qJIXk0WLYv9NqA"
+          },
+          {
+            "label": "Swift Sting",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.sIwikOUEd5y9K8aO"
+          },
+          {
+            "label": "Twineedle",
+            "value": "Compendium.ptu.moves.Item.FVUA7xZWQAvmptA2"
+          },
+          {
+            "label": "U-Turn",
+            "value": "Compendium.ptu.moves.Item.SU7t0kTAUe6uRJin"
+          },
+          {
+            "label": "Dull Drone",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.JcshIkLf8xsx8HU3"
+          },
+          {
+            "label": "Pheremone Spray",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.bcsWRY4r1zLfmPQ8"
+          },
+          {
+            "label": "Silver Gale",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UoKPxii6sbm94XKo"
+          },
+          {
+            "label": "Silver Wind",
+            "value": "Compendium.ptu.moves.Item.UrSzOSXlBYKS4JvG"
+          },
+          {
+            "label": "Struggle Bug",
+            "value": "Compendium.ptu.moves.Item.Hm5nTF5Wh5UusvYM"
+          },
+          {
+            "label": "Web Shot",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.bvDauwUhPfbp3745"
+          },
+          {
+            "label": "Defend Order",
+            "value": "Compendium.ptu.moves.Item.7hrNCJ06sxq0OB9q"
+          },
+          {
+            "label": "Skitter Dance",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.87guNkuMc0TMoI9J"
+          },
+          {
+            "label": "Sticky Web",
+            "value": "Compendium.ptu.moves.Item.vOj9bt7G9I4GixBZ"
+          },
+          {
+            "label": "String Shot",
+            "value": "Compendium.ptu.moves.Item.kxvFjyRtAzf99FIX"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-amber-insect-offensive-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "amber-insect-offensive",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:35.426Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Insect Offensive",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Amber"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "KuWQyvLJ9ncTocSE"
+}

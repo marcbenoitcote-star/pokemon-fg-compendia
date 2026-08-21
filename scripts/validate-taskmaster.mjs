@@ -36,7 +36,7 @@ const runtime = await readFile(
   "utf8"
 );
 
-assert.equal(manifest.version, "0.4.2");
+assert.equal(manifest.version, "0.5.0");
 assert(manifest.esmodules.includes("scripts/automations/taskmaster-core.mjs"));
 assert(manifest.esmodules.includes("scripts/automations/taskmaster.js"));
 assert(manifest.styles.includes("styles/taskmaster.css"));

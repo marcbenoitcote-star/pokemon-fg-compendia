@@ -1,8 +1,8 @@
 {
   "id": "pokemon-fg-compendia",
   "title": "Pokemon FG Compendia",
-  "description": "Compendiums personnalisés Pokemon FG et automatisations intégrées pour les mécaniques complexes, séparés du système PTR.",
-  "version": "0.4.2",
+  "description": "Compendiums personnalisés Pokemon FG, incluant Books, Runes et automatisations intégrées pour les mécaniques complexes, séparés du système PTR.",
+  "version": "0.5.0",
   "url": "https://github.com/marcbenoitcote-star/pokemon-fg-compendia",
   "manifest": "https://github.com/marcbenoitcote-star/pokemon-fg-compendia/releases/latest/download/module.json",
   "download": "https://github.com/marcbenoitcote-star/pokemon-fg-compendia/releases/latest/download/module.zip",
@@ -52,6 +52,17 @@
         }
       }
     ],
+    "requires": [
+      {
+        "id": "ptr1e-runic-tab",
+        "type": "module",
+        "manifest": "https://github.com/marcbenoitcote-star/ptr1e-runic-tab/releases/latest/download/module.json",
+        "compatibility": {
+          "minimum": "0.3.0",
+          "verified": "0.3.0"
+        }
+      }
+    ],
     "recommends": [
       {
         "id": "ptr1e-tick-health",
@@ -78,6 +89,18 @@
       "name": "abilities",
       "label": "Pokemon FG Abilities",
       "path": "packs/abilities",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "INHERIT",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "books",
+      "label": "Pokemon FG Books",
+      "path": "packs/books",
       "type": "Item",
       "system": "ptu",
       "ownership": {
@@ -207,6 +230,18 @@
       }
     },
     {
+      "name": "runes",
+      "label": "Pokemon FG Runes",
+      "path": "packs/runes",
+      "type": "Item",
+      "system": "ptu",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "TRUSTED": "INHERIT",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
       "name": "species",
       "label": "Pokemon FG Species",
       "path": "packs/species",
@@ -226,6 +261,7 @@
       "color": "#8e5bb7",
       "packs": [
         "abilities",
+        "books",
         "capabilities",
         "edges",
         "effects",
@@ -236,6 +272,7 @@
         "moves",
         "poke-edges",
         "rolltables",
+        "runes",
         "species"
       ]
     }

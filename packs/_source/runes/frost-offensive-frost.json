@@ -1,0 +1,150 @@
+{
+  "folder": null,
+  "name": "Frost — Offensive Frost",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Ice Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the Status Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Ice Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Ice Ball",
+            "value": "Compendium.ptu.moves.Item.ex74EBhS1mJeFGhG"
+          },
+          {
+            "label": "Ice Fang",
+            "value": "Compendium.ptu.moves.Item.uGIN68MryZnqXa5w"
+          },
+          {
+            "label": "Ice Shard",
+            "value": "Compendium.ptu.moves.Item.SUduMarNZi7p42fG"
+          },
+          {
+            "label": "Triple Axel",
+            "value": "Compendium.ptu.moves.Item.01QnwPWHk19nC3bz"
+          },
+          {
+            "label": "Aurora Beam",
+            "value": "Compendium.ptu.moves.Item.UqFpnMAAoEOqvUDj"
+          },
+          {
+            "label": "Freeze-Dry",
+            "value": "Compendium.ptu.moves.Item.AZn05DqBo1RGVRLH"
+          },
+          {
+            "label": "Frost Breath",
+            "value": "Compendium.ptu.moves.Item.nM8DQhM6b8g5KZyy"
+          },
+          {
+            "label": "Icy Wind",
+            "value": "Compendium.ptu.moves.Item.OI05tbugvNMMOqmc"
+          },
+          {
+            "label": "Powder Snow",
+            "value": "Compendium.ptu.moves.Item.l4TzdGjtPZHycF5b"
+          },
+          {
+            "label": "Thermodrain",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Ms8rZyruQ9gbfFQD"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-frost-offensive-frost-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:35.961Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Offensive Frost",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Frost"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "2slli6H8jr9kyM7s"
+}

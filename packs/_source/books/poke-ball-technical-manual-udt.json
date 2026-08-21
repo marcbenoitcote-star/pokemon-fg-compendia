@@ -1,0 +1,88 @@
+{
+  "name": "Poké Ball Technical Manual [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Adept Technology Education\n\nEffect: As a Swift Action, choose one Wild Pokémon within 10 meters that you can see. Until the end of the Scene, you gain the following bonuses against the chosen Pokémon:\n\nYou gain a +2 Bonus to Accuracy Rolls made with Poké Balls against the chosen Pokémon.\nWhenever one of your Poké Balls successfully hits the chosen Pokémon, you gain a +5 Bonus to the resulting Capture Roll.\n\nYou may only have one Pokémon designated by this effect at a time. Choosing a new target ends the effect on the previous target.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "pok-ball-technical-manual",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:42.374Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "Poké Ball Technical Manual",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "automationStatus": "needs-automation",
+      "devNote": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100509751,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "VNyl5BJrgccDuqFs"
+}

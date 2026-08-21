@@ -1,0 +1,158 @@
+{
+  "folder": null,
+  "name": "Ivy — Fortifying Leaves",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Grass Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the Status Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Grass Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Branch Poke",
+            "value": "Compendium.ptu.moves.Item.nqmef2okZR7dY0eY"
+          },
+          {
+            "label": "Grassy Glide",
+            "value": "Compendium.ptu.moves.Item.Gzp2WLwXl00fkJ2a"
+          },
+          {
+            "label": "Leafage",
+            "value": "Compendium.ptu.moves.Item.a9o7skroYTYFt9iG"
+          },
+          {
+            "label": "Needle Arm",
+            "value": "Compendium.ptu.moves.Item.JOu7BVqN29cQ2lj6"
+          },
+          {
+            "label": "Razor Leaf",
+            "value": "Compendium.ptu.moves.Item.wYz4RubDs84tDVul"
+          },
+          {
+            "label": "Vine Whip",
+            "value": "Compendium.ptu.moves.Item.eDoJBVQq7jDkuMp7"
+          },
+          {
+            "label": "Absorb",
+            "value": "Compendium.ptu.moves.Item.zEIiTcsXhPE8v0fF"
+          },
+          {
+            "label": "Grass Knot",
+            "value": "Compendium.ptu.moves.Item.jh2qDsk9mirEzqvu"
+          },
+          {
+            "label": "Leaf Tornado",
+            "value": "Compendium.ptu.moves.Item.XKnzCG5ZGzGWMl5n"
+          },
+          {
+            "label": "Magical Leaf",
+            "value": "Compendium.ptu.moves.Item.qFkD5vP06XSTPXlE"
+          },
+          {
+            "label": "Mega Drain",
+            "value": "Compendium.ptu.moves.Item.9PVNtUbbwbRhZimy"
+          },
+          {
+            "label": "Cotton Spore",
+            "value": "Compendium.ptu.moves.Item.08DZcCU0jqyEQ3jv"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-ivy-fortifying-leaves-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:36.031Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Fortifying Leaves",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Ivy"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "VGu4WYqrPfaYfOuv"
+}

@@ -1,0 +1,158 @@
+{
+  "folder": null,
+  "name": "Pixie — Fae Force",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Fairy Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the Status Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Fairy Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Glitter Darts",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.vPoivOfpp4tqnJrL"
+          },
+          {
+            "label": "Love Bite",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.2y0HkbWleYp7pYlH"
+          },
+          {
+            "label": "Snuggle",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.HKpDLYMVxfMGN2KV"
+          },
+          {
+            "label": "Star Slash",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.9Pus5cpBPVWSbS8N"
+          },
+          {
+            "label": "Disarming Voice",
+            "value": "Compendium.ptu.moves.Item.NAhc5NF7m0p5BPmP"
+          },
+          {
+            "label": "Draining Kiss",
+            "value": "Compendium.ptu.moves.Item.8BihXjkV4RVUcbMf"
+          },
+          {
+            "label": "Fairy Wind",
+            "value": "Compendium.ptu.moves.Item.HmIauAep0pKBGFRh"
+          },
+          {
+            "label": "Aromatic Mist",
+            "value": "Compendium.ptu.moves.Item.PITSF6OhptqQFLxc"
+          },
+          {
+            "label": "Baby-Doll Eyes",
+            "value": "Compendium.ptu.moves.Item.dIkyKSyZGctjHX9O"
+          },
+          {
+            "label": "Charm",
+            "value": "Compendium.ptu.moves.Item.TgmOU36SFwwlN5di"
+          },
+          {
+            "label": "Cosmic Curse",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.RDIjMdb7Z6IpQ5Qs"
+          },
+          {
+            "label": "Fae Blessing",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.clTTLs9t1qQRaOnB"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-pixie-fae-force-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:36.265Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Fae Force",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Pixie"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "XOV9YNFQ29sC2NdV"
+}

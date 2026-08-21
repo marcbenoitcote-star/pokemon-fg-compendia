@@ -1,0 +1,88 @@
+{
+  "name": "Combat Medic's Primer [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Adept Medicine Education\n\nEffect: Whenever you Shift at least 1 meter, you may apply one Item with the Medicine Keyword as a Rapid Action. You may apply the Item to yourself or to a target that was adjacent to you at any point during this movement.\n\nAdditionally, you gain the following effect:\n\nOnce per Scene – Free Action, Interrupt\nTrigger: You become Trapped, Slowed, or Stuck, or attempt to Shift while suffering from one or more of these conditions.\nEffect: Remove the Trapped, Slowed, and Stuck conditions from yourself. You may then immediately perform the Disengage Maneuver as a Free Action.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "combat-medics-primer",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.536Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "Combat Medic's Primer",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100503109,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "kjbRdBPTcwAFQojn"
+}

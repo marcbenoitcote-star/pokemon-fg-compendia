@@ -1,0 +1,90 @@
+{
+  "name": "Scroll of Blessings",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Expert Occult Education\nDaily x1 - Extended Action — Consumable\nTarget: One willing Trainer\n\nEffect: The target becomes Blessed until the beginning of their next Combat Scene. A Trainer may only be affected by one Scroll of Blessings at a time.\n\nAt the beginning of that Combat Scene, before Initiative is determined, the blessed Trainer chooses one of the following Moves:\n\n☼ Light Screen\n☼ Reflect\n☼ Safeguard\n☼ Lucky Chant\n\nThe chosen Move is immediately applied as a Blessing to the blessed Trainer’s entire team. This requires no Action and does not expend the Frequency of any Move.\n\nThe Blessing gains one additional activation:\n\nLight Screen: 3 activations;\nReflect: 3 activations;\nSafeguard: 4 activations;\nLucky Chant: 4 activations.\n\nThe Scroll is expended when the Combat Scene begins. The Blessing otherwise follows all the normal rules of the chosen Move.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "a-field-guide-to-fungi",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.231Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Scroll",
+      "Scribe"
+    ],
+    "frequency": {
+      "type": "daily",
+      "max": 1,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": true
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "A Field Guide to Fungi",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/scrolls/scroll-bound-green.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false,
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "used": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100515693,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "l9Qz8nSNttdTy8mT"
+}

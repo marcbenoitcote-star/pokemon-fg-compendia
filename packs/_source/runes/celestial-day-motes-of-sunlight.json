@@ -1,0 +1,91 @@
+{
+  "folder": null,
+  "name": "Celestial (Day) — Motes of Sunlight",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: Once per round, at the start of your turn, you may generate a Mote of Sunlight (Max 3). When you first generate a Mote of Sunlight in an encounter, choose Accuracy or Evasion. If you chose Accuracy, each time an enemy within Burst 2 of you makes an Attack that includes you as a target, they take an Accuracy penalty to that Accuacy Roll equal to the number of Motes of Sunlight you have. This does not stack with Low Lighting. If you chose Evasion, each time you make an Attack against and enemy within Burst 2, that enemy has a penalty to their Evasion against that Attack equal to the number of Motes of Sunlight you have. As a Swift Action, the user may expend a Mote to cause an Enemy within Burst 2 to lose a Tick of Hit Points. All previous Motes are lost at the beginning and end of an encounter.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:35.589Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Treasure Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 24000,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 3,
+      "runeSubname": "Motes of Sunlight",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Celestial (Day)"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "mw548fz7o9Zpm52x"
+}

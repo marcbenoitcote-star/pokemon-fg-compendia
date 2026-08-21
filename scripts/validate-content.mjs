@@ -14,6 +14,7 @@ const manifest = JSON.parse(
 
 const EXPECTED = {
     abilities: { documents: 45, folders: 2 },
+    books: { documents: 24, folders: 0 },
     capabilities: { documents: 30, folders: 3 },
     edges: { documents: 90, folders: 1 },
     effects: { documents: 143, folders: 12 },
@@ -24,6 +25,7 @@ const EXPECTED = {
     moves: { documents: 439, folders: 29 },
     "poke-edges": { documents: 44, folders: 4 },
     rolltables: { documents: 31, folders: 6 },
+    runes: { documents: 224, folders: 0 },
     species: { documents: 59, folders: 2 },
 };
 

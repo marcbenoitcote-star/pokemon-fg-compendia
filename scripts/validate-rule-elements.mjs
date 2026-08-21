@@ -35,6 +35,7 @@ const MODULE_CUSTOM_KEYS = new Set([
     "UDTClassFeatureGate",
 ]);
 const CUSTOM_DEPENDENCIES = new Map([
+    ["RunicTypeDR", "ptr1e-runic-tab"],
     ["StageCounter", "ptr1e-status-afflictions"],
     ["TickHealth", "ptr1e-tick-health"],
 ]);

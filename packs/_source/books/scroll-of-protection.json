@@ -1,0 +1,90 @@
+{
+  "name": "Scroll of Protection",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Expert Occult Education\nDaily x1 (Team) - Standard Action — Consumable\nRange: 6\nTarget: A number of willing Combatants equal to half your Focus Rank, rounded down; minimum 1.\n\nEffect: The Scroll is expended, and each target gains 2 Protection Charges until the end of the Scene.\n\nWhenever a protected target would take Damage from a Ghost-Type Attack, they may expend 1 Protection Charge before Damage is calculated. The triggering Attack is resisted one step further by that target.\n\nExamples:\n\nWeakness becomes Neutral;\nNeutral becomes Resistant;\nResistant becomes Doubly Resistant.\n\nWhile a target has at least 1 Protection Charge remaining, they also gain a +2 Bonus to Save Checks against Status Afflictions caused by Ghost-Type Moves, Abilities, or Features.\n\nA target cannot benefit from more than one Scroll of Protection at a time. Unused Protection Charges disappear at the end of the Scene.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "a-field-guide-to-fungi",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.231Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Scroll",
+      "Scribe"
+    ],
+    "frequency": {
+      "type": "daily",
+      "max": 1,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": true
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "A Field Guide to Fungi",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/scrolls/scroll-bound-green.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false,
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "used": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100518909,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "iJY5DXfdDRlQYWvH"
+}
