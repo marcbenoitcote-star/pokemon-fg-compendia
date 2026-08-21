@@ -1,0 +1,102 @@
+{
+  "folder": "334417b903eeb90c",
+  "name": "Puiser la Puissance",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "Lorsque vous utilisez une Thaumaturge Attack, augmentez d’un cran son efficacité sans dépasser x1.5; une Status Attack peut plutôt être répétée en Free Action sur de nouvelles cibles sans seconde dépense de Frequency.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.thaumaturgeClassStat}.mod",
+        "value": 1,
+        "priority": 20,
+        "predicate": [],
+        "phase": "applyAEs"
+      }
+    ],
+    "enabled": true,
+    "slug": "thaumaturge-draw-power",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "scene",
+      "max": 1,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": true,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Thaumaturge",
+      "Focus ou Occult Education Expert"
+    ],
+    "notes": "Nom anglais : Draw Power",
+    "free": false,
+    "class": "Thaumaturge [UDT]",
+    "automation": [],
+    "name": "Puiser la Puissance",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "thaumaturgeClassStat": "spatk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "thaumaturge-draw-power",
+      "migrationId": "phemenon-thaumaturge-draw-power",
+      "contentVersion": "0.6.0",
+      "referenceName": "Draw Power",
+      "classSlug": "thaumaturge",
+      "kind": "feature",
+      "countsAsClassFeature": true,
+      "automation": "assisted",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "1b2bda8159081a0a"
+}

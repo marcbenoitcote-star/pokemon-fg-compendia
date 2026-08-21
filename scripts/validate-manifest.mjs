@@ -15,11 +15,11 @@ const [manifest, packageJson, packageLock] = await Promise.all([
   readJson("package-lock.json"),
 ]);
 
-assert.equal(manifest.version, "0.4.2");
+assert.equal(manifest.version, "0.6.0");
 assert.equal(packageJson.version, manifest.version);
 assert.equal(packageLock.version, manifest.version);
 assert.equal(packageLock.packages[""].version, manifest.version);
-assert.equal(manifest.packs.length, 12);
+assert.equal(manifest.packs.length, 14);
 
 for (const pack of manifest.packs) {
   assert.deepEqual(
@@ -33,7 +33,17 @@ for (const pack of manifest.packs) {
   );
 }
 
-assert.equal((manifest.relationships.requires ?? []).length, 0);
+const requirements = manifest.relationships.requires ?? [];
+assert.equal(requirements.length, 1);
+const runicTab = requirements.find((relationship) => relationship.id === "ptr1e-runic-tab");
+assert(runicTab);
+assert.equal(runicTab.type, "module");
+assert.equal(
+  runicTab.manifest,
+  "https://github.com/marcbenoitcote-star/ptr1e-runic-tab/releases/latest/download/module.json"
+);
+assert.equal(runicTab.compatibility?.minimum, "0.3.0");
+assert.equal(runicTab.compatibility?.verified, "0.3.0");
 const recommendations = new Set(
   (manifest.relationships.recommends ?? []).map((relationship) => relationship.id)
 );
@@ -42,5 +52,5 @@ assert(recommendations.has("ptr1e-status-afflictions"));
 
 console.log(
   "Pokemon FG Compendia manifest validation passed "
-  + "(12 Observer packs, no required modules, 2 recommended integrations)."
+  + "(14 Observer packs, Runic Tab required, 2 recommended integrations)."
 );

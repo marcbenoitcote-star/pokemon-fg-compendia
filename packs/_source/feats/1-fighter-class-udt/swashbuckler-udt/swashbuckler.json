@@ -1,0 +1,125 @@
+{
+  "folder": "d3558ead8abdbd7b",
+  "name": "Bretteur [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "[Class] Class Stat Tag : +Attack ou +Speed. Vos attaques à cible unique ont une Plage d’Effet fixe 13+ pour gagner un Manteau de Panache. Chaque dépense du Manteau donne +1 Prestance de Défi. Avec une petite arme de mêlée, vos attaques physiques Normal peuvent être traitées comme Weapon Attacks; Acrobatics ou Charm peut remplacer la Skill normalement requise.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "swashbucklerClassStat",
+        "choices": [
+          {
+            "value": "atk",
+            "label": "Attack"
+          },
+          {
+            "value": "spd",
+            "label": "Speed"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.swashbucklerClassStat}.mod",
+        "value": 1,
+        "priority": 20,
+        "predicate": [],
+        "phase": "applyAEs"
+      },
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "class:swashbuckler"
+      }
+    ],
+    "enabled": true,
+    "slug": "swashbuckler",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "+Attack ou Speed"
+    ],
+    "frequency": {
+      "type": "static",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Charm Novice",
+      "Acrobatics Novice"
+    ],
+    "notes": "Nom anglais : Swashbuckler",
+    "free": false,
+    "class": "Bretteur [UDT]",
+    "automation": [],
+    "name": "Bretteur [UDT]",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "swashbucklerClassStat": "atk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "swashbuckler",
+      "migrationId": "phemenon-swashbuckler",
+      "contentVersion": "0.6.0",
+      "referenceName": "Swashbuckler",
+      "classSlug": "swashbuckler",
+      "kind": "class",
+      "countsAsClassFeature": true,
+      "automation": "full",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "7e54088594d558e4"
+}

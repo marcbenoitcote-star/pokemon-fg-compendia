@@ -1,5 +1,53 @@
 # Pokemon FG Compendia
 
+## 0.6.0
+
+### Ajouté
+
+- Classes complètes `Bretteur [UDT]` et `Thaumaturge [UDT]` en français,
+  avec 22 Feats/Techniques et 9 Effects/contrôleurs.
+- Accès à toutes les Standard Runes dès la classe et mémoire permanente d’une
+  Treasure Rune par tranche de 2 Features de Thaumaturge hors classe.
+- Services Panache/Swagger, Class Stat, Runic Tattoos, provenance Rune→Attack,
+  seuils RE, Restauration d’Urgence et Start Anew.
+- Migration idempotente en simulation par défaut, macros d’audit/validation et
+  suite dédiée de 21 + 41 scénarios d’acceptation.
+
+### Sécurité et validation
+
+- Aucun Move source n’est modifié : les changements d’attaque restent dans
+  des contextes temporaires et des assistants.
+- `Rune Weaver` et `The Art of Runic Tattoos` ne sont ni créés ni accordés;
+  les anciennes copies sur Actor sont seulement signalées par l’audit.
+- Build complet, 2 778 documents, 8 177 UUIDs officiels et 3 825 assets PTR
+  vérifiés localement contre le système officiel 4.4.3.37.
+
+## 0.5.0
+
+### Ajouté
+
+- Compendium `Pokemon FG Books` contenant les 24 Items de l'export Book.
+- Compendium `Pokemon FG Runes` contenant les 224 Runes, dont 129 automatisées
+  avec 169 Rule Elements.
+- Import reproductible et validation dédiée des deux nouveaux packs.
+
+### Modifié
+
+- `PTR1e Runic Tab` `0.3.0` devient obligatoire pour fournir l'état équipé et
+  le Rule Element `RunicTypeDR` utilisés par les Runes.
+- Les URL d'images Forge des Runes sont normalisées vers le chemin du système
+  PTR afin que le compendium reste portable.
+- Les 14 compendiums conservent les permissions `PLAYER: OBSERVER`,
+  `TRUSTED: INHERIT` et `ASSISTANT: OWNER`.
+
+### Validation
+
+- 224 Runes uniques et 169 Rule Elements contrôlés.
+- Chaque Rule Element qui accorde ou modifie un effet exige
+  `runic:equipped:{item|id}`.
+- Les cinq Moves personnalisés sans définition disponible restent manuels;
+  aucun UUID n'a été inventé.
+
 ## 0.4.2
 
 ### Corrigé

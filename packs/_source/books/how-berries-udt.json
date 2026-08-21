@@ -1,0 +1,88 @@
+{
+  "name": "How Berries?? [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Adept General Education\n\nEffect: Whenever you make a Foraging Check to search for botanical resources, roll an additional +1d6.\n\nAdditionally, once per Day, before beginning a Foraging search, you may choose one of the following botanical resource categories:\n\nBerries\nHerbs\nApricorns\nMushrooms\n\nIf your Foraging search is successful, all botanical resources found during that search belong to the chosen category instead of being randomly determined.\n\nThe exact Items found and their Tier must still be appropriate to the environment and are determined normally by the GM. This effect cannot increase the rarity or Tier of the resources found.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "how-berries",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.535Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "1000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "How Berries??",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100508451,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "RCd3SMWygt9xrCuC"
+}

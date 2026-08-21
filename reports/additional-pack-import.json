@@ -1,0 +1,24 @@
+{
+  "books": {
+    "source": "fvtt-Item-pack-ptu-book.json",
+    "sourceSha256": "06e1cdde0dc4f43b65d7704014b36550bf9b1737d8785f66029720866c555494",
+    "documents": 24,
+    "uniqueNames": 24,
+    "uniqueSlugs": 16,
+    "automatedDocuments": 0,
+    "ruleElements": 0,
+    "normalizedForgeAssetUrls": 0,
+    "rewrittenCompendiumReferences": 0
+  },
+  "runes": {
+    "source": "fvtt-Item-pack-ptu-rune-rule-elements.json",
+    "sourceSha256": "20897c25a99b37c45a1a05f019b4928154a2e0e6c867af588613c97fc24de4ab",
+    "documents": 224,
+    "uniqueNames": 224,
+    "uniqueSlugs": 21,
+    "automatedDocuments": 129,
+    "ruleElements": 169,
+    "normalizedForgeAssetUrls": 224,
+    "rewrittenCompendiumReferences": 3
+  }
+}

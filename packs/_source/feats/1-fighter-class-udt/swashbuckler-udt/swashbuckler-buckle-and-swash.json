@@ -1,0 +1,101 @@
+{
+  "folder": "d3558ead8abdbd7b",
+  "name": "En garde et à l’abordage !",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "Scene x2 — Standard Action, Interrupt. Un ennemi adjacent vous cible avec une attaque à cible unique. Effectuez une Struggle Attack; si elle touche, la cible devient Blinded jusqu’à la fin du tour actuel. Avec Acrobatics ou Charm Master, vous pouvez utiliser une Adept Weapon Attack avec -2 Accuracy.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.swashbucklerClassStat}.mod",
+        "value": 1,
+        "priority": 20,
+        "predicate": [],
+        "phase": "applyAEs"
+      }
+    ],
+    "enabled": true,
+    "slug": "swashbuckler-buckle-and-swash",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "scene",
+      "max": 2,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": true
+      }
+    },
+    "actionCost": {
+      "standard": true,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Bretteur"
+    ],
+    "notes": "Nom anglais : Buckle and Swash!",
+    "free": false,
+    "class": "Bretteur [UDT]",
+    "automation": [],
+    "name": "En garde et à l’abordage !",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "swashbucklerClassStat": "atk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "swashbuckler-buckle-and-swash",
+      "migrationId": "phemenon-swashbuckler-buckle-and-swash",
+      "contentVersion": "0.6.0",
+      "referenceName": "Buckle and Swash!",
+      "classSlug": "swashbuckler",
+      "kind": "feature",
+      "countsAsClassFeature": true,
+      "automation": "assisted",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "d09f225c9200b8c8"
+}

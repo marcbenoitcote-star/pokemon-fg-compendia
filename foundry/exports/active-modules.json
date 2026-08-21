@@ -1,0 +1,11 @@
+{
+  "captured": false,
+  "reason": "La liste actuelle doit être capturée dans le monde de test; les anciens logs ne constituent pas un état actuel.",
+  "foundry": null,
+  "system": {
+    "id": "ptu",
+    "title": "Pokemon Tabletop Reunited",
+    "version": "4.4.3.37"
+  },
+  "modules": []
+}

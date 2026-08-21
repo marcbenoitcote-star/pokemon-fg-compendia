@@ -1,0 +1,90 @@
+{
+  "name": "Scroll of Sealing",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Expert Occult Education\nDaily x1 (Team) - Standard Action — Consumable\nTarget: Non-Legendary Pokémon or Trainer\n\nEffect: Make an Opposed Occult Education Check against the target’s Focus.\n\nOn a failure, the Scroll is consumed with no effect.\n\nOn a success, the target becomes Sealed for the remainder of the Scene.\n\nWhen the Seal is successfully applied:\n\n☼ The target becomes Stuck for 1 full round.\n☼ If the target is currently Intangible, it immediately becomes Tangible.\n☼ The target immediately loses the effects of Invisibility, Shadow Meld, and Phasing.\n☼ While Sealed, the target cannot activate or benefit from Invisibility, Shadow Meld, or Phasing.\n☼ The target cannot willingly move more than 10 meters from the position where the Scroll successfully sealed it.\n☼ Cannot use Teleport or somelike ability to Teleport and Warping\n☼ If the target would be forcibly moved outside this area, it stops at the edge of the Seal instead.\n\nBreaking the Seal\n\nOnce per round, at the end of its turn, the Sealed target may make a Focus Check against the Occult Education result originally used to create the Seal.\n\nAfter three successful Checks, which do not need to be consecutive, the Seal is broken.\n\nThe Seal also immediately ends if the target is Fainted or if the Scene ends.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "a-field-guide-to-fungi",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.231Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Scroll",
+      "Scribe"
+    ],
+    "frequency": {
+      "type": "daily",
+      "max": 1,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": true
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "A Field Guide to Fungi",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/scrolls/scroll-bound-green.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false,
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "used": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100520900,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a0x9vVYuVxg6tpZO"
+}

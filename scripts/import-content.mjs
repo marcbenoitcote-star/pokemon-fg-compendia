@@ -20,6 +20,7 @@ const reportRoot = path.join(moduleRoot, "reports");
 
 const PACK_TYPES = new Map([
     ["abilities", "Item"],
+    ["books", "Item"],
     ["capabilities", "Item"],
     ["edges", "Item"],
     ["effects", "Item"],
@@ -30,6 +31,7 @@ const PACK_TYPES = new Map([
     ["moves", "Item"],
     ["poke-edges", "Item"],
     ["rolltables", "RollTable"],
+    ["runes", "Item"],
     ["species", "Item"],
 ]);
 
@@ -329,6 +331,10 @@ function getOption(name, fallback) {
 const projectParent = path.dirname(moduleRoot);
 const exportRoot = "E:\\Téléchargement Internet\\Year of monster";
 const inputs = {
+    books: getOption(
+        "books",
+        path.join(exportRoot, "fvtt-Item-pack-ptu-book.json")
+    ),
     mixed: getOption(
         "mixed",
         path.join(exportRoot, "fvtt-Item-pack-ptu-compendium-a-mettre-en-place.json")
@@ -358,6 +364,15 @@ const inputs = {
     macros: getOption(
         "macros",
         path.join(exportRoot, "fvtt-Macro-pack-ptu-macros.json")
+    ),
+    runes: getOption(
+        "runes",
+        path.join(
+            projectParent,
+            "rune-compendium-completion",
+            "outputs",
+            "fvtt-Item-pack-ptu-rune-rule-elements.json"
+        )
     ),
 };
 const systemRoot = getOption(
@@ -636,7 +651,13 @@ async function writePackSources(pack, state) {
 
 function rewriteStrings(value, replacements, counters) {
     if (typeof value === "string") {
-        let output = value;
+        let output = value.replace(
+            /^https:\/\/assets\.forge-vtt\.com\/[^/]+\/(systems\/ptu\/.*)$/i,
+            (_match, systemPath) => {
+                counters.normalizedForgeAssets += 1;
+                return systemPath;
+            }
+        );
         const fullUuid =
             /Compendium\.([a-z0-9_-]+)\.([a-z0-9_-]+)\.(ActiveEffect|Actor|Item|JournalEntry|Macro|RollTable)\.([A-Za-z0-9]{16})/gi;
         output = output.replace(
@@ -916,11 +937,13 @@ for (const [name, filePath] of Object.entries(inputs)) {
 }
 
 importMixedExport(loadedInputs.mixed);
+importDirectExport(loadedInputs.books, "books");
 importDirectExport(loadedInputs.items, "items");
 importDirectExport(loadedInputs.journals, "journals");
 importDirectExport(loadedInputs.moves, "moves");
 importDirectExport(loadedInputs.rolltables, "rolltables");
 importDirectExport(loadedInputs.macros, "macros");
+importDirectExport(loadedInputs.runes, "runes");
 addDocument(
     "effects",
     GENERATED_BLEEDING_CONDITION,
@@ -974,7 +997,7 @@ for (const [id, packs] of idToPacks) {
     });
 }
 
-const counters = { references: 0 };
+const counters = { references: 0, normalizedForgeAssets: 0 };
 for (const [filePath, value] of objects) {
     objects.set(filePath, rewriteStrings(value, referenceReplacements, counters));
 }
@@ -1053,6 +1076,7 @@ const report = {
     },
     packCounts,
     rewrittenReferences: counters.references,
+    normalizedForgeAssetUrls: counters.normalizedForgeAssets,
     repairedLegacyUuidStrings: legacyUuidCounter.count,
     repairedRollTableResults: rollTableReferenceCounter.count,
     rewrittenAssetOccurrences: assetCounter.count,

@@ -1,0 +1,162 @@
+{
+  "folder": null,
+  "name": "Psionic — Psycho Offensive",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Psychic Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the\nStatus Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Psychic Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Cognition Strike",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.OGPYrCmKoELbFSYz"
+          },
+          {
+            "label": "Force Dash",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.dcsIQsTbR1Ta2nIF"
+          },
+          {
+            "label": "Heart Stamp",
+            "value": "Compendium.ptu.moves.Item.Vv8V3iJ9RoQp5P8D"
+          },
+          {
+            "label": "Psy Bolt",
+            "value": "Compendium.ptu.moves.Item.1zqnnv3jjmSyC8hn"
+          },
+          {
+            "label": "Psycho Cut",
+            "value": "Compendium.ptu.moves.Item.3OlN4vy8m6QbHNYo"
+          },
+          {
+            "label": "Confusion",
+            "value": "Compendium.ptu.moves.Item.wGfMIdaCB5sim3hx"
+          },
+          {
+            "label": "Psybeam",
+            "value": "Compendium.ptu.moves.Item.P5vnPuSAjEqGKcHK"
+          },
+          {
+            "label": "Agility",
+            "value": "Compendium.ptu.moves.Item.aS33KlxhRCP0s5Zd"
+          },
+          {
+            "label": "Amnesia",
+            "value": "Compendium.ptu.moves.Item.0JDFAZ8Q0rDKNodB"
+          },
+          {
+            "label": "Calm Mind",
+            "value": "Compendium.ptu.moves.Item.fTu9Cq4z0G7PDH2x"
+          },
+          {
+            "label": "Cosmic Power",
+            "value": "Compendium.ptu.moves.Item.wrMVLtxZcGmaJvNw"
+          },
+          {
+            "label": "Heal Block",
+            "value": "Compendium.ptu.moves.Item.sc65MsNIR00dmyTY"
+          },
+          {
+            "label": "Meditate",
+            "value": "Compendium.ptu.moves.Item.URD2vV0dvN5vhbsK"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-psionic-psycho-offensive-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:36.266Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Psycho Offensive",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Psionic"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "CTtevgaTRtvne4y2"
+}

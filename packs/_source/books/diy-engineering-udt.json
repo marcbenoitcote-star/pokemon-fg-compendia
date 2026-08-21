@@ -1,0 +1,88 @@
+{
+  "name": "DIY Engineering [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Adept Technology Education or Medicine Education or General Education or Occult Education or Pokemon Education\n\nEffect: Once per Day, after completing an Extended Rest, you may spend an Extended Action tinkering and preparing a small batch of supplies.\n\nRoll 1d2. You immediately gain that many Fabrication PR.\n\nThese PR must be spent immediately and may only be used to craft Consumable Items for which you already possess the appropriate Recipe, Feature, Edge, or other crafting permission.\n\nValid examples include:\n\nMedicines;\nRepels and similar consumables;\nPoké Balls;\nSnacks and Refreshments;\nother single-use Items approved by the GM.\n\nThese PR cannot be used to craft:\n\nWeapons;\nArmor;\nRunes;\npermanent Equipment;\nAccessories;\nHeld Items;\nor any other non-consumable Item.\n\nDIY Engineering does not grant access to Recipes you do not know and does not replace required materials, tools, or other crafting prerequisites.\n\nAny unused PR are lost immediately after this crafting opportunity. They cannot be stored, transferred, or added to Weekly Maintenance PR.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "diy-engineering",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.635Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "4000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "DIY Engineering",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "showInTokenPanel": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100504396,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ibVMMYP8kRyPpHUg"
+}

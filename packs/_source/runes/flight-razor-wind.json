@@ -1,0 +1,162 @@
+{
+  "folder": null,
+  "name": "Flight — Razor Wind",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Flying Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the Status Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Flying Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Aerial Ace",
+            "value": "Compendium.ptu.moves.Item.9TD6e8JoZBjIuuAP"
+          },
+          {
+            "label": "Dual Wingbeat",
+            "value": "Compendium.ptu.moves.Item.x6Pk6ClFw3trGL9a"
+          },
+          {
+            "label": "Peck",
+            "value": "Compendium.ptu.moves.Item.NyWuI63z9ECPszTk"
+          },
+          {
+            "label": "Pluck",
+            "value": "Compendium.ptu.moves.Item.VCxGumWgpdoxEx9T"
+          },
+          {
+            "label": "Quick Strike",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.UOpHuRqon4zhatPA"
+          },
+          {
+            "label": "Wind Blades",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.s5hlzlwA9Vqd9n4p"
+          },
+          {
+            "label": "Wing Attack",
+            "value": "Compendium.ptu.moves.Item.kdkh4n6TWXFCaL9I"
+          },
+          {
+            "label": "Air Cutter",
+            "value": "Compendium.ptu.moves.Item.avOW8t5qubeyPB2p"
+          },
+          {
+            "label": "Chatter",
+            "value": "Compendium.ptu.moves.Item.Y4ZEuPq2fnFkDFy7"
+          },
+          {
+            "label": "Concussive Burst",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.7SNc0CmzF6iCKlrx"
+          },
+          {
+            "label": "Gale Force",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.kgws8QTjbe6Ua6ZS"
+          },
+          {
+            "label": "Gust",
+            "value": "Compendium.ptu.moves.Item.XFAP16yE2fKZRExS"
+          },
+          {
+            "label": "Feather Dance",
+            "value": "Compendium.ptu.moves.Item.etQ46pkobBuyW3Xx"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-flight-razor-wind-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:35.899Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Razor Wind",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Flight"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "mEHQBjsCC3z8RdEe"
+}

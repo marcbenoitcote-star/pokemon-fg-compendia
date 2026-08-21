@@ -1,0 +1,85 @@
+{
+  "folder": "kqIhrjoafTvLJ81k",
+  "name": "Renforcer la Chair — Offensif 8 RE",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Effet de seuil géré dynamiquement par le service Thaumaturge; le choix reste stocké lorsque le seuil devient temporairement inactif.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActionPoint",
+        "predicate": [],
+        "drainedValue": 0,
+        "boundValue": 1
+      }
+    ],
+    "enabled": true,
+    "slug": "thaumaturge-threshold-offense-8",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "thaumaturge-threshold-offense-8",
+      "migrationId": "phemenon-thaumaturge-threshold-offense-8",
+      "contentVersion": "0.6.0",
+      "referenceName": "Enhance the Flesh — Offensif 8 RE",
+      "classSlug": null,
+      "kind": "threshold",
+      "countsAsClassFeature": false,
+      "automation": "full",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "04e0ff0514c45466"
+}

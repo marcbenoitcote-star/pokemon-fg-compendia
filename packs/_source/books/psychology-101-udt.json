@@ -1,0 +1,88 @@
+{
+  "name": "Psychology 101 [UDT]",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Adept Intuition or Perception\n\nEffect: You gain a +3 Bonus to Intuition and Perception Checks made to:\n\nDiscern whether someone is lying or deliberately withholding information;\nIdentify their current mood or emotional state;\nUnderstand their attitude toward another person, Pokémon, group, or situation;\nAnticipate their immediate intentions.\n\nThis bonus becomes +5 if you personally know the subject, or if you have spent at least 10 minutes directly observing or conversing with them before making the Check.\n\nAdditionally, once per Scene, when making a Skill Check covered by this Book, you may reroll up to two Skill Dice that resulted in 1. You must keep the new results.\n\nThis Book does not allow you to read thoughts, uncover memories, or automatically learn information that cannot reasonably be inferred from the subject’s words, behavior, expressions, or body language.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "a-field-guide-to-fungi",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.231Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Book"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "A Field Guide to Fungi",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/books/book-backed-blue-gold.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false,
+      "automationStatus": "needs-automation",
+      "devNote": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100511281,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "zERxMiFnJIdRA7sg"
+}

@@ -1,0 +1,128 @@
+{
+  "folder": "334417b903eeb90c",
+  "name": "Thaumaturge [UDT]",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/class_feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "[Class] Class Stat Tag : +SP.Attack ou +SP.Defense. Vous pouvez mémoriser et utiliser toutes les Standard Runes. Pour chaque tranche de 2 Features de Thaumaturge possédées, sans compter cette Feature de classe, choisissez définitivement 1 Treasure Rune supplémentaire à mémoriser et à utiliser par la suite. Vous pouvez appliquer plusieurs Runes par Tattoo. Les attaques accordées par ces Runes sont des Thaumaturge Attacks.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "adjustName": true,
+        "flag": "thaumaturgeClassStat",
+        "choices": [
+          {
+            "value": "spatk",
+            "label": "SP.Attack"
+          },
+          {
+            "value": "spdef",
+            "label": "SP.Defense"
+          }
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.thaumaturgeClassStat}.mod",
+        "value": 1,
+        "priority": 20,
+        "predicate": [],
+        "phase": "applyAEs"
+      },
+      {
+        "key": "RunicTattooController"
+      },
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "class:thaumaturge"
+      }
+    ],
+    "enabled": true,
+    "slug": "thaumaturge",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Class",
+      "+SP.Attack ou SP.Defense"
+    ],
+    "frequency": {
+      "type": "static",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Focus Novice",
+      "Occult Education Novice"
+    ],
+    "notes": "Nom anglais : Thaumaturge",
+    "free": false,
+    "class": "Thaumaturge [UDT]",
+    "automation": [],
+    "name": "Thaumaturge [UDT]",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "thaumaturgeClassStat": "spatk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "thaumaturge",
+      "migrationId": "phemenon-thaumaturge",
+      "contentVersion": "0.6.0",
+      "referenceName": "Thaumaturge",
+      "classSlug": "thaumaturge",
+      "kind": "class",
+      "countsAsClassFeature": true,
+      "automation": "full",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "d6e6ca8fce43b11b"
+}

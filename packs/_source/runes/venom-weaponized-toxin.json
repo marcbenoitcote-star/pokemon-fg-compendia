@@ -1,0 +1,170 @@
+{
+  "folder": null,
+  "name": "Venom — Weaponized Toxin",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Poison Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the\nStatus Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Poison Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Cross Poison",
+            "value": "Compendium.ptu.moves.Item.md1c7GNgdwPlyKQL"
+          },
+          {
+            "label": "Poison Dart",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.IcIcGicNFvewqv4H"
+          },
+          {
+            "label": "Poison Fang",
+            "value": "Compendium.ptu.moves.Item.KbOJDmhqPMfCTmGr"
+          },
+          {
+            "label": "Poison Sting",
+            "value": "Compendium.ptu.moves.Item.Zy5IjFmrIxowfntS"
+          },
+          {
+            "label": "Poison Tail",
+            "value": "Compendium.ptu.moves.Item.MTBLJx5OwpfGk4xx"
+          },
+          {
+            "label": "Acid",
+            "value": "Compendium.ptu.moves.Item.Rj7PzPVf9YeEn5mG"
+          },
+          {
+            "label": "Acid Breath",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.WPNKHiiWcpA5lD8U"
+          },
+          {
+            "label": "Acid Spray",
+            "value": "Compendium.ptu.moves.Item.kbFCQpaR2tvABKMa"
+          },
+          {
+            "label": "Noxious Gas",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.L9Ibv3Du0YktJSRT"
+          },
+          {
+            "label": "Sludge",
+            "value": "Compendium.ptu.moves.Item.5vPZfwNkmM0eKO03"
+          },
+          {
+            "label": "Smog",
+            "value": "Compendium.ptu.moves.Item.1C4eSkywCcdopGkD"
+          },
+          {
+            "label": "Toxin Splash",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.IXcBnswqD92n3FZo"
+          },
+          {
+            "label": "Poison Powder",
+            "value": "Compendium.ptu.moves.Item.NisjPhyvzfHCfgSx"
+          },
+          {
+            "label": "Toxic Spikes",
+            "value": "Compendium.ptu.moves.Item.LyEh7DPaMxvOwU3G"
+          },
+          {
+            "label": "Venom Drench",
+            "value": "Compendium.ptu.moves.Item.oYlTFgi4c74YPeW6"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-venom-weaponized-toxin-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:36.597Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Weaponized Toxin",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Venom"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "T5le3kRKyLL0pi4y"
+}

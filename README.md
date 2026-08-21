@@ -9,6 +9,9 @@ le masquer ou le retirer sans maintenir un fork complet du système.
 ## Contenu
 
 - Feats et Poke Edges conservés après le nettoyage Pokemon FG;
+- 24 Books UDT dans un compendium dédié;
+- 224 Runes dans un compendium dédié, dont 129 automatisées avec 169 Rule
+  Elements;
 - dossiers séparés pour `Glitch Bender`, `Heartless`, `Mentor`, `Messiah`,
   `Redeemer`, `Signer`, `Touched`, `Usurper`, `Hustler`, `Mystic`,
   `Capture Specialist` et `Branded`;
@@ -27,15 +30,57 @@ le masquer ou le retirer sans maintenir un fork complet du système.
   cinq paliers de `Effect: Hardened [UDT]`.
 - la Feature `Lessons In Rage & Pain [UDT]`, son Effect accordé sans doublon
   et ses cinq paliers calculés avec l’Injury effective.
+- les classes `Bretteur [UDT]` et `Thaumaturge [UDT]`, leurs Techniques,
+  ressources, Runic Tattoos, seuils RE et assistants de réaction.
 
-Les 12 packs appliquent automatiquement les permissions suivantes : `PLAYER`
+Les 14 packs appliquent automatiquement les permissions suivantes : `PLAYER`
 est `OBSERVER`, `TRUSTED` hérite de `PLAYER`, et `ASSISTANT` est `OWNER`.
 Les joueurs peuvent donc consulter les compendiums sans pouvoir les modifier.
 
-Le module contient 2 497 documents répartis dans 12 packs. Le rapport
-reproductible [content-summary.json](./reports/content-summary.json) conserve
-les empreintes SHA-256 des exports utilisés, les nombres de documents et
-les ressources copiées.
+Le module contient 2 778 documents répartis dans 14 packs. Le rapport
+[content-summary.json](./reports/content-summary.json) conserve la provenance
+des exports de base; [additional-pack-import.json](./reports/additional-pack-import.json)
+conserve les empreintes SHA-256 et les comptes exacts des Books et des Runes.
+
+## Books et Runes — version 0.5.0
+
+Le pack `Pokemon FG Books` contient les 24 Items de l'export Book fourni. Le
+pack `Pokemon FG Runes` contient les 224 Runes et leurs automatismes existants :
+129 Runes automatisées, 169 Rule Elements, 34 sélections et 18 réductions de
+dégâts typées.
+
+`PTR1e Runic Tab` `0.3.0` ou plus récent est une dépendance obligatoire. Il
+fournit l'état `runic:equipped:{item|id}` et le Rule Element `RunicTypeDR` dont
+les automatismes ont besoin. Une Rune simplement présente dans l'inventaire
+n'accorde aucun effet; elle doit être équipée depuis l'onglet Runic.
+
+Les cinq Moves personnalisés `Enchanted Aria`, `Star Strike`, `Spiteful Fury`,
+`Crystal Daggers` et `White Out` restent explicitement manuels, car aucun UUID
+valide n'était disponible dans les sources. Aucun UUID n'a été inventé.
+
+## Bretteur et Thaumaturge — version 0.6.0
+
+Les deux classes Phemenon sont intégrées en français. Les Class Stat Tags sont
+recopiés sur chaque Feature afin qu’aucun Rule Element ne résolve vers un
+chemin `undefined`. Les huit Techniques du Bretteur ne comptent pas comme
+Features et n’accordent aucun bonus de Stat.
+
+Le Thaumaturge étend `PTR1e Runic Tab` sans le modifier : plusieurs Runes par
+Tattoo, pools RE restreints, provenance Rune→Attack/Ability, désactivation de
+Start Anew et seuils dynamiques de Renforcer la Chair. Les effets propres à une
+attaque sont des contextes temporaires; le Move source n’est jamais changé.
+
+Son Class Stat Tag est `SP.Attack` ou `SP.Defense` (`spatk`/`spdef` dans les
+données PTR). Toutes les Standard Runes sont accessibles dès la Feature de
+classe. Chaque paire de Features de Thaumaturge possédées, hors Feature de
+classe, ouvre un choix permanent de Treasure Rune : 2/4/6 Features donnent
+respectivement 1/2/3 Runes mémorisées. La macro
+`manage-thaumaturge-rune-memory.js` présente le choix disponible; une Treasure
+Rune non mémorisée reste inactive sans être supprimée.
+
+Avant une migration réelle, sauvegarder le monde et exécuter la macro avec
+`DRY_RUN = true`. La migration ne choisit et ne supprime jamais une Treasure
+Rune à la place du joueur ou du MJ.
 
 ## Organisation des classes — version 0.2.1
 
@@ -136,12 +181,15 @@ les Injuries et Temporary Injuries restent enregistrées séparément.
 1. Installer le système officiel avec ce manifeste :
    `https://github.com/righthandofvecna/fvtt-ptr/releases/latest/download/system.json`
 2. Vérifier que sa version est au minimum `4.4.3.37`.
-3. Installer ce module avec son manifeste :
+3. Installer `PTR1e Runic Tab` `0.3.0` ou plus récent avec son manifeste :
+   `https://github.com/marcbenoitcote-star/ptr1e-runic-tab/releases/latest/download/module.json`
+4. Installer ce module avec son manifeste :
    `https://github.com/marcbenoitcote-star/pokemon-fg-compendia/releases/latest/download/module.json`
-4. Activer `Pokemon FG Compendia` dans une copie de test du monde.
-5. Installer et activer de préférence `ptr1e-status-afflictions` `0.3.15` ou
+5. Activer `PTR1e Runic Tab`, puis `Pokemon FG Compendia`, dans une copie de
+   test du monde.
+6. Installer et activer de préférence `ptr1e-status-afflictions` `0.3.15` ou
    plus récent pour l’intégration Temporary Injury.
-6. Installer et activer de préférence `ptr1e-tick-health` `0.3.3` ou plus
+7. Installer et activer de préférence `ptr1e-tick-health` `0.3.3` ou plus
    récent pour les Effects utilisant `TickHealth`.
 
 Ces deux modules sont recommandés mais ne bloquent plus l’activation de Pokemon
@@ -202,21 +250,26 @@ npm run fix:udt-moves
 npm run release
 ```
 
-`npm run release` optimise les sprites, reconstruit les 12 packs LevelDB,
+`npm run release` optimise les sprites, reconstruit les 14 packs LevelDB,
 valide les documents, dossiers, UUID internes, images et références vers le
 système officiel, puis produit un ZIP minimal dans `dist`. Une validation
 réussie se termine avec `"errors": []`.
+
+Pour rafraîchir uniquement les deux nouveaux packs sans reconstruire les autres
+sources, utiliser `npm run import:additions`.
 
 Le script d'import accepte également des chemins explicites :
 
 ```powershell
 node .\scripts\import-content.mjs `
+  --books="E:\chemin\fvtt-Item-pack-ptu-book.json" `
   --mixed="E:\chemin\compendium-a-mettre-en-place.json" `
   --items="E:\chemin\compendium-ptr-items.json" `
   --journals="E:\chemin\compendium-ptr-journals.json" `
   --moves="E:\chemin\compendium-ptr-moves.json" `
   --rolltables="E:\chemin\compendium-ptr-rolltables.json" `
-  --macros="E:\chemin\macros.json"
+  --macros="E:\chemin\macros.json" `
+  --runes="G:\chemin\fvtt-Item-pack-ptu-rune-rule-elements.json"
 ```
 
 ## Test d'isolation dans Forge
@@ -224,7 +277,7 @@ node .\scripts\import-content.mjs `
 1. Utiliser uniquement une copie sauvegardée du monde.
 2. Lancer le monde avec le système officiel et le module désactivé.
 3. Confirmer que le monde atteint l'écran de connexion.
-4. Activer uniquement `Pokemon FG Compendia`.
+4. Activer uniquement `PTR1e Runic Tab` et `Pokemon FG Compendia`.
 5. Relancer le monde et comparer le journal serveur.
 6. Ouvrir les packs un à un avant d'activer leur utilisation dans le
    Compendium Browser.

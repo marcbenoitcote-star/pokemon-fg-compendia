@@ -1,0 +1,93 @@
+{
+  "folder": "d3558ead8abdbd7b",
+  "name": "Parade du Duelliste",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "2 AP — Swift Action, Interrupt. Déclencheur : vous êtes touché par une attaque à cible unique infligeant des dégâts, provenant d’un ennemi adjacent, avec un Manteau de Panache. Effet : dépensez le Manteau pour imposer -4 au jet d’Accuracy déclencheur; cela peut transformer le succès en échec. Une même créature ne peut être affectée qu’une fois par Scène.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "swashbuckler-technique-duelists-parry",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Swashbuckler Technique"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": true
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": true,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 2,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Bretteur"
+    ],
+    "notes": "Nom anglais : Duelist’s Parry",
+    "free": false,
+    "class": "Bretteur [UDT]",
+    "automation": [],
+    "name": "Parade du Duelliste",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "swashbucklerClassStat": "atk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "swashbuckler-technique-duelists-parry",
+      "migrationId": "phemenon-swashbuckler-technique-duelists-parry",
+      "contentVersion": "0.6.0",
+      "referenceName": "Duelist’s Parry",
+      "classSlug": "swashbuckler",
+      "kind": "feature",
+      "countsAsClassFeature": false,
+      "automation": "assisted",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "77d246e759f84a0f"
+}

@@ -1,0 +1,206 @@
+{
+  "folder": null,
+  "name": "Shadow — Shadow Strike",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Dark Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the Status Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Dark Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Assurance",
+            "value": "Compendium.ptu.moves.Item.eQqKpKRD5wG1Hg7d"
+          },
+          {
+            "label": "Bite",
+            "value": "Compendium.ptu.moves.Item.QMaJ91E3XBatUcV9"
+          },
+          {
+            "label": "Blindside",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.sMl8pCzfjtvf4fAj"
+          },
+          {
+            "label": "Brutal Swing",
+            "value": "Compendium.ptu.moves.Item.MrGSomQEncQd3zt6"
+          },
+          {
+            "label": "Feint Attack",
+            "value": "Compendium.ptu.moves.Item.16Ij0HJODJxOy5j9"
+          },
+          {
+            "label": "Night Slash",
+            "value": "Compendium.ptu.moves.Item.WRDjP0nlxlzd20a5"
+          },
+          {
+            "label": "Punishment",
+            "value": "Compendium.ptu.moves.Item.EIPvcavZN9cZIXET"
+          },
+          {
+            "label": "Pursuit",
+            "value": "Compendium.ptu.moves.Item.4zyVHZ1t6PJsYzGX"
+          },
+          {
+            "label": "Sucker Punch",
+            "value": "Compendium.ptu.moves.Item.QGRRWu7evV8MKgs4"
+          },
+          {
+            "label": "Thief",
+            "value": "Compendium.ptu.moves.Item.cu9K3c625G2F54lh"
+          },
+          {
+            "label": "Backlash",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.EgrHyGKnWryyVWrD"
+          },
+          {
+            "label": "Dark Waves",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.15Cd2aJeM8G4CKm7"
+          },
+          {
+            "label": "Sabotage",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.0aJN6KMDXnIz77PT"
+          },
+          {
+            "label": "Shadow Strike",
+            "value": "Compendium.ptu.moves.Item.5NnEEmuRDHEQTh0p"
+          },
+          {
+            "label": "Snarl",
+            "value": "Compendium.ptu.moves.Item.jVruXIDWy3HEHAeA"
+          },
+          {
+            "label": "Umbral Assault",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.WtAU0mlWMFmD2eth"
+          },
+          {
+            "label": "Embargo",
+            "value": "Compendium.ptu.moves.Item.AMdvXp9FBhfXOLJs"
+          },
+          {
+            "label": "Fake Tears",
+            "value": "Compendium.ptu.moves.Item.jTbqMYhNzo1hgOHO"
+          },
+          {
+            "label": "Flatter",
+            "value": "Compendium.ptu.moves.Item.3IoUOnJtp47ClxG4"
+          },
+          {
+            "label": "Hone Claws",
+            "value": "Compendium.ptu.moves.Item.rtmTimpeb0k1Njsy"
+          },
+          {
+            "label": "Nasty Plot",
+            "value": "Compendium.ptu.moves.Item.z0iMHqLi2ctCy2nb"
+          },
+          {
+            "label": "Parting Shot",
+            "value": "Compendium.ptu.moves.Item.lw3qdLB4Z4WRTZbW"
+          },
+          {
+            "label": "Quash",
+            "value": "Compendium.ptu.moves.Item.sUpu5RPeGLR5K7iU"
+          },
+          {
+            "label": "Switcheroo",
+            "value": "Compendium.ptu.moves.Item.pC8ilNAXVjTxzi1Q"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-shadow-shadow-strike-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:36.347Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Shadow Strike",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Shadow"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "iCmv8bYkjml1Q2FL"
+}

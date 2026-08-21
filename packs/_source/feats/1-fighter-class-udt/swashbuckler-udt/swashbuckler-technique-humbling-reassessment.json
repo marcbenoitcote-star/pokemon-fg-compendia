@@ -1,0 +1,93 @@
+{
+  "folder": "d3558ead8abdbd7b",
+  "name": "Réévaluation Humiliante",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "Déclencheur : vous subissez un Critical Hit ou devriez recevoir un Status Affliction avec un Manteau de Panache. Effet : dépensez le Manteau; le Critical Hit devient normal ou le Status n’est pas appliqué.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "swashbuckler-technique-humbling-reassessment",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Swashbuckler Technique"
+    ],
+    "frequency": {
+      "type": "static",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Bretteur"
+    ],
+    "notes": "Nom anglais : Humbling Reassessment",
+    "free": false,
+    "class": "Bretteur [UDT]",
+    "automation": [],
+    "name": "Réévaluation Humiliante",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "swashbucklerClassStat": "atk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "swashbuckler-technique-humbling-reassessment",
+      "migrationId": "phemenon-swashbuckler-technique-humbling-reassessment",
+      "contentVersion": "0.6.0",
+      "referenceName": "Humbling Reassessment",
+      "classSlug": "swashbuckler",
+      "kind": "feature",
+      "countsAsClassFeature": false,
+      "automation": "assisted",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "e665afbe93deb0af"
+}

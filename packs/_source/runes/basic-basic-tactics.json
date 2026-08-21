@@ -1,0 +1,370 @@
+{
+  "folder": null,
+  "name": "Basic — Basic Tactics",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Normal Type Attack. Signature and Weapon Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the Status Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Normal Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Barrage",
+            "value": "Compendium.ptu.moves.Item.RaybG8UnxeR5oI9W"
+          },
+          {
+            "label": "Chip Away",
+            "value": "Compendium.ptu.moves.Item.jA1lUJTWb7izUm2l"
+          },
+          {
+            "label": "Comet Punch",
+            "value": "Compendium.ptu.moves.Item.lZlIuEyXp4Xt2It8"
+          },
+          {
+            "label": "Constrict",
+            "value": "Compendium.ptu.moves.Item.Zd5zIiSeQFZidPBO"
+          },
+          {
+            "label": "Covet",
+            "value": "Compendium.ptu.moves.Item.Ys1GdaKIZDiaptNB"
+          },
+          {
+            "label": "Crush Claw",
+            "value": "Compendium.ptu.moves.Item.eVSyXXrYk7ylFc13"
+          },
+          {
+            "label": "Cut",
+            "value": "Compendium.ptu.moves.Item.UkCThqEzC82ABM7h"
+          },
+          {
+            "label": "Dizzy Punch",
+            "value": "Compendium.ptu.moves.Item.F7i367RnLJX2gLg9"
+          },
+          {
+            "label": "Double Hit",
+            "value": "Compendium.ptu.moves.Item.jAWzTcuVWv9j5jYE"
+          },
+          {
+            "label": "Double Slap",
+            "value": "Compendium.ptu.moves.Item.ZptlbhF8Dnr6IyeX"
+          },
+          {
+            "label": "Fake Out",
+            "value": "Compendium.ptu.moves.Item.YWFFDr5Ul470Pnyp"
+          },
+          {
+            "label": "False Swipe",
+            "value": "Compendium.ptu.moves.Item.DfuvLNHQ0TBVgPN4"
+          },
+          {
+            "label": "Fury Attack",
+            "value": "Compendium.ptu.moves.Item.dmfUspd2RR1hlXmU"
+          },
+          {
+            "label": "Horn Attack",
+            "value": "Compendium.ptu.moves.Item.sP4zLbwVgUQyO2Sp"
+          },
+          {
+            "label": "Pound",
+            "value": "Compendium.ptu.moves.Item.9svLFVhuPrSbsm6v"
+          },
+          {
+            "label": "Present",
+            "value": "Compendium.ptu.moves.Item.94z8W0FoKrzOGZFS"
+          },
+          {
+            "label": "Quick Attack",
+            "value": "Compendium.ptu.moves.Item.oVue0OGsxZn0kQGX"
+          },
+          {
+            "label": "Rage",
+            "value": "Compendium.ptu.moves.Item.K3PXmG9E0s7QEUQ2"
+          },
+          {
+            "label": "Rapid Spin",
+            "value": "Compendium.ptu.moves.Item.dvjTasujiwEqMKec"
+          },
+          {
+            "label": "Scratch",
+            "value": "Compendium.ptu.moves.Item.1Sk8xyD2S2J6qU1K"
+          },
+          {
+            "label": "Slash",
+            "value": "Compendium.ptu.moves.Item.sm3q5D8SkQcEmiGB"
+          },
+          {
+            "label": "Stomp",
+            "value": "Compendium.ptu.moves.Item.99QTjxycWPkoSfze"
+          },
+          {
+            "label": "Tackle",
+            "value": "Compendium.ptu.moves.Item.50Vtl0u0jPevwY4K"
+          },
+          {
+            "label": "Vicegrip",
+            "value": "Compendium.ptu.moves.Item.PknKW5nUQbRJBlVc"
+          },
+          {
+            "label": "Echoed Voice",
+            "value": "Compendium.ptu.moves.Item.gOhBiJMpOl84MLaX"
+          },
+          {
+            "label": "Luster Shock",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.SS9C1FRzIRvLU0oj"
+          },
+          {
+            "label": "Round",
+            "value": "Compendium.ptu.moves.Item.GgdkAr3gDO6snP7r"
+          },
+          {
+            "label": "Starbeam",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.hPTUXvKK80bABswA"
+          },
+          {
+            "label": "Swift",
+            "value": "Compendium.ptu.moves.Item.MLCGs5okqB4BLJKc"
+          },
+          {
+            "label": "Trump Card",
+            "value": "Compendium.ptu.moves.Item.Eq9EWGK88eM4HOh8"
+          },
+          {
+            "label": "Bind",
+            "value": "Compendium.ptu.moves.Item.nzd3auiq1JwJFmCb"
+          },
+          {
+            "label": "Wrap",
+            "value": "Compendium.ptu.moves.Item.26DAmIlAg7WbPpsM"
+          },
+          {
+            "label": "Acupressure",
+            "value": "Compendium.ptu.moves.Item.iQXpUEYL3sawCfvM"
+          },
+          {
+            "label": "Baton Pass",
+            "value": "Compendium.ptu.moves.Item.uZjoE8y3gbmlRVcc"
+          },
+          {
+            "label": "Bestow",
+            "value": "Compendium.ptu.moves.Item.cNPdpBY2B66rSxoU"
+          },
+          {
+            "label": "Block",
+            "value": "Compendium.ptu.moves.Item.PvmLk3AU04nOjH4x"
+          },
+          {
+            "label": "Camouflage",
+            "value": "Compendium.ptu.moves.Item.ZUObOjSakgrvkfXJ"
+          },
+          {
+            "label": "Captivate",
+            "value": "Compendium.ptu.moves.Item.4Bf7QbKy0NepUHk0"
+          },
+          {
+            "label": "Confide",
+            "value": "Compendium.ptu.moves.Item.43i757GW8pptWB5j"
+          },
+          {
+            "label": "Defense Curl",
+            "value": "Compendium.ptu.moves.Item.Y5R5mbVcGq6fwoFj"
+          },
+          {
+            "label": "Flash",
+            "value": "Compendium.ptu.moves.Item.joekwsOGEcyJt9BB"
+          },
+          {
+            "label": "Focus Energy",
+            "value": "Compendium.ptu.moves.Item.TbqvNIqswHYAVHOW"
+          },
+          {
+            "label": "Growl",
+            "value": "Compendium.ptu.moves.Item.9Bi4aMf4Ls0JdLNK"
+          },
+          {
+            "label": "Growth",
+            "value": "Compendium.ptu.moves.Item.Bcv2CeJg9qU1q0Cb"
+          },
+          {
+            "label": "Harden",
+            "value": "Compendium.ptu.moves.Item.Mw6vBLeHYty112VS"
+          },
+          {
+            "label": "Helping Hand",
+            "value": "Compendium.ptu.moves.Item.xhZNseKRJl3pPnTZ"
+          },
+          {
+            "label": "Howl",
+            "value": "Compendium.ptu.moves.Item.IcjwAnfajBTDL3IF"
+          },
+          {
+            "label": "Leer",
+            "value": "Compendium.ptu.moves.Item.XQOEuOenSzYNz4eO"
+          },
+          {
+            "label": "Lock-On",
+            "value": "Compendium.ptu.moves.Item.4JCuFulwE1TXGhPW"
+          },
+          {
+            "label": "Noble Roar",
+            "value": "Compendium.ptu.moves.Item.AZxJ0mZxf9M32w2b"
+          },
+          {
+            "label": "Play Nice",
+            "value": "Compendium.ptu.moves.Item.1x4TfrhoZdHT7Sj2"
+          },
+          {
+            "label": "Recycle",
+            "value": "Compendium.ptu.moves.Item.yUba2OWKoxAE3txP"
+          },
+          {
+            "label": "Scary Face",
+            "value": "Compendium.ptu.moves.Item.IRGZ3Cc7WrqjhF9u"
+          },
+          {
+            "label": "Screech",
+            "value": "Compendium.ptu.moves.Item.TD9T2QEalKGQZicp"
+          },
+          {
+            "label": "Sharpen",
+            "value": "Compendium.ptu.moves.Item.0T6UdFilX3WHVIyg"
+          },
+          {
+            "label": "Shining Shroud",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.epu2mB3bcUkSRvyv"
+          },
+          {
+            "label": "Smokescreen",
+            "value": "Compendium.ptu.moves.Item.kvvdzOdMFvhMbQga"
+          },
+          {
+            "label": "Stockpile",
+            "value": "Compendium.ptu.moves.Item.VTgi7fLjJYUtu8GT"
+          },
+          {
+            "label": "Sunburst",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.eV6edSvB4pdhCJYc"
+          },
+          {
+            "label": "Sunspot",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.Q75sfmHU3cqjUu4V"
+          },
+          {
+            "label": "Sweet Scent",
+            "value": "Compendium.ptu.moves.Item.nJhqaS0PzJJ7w1pS"
+          },
+          {
+            "label": "Swords Dance",
+            "value": "Compendium.ptu.moves.Item.z5hgetbLhLvsd800"
+          },
+          {
+            "label": "Tail Whip",
+            "value": "Compendium.ptu.moves.Item.6lQy212f7N3GH5KS"
+          },
+          {
+            "label": "Tearful Look",
+            "value": "Compendium.ptu.moves.Item.Xjf37kHgF5hjdt5r"
+          },
+          {
+            "label": "Tickle",
+            "value": "Compendium.ptu.moves.Item.u7mqJHkVCUIRhlaq"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-basic-basic-tactics-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:35.512Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Basic Tactics",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Basic"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "4ZOLD2TRS130gDHV"
+}

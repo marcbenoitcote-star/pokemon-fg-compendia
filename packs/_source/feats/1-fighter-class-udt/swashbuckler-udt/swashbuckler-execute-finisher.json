@@ -1,0 +1,102 @@
+{
+  "folder": "d3558ead8abdbd7b",
+  "name": "Exécuter le Coup de Grâce !",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "Scene — Free Action. Après avoir touché avec une Single-Target Damaging Weapon Attack avec un Manteau, dépensez-le. Les paliers cumulatifs de Prestance après dépense sont : 2+ Off Guard, Vulnerable et Exhaust; 3+ ignore les CS positifs de Defense puis fixe Defense à -2 CS après dégâts; 4+ Critical Hit automatique; 5+ DB minimum 20 sans autre modificateur de DB.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.swashbucklerClassStat}.mod",
+        "value": 1,
+        "priority": 20,
+        "predicate": [],
+        "phase": "applyAEs"
+      }
+    ],
+    "enabled": true,
+    "slug": "swashbuckler-execute-finisher",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "scene",
+      "max": 1,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": true,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "4 Features de Bretteur",
+      "Charm ou Acrobatics Master"
+    ],
+    "notes": "Nom anglais : Execute Finisher!",
+    "free": false,
+    "class": "Bretteur [UDT]",
+    "automation": [],
+    "name": "Exécuter le Coup de Grâce !",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "swashbucklerClassStat": "atk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "swashbuckler-execute-finisher",
+      "migrationId": "phemenon-swashbuckler-execute-finisher",
+      "contentVersion": "0.6.0",
+      "referenceName": "Execute Finisher!",
+      "classSlug": "swashbuckler",
+      "kind": "feature",
+      "countsAsClassFeature": true,
+      "automation": "assisted",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "b2733afd2c4f88c6"
+}

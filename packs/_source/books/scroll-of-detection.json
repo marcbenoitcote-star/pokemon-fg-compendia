@@ -1,0 +1,90 @@
+{
+  "name": "Scroll of Detection",
+  "system": {
+    "origin": "",
+    "effect": "Prerequisite: Expert Occult Education\nDaily x1 (Team) - Extended Action — Consumable\nTarget: Fixed Zone Burst 10\n\nEffect: Affix the Scroll to a stationary surface and make an Occult Education Check. The result becomes the Scroll’s Detection Value.\n\nThe Scroll creates a Burst 10 centered on itself until the end of the Scene, until it is destroyed, or until it is removed from the surface. Removing the Scroll immediately expends it.\n\nThe first time each Scene that a combatant enters the area, begins its turn there, or attempts to activate one of the following effects, it must make a Focus Check against the Scroll’s Detection Value:\n\n☼ Invisibility\n☼ Shadow Meld\n☼ Phasing\n☼ An effect with the Illusion Keyword\n\nOn a failure, the following effects apply for 1 full round:\n\nThe combatant immediately becomes visible.\nInvisibility and Shadow Meld are suppressed.\nPhasing is suppressed, and the combatant becomes Tangible.\nIllusions created or maintained by the combatant become visibly false, but are not automatically destroyed outside the Scroll’s area.\nIf the combatant is Ghost-Typed, its immunity to Normal-Type and Fighting-Type Attacks is reduced to Resistance.\n\nThe combatant cannot reactivate the suppressed Capabilities while affected.\n\nOn a success, the combatant ignores this Scroll’s effects for the remainder of the Scene.\n\nThe Scroll affects allies and enemies equally.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "a-field-guide-to-fungi",
+    "contentSet": "",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.116,
+      "lastMigration": {
+        "datetime": "2026-05-08T00:40:41.231Z",
+        "version": {
+          "schema": 0.11,
+          "foundry": "13.351",
+          "system": "4.4.3.16"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "PTR Compendiums"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Scroll",
+      "Scribe"
+    ],
+    "frequency": {
+      "type": "daily",
+      "max": 1,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": true
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "",
+    "cost": "2000",
+    "consumable": "0",
+    "subtype": "",
+    "container": false,
+    "automation": [],
+    "name": "A Field Guide to Fungi",
+    "useCount": 0
+  },
+  "type": "item",
+  "img": "icons/sundries/scrolls/scroll-bound-green.webp",
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false,
+      "automationStatus": "needs-automation",
+      "devNote": "",
+      "used": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1786100517130,
+    "modifiedTime": 1786100527529,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_id": "od3qhQ9owPWOkCa2"
+}

@@ -1,17 +1,22 @@
 {
   "module": "pokemon-fg-compendia",
-  "version": "0.4.2",
-  "archive": "dist/pokemon-fg-compendia-v0.4.2.zip",
+  "version": "0.6.0",
+  "archive": "dist/pokemon-fg-compendia-v0.6.0.zip",
   "installArchive": "dist/module.zip",
   "installManifest": "dist/module.json",
-  "archiveBytes": 9261314,
-  "archiveSha256": "115ec6d1b9b6852d087a8b68277e82052ad8eb42b6b3d96649cf1bad7bc91a26",
-  "stagedFiles": 160,
-  "stagedBytes": 10527305,
+  "archiveBytes": 9412974,
+  "archiveSha256": "428310e99f194b2e9f4a670eec1c6960e59bac6560da542606f6131deda78553",
+  "stagedFiles": 192,
+  "stagedBytes": 10858915,
   "excludedDevelopmentDirectories": [
     "node_modules",
     "packs/_source",
     "scripts except manifest esmodules",
     "reports"
+  ],
+  "includedOperationalFiles": [
+    "foundry/macros",
+    "foundry/patches",
+    "foundry/exports/active-modules.json"
   ]
 }

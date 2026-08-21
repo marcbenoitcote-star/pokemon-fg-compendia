@@ -1,0 +1,178 @@
+{
+  "folder": null,
+  "name": "Hydro — Heavy Tides",
+  "type": "item",
+  "img": "systems/ptu/static/css/images/icons/item_icon.png",
+  "system": {
+    "origin": "",
+    "effect": "Effect: You may choose any Tier 1 Water Type Attack. Signature Attacks are not available for this Rune. Attacks granted by this Rune can be used as Weapon Attacks through the enchanted weapon, provided that they are not of the Status Category.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ChoiceSet",
+        "flag": "tierOneMove",
+        "prompt": "Choose a Tier 1 Water Type Attack",
+        "adjustName": false,
+        "choices": [
+          {
+            "label": "Aqua Cutter",
+            "value": "Compendium.ptu.moves.Item.rfFmMC7BlgtCXFQX"
+          },
+          {
+            "label": "Aqua Jet",
+            "value": "Compendium.ptu.moves.Item.Htb3LXoNd24yFNEG"
+          },
+          {
+            "label": "Aqua Slap",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.8L2TP8hBIntXebad"
+          },
+          {
+            "label": "Fin Swipe",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.zRrcUKLbbQHsjxEc"
+          },
+          {
+            "label": "Flip Turn",
+            "value": "Compendium.ptu.moves.Item.Hu61b2V3edzwrS1L"
+          },
+          {
+            "label": "Slipstream",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.O79sBLgn47UQPcrw"
+          },
+          {
+            "label": "Torpedo Smash",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.y9PZuM04KadjdK4i"
+          },
+          {
+            "label": "Bubble",
+            "value": "Compendium.ptu.moves.Item.5h0l5eITZN4LdYqj"
+          },
+          {
+            "label": "Bubblebeam",
+            "value": "Compendium.ptu.moves.Item.0O3ntZlEtOYU7vqT"
+          },
+          {
+            "label": "Chilling Water",
+            "value": "Compendium.ptu.moves.Item.Mh5MHyCuN80yItfC"
+          },
+          {
+            "label": "Spiral Drain",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.sPh80fF92aqQBIsU"
+          },
+          {
+            "label": "Water Gun",
+            "value": "Compendium.ptu.moves.Item.rYLmG0KWrwYOCkmR"
+          },
+          {
+            "label": "Water Pulse",
+            "value": "Compendium.ptu.moves.Item.9TnRLGZ6WIGqIeQ4"
+          },
+          {
+            "label": "Clamp",
+            "value": "Compendium.ptu.moves.Item.VDw86Z9maYLw2a59"
+          },
+          {
+            "label": "Steam Cloud",
+            "value": "Compendium.pokemon-fg-compendia.moves.Item.3ZjRNfgs7JKrksHN"
+          },
+          {
+            "label": "Water Sport",
+            "value": "Compendium.ptu.moves.Item.aQC3OZK3LUV4UHj2"
+          },
+          {
+            "label": "Withdraw",
+            "value": "Compendium.ptu.moves.Item.PLNrSnH8aJCbQSAq"
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [
+          "runic:equipped:{item|id}"
+        ],
+        "uuid": "{item|flags.ptu.rulesSelections.tierOneMove}",
+        "flag": "runic-hydro-heavy-tides-tier-one-move",
+        "reevaluateOnUpdate": true,
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "rune",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": 0.119,
+      "lastMigration": {
+        "datetime": "2026-07-31T04:00:36.030Z",
+        "version": {
+          "schema": null,
+          "foundry": "13.351",
+          "system": "4.4.3.37"
+        }
+      }
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Homebrew"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Offensive Rune",
+      "Standard Rune"
+    ],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "quantity": "1",
+    "category": "Rune",
+    "cost": 7500,
+    "consumable": 0,
+    "subtype": "",
+    "container": false
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": false
+    },
+    "ptr1e-runic-tab": {
+      "isRune": true,
+      "slotRune": 2,
+      "runeSubname": "Heavy Tides",
+      "primaryKeyword": "Offensive Rune",
+      "runeCategory": "Hydro"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1785544190097,
+    "modifiedTime": 1785544190097,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "yumx6LolQsx3ttLp"
+}

@@ -14,16 +14,18 @@ const manifest = JSON.parse(
 
 const EXPECTED = {
     abilities: { documents: 45, folders: 2 },
+    books: { documents: 24, folders: 0 },
     capabilities: { documents: 30, folders: 3 },
     edges: { documents: 90, folders: 1 },
-    effects: { documents: 143, folders: 12 },
-    feats: { documents: 1192, folders: 126 },
+    effects: { documents: 152, folders: 12 },
+    feats: { documents: 1214, folders: 128 },
     items: { documents: 411, folders: 29 },
     journals: { documents: 4, folders: 0 },
     macros: { documents: 11, folders: 0 },
     moves: { documents: 439, folders: 29 },
     "poke-edges": { documents: 44, folders: 4 },
     rolltables: { documents: 31, folders: 6 },
+    runes: { documents: 224, folders: 0 },
     species: { documents: 59, folders: 2 },
 };
 

@@ -1,0 +1,17 @@
+.pokemon-fg-class-actions,
+.pokemon-fg-emergency-card div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.4rem;
+}
+.pokemon-fg-class-actions button,
+.pokemon-fg-emergency-card button {
+  flex: 1 1 auto;
+}
+
+.pokemon-fg-class-card,
+.pokemon-fg-emergency-card {
+  border-left: 3px solid #24345f;
+  padding-left: 0.6rem;
+}
