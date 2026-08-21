@@ -46,5 +46,16 @@
   "PTU.RuleElement.TaskmasterHardened": "Taskmaster Hardened",
   "RULES.Types.TaskmasterHardened": "Taskmaster Hardened",
   "PTU.RuleElement.LessonsRagePain": "Lessons In Rage & Pain",
-  "RULES.Types.LessonsRagePain": "Lessons In Rage & Pain"
+  "RULES.Types.LessonsRagePain": "Lessons In Rage & Pain",
+  "POKEMONFG.Class.Swashbuckler.Name": "Bretteur",
+  "POKEMONFG.Class.Thaumaturge.Name": "Thaumaturge",
+  "POKEMONFG.Swashbuckler.Panache.Name": "Manteau de Panache",
+  "POKEMONFG.Swashbuckler.Swagger.Name": "Prestance de Défi",
+  "POKEMONFG.Swashbuckler.Parry.Name": "Parade du Duelliste",
+  "POKEMONFG.Thaumaturge.RunicTattoo.Name": "Tatouage runique",
+  "POKEMONFG.Thaumaturge.EmergencyRestoration.Name": "Restauration d’Urgence",
+  "POKEMONFG.Thaumaturge.StartAnew.Name": "Recommencer à Neuf",
+  "POKEMONFG.Thaumaturge.EnhanceTheFlesh.Name": "Renforcer la Chair",
+  "PTU.RuleElement.RunicTattooController": "Contrôleur de Tatouage runique",
+  "RULES.Types.RunicTattooController": "Contrôleur de Tatouage runique"
 }

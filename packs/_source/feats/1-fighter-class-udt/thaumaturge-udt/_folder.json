@@ -1,0 +1,30 @@
+{
+  "type": "Item",
+  "folder": "c4Wx4ZQs3sTG1UWk",
+  "name": "Thaumaturge [UDT]",
+  "color": "#24345f",
+  "sorting": "a",
+  "description": "",
+  "flags": {
+    "pokemon-fg-compendia": {
+      "contentId": "thaumaturge",
+      "migrationId": "phemenon-thaumaturge",
+      "contentVersion": "0.6.0",
+      "referenceName": "Thaumaturge [UDT]",
+      "classSlug": null,
+      "kind": "folder",
+      "countsAsClassFeature": false,
+      "automation": "none",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "_id": "334417b903eeb90c"
+}

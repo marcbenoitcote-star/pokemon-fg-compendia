@@ -1,0 +1,84 @@
+{
+  "folder": "kqIhrjoafTvLJ81k",
+  "name": "Manteau de Panache",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Ressource visible, limitée à une instance. Peut être dépensée avant un Accuracy Roll (d20 = 10), Save Check (d20 = 10) ou Skill Check en combat (d20 = 20).",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "RollOption",
+        "domain": "all",
+        "option": "swashbuckler:panache"
+      }
+    ],
+    "enabled": true,
+    "slug": "swashbuckler-panache-coat",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "swashbuckler-panache-coat",
+      "migrationId": "phemenon-swashbuckler-panache-coat",
+      "contentVersion": "0.6.0",
+      "referenceName": "Panache Coat",
+      "classSlug": null,
+      "kind": "resource",
+      "countsAsClassFeature": false,
+      "automation": "full",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "279f15fb1cf728f1"
+}

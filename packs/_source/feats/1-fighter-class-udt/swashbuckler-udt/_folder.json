@@ -1,0 +1,30 @@
+{
+  "type": "Item",
+  "folder": "c4Wx4ZQs3sTG1UWk",
+  "name": "Bretteur [UDT]",
+  "color": "#24345f",
+  "sorting": "a",
+  "description": "",
+  "flags": {
+    "pokemon-fg-compendia": {
+      "contentId": "swashbuckler",
+      "migrationId": "phemenon-swashbuckler",
+      "contentVersion": "0.6.0",
+      "referenceName": "Bretteur [UDT]",
+      "classSlug": null,
+      "kind": "folder",
+      "countsAsClassFeature": false,
+      "automation": "none",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "_id": "d3558ead8abdbd7b"
+}

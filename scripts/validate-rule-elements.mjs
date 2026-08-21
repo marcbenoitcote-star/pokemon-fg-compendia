@@ -33,6 +33,7 @@ const MODULE_CUSTOM_KEYS = new Set([
     "PsiGauge",
     "TaskmasterHardened",
     "UDTClassFeatureGate",
+    "RunicTattooController",
 ]);
 const CUSTOM_DEPENDENCIES = new Map([
     ["RunicTypeDR", "ptr1e-runic-tab"],
@@ -193,6 +194,9 @@ for (const pack of manifest.packs ?? []) {
                 .filter((rule) => rule.key === "ChoiceSet")
                 .map((rule) => resolvedChoiceFlag(rule, document))
         );
+        const seededSelectionFlags = new Set(
+            Object.keys(document.flags?.ptu?.rulesSelections ?? {})
+        );
 
         for (let index = 0; index < rules.length; index += 1) {
             const rule = rules[index];
@@ -308,7 +312,7 @@ for (const pack of manifest.packs ?? []) {
                             reference(filePath, document, index, `non-portable uuid "${rule.uuid}"`)
                         );
                     }
-                    if (dynamic && !choiceFlags.has(dynamic[1])) {
+                    if (dynamic && !choiceFlags.has(dynamic[1]) && !seededSelectionFlags.has(dynamic[1])) {
                         errors.push(
                             reference(
                                 filePath,
@@ -375,7 +379,7 @@ for (const pack of manifest.packs ?? []) {
 
             for (const value of collectStrings(rule)) {
                 for (const match of value.matchAll(DYNAMIC_SELECTION_REFERENCE)) {
-                    if (!choiceFlags.has(match[1])) {
+                    if (!choiceFlags.has(match[1]) && !seededSelectionFlags.has(match[1])) {
                         errors.push(
                             reference(
                                 filePath,

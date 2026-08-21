@@ -9,7 +9,7 @@ le masquer ou le retirer sans maintenir un fork complet du système.
 ## Contenu
 
 - Feats et Poke Edges conservés après le nettoyage Pokemon FG;
-- 24 Books UDT dans un compendium dédié;
+- 25 Books UDT dans un compendium dédié;
 - 224 Runes dans un compendium dédié, dont 129 automatisées avec 169 Rule
   Elements;
 - dossiers séparés pour `Glitch Bender`, `Heartless`, `Mentor`, `Messiah`,
@@ -30,12 +30,14 @@ le masquer ou le retirer sans maintenir un fork complet du système.
   cinq paliers de `Effect: Hardened [UDT]`.
 - la Feature `Lessons In Rage & Pain [UDT]`, son Effect accordé sans doublon
   et ses cinq paliers calculés avec l’Injury effective.
+- les classes `Bretteur [UDT]` et `Thaumaturge [UDT]`, leurs Techniques,
+  ressources, Runic Tattoos, seuils RE et assistants de réaction.
 
 Les 14 packs appliquent automatiquement les permissions suivantes : `PLAYER`
 est `OBSERVER`, `TRUSTED` hérite de `PLAYER`, et `ASSISTANT` est `OWNER`.
 Les joueurs peuvent donc consulter les compendiums sans pouvoir les modifier.
 
-Le module contient 2 747 documents répartis dans 14 packs. Le rapport
+Le module contient 2 780 documents répartis dans 14 packs. Le rapport
 [content-summary.json](./reports/content-summary.json) conserve la provenance
 des exports de base; [additional-pack-import.json](./reports/additional-pack-import.json)
 conserve les empreintes SHA-256 et les comptes exacts des Books et des Runes.
@@ -55,6 +57,22 @@ n'accorde aucun effet; elle doit être équipée depuis l'onglet Runic.
 Les cinq Moves personnalisés `Enchanted Aria`, `Star Strike`, `Spiteful Fury`,
 `Crystal Daggers` et `White Out` restent explicitement manuels, car aucun UUID
 valide n'était disponible dans les sources. Aucun UUID n'a été inventé.
+
+## Bretteur et Thaumaturge — version 0.6.0
+
+Les deux classes Phemenon sont intégrées en français. Les Class Stat Tags sont
+recopiés sur chaque Feature afin qu’aucun Rule Element ne résolve vers un
+chemin `undefined`. Les huit Techniques du Bretteur ne comptent pas comme
+Features et n’accordent aucun bonus de Stat.
+
+Le Thaumaturge étend `PTR1e Runic Tab` sans le modifier : plusieurs Runes par
+Tattoo, pools RE restreints, provenance Rune→Attack/Ability, désactivation de
+Start Anew et seuils dynamiques de Renforcer la Chair. Les effets propres à une
+attaque sont des contextes temporaires; le Move source n’est jamais changé.
+
+Avant une migration réelle, sauvegarder le monde et exécuter la macro avec
+`DRY_RUN = true`. La réduction de craft à demi-coût reste manuelle tant qu’un
+moteur transactionnel compatible n’est pas disponible.
 
 ## Organisation des classes — version 0.2.1
 

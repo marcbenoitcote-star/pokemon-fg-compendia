@@ -1,0 +1,102 @@
+{
+  "folder": "334417b903eeb90c",
+  "name": "Renforcer la Chair",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "À 8/14/20 RE offensifs actifs : +2 DB et +1 AC; +2 Critical Range et Effect Range; les réactions Shield ne peuvent pas répondre. À 8/14/20 RE défensifs : DR = 2 × le meilleur rang Focus/Occult Education; Default CS Defense et Special Defense +1; une fois par Round après dégâts, 1 Tick de Temporary HP. Chaque effet choisi lie 1 AP et suit l’ordre des seuils.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.thaumaturgeClassStat}.mod",
+        "value": 1,
+        "priority": 20,
+        "predicate": [],
+        "phase": "applyAEs"
+      }
+    ],
+    "enabled": true,
+    "slug": "thaumaturge-enhance-the-flesh",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "at-will",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": true
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Thaumaturge",
+      "Focus ou Occult Education Adept"
+    ],
+    "notes": "Nom anglais : Enhance the Flesh",
+    "free": false,
+    "class": "Thaumaturge [UDT]",
+    "automation": [],
+    "name": "Renforcer la Chair",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "thaumaturgeClassStat": "spatk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "thaumaturge-enhance-the-flesh",
+      "migrationId": "phemenon-thaumaturge-enhance-the-flesh",
+      "contentVersion": "0.6.0",
+      "referenceName": "Enhance the Flesh",
+      "classSlug": "thaumaturge",
+      "kind": "feature",
+      "countsAsClassFeature": true,
+      "automation": "assisted",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "b1711875b74b5cc2"
+}

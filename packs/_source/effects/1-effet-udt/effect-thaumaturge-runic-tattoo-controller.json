@@ -1,0 +1,78 @@
+{
+  "folder": "kqIhrjoafTvLJ81k",
+  "name": "Tatouage runique — Contrôleur",
+  "type": "effect",
+  "img": "/systems/ptu/static/css/images/icons/effect_icon.png",
+  "system": {
+    "origin": "Pokemon FG Compendia",
+    "effect": "Contrôleur technique d’un Runic Tattoo. Le service Pokémon FG conserve le slot, les Runes, les pools RE et l’état actif dans des flags structurés.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "thaumaturge-runic-tattoo-controller",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null
+    },
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "target": null,
+    "tokenIcon": {
+      "show": true
+    },
+    "badge": null,
+    "value": {
+      "isValued": false,
+      "value": 1,
+      "autoIncrement": false
+    },
+    "context": null
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "thaumaturge-runic-tattoo-controller",
+      "migrationId": "phemenon-thaumaturge-runic-tattoo-controller",
+      "contentVersion": "0.6.0",
+      "referenceName": "Runic Tattoo Controller",
+      "classSlug": null,
+      "kind": "controller",
+      "countsAsClassFeature": false,
+      "automation": "full",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "3a74741a5a721356"
+}

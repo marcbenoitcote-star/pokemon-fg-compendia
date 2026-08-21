@@ -1,5 +1,27 @@
 # Pokemon FG Compendia
 
+## 0.6.0
+
+### Ajouté
+
+- Classes complètes `Bretteur [UDT]` et `Thaumaturge [UDT]` en français,
+  avec 22 Feats/Techniques et 9 Effects/contrôleurs.
+- `Tisseur de Runes [UDT]` et `L’Art des Tatouages Runiques [UDT]`, absents
+  des sources locales précédentes, avec IDs stables et attribution sans doublon.
+- Services Panache/Swagger, Class Stat, Runic Tattoos, provenance Rune→Attack,
+  seuils RE, Restauration d’Urgence et Start Anew.
+- Migration idempotente en simulation par défaut, macros d’audit/validation et
+  suite dédiée de 21 + 33 scénarios d’acceptation.
+
+### Sécurité et validation
+
+- Aucun Move source n’est modifié : les changements d’attaque restent dans
+  des contextes temporaires et des assistants.
+- Le craft à demi-coût reste désactivé faute de transaction atomique; aucune
+  simple soustraction d’argent n’est effectuée.
+- Build complet, 2 780 documents, 8 177 UUIDs officiels et 3 826 assets PTR
+  vérifiés localement contre le système officiel 4.4.3.37.
+
 ## 0.5.0
 
 ### Ajouté

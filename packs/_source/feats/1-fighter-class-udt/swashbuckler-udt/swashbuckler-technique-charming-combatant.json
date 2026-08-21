@@ -1,0 +1,93 @@
+{
+  "folder": "d3558ead8abdbd7b",
+  "name": "Combattant Charmant",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "Static. Condition : posséder un Manteau de Panache. Vos attaques gagnent une Plage d’Effet 19+ indépendante pour infliger Entranced.",
+    "snippet": "",
+    "rules": [],
+    "enabled": true,
+    "slug": "swashbuckler-technique-charming-combatant",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Swashbuckler Technique"
+    ],
+    "frequency": {
+      "type": "static",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Bretteur"
+    ],
+    "notes": "Nom anglais : Charming Combatant",
+    "free": false,
+    "class": "Bretteur [UDT]",
+    "automation": [],
+    "name": "Combattant Charmant",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "swashbucklerClassStat": "atk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "swashbuckler-technique-charming-combatant",
+      "migrationId": "phemenon-swashbuckler-technique-charming-combatant",
+      "contentVersion": "0.6.0",
+      "referenceName": "Charming Combatant",
+      "classSlug": "swashbuckler",
+      "kind": "feature",
+      "countsAsClassFeature": false,
+      "automation": "full",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a38b36ac82578724"
+}

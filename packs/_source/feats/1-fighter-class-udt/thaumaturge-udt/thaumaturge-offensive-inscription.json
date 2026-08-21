@@ -1,0 +1,101 @@
+{
+  "folder": "334417b903eeb90c",
+  "name": "Inscription Offensive",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "Les Tattoos Main Hand et Off-Hand gagnent +2 RE restreints aux Standard Runes accordant des Damaging Attacks; +4 RE à 5 Features. Une Thaumaturge Attack physique infligeant des dégâts peut être résolue comme spéciale. Plusieurs Runes sur la même partie du corps peuvent ignorer la restriction d’un seul Type pour ces attaques.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.thaumaturgeClassStat}.mod",
+        "value": 1,
+        "priority": 20,
+        "predicate": [],
+        "phase": "applyAEs"
+      }
+    ],
+    "enabled": true,
+    "slug": "thaumaturge-offensive-inscription",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "static",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Thaumaturge"
+    ],
+    "notes": "Nom anglais : Offensive Inscription",
+    "free": false,
+    "class": "Thaumaturge [UDT]",
+    "automation": [],
+    "name": "Inscription Offensive",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "thaumaturgeClassStat": "spatk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "thaumaturge-offensive-inscription",
+      "migrationId": "phemenon-thaumaturge-offensive-inscription",
+      "contentVersion": "0.6.0",
+      "referenceName": "Offensive Inscription",
+      "classSlug": "thaumaturge",
+      "kind": "feature",
+      "countsAsClassFeature": true,
+      "automation": "assisted",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "bf82c60b7aa63dc4"
+}

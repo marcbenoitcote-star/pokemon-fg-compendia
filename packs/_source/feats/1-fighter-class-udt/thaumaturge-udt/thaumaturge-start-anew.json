@@ -1,0 +1,102 @@
+{
+  "folder": "334417b903eeb90c",
+  "name": "Recommencer à Neuf",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "Désactivez jusqu’à la fin de la Scène la Rune exacte accordant l’attaque déclencheuse. Cette attaque gagne DB max(DB+3,14), Smite (ou ne peut pas rater si déjà Smite), +3 Critical Range et +3 Effect Range. La Rune et ses effets sont restaurés à la fin de la Scène.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.thaumaturgeClassStat}.mod",
+        "value": 1,
+        "priority": 20,
+        "predicate": [],
+        "phase": "applyAEs"
+      }
+    ],
+    "enabled": true,
+    "slug": "thaumaturge-start-anew",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [],
+    "frequency": {
+      "type": "scene",
+      "max": 2,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": true,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "4 Features de Thaumaturge",
+      "Focus ou Occult Education Master"
+    ],
+    "notes": "Nom anglais : Start Anew",
+    "free": false,
+    "class": "Thaumaturge [UDT]",
+    "automation": [],
+    "name": "Recommencer à Neuf",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "thaumaturgeClassStat": "spatk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "thaumaturge-start-anew",
+      "migrationId": "phemenon-thaumaturge-start-anew",
+      "contentVersion": "0.6.0",
+      "referenceName": "Start Anew",
+      "classSlug": "thaumaturge",
+      "kind": "feature",
+      "countsAsClassFeature": true,
+      "automation": "assisted",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "a8029e659191711b"
+}

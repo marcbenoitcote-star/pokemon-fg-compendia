@@ -97,6 +97,9 @@ await cp(path.join(moduleRoot, "templates"), path.join(stagingRoot, "templates")
 await cp(path.join(moduleRoot, "assets"), path.join(stagingRoot, "assets"), {
     recursive: true,
 });
+await cp(path.join(moduleRoot, "foundry"), path.join(stagingRoot, "foundry"), {
+    recursive: true,
+});
 await mkdir(path.join(stagingRoot, "packs"), { recursive: true });
 for (const pack of manifest.packs) {
     const source = path.join(moduleRoot, pack.path);
@@ -176,6 +179,11 @@ const report = {
         "packs/_source",
         "scripts except manifest esmodules",
         "reports",
+    ],
+    includedOperationalFiles: [
+        "foundry/macros",
+        "foundry/patches",
+        "foundry/exports/active-modules.json",
     ],
 };
 await mkdir(path.dirname(reportPath), { recursive: true });

@@ -1,0 +1,243 @@
+{
+  "folder": "d3558ead8abdbd7b",
+  "name": "Techniques du Bretteur — Rang 2",
+  "type": "feat",
+  "img": "/systems/ptu/static/css/images/icons/feat_icon.png",
+  "system": {
+    "origin": "Phemenon Campaign Guide",
+    "effect": "Choisissez exactement deux Techniques du Bretteur différentes dont vous remplissez les prérequis.",
+    "snippet": "",
+    "rules": [
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.modifiers.baseStats.{item|flags.ptu.rulesSelections.swashbucklerClassStat}.mod",
+        "value": 1,
+        "priority": 20,
+        "predicate": [],
+        "phase": "applyAEs"
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "swashbucklerTechnique2A",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.77d246e759f84a0f",
+            "label": "Parade du Duelliste",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-duelists-parry"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.e665afbe93deb0af",
+            "label": "Réévaluation Humiliante",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-humbling-reassessment"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.bbc92f70b03bfeaa",
+            "label": "Un pour Tous",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-one-for-all"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.a38b36ac82578724",
+            "label": "Combattant Charmant",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-charming-combatant"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.1d29a5f26d0ef133",
+            "label": "Ego Froissé",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-bruised-ego"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.f7c6d8fb24b758d2",
+            "label": "Ego Renforcé",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-padded-ego"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.0871673ca8ebb41c",
+            "label": "Esquive Flamboyante",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-flashy-dodge"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.eebab8580f70bd0c",
+            "label": "En infériorité, jamais dépassé",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-outnumbered-but-never-outmatched"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.swashbucklerTechnique2A}",
+        "allowduplicate": false
+      },
+      {
+        "key": "ChoiceSet",
+        "adjustName": false,
+        "flag": "swashbucklerTechnique2B",
+        "choices": [
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.77d246e759f84a0f",
+            "label": "Parade du Duelliste",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-duelists-parry"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.e665afbe93deb0af",
+            "label": "Réévaluation Humiliante",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-humbling-reassessment"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.bbc92f70b03bfeaa",
+            "label": "Un pour Tous",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-one-for-all"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.a38b36ac82578724",
+            "label": "Combattant Charmant",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-charming-combatant"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.1d29a5f26d0ef133",
+            "label": "Ego Froissé",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-bruised-ego"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.f7c6d8fb24b758d2",
+            "label": "Ego Renforcé",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-padded-ego"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.0871673ca8ebb41c",
+            "label": "Esquive Flamboyante",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-flashy-dodge"
+            }
+          },
+          {
+            "value": "Compendium.pokemon-fg-compendia.feats.Item.eebab8580f70bd0c",
+            "label": "En infériorité, jamais dépassé",
+            "predicate": {
+              "not": "feat:swashbuckler-technique-outnumbered-but-never-outmatched"
+            }
+          }
+        ]
+      },
+      {
+        "key": "GrantItem",
+        "predicate": [],
+        "uuid": "{item|flags.ptu.rulesSelections.swashbucklerTechnique2B}",
+        "allowduplicate": false
+      }
+    ],
+    "enabled": true,
+    "slug": "swashbuckler-techniques-rank-2",
+    "contentSet": "homebrew",
+    "replacesSlug": "",
+    "schema": {
+      "version": null,
+      "lastMigration": null
+    },
+    "referenceEffect": "",
+    "source": {
+      "value": "Phemenon Campaign Guide"
+    },
+    "stackSlugs": false,
+    "keywords": [
+      "Ranked 3",
+      "Rank 2"
+    ],
+    "frequency": {
+      "type": "static",
+      "max": 0,
+      "custom": "",
+      "modifiers": {
+        "priorityLimited": false,
+        "priorityAdvanced": false,
+        "priority": false,
+        "reaction": false,
+        "interrupt": false
+      }
+    },
+    "actionCost": {
+      "standard": false,
+      "rapid": false,
+      "shift": false,
+      "free": false,
+      "extended": false
+    },
+    "ap": {
+      "cost": 0,
+      "bind": false
+    },
+    "leagueLegal": false,
+    "prerequisites": [
+      "Bretteur",
+      "Acrobatics ou Charm Adept"
+    ],
+    "notes": "Nom anglais : Swashbuckler Techniques Rank 2",
+    "free": false,
+    "class": "Bretteur [UDT]",
+    "automation": [],
+    "name": "Techniques du Bretteur — Rang 2",
+    "useCount": 0
+  },
+  "effects": [],
+  "flags": {
+    "ptu": {
+      "showInTokenPanel": true,
+      "rulesSelections": {
+        "swashbucklerClassStat": "atk"
+      }
+    },
+    "pokemon-fg-compendia": {
+      "contentId": "swashbuckler-techniques-rank-2",
+      "migrationId": "phemenon-swashbuckler-techniques-rank-2",
+      "contentVersion": "0.6.0",
+      "referenceName": "Swashbuckler Techniques Rank 2",
+      "classSlug": "swashbuckler",
+      "kind": "feature",
+      "countsAsClassFeature": true,
+      "automation": "assisted",
+      "source": "Phemenon Campaign Guide, Swashbuckler/Thaumaturge reference pages"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "ptu",
+    "systemVersion": "4.4.3.37",
+    "createdTime": 1787299200000,
+    "modifiedTime": 1787299200000,
+    "lastModifiedBy": "ptubuilder000000"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "636d6bec3ad21c55"
+}

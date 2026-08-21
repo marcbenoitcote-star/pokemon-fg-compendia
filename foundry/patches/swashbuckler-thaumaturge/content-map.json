@@ -1,0 +1,144 @@
+{
+  "version": "0.6.0",
+  "official": {
+    "defiant": "Compendium.ptu.abilities.Item.IKiA2uqsUeMpDYji",
+    "gore": "Compendium.ptu.abilities.Item.jXSrmKtEcJx4Mx0E",
+    "moxie": "Compendium.ptu.abilities.Item.LKlXsNHcGUO0NVKe",
+    "rally": "Compendium.ptu.abilities.Item.tLxxCaULW1E6NdPJ",
+    "tangledFeet": "Compendium.ptu.abilities.Item.MqvamCP6pJ3gnEw9"
+  },
+  "content": {
+    "swashbuckler": {
+      "id": "7e54088594d558e4",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler.json"
+    },
+    "swashbuckler-buckle-and-swash": {
+      "id": "d09f225c9200b8c8",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-buckle-and-swash.json"
+    },
+    "swashbuckler-techniques-rank-1": {
+      "id": "412a6f3105854465",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-techniques-rank-1.json"
+    },
+    "swashbuckler-techniques-rank-2": {
+      "id": "636d6bec3ad21c55",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-techniques-rank-2.json"
+    },
+    "swashbuckler-techniques-rank-3": {
+      "id": "b1571b69f1ed0fd3",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-techniques-rank-3.json"
+    },
+    "swashbuckler-way": {
+      "id": "8090187e7540430c",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-way.json"
+    },
+    "swashbuckler-execute-finisher": {
+      "id": "b2733afd2c4f88c6",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-execute-finisher.json"
+    },
+    "swashbuckler-technique-duelists-parry": {
+      "id": "77d246e759f84a0f",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-technique-duelists-parry.json"
+    },
+    "swashbuckler-technique-humbling-reassessment": {
+      "id": "e665afbe93deb0af",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-technique-humbling-reassessment.json"
+    },
+    "swashbuckler-technique-one-for-all": {
+      "id": "bbc92f70b03bfeaa",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-technique-one-for-all.json"
+    },
+    "swashbuckler-technique-charming-combatant": {
+      "id": "a38b36ac82578724",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-technique-charming-combatant.json"
+    },
+    "swashbuckler-technique-bruised-ego": {
+      "id": "1d29a5f26d0ef133",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-technique-bruised-ego.json"
+    },
+    "swashbuckler-technique-padded-ego": {
+      "id": "f7c6d8fb24b758d2",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-technique-padded-ego.json"
+    },
+    "swashbuckler-technique-flashy-dodge": {
+      "id": "0871673ca8ebb41c",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-technique-flashy-dodge.json"
+    },
+    "swashbuckler-technique-outnumbered-but-never-outmatched": {
+      "id": "eebab8580f70bd0c",
+      "relative": "packs/_source/feats/1-fighter-class-udt/swashbuckler-udt/swashbuckler-technique-outnumbered-but-never-outmatched.json"
+    },
+    "thaumaturge": {
+      "id": "d6e6ca8fce43b11b",
+      "relative": "packs/_source/feats/1-fighter-class-udt/thaumaturge-udt/thaumaturge.json"
+    },
+    "thaumaturge-offensive-inscription": {
+      "id": "bf82c60b7aa63dc4",
+      "relative": "packs/_source/feats/1-fighter-class-udt/thaumaturge-udt/thaumaturge-offensive-inscription.json"
+    },
+    "thaumaturge-draw-power": {
+      "id": "1b2bda8159081a0a",
+      "relative": "packs/_source/feats/1-fighter-class-udt/thaumaturge-udt/thaumaturge-draw-power.json"
+    },
+    "thaumaturge-defensive-inscription": {
+      "id": "da3950bce0e8b116",
+      "relative": "packs/_source/feats/1-fighter-class-udt/thaumaturge-udt/thaumaturge-defensive-inscription.json"
+    },
+    "thaumaturge-emergency-restoration": {
+      "id": "4105ddf4eac725b4",
+      "relative": "packs/_source/feats/1-fighter-class-udt/thaumaturge-udt/thaumaturge-emergency-restoration.json"
+    },
+    "thaumaturge-start-anew": {
+      "id": "a8029e659191711b",
+      "relative": "packs/_source/feats/1-fighter-class-udt/thaumaturge-udt/thaumaturge-start-anew.json"
+    },
+    "thaumaturge-enhance-the-flesh": {
+      "id": "b1711875b74b5cc2",
+      "relative": "packs/_source/feats/1-fighter-class-udt/thaumaturge-udt/thaumaturge-enhance-the-flesh.json"
+    },
+    "rune-weaver": {
+      "id": "f49d8714cd5459b4",
+      "relative": "packs/_source/edges/udt/rune-weaver.json"
+    },
+    "the-art-of-runic-tattoos": {
+      "id": "704d67bf65a3853b",
+      "relative": "packs/_source/books/the-art-of-runic-tattoos.json"
+    },
+    "swashbuckler-panache-coat": {
+      "id": "279f15fb1cf728f1",
+      "relative": "packs/_source/effects/1-effet-udt/effect-swashbuckler-panache-coat.json"
+    },
+    "swashbuckler-defiant-swagger": {
+      "id": "e178a3c3673a6585",
+      "relative": "packs/_source/effects/1-effet-udt/effect-swashbuckler-defiant-swagger.json"
+    },
+    "thaumaturge-runic-tattoo-controller": {
+      "id": "3a74741a5a721356",
+      "relative": "packs/_source/effects/1-effet-udt/effect-thaumaturge-runic-tattoo-controller.json"
+    },
+    "thaumaturge-threshold-offense-8": {
+      "id": "04e0ff0514c45466",
+      "relative": "packs/_source/effects/1-effet-udt/effect-thaumaturge-threshold-offense-8.json"
+    },
+    "thaumaturge-threshold-offense-14": {
+      "id": "ffdd7c611f29249c",
+      "relative": "packs/_source/effects/1-effet-udt/effect-thaumaturge-threshold-offense-14.json"
+    },
+    "thaumaturge-threshold-offense-20": {
+      "id": "7febb9026aa02ef8",
+      "relative": "packs/_source/effects/1-effet-udt/effect-thaumaturge-threshold-offense-20.json"
+    },
+    "thaumaturge-threshold-defense-8": {
+      "id": "927adcdd432df73a",
+      "relative": "packs/_source/effects/1-effet-udt/effect-thaumaturge-threshold-defense-8.json"
+    },
+    "thaumaturge-threshold-defense-14": {
+      "id": "47a22a3d9f76cbc9",
+      "relative": "packs/_source/effects/1-effet-udt/effect-thaumaturge-threshold-defense-14.json"
+    },
+    "thaumaturge-threshold-defense-20": {
+      "id": "78a311ffc6985a25",
+      "relative": "packs/_source/effects/1-effet-udt/effect-thaumaturge-threshold-defense-20.json"
+    }
+  }
+}

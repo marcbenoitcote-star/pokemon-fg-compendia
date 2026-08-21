@@ -1,7 +1,7 @@
 {
   "name": "pokemon-fg-compendia",
   "private": true,
-  "version": "0.5.0",
+  "version": "0.6.0",
   "type": "module",
   "scripts": {
     "import:content": "node ./scripts/import-content.mjs",
@@ -20,7 +20,9 @@
     "validate:psi-gauge": "node ./scripts/validate-psi-gauge.mjs",
     "validate:taskmaster": "node ./scripts/validate-taskmaster.mjs",
     "validate:lessons-rage-pain": "node ./scripts/validate-lessons-rage-pain.mjs",
-    "validate": "npm run validate:manifest && npm run validate:content && npm run validate:class-folders && npm run validate:rules && npm run validate:udt-moves && npm run validate:runes && npm run validate:psi-gauge && npm run validate:taskmaster && npm run validate:lessons-rage-pain",
+    "generate:swash-thaum": "node ./scripts/generate-swashbuckler-thaumaturge.mjs",
+    "validate:swash-thaum": "node ./scripts/validate-swashbuckler-thaumaturge.mjs",
+    "validate": "npm run validate:manifest && npm run validate:content && npm run validate:class-folders && npm run validate:rules && npm run validate:udt-moves && npm run validate:runes && npm run validate:psi-gauge && npm run validate:taskmaster && npm run validate:lessons-rage-pain && npm run validate:swash-thaum",
     "validate:official": "node ./scripts/validate-official-system.mjs",
     "build": "npm run build:packs && npm run validate",
     "package:release": "node ./scripts/package-release.mjs",
